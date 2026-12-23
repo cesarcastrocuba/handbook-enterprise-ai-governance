@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ subgraph cluster_c { label="Five conditions"; a [label="Competence"]; b [label="Information"]; c [label="Time"]; d [label="Authority"]; e [label="Motivation"]; }
+ o [class="focal", label="Person recognizes\nan error and acts"]; t [label="Planted errors\nmeasure the effect"]; i [label="Improve design,\nadd a barrier or\nreduce authority"];
+ a -> o; b -> o; c -> o; d -> o; e -> o; o -> t; t -> i; 
+}

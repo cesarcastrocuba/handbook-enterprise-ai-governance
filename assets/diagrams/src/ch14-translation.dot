@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ p [label="Principle\nfairness"]; r [label="Requirement\nno group is\nserved worse"]; c [class="focal", label="Control\nerror rates\nby group"]; e [label="Evidence\nquarterly result"]; o [label="Person\nowner signs"];
+ p -> r; r -> c; c -> e; e -> o; o -> p [style=dashed, constraint=false];
+}

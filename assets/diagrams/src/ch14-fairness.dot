@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ d [class="focal", label="Choose\na definition"]; m [label="Measure\ngroups, pairs"]; t [label="Threshold\nreached?"]; c [label="Correct the cause\ntask, data, model,\nprocess"]; p [label="Review past\ndecisions"]; w [label="Repeat on\nthe agreed date"];
+ d -> m; m -> t; t -> c [label="yes"]; t -> w [label="no"]; c -> p; c -> m [style=dashed, constraint=false];
+}
