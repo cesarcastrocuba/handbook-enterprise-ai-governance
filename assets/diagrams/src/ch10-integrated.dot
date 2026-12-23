@@ -1,0 +1,7 @@
+digraph G { rankdir=TB;
+ core [class="focal", label="Common core\nreview, audits, measures, competence, suppliers, control list"];
+ {rank=same; s p a q}
+ s [label="Security\nISO/IEC 27001"]; p [label="Privacy"]; a [label="AI\nimpact, evaluation,\nsupervision, transparency"]; q [label="Quality"];
+ pr [label="Business processes\naudited from beginning to end"];
+ core -> s; core -> p; core -> a; core -> q; s -> pr; p -> pr; a -> pr; q -> pr;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="Risks and impacts\nof each use"]; s [class="focal", label="Selected controls\nby tier"]; a [label="Annex A\n38 controls, 9 groups"]; soa [label="Statement of\napplicability\nwith reasons"]; l [label="Decision points\nFund, Release,\nRe-evaluate, Retire"]; e [label="Records and tests\nexists, performed,\neffective"];
+ r -> s; a -> s [style=dashed, label="gaps?"]; s -> soa; s -> l; l -> e; soa -> e;
+}

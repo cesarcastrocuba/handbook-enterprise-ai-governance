@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ ip [label="Interested parties\nincluding affected people"]; role [label="Roles\nprovider, deployer"]; uses [label="Register of uses\nand tiers"];
+ sc [class="focal", label="Scope\nwith reasons for\nexclusions"]; po [label="AI policy\none page for all"]; ob [label="Objectives\nmeasure, target,\nowner, date"]; rec [label="Records\nfrom daily work"];
+ ip -> sc; role -> sc; uses -> sc; sc -> po; po -> ob; ob -> rec; 
+}
