@@ -1,0 +1,16 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; goal cap limit}
+ {rank=same; measure funded remedy}
+ goal [label="Business goal\nfrom the strategy"];
+ cap [label="Capability\nit depends on"];
+ limit [label="What limits it\ndecision, prediction,\nrepetitive work"];
+ remedy [class="focal", label="Best remedy\nAI, a rule or a\nsimpler process"];
+ funded [label="Funded use\nowner, tier,\nbaseline"];
+ measure [label="Measured result"];
+ goal -> cap -> limit;
+ limit -> remedy;
+ remedy -> funded [constraint=false];
+ funded -> measure [constraint=false];
+ goal -> measure [label=" confirms or corrects", style=dashed, dir=back];
+}

@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ goals [label="Three goals\nonline sales, stock view,\ncost per order"];
+ s [class="focal", label="AI strategy\non one page"];
+ a [label="Order service\nredesign, build"];
+ b [label="Forecasting\nredesign, own model"];
+ c [label="Product content\nassist, buy"];
+ n [label="Not now\nshopping assistant, robots,\nextra AI in finance"];
+ goals -> s; s -> a; s -> b; s -> c;
+ s -> n [style=dashed, label="ruled out or waiting"];
+}

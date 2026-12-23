@@ -1,0 +1,19 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_own {
+  label="Usually owned";
+  proc [class="focal", label="Process and\nevaluation"];
+  data [label="Data and\nknowledge"];
+ }
+ subgraph cluster_mix {
+  label="Built or bought by use";
+  app [label="Applications"];
+  plat [label="Platform\nservices"];
+ }
+ subgraph cluster_buy {
+  label="Usually bought";
+  model [label="Models"];
+  infra [label="Infrastructure"];
+ }
+ proc -> app; data -> plat; app -> model; plat -> infra;
+}

@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ a [label="Assist\nsame task,\nwith help"];
+ r [class="focal", label="Redesign\nnew process, roles\nand decisions"];
+ v [label="Reinvent\nnew offer or\nbusiness model"];
+ a -> r [label="authoritative data,\nevaluation, owner"];
+ r -> v [label="proven results,\nboard option paper"];
+ app [label="Risk appetite\nand pace"];
+ app -> a [style=dashed]; app -> r [style=dashed]; app -> v [style=dashed];
+ {rank=same; r app}
+}

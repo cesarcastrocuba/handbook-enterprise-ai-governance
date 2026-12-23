@@ -1,0 +1,16 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; v p g}
+ {rank=same; k c d}
+ v [label="Value\npeople decide\nabout people"];
+ p [label="Principle\nstatement, reason,\nimplications"];
+ g [class="focal", label="Guardrail or red line\nno automated decision\non employment"];
+ c [label="Control\nscore hidden until\nthe file is read"];
+ k [label="Check\nquarterly sample\nof files"];
+ d [label="Uses that will\nnot be pursued"];
+ v -> p -> g;
+ g -> d;
+ g -> c;
+ c -> k [constraint=false];
+ k -> p [label=" revise", style=dashed, constraint=false];
+}
