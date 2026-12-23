@@ -3,6 +3,7 @@ front: []
 chapters:
   - chapters/ch01-enterprise-ai-foundations.qmd
   - chapters/ch02-ai-strategy-and-ambition.qmd
+  - chapters/ch03-ai-capability-model-and-maturity.qmd
 back: []
 appendices: []
 references: []

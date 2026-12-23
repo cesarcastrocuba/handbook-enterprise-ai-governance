@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ subgraph cluster_d { label="Direct";
+  d4 [label="Sourcing"]; d3 [label="Value\nmanagement"]; d2 [label="Policy and\nrisk tiers"]; d1 [label="Strategy and\nportfolio"]; }
+ subgraph cluster_e { label="Enable";
+  e5 [label="Skills and\nchange"]; e4 [label="Engineering\nand delivery"]; e3 [class="focal", label="Evaluation"]; e2 [label="Platform"]; e1 [label="Data and\nknowledge"]; }
+ subgraph cluster_a { label="Assure";
+  a3 [label="Audit and\nreporting"]; a2 [label="Monitoring and\nincidents"]; a1 [label="Inventory and\nclassification"]; }
+ d3 -> e4 [style=invis]; d2 -> e3 [style=invis]; d1 -> e2 [style=invis];
+ e4 -> a3 [style=invis]; e3 -> a2 [style=invis]; e2 -> a1 [style=invis];
+}

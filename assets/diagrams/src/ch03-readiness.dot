@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ use [label="One use"];
+ subgraph cluster_t { label="Tested on real samples";
+  d [label="Data and\nknowledge"]; p [label="Platform"]; s [label="Skills and\nprocess"]; c [label="Controls\nof the tier"]; }
+ q [class="focal", label="Readiness\ndecision"];
+ go [label="Start"]; red [label="Start with\nreduced scope"]; prep [label="Prepare first"]; stop [label="Stop or wait\nwith a trigger"];
+ use -> d; use -> p; use -> s; use -> c;
+ d -> q; p -> q; s -> q; c -> q;
+ q -> go; q -> red; q -> prep; q -> stop;
+}

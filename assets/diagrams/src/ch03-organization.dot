@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ hub [class="focal", label="AI hub\nplatform, evaluation methods,\ninventory, patterns"];
+ func [label="Existing functions\ndata, procurement,\nrisk, human resources"];
+ aud [label="Independent line\naudit, review of\nhighest tier"];
+ dom [label="Business domains\nuses, value, evaluation cases,\ndaily oversight"];
+ {rank=same; func hub aud}
+ func -> dom [label=" rules, data,\n contracts"];
+ hub -> dom [label=" shared services"];
+ dom -> aud [label=" evidence"];
+}

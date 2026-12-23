@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_g { label="Evidenced below the claim";
+  s [label="Sourcing\n4 to 2"]; d [label="Data and knowledge\n4 to 2"]; e [class="focal", label="Evaluation\n3 to 1"]; m [label="Monitoring\n3 to 1"]; }
+ subgraph cluster_w { label="Waiting uses";
+  a [label="Order assistant"]; c [label="Agent copilot"]; h [label="Call summaries\nfrom a supplier"]; t [label="Product text"]; }
+ d -> a; e -> a; m -> c; e -> t; s -> h;
+}
