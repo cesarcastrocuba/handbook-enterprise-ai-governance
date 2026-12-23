@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ ev [label="Events\nnew purpose, model,\nsupplier function,\nowner, incident"]; au [label="Automation\ngateway, directory,\ntests"]; ow [label="Owner confirmation\nby tier"];
+ r [class="focal", label="Register"]; s [label="Samples\nand differences"]; c [label="Correct the\nprocess"];
+ ev -> r; au -> r; ow -> r; r -> s; s -> c; 
+}

@@ -1,0 +1,7 @@
+digraph G { rankdir=TB;
+ w [class="focal", label="A wrong answer to a customer"];
+ {rank=same; c u d p}
+ c [label="Contract\nIs the statement\nbinding?"]; u [label="Consumer law\nWas it misleading?"]; d [label="Data protection\nWas it about a person?"]; p [label="Product liability\nDid it cause\ndamage?"];
+ e [label="Evidence\nlogs, tests, sources, versions"];
+ w -> c; w -> u; w -> d; w -> p; c -> e; u -> e; d -> e; p -> e;
+}

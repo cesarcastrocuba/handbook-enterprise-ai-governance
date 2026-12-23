@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ r [label="74 requirements\nfrom 4 sources"]; c [class="focal", label="31 controls\n12 automatic"];
+ m [label="Minimal\n4 controls, 24 uses"]; e [label="Elevated\n17 controls, 21 uses"]; h [label="High-risk\n31 controls, 2 uses"]; o [label="Modules\ncustomers, tools, images"];
+ t [label="Test of effect\nfor 5 controls"];
+ r -> c; c -> m; c -> e; c -> h; o -> e [style=dashed]; o -> h [style=dashed]; c -> o; h -> t; e -> t;
+}

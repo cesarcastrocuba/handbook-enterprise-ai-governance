@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ t [label="1 Training and\nfine-tuning"]; q [label="2 Prompts and\ndocuments"]; k [label="3 Knowledge\nsources"]; m [label="AI use"]; o [label="4 Outputs about\npersons"]; l [class="focal", label="5 Logs, evaluation,\nfeedback"];
+ t -> m; q -> m; k -> m; m -> o; m -> l;
+}

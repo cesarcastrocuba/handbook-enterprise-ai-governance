@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ u [label="Use and\nalternatives"]; 
+ subgraph cluster_p { label="Who is affected"; p1 [label="Users"]; p2 [label="People assessed\nby the system"]; p3 [label="People missing\nfrom the data"]; }
+ k [class="focal", label="Seven questions\nopportunity, fairness, autonomy,\nprivacy, health, dignity, society"]; v [label="Conversations\nwith some of them"]; d [label="Design changes\nand decision"];
+ u -> p1; u -> p2; u -> p3; p1 -> k; p2 -> k; p3 -> k; v -> k [style=dashed]; k -> d;
+}

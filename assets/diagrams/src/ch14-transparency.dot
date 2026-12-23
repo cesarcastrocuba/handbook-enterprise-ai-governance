@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ s [class="focal", label="AI use"];
+ n [label="Notice\nyou are talking to AI"]; k [label="Mark\ncreated with AI"]; x [label="Explanation\nreasons, objection"]; d [label="Model and system cards\nlimits, tests"];
+ a [label="Users"]; b [label="Public and machines"]; c [label="Affected persons"]; e [label="Specialists"];
+ s -> n; s -> k; s -> x; s -> d; n -> a; k -> b; x -> c; d -> e;
+}

@@ -1,0 +1,6 @@
+digraph G { rankdir=TB;
+ {rank=same; a b c d} {rank=same; x y z}
+ a [label="Source\noutdated policy"]; b [class="focal", label="Behaviour\nwrong promise"]; c [label="Effect\nno refund"]; d [label="Person\ncustomer"];
+ x [label="Current data"]; y [label="Test, threshold"]; z [label="Correction,\ncomplaint route"];
+ a -> b; b -> c; c -> d; x -> a [style=dashed]; y -> b [style=dashed]; z -> c [style=dashed];
+}

@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ n [label="47 systems\nfacts from owners"]; r [class="focal", label="Tier rule,\ntwo reviewers"];
+ a [label="21 clear, minimal"]; b [label="15 clear, elevated"]; c [label="9 disputed\nthird opinion"]; d [label="2 legal\nexamination"];
+ m [label="24 minimal"]; e [label="21 elevated"]; h [label="2 high-risk"];
+ n -> r; r -> a; r -> b; r -> c; r -> d; a -> m; c -> m [label="3"]; c -> e [label="6"]; b -> e; d -> h;
+}

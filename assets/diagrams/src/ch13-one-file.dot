@@ -1,0 +1,7 @@
+digraph G { rankdir=TB;
+ c [class="focal", label="Common description\npurpose, process, people, data, supervision"];
+ {rank=same; r i d f s}
+ r [label="Risk"]; i [label="AI impact"]; d [label="Data protection\nArticle 35 GDPR"]; f [label="Fundamental rights\nArticle 27 AI Act"]; s [label="Security"];
+ m [label="One list of measures and one date"];
+ c -> r; c -> i; c -> d; c -> f; c -> s; r -> m; i -> m; d -> m; f -> m; s -> m;
+}

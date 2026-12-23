@@ -1,0 +1,5 @@
+digraph G { rankdir=TB;
+ {rank=same; c i e t} {rank=same; g m}
+ g [label="Criteria and appetite\nGovern"]; c [label="Context\npeople, process\nMap"]; i [label="Identify\nrisk statements\nMap"]; e [class="focal", label="Estimate\ntests, cases, ranges\nMeasure"]; t [label="Treat and decide\nManage"]; m [label="Monitor\nassumptions"];
+ g -> c; c -> i; i -> e; e -> t; t -> m; m -> i [style=dashed, constraint=false];
+}

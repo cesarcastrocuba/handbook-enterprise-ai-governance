@@ -11,6 +11,10 @@ chapters:
   - chapters/ch08-workforce-skills-and-change.qmd
   - chapters/ch09-ai-governance-operating-model.qmd
   - chapters/ch10-ai-management-system.qmd
+  - chapters/ch11-ai-regulatory-landscape.qmd
+  - chapters/ch12-ai-inventory-and-risk-tiering.qmd
+  - chapters/ch13-ai-risk-and-impact-assessment.qmd
+  - chapters/ch14-responsible-ai-policies-and-controls.qmd
 back: []
 appendices: []
 references: []

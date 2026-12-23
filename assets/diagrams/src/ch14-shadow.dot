@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ n [label="Need at\nthe desk"]; q [label="Approved tool\navailable?"]; u [label="Use it\nsix rules, tool matrix"]; f [class="focal", label="Fast path\n5 questions, 5 days"]; s [label="Private tool"]; r [label="Report\nwithout blame"];
+ n -> q; q -> u [label="yes"]; q -> f [label="no"]; f -> u; q -> s [style=dashed, label="too slow"]; s -> r [style=dashed]; r -> f [constraint=false];
+}
