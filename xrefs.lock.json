@@ -109,6 +109,11 @@
       "title": "15.6 Operational Resilience and Continuity",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-operational-resilience"
     },
+    "EA:16.4": {
+      "number": "16.4",
+      "title": "16.4 Transition Architectures",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch16-gap-analysis-roadmaps-and-transition-architectures.html#sec-transition-architectures"
+    },
     "EA:16.5": {
       "number": "16.5",
       "title": "16.5 Roadmap Formats and Communication",

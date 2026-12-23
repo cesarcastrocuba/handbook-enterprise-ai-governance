@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ k [label="Calendar\n18 months"]; t [class="focal", label="Test all uses\nwith own cases"]; a [label="Equal or better"]; b [label="Needs adaptation"]; c [label="Not suitable"]; s [label="Change in stages"]; w [label="Adapt with help"]; x [label="Alternative\nor exception"]; e [label="Old version\nretired"];
+ k -> t; t -> a; t -> b; t -> c; a -> s; b -> w; c -> x; w -> e; s -> e; x -> e [style=dashed];
+}
