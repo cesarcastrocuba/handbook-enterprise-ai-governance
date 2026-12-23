@@ -301,7 +301,7 @@ Decide what to do when a desired change would make the enterprise a provider.
 For most enterprises, the General Data Protection Regulation (GDPR) affects more AI uses than the AI
 Act does. It applies as soon as personal data appear in training, prompts, logs or results. This
 section concentrates on questions that AI raises. Privacy architecture as such is described in
-{SEC:13}.
+{SEC:16}.
 
 ![Figure 11.3 — Personal data can enter an AI use at five points](../../assets/diagrams/rendered/ch11-data-points.png){#fig-11-3 width="100%"}
 

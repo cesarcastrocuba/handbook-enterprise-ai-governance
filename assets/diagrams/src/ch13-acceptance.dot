@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ t [label="Treat\navoid, reduce, share"]; q [label="Residual\nrisk?"]; a [class="focal", label="Acceptance\nname, sentence,\nconditions, end date"]; m [label="Measure\nassumptions"]; n [label="Change the use\nor do not release"];
+ t -> q; q -> a [label="within limits"]; q -> n [label="severe for people"]; a -> m; m -> q [style=dashed, constraint=false];
+}

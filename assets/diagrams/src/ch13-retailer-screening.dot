@@ -1,0 +1,6 @@
+digraph G { rankdir=TB;
+ {rank=same; a b c d} {rank=same; g f e}
+ a [label="Four designs\ncompared"]; b [label="11 conversations\nwith applicants"]; c [class="focal", label="Test with 2,400\nold applications"]; d [label="Treatment\n0.71 becomes 0.93"];
+ e [label="Approval for 12 months\nhuman decision required"]; f [label="Measured: files opened\n94%, later 22%"]; g [label="Renewed with\nautomatic switch-off"];
+ a -> b; b -> c; c -> d; d -> e; e -> f [constraint=false]; f -> g [constraint=false]; b -> g [style=invis]; c -> f [style=invis];
+}
