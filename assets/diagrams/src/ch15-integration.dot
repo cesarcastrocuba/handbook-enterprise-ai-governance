@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ u [class="focal", label="AI use"];
+ r [label="Read\ndata products, search,\nstatus services"]; w [label="Act\nservices with\nbusiness rules"]; ev [label="Events and\nworkflow"];
+ c [label="Core systems\norders, stock,\ncustomers"]; l [label="Protective layer"]; o [label="Older systems"];
+ u -> r; u -> w; ev -> u [dir=both]; r -> c; w -> c; r -> l; l -> o;
+}

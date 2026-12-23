@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ a [label="Experience\nchat, search,\nfunction"]; b [label="Orchestration\nlogic, prompts,\nagents"]; c [class="focal", label="Model access\ngateway, catalogue"]; d [label="Knowledge and tools\nretrieval, interfaces"]; e [label="Data and systems\ndata products, events"];
+ a -> b; b -> c; c -> d; d -> e;
+ subgraph cluster_x { label="Cross-cutting building blocks for all layers";
+  i [label="Identity and\nprotection"]; v [label="Evaluation"]; o [label="Observation\nand records"]; r [label="Register\nof uses"]; i -> v [style=invis]; v -> o [style=invis]; o -> r [style=invis]; }
+}

@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ subgraph cluster_l { label="Use team"; p [label="Purpose, prompts,\nbusiness rules"]; t [label="Test cases,\nthresholds"]; r [label="Reaction\nto alarms"]; }
+ x [class="focal", label="Extension points"];
+ subgraph cluster_s { label="Shared platform"; g [label="Gateway,\nidentity"]; e [label="Evaluation tool,\nretrieval"]; o [label="Logs,\ndashboards"]; }
+ p -> x; t -> x; r -> x; x -> g; x -> e; x -> o;
+}

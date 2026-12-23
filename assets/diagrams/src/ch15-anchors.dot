@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ p [label="Person\nidentity, rights"]; i [label="Input check\ntrust zone"]; g [class="focal", label="Gateway\ndata class and model"]; s [label="Sources and tools\nrights of the person"]; o [label="Output check"]; r [label="Record\nof the request"];
+ p -> i; i -> g; g -> s; s -> o; o -> r; 
+ {rank=same; o r}
+}
