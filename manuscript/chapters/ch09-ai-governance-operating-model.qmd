@@ -696,7 +696,7 @@ had later signed the review. The document stated that results had been compared 
 full-time employees. The comparison had been planned and never carried out. When it was carried out,
 it showed that part-time employees received the less popular shifts 1.4 times as often.
 
-The planner's use of performance data was suspended for eight weeks. The cause was not dishonesty.
+The feature's use of performance data was suspended for eight weeks. The cause was not dishonesty.
 Two people had tried to help each other. The charter received one new sentence: whoever contributes
 to an assessment does not review it. The register now has two fields, "supported by" and "reviewed
 by", and refuses the same name in both. The board also changed its own behaviour. For every
