@@ -61,6 +61,11 @@
       "title": "22. Enterprise AI Strategy and Governance",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-enterprise-ai"
     },
+    "EA:22.2": {
+      "number": "22.2",
+      "title": "22.2 AI Use-Case Portfolio",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-ai-portfolio"
+    },
     "EA:6": {
       "number": "6",
       "title": "6. Enterprise Principles, Policies and Standards",
@@ -85,6 +90,11 @@
       "number": "8.4",
       "title": "8.4 Capability-Based Planning",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch08-business-capability-modelling.html#sec-capability-based-planning"
+    },
+    "EA:9.1": {
+      "number": "9.1",
+      "title": "9.1 Value Streams",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch09-value-streams-processes-and-organization.html#sec-value-streams"
     },
     "SA:19": {
       "number": "19",

@@ -1,0 +1,15 @@
+digraph G {
+ rankdir=LR;
+ before [label="Before the start\none question, real cases,\nsigned criteria"];
+ run [label="Run\n4 to 8 weeks,\nfixed budget"];
+ result [class="focal", label="Result against\nthe criteria"];
+ fund [label="Propose\nfor funding"];
+ extend [label="Extend once\nwith a new idea"];
+ stop [label="Stop"];
+ publish [label="Publish one page,\nremove access\nand test data"];
+ before -> run -> result;
+ result -> fund [label="above"];
+ result -> extend [label="between"];
+ result -> stop [label="below"];
+ fund -> publish; extend -> publish; stop -> publish;
+}

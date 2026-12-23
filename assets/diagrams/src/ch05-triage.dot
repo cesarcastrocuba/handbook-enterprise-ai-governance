@@ -1,0 +1,15 @@
+digraph G {
+ rankdir=TB;
+ page [label="One-page\ndescription"];
+ close [class="focal", label="Closing questions\nlawful, owner, baseline,\nneeds AI, not a duplicate"];
+ tier [label="Provisional\nrisk tier"];
+ {rank=same; test direct merge defer decline}
+ test [label="Test\nquestion, budget"];
+ direct [label="Proceed directly\nlow risk,\napproved tool"];
+ merge [label="Merge\nwith a similar use"];
+ defer [label="Defer\ncondition, role, date"];
+ decline [label="Decline\nreason, better route"];
+ page -> close -> tier;
+ tier -> test; tier -> direct;
+ close -> merge; close -> defer; close -> decline;
+}
