@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ ent [class="focal", label="Enterprise\nanswers for its AI"];
+ subgraph cluster_c { label="Customers";
+  c1 [label="Honest notice"]; c2 [label="Way to a person"]; c3 [label="Equal service\nfor all groups"]; c4 [label="Route for\ntheir agents"]; }
+ subgraph cluster_p { label="Partners";
+  p1 [label="Explained criteria\nand objection"]; p2 [label="Notice and\njoint trial"]; p3 [label="Agreed use\nof data"]; }
+ c1 -> ent [dir=back]; c2 -> ent [dir=back]; c3 -> ent [dir=back]; c4 -> ent [dir=back];
+ ent -> p1; ent -> p2; ent -> p3;
+}

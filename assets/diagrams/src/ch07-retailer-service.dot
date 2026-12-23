@@ -1,0 +1,16 @@
+digraph G {
+ rankdir=LR;
+ msg [label="Message before\nthe question\n8% fewer contacts"];
+ cust [label="Customer"];
+ asst [class="focal", label="Assistant\ninforms, changes orders,\nrefunds up to 20 euros"];
+ done [label="Solved in\none contact"];
+ agent [label="Agent with copilot\ncomplex and\nsensitive cases"];
+ sup [label="Four supervisors\nweekly sample"];
+ kb [label="Policy\nknowledge base"];
+ msg -> cust -> asst -> done;
+ asst -> agent [label="hand-over\nwith facts"];
+ agent -> done;
+ kb -> asst; 
+ kb -> agent;
+ sup -> asst [style=dashed];
+}

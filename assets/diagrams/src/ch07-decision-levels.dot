@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; l1 l2 l3 l4 l5}
+ l1 [label="1 Informs"]; l2 [label="2 Recommends"]; l3 [label="3 Acts after\napproval"]; l4 [class="focal", label="4 Acts\nwithin limits"]; l5 [label="5 Acts alone"];
+ l1 -> l2 -> l3 -> l4 -> l5;
+ up [label="Raise with evidence\ncases, agreement,\nno serious error"];
+ down [label="Lower at once\nincident, new model,\nchanged policy"];
+ crit [label="Limits of authority\nconsequence, reversibility,\nmeasured quality, law"];
+ l2 -> crit [dir=back, style=dashed]; l3 -> up [dir=back, style=dashed]; l4 -> down [dir=back, style=dashed];
+}
