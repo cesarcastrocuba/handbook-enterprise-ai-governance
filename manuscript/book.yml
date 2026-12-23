@@ -22,6 +22,7 @@ chapters:
   - chapters/ch19-enterprise-agent-architecture.qmd
   - chapters/ch20-architecture-governance-for-ai.qmd
   - chapters/ch21-assurance-audit-and-certification.qmd
+  - chapters/ch22-metrics-and-board-reporting.qmd
 back: []
 appendices: []
 references: []

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Available"]; b [label="Used\nregularly"]; c [class="focal", label="Examined and\naccepted"]; d [label="Process\nbetter"]; e [label="Result\nconfirmed"]; k [label="Complete cost\nper result"]; x [label="Customers and\nemployees"];
+ a -> b; b -> c; c -> d; d -> e; k -> e [style=dashed, constraint=false]; x -> d [style=dashed, constraint=false]; {rank=same; e k} {rank=same; d x}
+}

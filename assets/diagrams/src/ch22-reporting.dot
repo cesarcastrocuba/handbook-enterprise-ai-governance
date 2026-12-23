@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Common source\nregister, gateway,\nevaluation, finance"]; t [label="Teams\nweekly"]; b [label="AI board\nmonthly, exceptions"]; e [class="focal", label="Executives\none page a quarter"]; g [label="Supervisory body\ntwice a year"]; d [label="Decisions\nand questions"];
+ s -> t; s -> b; s -> e; e -> g; e -> d; b -> d; d -> s [style=dashed, constraint=false];
+}

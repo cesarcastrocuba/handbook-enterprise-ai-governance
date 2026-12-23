@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a1 [label="Solved without staff"]; b1 [label="Repeated contact\nin seven days"]; a2 [label="Accepted\nsuggestions"]; b2 [label="Planted errors\nfound"]; a3 [label="Incidents"]; b3 [label="Near misses\nreported"]; r [class="focal", label="Report shows\nboth together"];
+ a1 -> b1 [dir=both]; a2 -> b2 [dir=both]; a3 -> b3 [dir=both]; b1 -> r; b2 -> r; b3 -> r;
+}
