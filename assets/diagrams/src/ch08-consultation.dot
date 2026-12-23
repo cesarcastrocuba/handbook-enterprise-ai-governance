@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; i d p r o}
+ {rank=same; i2 d2 p2 r2 o2}
+ i [label="Intake"]; d [label="Design"]; p [label="Pilot"]; r [label="Release"]; o [label="Operation"];
+ i -> d -> p -> r -> o;
+ i2 [class="focal", label="What and why,\nwhat is open"];
+ d2 [label="Data used,\nlimits on\nmonitoring"];
+ p2 [label="Results and\nchanged tasks"];
+ r2 [label="Training, staffing,\ncontact person"];
+ o2 [label="Changes of the\nsystem, answers\nto reports"];
+ i -> i2; d -> d2; p -> p2; r -> r2; o -> o2;
+}

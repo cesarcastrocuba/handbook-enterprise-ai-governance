@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=LR;
+ reason [label="A reason\nfor this group"];
+ perm [label="Clear\npermission"];
+ step [label="Next group\nwith local support"];
+ use [class="focal", label="Use in\ndaily work"];
+ feed [label="Observation\nand feedback"];
+ imp [label="Improved system,\ncontent or process"];
+ last [label="Permanent owner,\nnew standard"];
+ reason -> perm -> step -> use -> feed -> imp;
+ imp -> step [style=dashed, constraint=false];
+ use -> last;
+}

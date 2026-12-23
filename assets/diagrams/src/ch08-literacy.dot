@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ core [label="Common core\nrules, limits,\ncontact point"];
+ role [label="Role modules\ncases from\nown work"];
+ doubt [class="focal", label="Exercises\nwith real errors"];
+ work [label="Practice at work\nprotected time,\nhelp from colleagues"];
+ test [label="Practical test\nerrors recognized"];
+ core -> role -> doubt -> work -> test;
+ test -> role [style=dashed, constraint=false];
+}
