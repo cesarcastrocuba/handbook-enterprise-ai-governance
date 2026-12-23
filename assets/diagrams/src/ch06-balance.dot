@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=TB;
+ list [label="Ranked uses"];
+ {rank=same; mix conc wip dep}
+ mix [label="Mix\nfocus, foundations,\nexperiments"];
+ conc [label="Concentration\nsupplier, model,\ndata, person"];
+ wip [label="Parallel work\nlimit for each\nstage"];
+ dep [label="Dependencies\nplatform, knowledge,\ncontrols"];
+ port [class="focal", label="Quarterly portfolio decision\nstart, continue, repair, stop, retire"];
+ list -> mix; list -> conc; list -> wip; list -> dep;
+ mix -> port; conc -> port; wip -> port; dep -> port;
+}

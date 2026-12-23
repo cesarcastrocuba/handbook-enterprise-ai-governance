@@ -2,11 +2,11 @@ digraph G {
  rankdir=LR;
  input [label="Input\nfacts at the moment\nof decision"];
  output [label="Output\nprediction, text\nor answer"];
- judgment [class="focal", label="Judgment\nweighs the cost\nof each error"];
+ judgement [class="focal", label="Judgement\nweighs the cost\nof each error"];
  action [label="Action\nby a person\nor a system"];
  outcome [label="Outcome\nmeasured against\nthe baseline"];
  know [label="Training data,\nknowledge, instructions"];
- input -> output -> judgment -> action -> outcome;
+ input -> output -> judgement -> action -> outcome;
  know -> output;
  outcome -> know [style=dashed, label="feedback", constraint=false];
 }

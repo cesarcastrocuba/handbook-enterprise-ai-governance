@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=LR;
+ use [label="Tested use"];
+ value [label="Value\nnet benefit, strategy,\ncost of delay"];
+ feas [label="Feasibility\nquality, readiness,\nchange"];
+ risk [label="Risk condition\nred lines, tier"];
+ talk [class="focal", label="Discussion\ndifferences, sensitivity,\nreasons"];
+ funded [label="Funded"]; next [label="Next"]; notnow [label="Not now"];
+ use -> value; use -> feas; use -> risk;
+ value -> talk; feas -> talk; risk -> talk [label="met"];
+ risk -> value [style=invis, constraint=false];
+ talk -> funded; talk -> next; talk -> notnow;
+}

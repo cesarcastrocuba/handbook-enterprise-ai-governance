@@ -62,7 +62,7 @@ frequency, the information used and the cost of a wrong choice.
 
 **What it includes.** The table shows an extract for fresh food in the retailer's stores. Ajay
 Agrawal, Joshua Gans and Avi Goldfarb describe AI as a fall in the cost of prediction. Cheaper
-prediction raises the value of what accompanies it, such as judgment and data. The inventory applies
+prediction raises the value of what accompanies it, such as judgement and data. The inventory applies
 that
 idea. A decision that is frequent, depends on a guess and can be checked later is a promising
 candidate.
@@ -72,7 +72,7 @@ candidate.
 | How much bread to bake before noon | Daily in each store | Experience of the baker | Waste or an empty shelf |
 | When to reduce a price before expiry | Several times a day | Fixed times | Lost margin or waste |
 | Which delivery to check in detail | Daily | Random choice | Undetected cooling faults |
-| Whether to list a new product | Weekly, centrally | Buyer's judgment and supplier data | Shelf space without sales |
+| Whether to list a new product | Weekly, centrally | Buyer's judgement and supplier data | Shelf space without sales |
 
 **Why it is needed.** Processes hide decisions inside steps with neutral names, such as "prepare
 order". Listing them directly reveals that a step contains four guesses, of which one matters.
@@ -157,7 +157,7 @@ precise description prevents this and makes proposals comparable. The page is wr
 language of the business. If it needs technical words to explain the benefit, the benefit is not yet
 clear.
 
-![Figure 5.2 — The parts of a use: from input to outcome, with judgment between output and action](../../assets/diagrams/rendered/ch05-anatomy.png){#fig-5-2 width="100%"}
+![Figure 5.2 — The parts of a use: from input to outcome, with judgement between output and action](../../assets/diagrams/rendered/ch05-anatomy.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 The One-Page Description
 
@@ -209,23 +209,23 @@ and each should be named and tested on its own.
 from a leaflet and another may refund money. Their value, cost and risk tier have nothing in common.
 The verb makes the difference visible in the first line.
 
-### 5.2.3 Separating Output, Judgment and Action
+### 5.2.3 Separating Output, Judgement and Action
 
-**Definition.** The output is what the system produces. Judgment is the weighing of possible errors
+**Definition.** The output is what the system produces. Judgement is the weighing of possible errors
 and benefits. Action is what happens next.
 
 **Purpose.** The separation shows who decides, and it prevents an output from turning into a
 decision unnoticed.
 
 **What it includes.** The "AI Canvas" of Agrawal, Gans and Goldfarb offers a compact structure with
-seven elements: prediction, judgment, action, outcome, input, training and feedback. For generative
+seven elements: prediction, judgement, action, outcome, input, training and feedback. For generative
 uses, replace "prediction" with "output" and "training" with "knowledge and instructions". The
 remaining questions stay the same. What information arrives at the moment of decision? How will the
 enterprise learn whether the result was good?
 
 **Why it is needed.** A fraud score of 0.8 decides nothing. Somebody has to choose whether 0.8 stops
 an order, and that choice weighs lost sales against losses from fraud. If the description does not
-mention the judgment, a developer will make it by choosing a default value. Chapter 7 returns to
+mention the judgement, a developer will make it by choosing a default value. Chapter 7 returns to
 decision rights in detail.
 
 ### 5.2.4 People Affected and the Cost of Errors
@@ -320,7 +320,7 @@ proposal at once.
 
 **Purpose.** They save effort on ideas that will not proceed in their present form.
 
-**What it includes.** Five questions, asked in the order of the table. They need judgment only at
+**What it includes.** Five questions, asked in the order of the table. They need judgement only at
 the edges. A proposal that fails is returned with the question that it failed, so that the author
 can change it.
 

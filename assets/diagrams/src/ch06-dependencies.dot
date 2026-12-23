@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_u { label="Uses";
+  oa [label="Order assistant"]; co [label="Agents' copilot"]; pd [label="Product descriptions"]; so [label="Store order proposals"]; }
+ subgraph cluster_f { label="Shared foundations";
+  kb [class="focal", label="Policy knowledge base"]; ev [class="focal", label="Evaluation service"]; gw [label="Model gateway"]; fd [label="Forecast data"]; }
+ subgraph cluster_p { label="Scarce people";
+  po [label="Policy owner"]; et [label="Evaluation team"]; pt [label="Platform team"]; pl [label="Demand planner"]; }
+ oa -> kb; oa -> ev; oa -> gw; co -> kb; co -> gw; pd -> ev; pd -> gw; so -> fd;
+ kb -> po; ev -> et; gw -> pt; fd -> pl;
+}
