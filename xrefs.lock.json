@@ -41,6 +41,21 @@
       "title": "22. Enterprise AI Strategy and Governance",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-enterprise-ai"
     },
+    "EA:6": {
+      "number": "6",
+      "title": "6. Enterprise Principles, Policies and Standards",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-principles-policies-standards"
+    },
+    "EA:7.1": {
+      "number": "7.1",
+      "title": "7.1 From Strategy to Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch07-strategy-and-business-motivation.html#sec-strategy-to-architecture"
+    },
+    "EA:8": {
+      "number": "8",
+      "title": "8. Business Capability Modelling",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch08-business-capability-modelling.html#sec-business-capability-modelling"
+    },
     "SA:19": {
       "number": "19",
       "title": "19. AI and Machine Learning Architecture",

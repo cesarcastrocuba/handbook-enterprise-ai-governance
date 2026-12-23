@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=LR;
+ model [label="General-purpose model\navailable\nto everyone"];
+ subgraph cluster_s {
+  label="What competitors cannot buy";
+  data [label="Own data\nand its rights"];
+  dec [label="Redesigned\ndecisions"];
+  loop [label="Learning\nloops"];
+  trust [label="Trust and\ndistribution"];
+ }
+ adv [class="focal", label="Advantage that lasts"];
+ model -> data; model -> dec; model -> loop; model -> trust;
+ data -> adv; dec -> adv; loop -> adv; trust -> adv;
+}
