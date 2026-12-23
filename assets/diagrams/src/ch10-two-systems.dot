@@ -1,0 +1,10 @@
+digraph G { rankdir=TB;
+ base [class="focal", label="Common base\nleadership, documents, internal audit, improvement"];
+ {rank=same; a q}
+ a [label="AI management system\nISO/IEC 42001\nevery organization with AI"];
+ q [label="Quality management system\nArticle 17, EN 18286\nproviders of high-risk systems"];
+ {rank=same; x y}
+ x [label="Certificate\nfor a stated scope"];
+ y [label="Presumption of conformity\nfor Article 17 only"];
+ base -> a; base -> q; a -> x; q -> y;
+}

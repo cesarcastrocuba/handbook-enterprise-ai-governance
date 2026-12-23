@@ -1,0 +1,12 @@
+digraph G { rankdir=TB;
+ {rank=same; ctx plan sup}
+ {rank=same; im ev op}
+ ctx [label="Context and leadership\nclauses 4, 5"];
+ plan [class="focal", label="Plan\nrisks and impacts on people\nclause 6"];
+ sup [label="Support\npeople, documents\nclause 7"];
+ op [label="Operate\nevery use\nclause 8"];
+ ev [label="Evaluate\nmeasure, audit, review\nclause 9"];
+ im [label="Improve\nclause 10"];
+ ctx -> plan; plan -> sup; sup -> op; op -> ev [constraint=false]; ev -> im [constraint=false]; im -> plan [constraint=false, style=dashed];
+ ctx -> im [style=invis]; plan -> ev [style=invis];
+}

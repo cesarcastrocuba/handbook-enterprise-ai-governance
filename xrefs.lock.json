@@ -1,36 +1,36 @@
 {
   "books": {
     "EA": {
-      "edition": "1.4.0",
+      "edition": "1.4.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.4.0/book-source.zip",
-      "source_sha256": "0ec347794cd910cf01cf28928bf26d1e7ba01a08b0c0ffc42e1969a47c2943ff",
-      "tag": "v1.4.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.4.1/book-source.zip",
+      "source_sha256": "19cf913929154bf551f7edef9fc7d936f84eb80ed83092cdf3f65c6387a2cbf8",
+      "tag": "v1.4.1"
     },
     "SA": {
-      "edition": "6.5.0",
+      "edition": "6.6.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.5.0/book-source.zip",
-      "source_sha256": "141a7053385cf952bfae9e0bdab1d8e0de471116ca2ccf6d0f7ce7f46aa15ab0",
-      "tag": "v6.5.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.6.0/book-source.zip",
+      "source_sha256": "3c6114fd0f281afc02179fc0d4fcd6256cb0b597923fe2bfbf630dd60e46b57c",
+      "tag": "v6.6.0"
     },
     "SEC": {
-      "edition": "1.6.0",
+      "edition": "1.6.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.6.0/book-source.zip",
-      "source_sha256": "b6f0498d78f7adf597640f5360d1d43ccddb12cce186ef685c1071ea5e2565a7",
-      "tag": "v1.6.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.6.1/book-source.zip",
+      "source_sha256": "a69dce00b7f5824feeac033a76da1e2a7ab1434d8db1aad570af019accbeb85e",
+      "tag": "v1.6.1"
     },
     "SW": {
-      "edition": "1.4.0",
+      "edition": "1.4.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
       "slug": "software-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.4.0/book-source.zip",
-      "source_sha256": "cbcb45e6f774b38f4e72bbe3ba0f1399c3ee5f77296a5483568f363b8cedb45f",
-      "tag": "v1.4.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.4.1/book-source.zip",
+      "source_sha256": "15e556d9d57afc0c54389d9d73d73aaefe49eaf0e52f6d05bb89658793118da9",
+      "tag": "v1.4.1"
     }
   },
   "companions": [],
@@ -185,6 +185,11 @@
       "number": "20.3",
       "title": "20.3 Guardrails, Isolation and Tool Use for Agents",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-guardrails-agents"
+    },
+    "SEC:22.2": {
+      "number": "22.2",
+      "title": "22.2 The Regulatory Landscape",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch22-security-governance-compliance-and-regulation.html#sec-regulatory-landscape"
     },
     "SEC:9.5": {
       "number": "9.5",

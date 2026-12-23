@@ -1,0 +1,8 @@
+digraph G { rankdir=TB;
+ old [label="Certified security system\n118 controls"];
+ subgraph cluster_w { label="Extension in 11 months"; {rank=same; c s m} c [label="1 Common core\nAI questions added"]; s [label="2 Specific parts\nimpact, evaluation, data,\ninformation"]; m [class="focal", label="3 One control list\n141 controls,\n64 serve both"]; }
+ {rank=same; hr au}
+ au [label="Combined audit\n14 uses in scope"];
+ hr [label="Human resources\n2 high-risk uses, next extension"];
+ old -> c; c -> s; s -> m; m -> au; s -> hr [style=invis]; au -> hr [style=dashed, constraint=false];
+}
