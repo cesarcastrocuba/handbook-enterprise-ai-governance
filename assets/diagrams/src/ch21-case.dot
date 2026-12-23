@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ e [label="Evidence\ntests, observations,\ndate and version"]; a [label="Argument\nwhy it supports\nthe claim"]; c [class="focal", label="Claim\nacceptable for\nthis purpose"]; d [label="Doubts\nassumptions,\nuntested areas"]; r [label="Release or\ncontinuation"]; o [label="Operation"];
+ e -> a; a -> c; d -> c [style=dashed]; c -> r; r -> o; o -> e [style=dashed, constraint=false, label="new evidence"];
+}

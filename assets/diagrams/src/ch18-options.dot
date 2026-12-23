@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="AI in a purchased\napplication"]; b [class="focal", label="Model as\na service"]; c [label="Adapted model\nat the provider"]; d [label="Open weights,\nown operation"]; e [label="Own model,\nown data"];
+ a -> b [label="more control"]; b -> c; c -> d; d -> e [label="more effort"];
+}

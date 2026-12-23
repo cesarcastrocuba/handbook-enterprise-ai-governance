@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ m [label="Mandate\nsigned by the owner"]; a [label="Agent\nwants to act"]; c [class="focal", label="Control point\nvalue, total, right"]; s [label="System\nexecutes"]; h [label="Person\ndecides"]; r [label="Refused\nwith a reason"]; l [label="Record"];
+ a -> c; m -> c [style=dashed, constraint=false]; c -> s [label="within limits"]; c -> h [label="above limits"]; c -> r [label="forbidden"]; s -> l; h -> l; r -> l; {rank=same; c m}
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="Request\nreason, risk,\nmeasure"]; d [label="Decision\nin five days"]; e [class="focal", label="Exception\nowner, end date"]; c [label="Closed\nwith evidence"]; x [label="Extended once"]; s [label="Standard\nreviewed"]; n [label="More than three\nof the same kind"];
+ r -> d; d -> e; e -> c; e -> x; e -> n; n -> s; 
+}

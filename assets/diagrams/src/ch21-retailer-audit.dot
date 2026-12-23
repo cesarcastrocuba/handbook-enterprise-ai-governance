@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="Rehearsal\n5 uses, 200 records"]; g [label="Known gaps\nwith measures"]; f [class="focal", label="31 records created\nin one evening"]; d [label="Marked and\ndisclosed first"]; a [label="Audit\nstage 1 and 2"]; n [label="4 minor findings,\nno major one"]; t [label="Unalterable time,\nmessage after a week"];
+ r -> g; r -> f; f -> d; g -> a; d -> a; a -> n; n -> t;
+}

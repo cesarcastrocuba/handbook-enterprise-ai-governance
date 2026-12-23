@@ -1,5 +1,13 @@
 {
   "books": {
+    "DIR": {
+      "edition": "1.6.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
+      "slug": "detection-response-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.6.1/book-source.zip",
+      "source_sha256": "f48a258ff640ff1b84357e8625cdfb212074f6f8846403e5ef671fd157809ed9",
+      "tag": "v1.6.1"
+    },
     "EA": {
       "edition": "1.4.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
@@ -36,6 +44,16 @@
   "companions": [],
   "schema_version": "1.1",
   "targets": {
+    "DIR:21.2": {
+      "number": "21.2",
+      "title": "21.2 Monitoring AI Applications and Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch21-detection-response-ai.html#sec-monitoring-ai"
+    },
+    "DIR:21.3": {
+      "number": "21.3",
+      "title": "21.3 Incidents Involving AI Systems",
+      "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch21-detection-response-ai.html#sec-ai-incidents"
+    },
     "EA:10.1": {
       "number": "10.1",
       "title": "10.1 Enterprise Information Model",
@@ -65,6 +83,11 @@
       "number": "12.6",
       "title": "12.6 Partner and Ecosystem Integration",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch12-enterprise-integration-and-api-strategy.html#sec-partner-integration"
+    },
+    "EA:14.3": {
+      "number": "14.3",
+      "title": "14.3 Multi-Cloud, Sovereignty and Exit",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch14-cloud-and-platform-strategy.html#sec-multicloud-sovereignty-exit"
     },
     "EA:14.4": {
       "number": "14.4",
@@ -116,6 +139,11 @@
       "title": "18.1 Governance Structures: Board, Design Authority and Domain Councils",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch18-enterprise-architecture-governance.html#sec-governance-structures"
     },
+    "EA:18.2": {
+      "number": "18.2",
+      "title": "18.2 Architecture Compliance Reviews",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch18-enterprise-architecture-governance.html#sec-compliance-reviews"
+    },
     "EA:18.5": {
       "number": "18.5",
       "title": "18.5 Integrating EA with IT Governance, Service Management and Portfolio Processes",
@@ -156,6 +184,11 @@
       "title": "22.2 AI Use-Case Portfolio",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-ai-portfolio"
     },
+    "EA:22.5": {
+      "number": "22.5",
+      "title": "22.5 AI in the EA Practice",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-ai-in-ea-practice"
+    },
     "EA:23.4": {
       "number": "23.4",
       "title": "23.4 Accessibility and Inclusion as Enterprise Standards",
@@ -166,10 +199,25 @@
       "title": "6. Enterprise Principles, Policies and Standards",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-principles-policies-standards"
     },
+    "EA:6.1": {
+      "number": "6.1",
+      "title": "6.1 From Principles to Standards: the Hierarchy",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-principles-hierarchy"
+    },
+    "EA:6.3": {
+      "number": "6.3",
+      "title": "6.3 Policy and Standard Lifecycle",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-standard-lifecycle"
+    },
     "EA:6.4": {
       "number": "6.4",
       "title": "6.4 Guardrails and Paved Roads",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-guardrails-paved-roads"
+    },
+    "EA:6.5": {
+      "number": "6.5",
+      "title": "6.5 Exceptions and Dispensations",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-exceptions-dispensations"
     },
     "EA:7.1": {
       "number": "7.1",
@@ -231,6 +279,11 @@
       "title": "16.1 Privacy Threat Modelling",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch16-privacy-engineering-architecture.html#sec-privacy-threat-modelling"
     },
+    "SEC:19.1": {
+      "number": "19.1",
+      "title": "19.1 Third-Party Risk Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch19-third-party-and-ecosystem-security.html#sec-third-party-risk-architecture"
+    },
     "SEC:19.3": {
       "number": "19.3",
       "title": "19.3 Concentration and Fourth-Party Risk",
@@ -250,6 +303,11 @@
       "number": "20.3",
       "title": "20.3 Guardrails, Isolation and Tool Use for Agents",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-guardrails-agents"
+    },
+    "SEC:22.3": {
+      "number": "22.3",
+      "title": "22.3 Compliance as Code and Continuous Control Monitoring",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch22-security-governance-compliance-and-regulation.html#sec-compliance-as-code"
     },
     "SEC:9.5": {
       "number": "9.5",

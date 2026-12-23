@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ g [label="Enterprise rules\nmandate, limits, owner"]; a [class="focal", label="Own agent"]; t [label="Approved tools"]; s [label="Systems"]; b [label="Partner's agent"]; p [label="Partner's\nsystems"];
+ a -> t [label="tool protocol"]; t -> s; a -> b [label="agent protocol"]; b -> p; g -> a [style=dashed, constraint=false]; {rank=same; a g}
+}

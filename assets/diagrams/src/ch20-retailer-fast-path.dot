@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [class="focal", label="Which decision\ndoes it feed?"]; d [label="Declaration\nsix questions"]; c [label="Nine automatic\nchecks"]; r [label="Release\n12 months"]; s [label="Sample\none in ten"]; g [label="Three uses for\none decision"]; k [label="Conversation\nand new tier"];
+ q -> d; d -> c; c -> r; r -> s; q -> g [style=dashed]; g -> k;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Agent A"]; b [label="Agent B"]; c [label="Agent C"]; s [label="Shared data\nstock, prices, orders"]; k [label="Business measure\nof the whole process"]; o [class="focal", label="Owner of\nthe process"]; m [label="Map of effects\nin the registry"];
+ a -> s [dir=both]; b -> s [dir=both]; c -> s [dir=both]; s -> k; s -> m [style=dashed]; k -> o; m -> o;
+}

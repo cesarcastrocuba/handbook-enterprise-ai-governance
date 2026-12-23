@@ -1,0 +1,5 @@
+digraph G { rankdir=TB;
+ {rank=same; a b c} {rank=same; f e d}
+ a [label="Requirements\nrisk, data, oversight,\ndocumentation"]; b [class="focal", label="Assessment\ninternal control or\nnotified body"]; c [label="Declaration,\nCE marking,\nregistration"]; d [label="Deployer\npurpose, own tests,\nsupervision"]; e [label="Monitoring\nand incidents"]; f [label="Substantial\nmodification"];
+ a -> b; b -> c; c -> d; d -> e [constraint=false]; e -> f [constraint=false]; f -> b [constraint=false, style=dashed]; a -> f [style=invis]; b -> e [style=invis];
+}
