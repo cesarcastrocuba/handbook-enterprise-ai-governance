@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ claim [label="Claimed level\nquestionnaire"];
+ sample [label="Sample of real uses\nthree per tier"];
+ evid [class="focal", label="Evidence\nexists, is used,\nhas an effect"];
+ prof [label="Profile\nper capability"];
+ dec [label="Decision\nbudget and order\nof increments"];
+ claim -> sample -> evid -> prof -> dec;
+ evid -> claim [label="corrects", style=dashed, constraint=false];
+}

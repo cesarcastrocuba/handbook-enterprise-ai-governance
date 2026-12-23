@@ -36,6 +36,11 @@
   "companions": [],
   "schema_version": "1.1",
   "targets": {
+    "EA:21.1": {
+      "number": "21.1",
+      "title": "21.1 EA Maturity Models",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch21-measuring-enterprise-architecture.html#sec-ea-maturity"
+    },
     "EA:22": {
       "number": "22",
       "title": "22. Enterprise AI Strategy and Governance",
@@ -55,6 +60,16 @@
       "number": "8",
       "title": "8. Business Capability Modelling",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch08-business-capability-modelling.html#sec-business-capability-modelling"
+    },
+    "EA:8.1": {
+      "number": "8.1",
+      "title": "8.1 Capabilities, Processes and Functions",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch08-business-capability-modelling.html#sec-capabilities-processes-functions"
+    },
+    "EA:8.4": {
+      "number": "8.4",
+      "title": "8.4 Capability-Based Planning",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch08-business-capability-modelling.html#sec-capability-based-planning"
     },
     "SA:19": {
       "number": "19",
