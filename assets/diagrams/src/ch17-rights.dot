@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Source"]; p [label="Persons\nlegal basis\nand purpose?"]; c [label="Copyright\nlicence for\nthis act?"]; k [label="Contract\nlimits by\npartners?"]; r [label="Result\nwho owns it?"]; y [class="focal", label="Permitted acts\nread, search,\nsummarize, quote"];
+ s -> p; p -> c; c -> k; k -> r; r -> y;
+}

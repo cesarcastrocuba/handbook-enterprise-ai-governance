@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Source systems\nand their owners"]; d [class="focal", label="Data product\nwith contract"]; r [label="Reports"]; m [label="Training of\nforecasts"]; a [label="Context for\nanswers"]; f [label="Errors and gaps"];
+ s -> d; d -> r; d -> m; d -> a; a -> f [style=dashed]; m -> f [style=dashed]; f -> s [style=dashed, constraint=false];
+}

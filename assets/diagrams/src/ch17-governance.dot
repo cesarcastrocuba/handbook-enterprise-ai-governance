@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ subgraph cluster_e { label="Exists in most enterprises"; o [label="Owners and stewards"]; c [label="Catalogue"]; q [label="Quality rules"]; }
+ subgraph cluster_n { label="Added for AI"; k [class="focal", label="Knowledge owners\nfor documents"]; p [label="Permission for\nfour ways of use"]; l [label="Lineage\nto the answer"]; }
+ u [label="AI uses\ntraining, context,\ntest, records"];
+ o -> k; c -> p; q -> l; k -> u; p -> u; l -> u;
+}

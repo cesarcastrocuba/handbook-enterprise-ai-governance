@@ -1,0 +1,5 @@
+digraph G { rankdir=TB;
+ {rank=same; a b c} {rank=same; f e d}
+ a [label="Scattered documents\ndrafts, versions, notes"]; b [label="Selection\nby class and use"]; c [class="focal", label="Owner, validity,\nrights"]; d [label="Rewriting\none subject per section"]; e [label="One source\nfor all uses"]; f [label="Review and\nremoval"];
+ a -> b; b -> c; c -> d; d -> e [constraint=false]; e -> f [constraint=false]; a -> f [style=invis]; b -> e [style=invis]; f -> c [style=dashed, constraint=false];
+}

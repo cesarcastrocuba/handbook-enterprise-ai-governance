@@ -17,6 +17,7 @@ chapters:
   - chapters/ch14-responsible-ai-policies-and-controls.qmd
   - chapters/ch15-enterprise-ai-reference-architecture.qmd
   - chapters/ch16-shared-ai-platform-strategy.qmd
+  - chapters/ch17-data-and-knowledge-foundations.qmd
 back: []
 appendices: []
 references: []
