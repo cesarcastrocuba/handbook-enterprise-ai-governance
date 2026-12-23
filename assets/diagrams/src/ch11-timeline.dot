@@ -1,0 +1,7 @@
+digraph G { rankdir=TB;
+ {rank=same; a b c}
+ {rank=same; f e d}
+ a [label="2 Feb 2025\nProhibited practices,\nliteracy"]; b [label="2 Aug 2025\nGeneral-purpose\nAI models"]; c [label="2 Aug 2026\nTransparency duties,\ngeneral application"];
+ d [label="2 Dec 2026\nNew prohibitions,\nmarking of older systems"]; e [class="focal", label="2 Dec 2027\nHigh-risk systems\nin Annex III"]; f [label="2 Aug 2028\nHigh-risk systems\nin products"];
+ a -> b; b -> c; c -> d; d -> e [constraint=false]; e -> f [constraint=false]; a -> f [style=invis]; b -> e [style=invis];
+}

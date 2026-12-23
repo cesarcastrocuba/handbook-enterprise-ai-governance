@@ -176,6 +176,11 @@
       "title": "19.7 AI Economics and Trade-offs",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_7"
     },
+    "SEC:13": {
+      "number": "13",
+      "title": "13. Platform and Workload Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch13-platform-and-workload-security.html#sec-platform-workload-security"
+    },
     "SEC:19.3": {
       "number": "19.3",
       "title": "19.3 Concentration and Fourth-Party Risk",
