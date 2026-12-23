@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=LR;
+ list [class="focal", label="Decision list\n20 to 40 entries"];
+ test [label="Does the enterprise\nneed one answer?"];
+ role [label="One role decides\nothers are heard"];
+ board [label="AI governance board\nfew joint decisions"];
+ case [label="Test with\npast cases"];
+ esc [label="Escalation\nwith times"];
+ list -> test;
+ test -> role [label="no"]; test -> board [label="yes"];
+ role -> case; board -> case;
+ case -> list [style=dashed, constraint=false];
+ case -> esc;
+}
