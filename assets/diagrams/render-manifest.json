@@ -179,6 +179,36 @@
       "png_sha256": "968039fdecde440f1abc0e3071de47107a5c153e128551462c9c60b560fd301a",
       "source_sha256": "a0648a839335531a5dbcb7e5c55fb805c7a865f5dbf9d552fdbdcfcee10aa3cc",
       "styled_source_sha256": "c214f29427b36421b14dcaf544c7c1eed8094d0ed644ad96f537e48321898816"
+    },
+    "ch07-agent-work": {
+      "png_sha256": "a64ecb01a594954f74b8bab7c3a353e5862a724db7714c9b72b7e854721c7e6d",
+      "source_sha256": "adcfe4328661e75327be0b9d1de40ff80e12b9ae6bb2b7d9f194f8ddc74dbc88",
+      "styled_source_sha256": "723ded994b9fad2a53057d53316304b607f8ea980307264994ff4b5810a90551"
+    },
+    "ch07-continuity": {
+      "png_sha256": "4c6d30a6f65eb042e9f35571633ea2d98e5ea1a3b497095840e3d2e337d05b08",
+      "source_sha256": "2d5494327147e9f1ff140559ceb8521a817ddabbc6af8c037de7a0947bd7c3a5",
+      "styled_source_sha256": "1f50c2953d521ab38d44562d1ccb8bbaa8858298f20c043fc12a3429a17dd4c7"
+    },
+    "ch07-customer-partner": {
+      "png_sha256": "1884524ceaa1ea519ad0914c97fb452531c37916e810966d745251cc897b30ee",
+      "source_sha256": "a38ed5c3d4890b53fb0b212fbdd1a33b30281f62ed68612e5e69e9c987a175b1",
+      "styled_source_sha256": "8698720297f8fc8ceb9d624b3621b3d24e11e699518f0788ec7a66e8b3bf5404"
+    },
+    "ch07-decision-levels": {
+      "png_sha256": "638489fb740bbc340339823cc4709829f865a41af76bfb1a7d5810e035068b64",
+      "source_sha256": "208567f27dcac1cada1856319ccf48b95142a2a809cc095e1cfe5650b0e57591",
+      "styled_source_sha256": "d69b7897a451cab5ec86957587d920411ffe0c79b9af2d0e022b01f7e3dc5434"
+    },
+    "ch07-flow": {
+      "png_sha256": "9f5ea33f02b988a871686fc1a13ec6f9e2023fb4be46988b6a5dbbae5fe0eb47",
+      "source_sha256": "f0ec310af4a61704e500fa6daa4d48d33b4c105703f37fe0d4e78aa929e06177",
+      "styled_source_sha256": "2a4535cf12320ef93688e3b45455836dbd1c13d95180c129b315554cd4f21879"
+    },
+    "ch07-retailer-service": {
+      "png_sha256": "405a598008e74ab7c0259e14b378134fd2a93de9e122304e8428babac8300a37",
+      "source_sha256": "ceb6142c35892376dc5fd6f93cc8dfa34faaabc8de31f3bdd96d5e2ab84ede4a",
+      "styled_source_sha256": "b412324f328d081ad402575cb637d1e53e6e0474f0521d1badd68fdabedc6818"
     }
   },
   "style": {

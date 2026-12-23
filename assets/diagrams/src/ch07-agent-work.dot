@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=LR;
+ req [label="Request"];
+ agent [class="focal", label="Agent\nknows the rules,\nuses tools"];
+ limit [label="Limits enforced\noutside the model"];
+ done [label="Outcome"];
+ person [label="Specialist\njudgement and\nexceptions"];
+ sup [label="Supervisor\nsamples, corrects\nrules, can pause"];
+ req -> agent -> limit -> done;
+ limit -> person [label="above limit"];
+ person -> done;
+ sup -> agent [style=dashed];
+ person -> sup [style=dashed, label="feedback", constraint=false];
+}

@@ -1,0 +1,16 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; a1 a2 a3 a4}
+ a1 [label="Request"];
+ a2 [label="Step with AI\nfrom two hours\nto ten minutes"];
+ a3 [class="focal", label="Next step\nthe queue\nmoves here"];
+ a4 [label="Result\nno earlier\nthan before"];
+ a1 -> a2 -> a3 -> a4;
+ {rank=same; b1 b2 b3 b4}
+ b1 [label="Request"];
+ b2 [label="AI with limits\nand sources"];
+ b3 [label="Samples, and\npeople for\nexceptions"];
+ b4 [class="focal", label="Result\nin one pass"];
+ b1 -> b2 -> b3 -> b4;
+ a1 -> b1 [style=invis]; a2 -> b2 [style=dashed, label="  redesign the flow"]; a3 -> b3 [style=invis]; a4 -> b4 [style=invis];
+}

@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ a [label="Absent"]; b [label="Slow or limited"]; c [class="focal", label="Wrong\nand seems to work"]; d [label="Withdrawn"];
+ f1 [label="Second model,\nthen status page"];
+ f2 [label="Essential\nfunctions only"];
+ f3 [label="Pause the function,\nuse a simple rule"];
+ f4 [label="Planned replacement\nor manual process"];
+ p [label="Practised once a year\nbefore the peak"];
+ a -> f1; b -> f2; c -> f3; d -> f4;
+ f1 -> p; f2 -> p; f3 -> p; f4 -> p;
+}
