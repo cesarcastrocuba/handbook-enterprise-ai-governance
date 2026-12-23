@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ p [label="Purpose and owner"]; h [label="Affected people\nand countries"]; pr [label="Product and\nsupplier"];
+ u [class="focal", label="Registered use\ntier, role, authority,\nstatus"];
+ m [label="Models, prompts,\nagents"]; d [label="Data and\nknowledge sources"]; o [label="Other registers\napplications, privacy,\nsuppliers, risks"];
+ p -> u; h -> u; pr -> u; u -> m; u -> d; u -> o [style=dashed];
+}

@@ -36,6 +36,11 @@
   "companions": [],
   "schema_version": "1.1",
   "targets": {
+    "EA:11.1": {
+      "number": "11.1",
+      "title": "11.1 Application Inventory",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch11-application-portfolio-management.html#sec-application-inventory"
+    },
     "EA:12.6": {
       "number": "12.6",
       "title": "12.6 Partner and Ecosystem Integration",

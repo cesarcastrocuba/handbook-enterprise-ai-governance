@@ -12,6 +12,7 @@ chapters:
   - chapters/ch09-ai-governance-operating-model.qmd
   - chapters/ch10-ai-management-system.qmd
   - chapters/ch11-ai-regulatory-landscape.qmd
+  - chapters/ch12-ai-inventory-and-risk-tiering.qmd
 back: []
 appendices: []
 references: []

@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ a [label="Project portfolio"]; b [label="Supplier notes\nand contracts"]; c [label="Network, identity,\nexpenses"]; d [label="Survey with amnesty"]; e [label="Sample of one\ndepartment"];
+ r [class="focal", label="Register of uses"]; q [label="Estimate of\nwhat is missing"];
+ a -> r; b -> r; c -> r; d -> r; e -> r; r -> q; 
+}
