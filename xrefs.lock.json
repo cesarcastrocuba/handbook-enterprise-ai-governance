@@ -36,6 +36,21 @@
   "companions": [],
   "schema_version": "1.1",
   "targets": {
+    "EA:17.3": {
+      "number": "17.3",
+      "title": "17.3 Value Realization and Benefits Tracking",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch17-investment-portfolio-and-value-management.html#sec-value-realization"
+    },
+    "EA:17.4": {
+      "number": "17.4",
+      "title": "17.4 Total Cost of Ownership at Enterprise Scale",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch17-investment-portfolio-and-value-management.html#sec-total-cost-ownership"
+    },
+    "EA:17.5": {
+      "number": "17.5",
+      "title": "17.5 Funding Models: Project, Product and Lean Portfolio",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch17-investment-portfolio-and-value-management.html#sec-funding-models"
+    },
     "EA:21.1": {
       "number": "21.1",
       "title": "21.1 EA Maturity Models",
@@ -75,6 +90,16 @@
       "number": "19",
       "title": "19. AI and Machine Learning Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_ch_19"
+    },
+    "SA:19.7": {
+      "number": "19.7",
+      "title": "19.7 AI Economics and Trade-offs",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_7"
+    },
+    "SEC:20.1": {
+      "number": "20.1",
+      "title": "20.1 The AI Threat Landscape",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-ai-threat-landscape"
     },
     "SEC:9.5": {
       "number": "9.5",

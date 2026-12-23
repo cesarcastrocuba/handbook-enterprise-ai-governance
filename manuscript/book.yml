@@ -4,6 +4,7 @@ chapters:
   - chapters/ch01-enterprise-ai-foundations.qmd
   - chapters/ch02-ai-strategy-and-ambition.qmd
   - chapters/ch03-ai-capability-model-and-maturity.qmd
+  - chapters/ch04-ai-value-economics-and-funding.qmd
 back: []
 appendices: []
 references: []

@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; e g1 p g2 s}
+ e [label="Experiment\nreal cases"];
+ g1 [class="focal", label="Above\nbreak-even?"];
+ p [label="Pilot\nreal users"];
+ g2 [label="Process\nimproved?"];
+ s [label="Scale\neveryone"];
+ stop [label="Stop, publish the result,\nreturn the money"];
+ e -> g1 -> p -> g2 -> s;
+ g1 -> stop [label=" no", style=dashed];
+ g2 -> stop [label=" no", style=dashed];
+}

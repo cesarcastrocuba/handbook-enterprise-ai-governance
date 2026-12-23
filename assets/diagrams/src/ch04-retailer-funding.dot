@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ e [label="Experiment\n60,000 EUR\n20% on real questions"];
+ p [class="focal", label="Pilot\n190,000 EUR\n25% break-even"];
+ s [label="Full release\n200,000 EUR\nall order topics"];
+ r [label="Result after\nsix months\n34% resolved"];
+ b [label="Benefits owner\nstaffing plan"];
+ e -> p -> s -> r -> b;
+}

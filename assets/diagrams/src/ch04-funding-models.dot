@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_s { label="Spending";
+  x [label="Experiments"]; f [class="focal", label="Focus uses"]; h [label="Shared foundations"]; b [label="Purchased features"]; }
+ subgraph cluster_m { label="Source of money";
+  xf [label="Experiment fund\nweeks"]; df [label="Product funding\nin the domain"]; cf [label="Central product budget\ntwo to three years"]; of [label="Budget of the\nowning function"]; }
+ x -> xf; f -> df; h -> cf; b -> of;
+}
