@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ out [label="AI output\nanswer, forecast,\ndraft"];
+ task [label="Changed task\nless time, fewer\nerrors"];
+ dec [class="focal", label="Decision on use\nhours, volume,\nquality, relief"];
+ ben [label="Benefit\nvisible in budget\nor service"];
+ none [label="Time disappears\ninto the day"];
+ out -> task -> dec -> ben;
+ task -> none [style=dashed, label="no decision"];
+}

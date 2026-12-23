@@ -89,6 +89,36 @@
       "png_sha256": "ab6a8b55c31b06dd4c716c2fbd5ddab3aba28254627a0dc9e898dddda29f5288",
       "source_sha256": "9fc701c92c1db5328d1feb43caf2ddf9d0e37f65b72cc25ce0c321780f9bd1c9",
       "styled_source_sha256": "0c364ec6cfa861c18e18342ff6da35a868c842d70848960c02ccfc8cbe816b0b"
+    },
+    "ch04-cost-structure": {
+      "png_sha256": "80b0f00d013b6fffdb2d605f9e01729b88ec6f614db0869cf07315d2c4da2591",
+      "source_sha256": "2521f4cae702338eb9e96a9990699d53ec3201034af7873be966a48da9aad328",
+      "styled_source_sha256": "2f2075511edd844337081f243be53561c092876b0b61f158c88dd51e230fb7ba"
+    },
+    "ch04-finops-cycle": {
+      "png_sha256": "8811e9ff354a0e6c015301c6a617b2f6ce11e28760bf1652e69a2fd9f484d192",
+      "source_sha256": "9faf37371cfffa54bf930591943c03e13587ad55742d73f4483dab242fcbaece",
+      "styled_source_sha256": "c3a7ec592c39586aeaa1e4e0e4610615f370c80b007bfb7173f5b8b727a5c6eb"
+    },
+    "ch04-funding-models": {
+      "png_sha256": "2f40f7c9f4ba10b97f1d5a2cd5fe3e5c2ba5de5d6414b6e2b51e80c42deef143",
+      "source_sha256": "c02ae73851c7faf747d88907fdb59158c5df12d98612926666b0686224b011aa",
+      "styled_source_sha256": "ab34844e5b529d8a3445f1f6bbddbda4926da1ad927406af55d46785ba70a15e"
+    },
+    "ch04-retailer-funding": {
+      "png_sha256": "e873af6d13c1fbaa8f4901268a289b88a01de4d551907c29fdb39f33630437e4",
+      "source_sha256": "daa5ff69db0e9db6326a23ea6e085e370510d998dec200ee49b2e0ae7ac0e028",
+      "styled_source_sha256": "a0e3a22d38b8deec95ccc4beadca833b38f4acf4029e5f1265830232a5b44d63"
+    },
+    "ch04-stages": {
+      "png_sha256": "700afcb4e5075ab42d015b1f7ce501837231d93698c0d8ed7e0e5dc8f3cba325",
+      "source_sha256": "6d70480595916ce0a7896cbc46ced6cfdb9f75cd09244f2a2a10136ad8226c82",
+      "styled_source_sha256": "587b1ea375a27144d10365c552b993b7f86283580c47f0db34093cf63d0c4f41"
+    },
+    "ch04-value-chain": {
+      "png_sha256": "f66e79f8fec1c1fb307b423ad31e5f3c1afa99d9375f6352d6b94a6b7852e573",
+      "source_sha256": "bd2dba3db2689cbb0162d766e121303c0b4d195031f9928cbf0c7a331043fe03",
+      "styled_source_sha256": "2ab179b041fa24519b88385515903bdea74540ea506771735c645514b19225dd"
     }
   },
   "style": {

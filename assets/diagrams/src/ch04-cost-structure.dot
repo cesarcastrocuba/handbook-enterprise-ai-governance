@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_v { label="Visible";
+  c [label="Model and search\nconsumption"]; b [label="Build"]; }
+ subgraph cluster_h { label="Often hidden";
+  p [label="People\noversight, knowledge"]; pl [label="Platform share"]; m [label="Maintenance and\nmodel changes"]; a [label="Assurance\nand exit"]; }
+ total [label="Total cost\nincluding failed\nattempts"];
+ unit [class="focal", label="Cost per\nsuccessful outcome"];
+ c -> total; b -> total; p -> total; pl -> total; m -> total; a -> total;
+ total -> unit;
+}

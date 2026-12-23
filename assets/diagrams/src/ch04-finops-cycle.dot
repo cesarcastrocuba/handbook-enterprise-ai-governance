@@ -1,0 +1,15 @@
+digraph G {
+ rankdir=LR;
+ {rank=same; see plan}
+ {rank=same; lim opt}
+ see [label="See\ncost by use and\nper outcome"];
+ lim [label="Limit\nbudgets, caps,\nalerts"];
+ opt [label="Optimize\nless work, shorter context,\nsuitable model"];
+ plan [label="Plan\nforecasts and\ncommitments"];
+ q [class="focal", label="Quality\nsame evaluation\nas a release"];
+ see -> lim;
+ lim -> opt;
+ plan -> opt [dir=back];
+ see -> plan [dir=back];
+ opt -> q [dir=both, label="condition"];
+}
