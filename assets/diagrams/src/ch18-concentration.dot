@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ u [label="Critical use"]; k1 [label="Contract 1"]; k2 [label="Contract 2"]; m1 [label="Model A"]; m2 [label="Model B"]; r [class="focal", label="Same cloud\nregion"]; x [label="Both fail\ntogether"];
+ u -> k1; u -> k2; k1 -> m1; k2 -> m2; m1 -> r; m2 -> r; r -> x;
+}

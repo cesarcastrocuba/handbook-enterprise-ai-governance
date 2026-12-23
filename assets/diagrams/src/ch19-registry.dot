@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ n [label="New agent\nown, supplier,\npersonal"]; r [class="focal", label="Registry\nowner, mandate,\neffects"]; i [label="Identity\nshort-lived proof"]; s [label="Enterprise\nsystems"]; q [label="Confirmation\nevery six months"]; x [label="Pause and\nretirement"];
+ n -> r; r -> i; i -> s; r -> q [style=dashed]; q -> x [label="no answer"];
+}

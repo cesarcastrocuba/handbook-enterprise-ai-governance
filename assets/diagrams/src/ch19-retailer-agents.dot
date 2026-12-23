@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ p [label="Price agent\nup to 40%"]; s [class="focal", label="Sales rise at\nreduced price"]; o [label="Order agent\nup to 300 euros"]; e [label="Too much stock\nclose to expiry"]; r [label="Repair agent\nup to 200 euros"]; f [label="Refrigerators"]; c [label="Control point\nand store manager"];
+ p -> s; s -> o; o -> e; e -> p [style=dashed, constraint=false, label="loop"]; r -> f; c -> p [style=dotted]; c -> r [style=dotted];
+}

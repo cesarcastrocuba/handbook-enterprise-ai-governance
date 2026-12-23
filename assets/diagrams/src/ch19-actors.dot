@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ p [label="Principal\nperson or function"]; a [class="focal", label="Agent\nchooses its steps"]; o [label="Owner\naccountable"]; t [label="Tools and\ninterfaces"]; e [label="Effects\norder, price, message"]; w [label="Others affected\ncustomers, employees,\nother agents"];
+ p -> a [label="order"]; a -> t; t -> e; e -> w; o -> a [style=dashed, constraint=false, label="mandate"]; {rank=same; a o}
+}

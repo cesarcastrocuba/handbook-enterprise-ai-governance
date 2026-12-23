@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ u [label="Use, tier,\ndata"]; d [label="Depth\nlight, standard, deep"]; s [label="Supplier\nstability, security,\nsubcontractors"]; m [label="Model\nown tests, limits,\ndocumentation"]; r [class="focal", label="Decision\nwith conditions"]; o [label="Continuous\nobservation"];
+ u -> d; d -> s; d -> m; s -> r; m -> r; r -> o; o -> d [style=dashed, constraint=false];
+}

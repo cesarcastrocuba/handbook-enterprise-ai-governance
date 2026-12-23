@@ -1,0 +1,7 @@
+digraph G { rankdir=LR;
+ c [label="Six critical uses"]; o [label="Other uses"]; s [label="Two uses with data\non applicants, employees"]; g [class="focal", label="Gateway\nin two regions"];
+ subgraph cluster_1 { label="Region 1"; a [label="Main model"]; }
+ subgraph cluster_2 { label="Region 2"; b [label="Second model\nprovider B"]; }
+ subgraph cluster_3 { label="European provider"; e [label="Third model\nprovider C"]; }
+ c -> g; o -> g; s -> g; g -> a; g -> b [label="3% constant,\nswitch in 9 min"]; g -> e;
+}

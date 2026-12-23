@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ n [label="Release note or\nsupplier's plan"]; o [class="focal", label="Function off\nuntil decided"]; q [label="Five questions\nin five days"]; a [label="Active for all"]; g [label="For a group or\nwith settings"]; x [label="Remains off"]; r [label="Register\nand samples"];
+ n -> o; o -> q; q -> a; q -> g; q -> x; a -> r; g -> r;
+}
