@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; direct enable assure}
+ direct [label="Direct\nambition, portfolio,\npolicy, risk tiers"];
+ enable [label="Enable\nplatform, data, skills,\nsourcing, patterns"];
+ assure [label="Assure\nreview, audit,\nmetrics"];
+ use [class="focal", label="Each use of AI\npurpose, owner, tier"];
+ neighbours [label="Neighbouring functions\ndata, security, privacy,\nmodel risk, architecture"];
+ direct -> use [label=" limits"];
+ enable -> use [label=" means"];
+ use -> assure [label=" evidence"];
+ assure -> direct [style=dashed, constraint=false];
+ neighbours -> use [dir=both, label=" agreed interfaces"];
+}
