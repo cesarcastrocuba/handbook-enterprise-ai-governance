@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=TB;
+ gb [label="Governing body"];
+ mg [label="Management\naccountable executive"];
+ {rank=same; l1 l2 l3}
+ l1 [label="First line\nowners, teams, platform,\nsupervisors"];
+ l2 [class="focal", label="Second line\nrisk, privacy, security\nsupport and challenge"];
+ l3 [label="Third line\ninternal audit"];
+ gb -> mg;
+ mg -> l1; mg -> l2;
+ l2 -> l1 [label="challenge", constraint=false];
+ l3 -> gb [dir=both, label=" independent reporting"];
+ l3 -> l2 [style=dashed, constraint=false];
+}

@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ rec [class="focal", label="One use record"];
+ subgraph cluster_e { label="Existing processes with AI questions";
+  p [label="Procurement"]; a [label="Architecture"]; s [label="Security"]; v [label="Privacy"]; c [label="Change and\nincidents"]; }
+ subgraph cluster_n { label="New elements";
+  t [label="Risk tier"]; i [label="Impact assessment"]; e [label="Evaluation"]; }
+ ans [label="One answer\nwith one date"];
+ rec -> p; rec -> a; rec -> s; rec -> v; rec -> c; rec -> t; rec -> i; rec -> e;
+ p -> ans; a -> ans; s -> ans; v -> ans; c -> ans; t -> ans; i -> ans; e -> ans;
+}

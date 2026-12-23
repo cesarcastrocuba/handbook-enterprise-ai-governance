@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ gb [label="Governing body\nambition, risk appetite"];
+ ex [class="focal", label="Accountable executive\ncharter, resources"];
+ ow [label="Business owner\npurpose, thresholds,\nsupervision"];
+ op [label="Teams and suppliers\nbuild and operate"];
+ gb -> ex [label="mandate"]; ex -> ow [label="limits"]; ow -> op [label="tasks"];
+ op -> ow [style=dashed]; ow -> ex [style=dashed]; ex -> gb [style=dashed];
+}

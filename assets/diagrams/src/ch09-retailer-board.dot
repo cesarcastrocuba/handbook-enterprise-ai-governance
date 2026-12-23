@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=TB;
+ gb [label="Board of directors"];
+ {rank=same; coo aib audit}
+ coo [label="Chief operating officer\nAI strategy"];
+ aib [class="focal", label="AI governance board\n7 members, chaired by the CRO\n9 decisions, 2 hours a month"];
+ audit [label="Internal audit\nreads everything,\nno vote"];
+ {rank=same; dom risk hub}
+ dom [label="Domains\n17 decisions, AI leads,\nbusiness owners"];
+ risk [label="Second line\n2 AI risk, 1 privacy"];
+ hub [label="AI hub\nplatform, evaluation,\nregister"];
+ gb -> coo; gb -> aib; audit -> gb [style=dashed, constraint=false]; gb -> audit [style=invis];
+ aib -> dom [label=" limits"]; aib -> risk [dir=back, label=" reviews"]; aib -> hub [label=" common choices"];
+}

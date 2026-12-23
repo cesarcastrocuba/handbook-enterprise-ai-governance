@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ centre [label="Centre\ntiers, red lines,\nmodels, high-risk"];
+ cond [class="focal", label="Conditions\ntrained lead,\ncomplete register,\ngood samples"];
+ dom [label="Domain\nuses, design, release\nof elevated uses"];
+ sample [label="Samples\nless often\nover time"];
+ centre -> cond [label="transfers"]; cond -> dom; dom -> sample;
+ sample -> centre [style=dashed, constraint=false, label="agree, or withdraw"];
+}
