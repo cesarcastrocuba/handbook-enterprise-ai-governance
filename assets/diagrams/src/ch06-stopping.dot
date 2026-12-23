@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=LR;
+ signal [label="Stop signal\nset in advance"];
+ decide [class="focal", label="Would we start\nthis today?"];
+ repair [label="One repair\nor smaller scope"];
+ end [label="Orderly end\npeople, users,\naccess, data"];
+ learn [label="Published\nresult"];
+ move [label="Money and people\nto the next use"];
+ signal -> decide;
+ decide -> repair [label="yes, with\nchanges"];
+ decide -> end [label="no"];
+ end -> learn; end -> move;
+}

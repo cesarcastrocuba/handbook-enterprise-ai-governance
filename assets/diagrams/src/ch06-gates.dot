@@ -1,0 +1,15 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; exp g1 pilot g2 scale}
+ exp [label="Experiment\ncollected cases"];
+ g1 [class="focal", label="Gate 1\nquality, owner,\nbaseline, tier"];
+ pilot [label="Pilot\nlimited group"];
+ g2 [class="focal", label="Gate 2\nmeasured effect, full cost,\nstaffing, controls"];
+ scale [label="Scale\nall intended users"];
+ exp -> g1 -> pilot -> g2 -> scale;
+ stop [label="Stop\npublish and\nrelease capacity"];
+ repair [label="Repair\nonce, with a date"];
+ g1 -> stop [style=dashed]; g2 -> stop [style=dashed];
+ g2 -> repair [style=dashed];
+ repair -> pilot [style=dashed, constraint=false];
+}
