@@ -36,15 +36,40 @@
   "companions": [],
   "schema_version": "1.1",
   "targets": {
+    "EA:10.1": {
+      "number": "10.1",
+      "title": "10.1 Enterprise Information Model",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch10-enterprise-information-and-data-architecture.html#sec-enterprise-information-model"
+    },
+    "EA:10.3": {
+      "number": "10.3",
+      "title": "10.3 Data Strategy and Data Products",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch10-enterprise-information-and-data-architecture.html#sec-data-strategy-products"
+    },
+    "EA:10.5": {
+      "number": "10.5",
+      "title": "10.5 Data Governance Organization",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch10-enterprise-information-and-data-architecture.html#sec-data-governance"
+    },
     "EA:11.1": {
       "number": "11.1",
       "title": "11.1 Application Inventory",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch11-application-portfolio-management.html#sec-application-inventory"
     },
+    "EA:12": {
+      "number": "12",
+      "title": "12. Enterprise Integration and API Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch12-enterprise-integration-and-api-strategy.html#sec-enterprise-integration-api"
+    },
     "EA:12.6": {
       "number": "12.6",
       "title": "12.6 Partner and Ecosystem Integration",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch12-enterprise-integration-and-api-strategy.html#sec-partner-integration"
+    },
+    "EA:14.4": {
+      "number": "14.4",
+      "title": "14.4 Platform Portfolio",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch14-cloud-and-platform-strategy.html#sec-platform-portfolio"
     },
     "EA:15.2": {
       "number": "15.2",
@@ -141,6 +166,11 @@
       "title": "6. Enterprise Principles, Policies and Standards",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-principles-policies-standards"
     },
+    "EA:6.4": {
+      "number": "6.4",
+      "title": "6.4 Guardrails and Paved Roads",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-guardrails-paved-roads"
+    },
     "EA:7.1": {
       "number": "7.1",
       "title": "7.1 From Strategy to Architecture",
@@ -185,6 +215,11 @@
       "number": "19.7",
       "title": "19.7 AI Economics and Trade-offs",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_7"
+    },
+    "SEC:14.5": {
+      "number": "14.5",
+      "title": "14.5 Securing Analytics and Data Products",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch14-data-security-architecture.html#sec-securing-analytics"
     },
     "SEC:16": {
       "number": "16",

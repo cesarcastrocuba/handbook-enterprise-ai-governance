@@ -1,0 +1,6 @@
+digraph G { rankdir=TB;
+ {rank=same; t e r} {rank=same; b s o}
+ t [class="focal", label="Test cases\nowned by the business"]; e [label="Evaluation\nwith every change"]; r [label="Release\nwith thresholds"]; o [label="Observation\nbehaviour, cost"]; s [label="Weekly samples"]; b [label="Confirmed errors"]; g [label="Evidence for\nthe board"];
+ t -> e; e -> r; r -> o; o -> s [constraint=false]; s -> b [constraint=false]; b -> t [constraint=false]; t -> b [style=invis]; e -> s [style=invis]; r -> g [style=dashed, constraint=false];
+ {rank=same; r g}
+}

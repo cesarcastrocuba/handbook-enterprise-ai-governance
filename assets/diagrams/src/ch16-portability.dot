@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ u [class="focal", label="Change of model"];
+ e [label="Easy to move\ntest cases, rules, sources"]; w [label="Work needed\nprompts, formats,\ntool descriptions"]; h [label="Hard to move\nfine-tuning, special functions,\nproprietary agents"];
+ q [label="Known quality\nin days"]; x [label="Weeks per use"]; y [label="New development"];
+ u -> e; u -> w; u -> h; e -> q; w -> x; h -> y;
+}

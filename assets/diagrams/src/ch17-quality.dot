@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ u [class="focal", label="AI use\nand its decision"]; r [label="Requirements\nfor the data"]; f [label="Fitness\ncontent, freshness"]; g [label="Coverage\ngroups, regions"]; l [label="Labels\nagreement"]; d [label="Data sheet\nwith known gaps"]; x [label="Improve, limit\nor release"];
+ u -> r; r -> f; r -> g; r -> l; f -> d; g -> d; l -> d; d -> x;
+}

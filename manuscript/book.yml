@@ -15,6 +15,9 @@ chapters:
   - chapters/ch12-ai-inventory-and-risk-tiering.qmd
   - chapters/ch13-ai-risk-and-impact-assessment.qmd
   - chapters/ch14-responsible-ai-policies-and-controls.qmd
+  - chapters/ch15-enterprise-ai-reference-architecture.qmd
+  - chapters/ch16-shared-ai-platform-strategy.qmd
+  - chapters/ch17-data-and-knowledge-foundations.qmd
 back: []
 appendices: []
 references: []

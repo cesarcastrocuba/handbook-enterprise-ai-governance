@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ a [label="Product system\n48,000 articles"]; b [label="Data sheets\n340 suppliers"]; c [label="Manuals"]; t [label="Test reports\nof a publisher"];
+ k [class="focal", label="Product knowledge\n6,200 articles\n5 owners"];
+ o [label="Order assistant"]; s [label="Store assistant"]; g [label="Product texts"];
+ a -> k; b -> k; c -> k; t -> k [style=dashed, label="removed"]; k -> o; k -> s; k -> g;
+}

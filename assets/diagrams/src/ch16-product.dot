@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ n [label="Needs of teams\nconversations, observation"]; p [class="focal", label="Promise and\nsmall set of functions"]; t [label="Platform team\nproduct manager,\nengineers"]; c [label="Use teams\nas customers"]; m [label="Measures\ntime of a new team,\nsatisfaction"];
+ n -> p; p -> t; t -> c; c -> m; m -> n [style=dashed, constraint=false];
+}

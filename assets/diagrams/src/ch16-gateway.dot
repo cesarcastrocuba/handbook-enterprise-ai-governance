@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ u [label="Use\nwith its identity"];
+ subgraph cluster_g { label="Model gateway"; a [label="Access and\ndata class"]; l [label="Limits and\nbudget"]; p [label="Basic\nprotection"]; r [class="focal", label="Routing and\nfallback"]; }
+ m1 [label="Main model"]; m2 [label="Second model"]; m3 [label="Own small model"]; g [label="Records, cost"];
+ u -> a; a -> l; l -> p; p -> r; r -> m1; r -> m2; r -> m3; p -> g [style=dashed];
+}

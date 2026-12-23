@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ a [label="Data team\nmonth 1"]; b [label="Digital team\nmonth 2"]; c [label="Marketing\nmonth 3"]; d [label="Subsidiary\nmonth 4"]; e [label="Supplier\nmonth 6"];
+ g [class="focal", label="One gateway\n12 uses with owner"]; p [label="Main provider\n2 models"]; q [label="Second provider\nfrom month 4"]; t [label="Test cases\nof all uses"];
+ a -> g; b -> g; c -> g; d -> g; e -> g; g -> p; g -> q; t -> g [style=dashed, dir=both, constraint=false]; {rank=same; g t}
+}

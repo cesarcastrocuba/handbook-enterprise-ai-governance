@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ a [label="Start\ncentral budget\n18 to 24 months"]; b [class="focal", label="Growth\nconsumption visible,\nnot charged"]; c [label="Established\nvariable costs charged,\nbasic costs central"]; f [label="Always free\nevaluation, register,\nprotection"];
+ a -> b [label="first uses"]; b -> c [label="several uses"]; f -> b [style=dashed, constraint=false];
+ {rank=same; b f}
+}
