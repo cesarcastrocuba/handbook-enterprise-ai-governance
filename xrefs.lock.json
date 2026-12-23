@@ -49,6 +49,11 @@
       "title": "21.2 Monitoring AI Applications and Agents",
       "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch21-detection-response-ai.html#sec-monitoring-ai"
     },
+    "DIR:21.3": {
+      "number": "21.3",
+      "title": "21.3 Incidents Involving AI Systems",
+      "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch21-detection-response-ai.html#sec-ai-incidents"
+    },
     "EA:10.1": {
       "number": "10.1",
       "title": "10.1 Enterprise Information Model",
@@ -298,6 +303,11 @@
       "number": "20.3",
       "title": "20.3 Guardrails, Isolation and Tool Use for Agents",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-guardrails-agents"
+    },
+    "SEC:22.3": {
+      "number": "22.3",
+      "title": "22.3 Compliance as Code and Continuous Control Monitoring",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch22-security-governance-compliance-and-regulation.html#sec-compliance-as-code"
     },
     "SEC:9.5": {
       "number": "9.5",

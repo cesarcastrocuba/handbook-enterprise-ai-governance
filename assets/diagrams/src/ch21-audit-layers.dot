@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ g [label="Governance\nroles, decisions,\nregister"]; m [label="Model\npurchase, tests,\nexternal reports"]; a [class="focal", label="Application\nresults, supervision,\neffects"]; c [label="Condition, cause,\nmeasure"]; b [label="Board"]; f [label="Effect examined\nafter 3 to 6 months"];
+ g -> c; m -> c; a -> c; c -> b; c -> f;
+}

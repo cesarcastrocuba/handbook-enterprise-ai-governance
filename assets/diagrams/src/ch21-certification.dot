@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ i [label="Internal audit and\nmanagement review"]; s1 [label="Stage 1\ndocuments, scope"]; s2 [class="focal", label="Stage 2\neffectiveness,\nconversations"]; c [label="Certificate\n3 years"]; y [label="Surveillance\nyears 1 and 2"]; r [label="Recertification\nyear 3"];
+ i -> s1; s1 -> s2; s2 -> c; c -> y; y -> r; r -> c [style=dashed, constraint=false];
+}
