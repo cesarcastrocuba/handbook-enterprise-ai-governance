@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ scope [label="Four topics\n70% of the calls"];
+ pilot [label="Pilot\n12 stores,\nhalf drawn by lot"];
+ gate [class="focal", label="Condition\n90% correct, no serious\nerror open, contacts agree"];
+ steps [label="Six steps\nof 28 stores"];
+ all [label="180 stores\n7,200 employees"];
+ rules [label="86 missing\nrules written"];
+ scope -> pilot -> gate -> steps -> all;
+ steps -> gate [style=dashed, constraint=false, label="every two weeks"];
+ pilot -> rules; rules -> steps;
+}

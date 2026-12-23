@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_n { label="Few new roles";
+  a [label="AI architect"]; e [label="Evaluation lead"]; s [label="AI supervisor"]; }
+ subgraph cluster_c { label="Many changed roles";
+  t [label="Team leaders"]; b [label="Buyers, lawyers,\nauditors"]; w [label="Specialists"]; }
+ comp [class="focal", label="Five competencies\nchoose, give context, check,\nprotect, take responsibility"];
+ all [label="Basic literacy\nfor everybody"];
+ a -> comp; e -> comp; s -> comp;
+ comp -> t [dir=back]; comp -> b [dir=back]; comp -> w [dir=back];
+ comp -> all [style=invis];
+ all -> comp [constraint=false];
+}

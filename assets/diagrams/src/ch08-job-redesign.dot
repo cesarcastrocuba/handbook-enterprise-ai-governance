@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=LR;
+ job [label="Present job\nten to twenty tasks"];
+ ai [label="Taken over\nby AI"];
+ sup [label="Supported\nby AI"];
+ hum [label="Remains with\nthe person"];
+ new [label="New tasks\nsupervision,\nexceptions"];
+ comp [class="focal", label="Composed job\nmixture, targets,\nlearning, pay"];
+ skill [label="Protected skills\npractice without AI"];
+ job -> ai; job -> sup; job -> hum;
+ ai -> new; ai -> skill [style=dashed];
+ sup -> comp; hum -> comp; new -> comp; skill -> comp;
+}

@@ -71,6 +71,21 @@
       "title": "17.5 Funding Models: Project, Product and Lean Portfolio",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch17-investment-portfolio-and-value-management.html#sec-funding-models"
     },
+    "EA:19.4": {
+      "number": "19.4",
+      "title": "19.4 Change Management and Adoption",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch19-enterprise-transformation-and-modernization.html#sec-change-adoption"
+    },
+    "EA:20.3": {
+      "number": "20.3",
+      "title": "20.3 Team Structures at Enterprise Scale",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch20-operating-model-and-organization-design.html#sec-team-structures"
+    },
+    "EA:20.5": {
+      "number": "20.5",
+      "title": "20.5 Architecture and Culture",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch20-operating-model-and-organization-design.html#sec-architecture-culture"
+    },
     "EA:21.1": {
       "number": "21.1",
       "title": "21.1 EA Maturity Models",
