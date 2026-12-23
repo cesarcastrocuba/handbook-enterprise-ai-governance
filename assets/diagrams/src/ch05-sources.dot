@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=LR;
+ stream [label="Value streams\nslow or faulty steps"];
+ decision [label="Decisions\nfrequent guesses"];
+ people [label="Employees\ndaily problems"];
+ supplier [label="Suppliers and\nnew technology"];
+ shadow [label="Unapproved tools\nunmet demand"];
+ translate [label="Translate into\ntask and problem"];
+ list [class="focal", label="One list\none page per use"];
+ triage [label="Triage"];
+ stream -> list; decision -> list; people -> list;
+ supplier -> translate; shadow -> translate; translate -> list;
+ list -> triage;
+}

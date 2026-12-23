@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=LR;
+ all [label="Proposals\n31"];
+ none [label="Solved without AI\n5"];
+ merged [label="Merged\n3"];
+ refused [label="Refused\n1"];
+ deferred [label="Deferred\n4"];
+ test [class="focal", label="Sent to a test\n18"];
+ stopped [label="Stopped\n6"];
+ funded [class="focal", label="Funded\n12"];
+ all -> none; all -> merged; all -> test; all -> deferred; all -> refused;
+ test -> funded; test -> stopped [style=dashed];
+}

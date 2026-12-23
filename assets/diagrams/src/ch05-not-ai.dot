@@ -1,0 +1,17 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; q1 q2 q3 q4 test}
+ {rank=same; a1 a2 a3 a4}
+ q1 [label="Can the rule be\nwritten down?"];
+ q2 [label="Must every result\nbe exact?"];
+ q3 [label="Can facts support\nthe prediction?"];
+ q4 [label="Tested on\nthis task?"];
+ test [class="focal", label="Candidate\nfor AI"];
+ a1 [label="Rule, form or\nprocess change"];
+ a2 [label="Exact system,\nmodel only around it"];
+ a3 [label="Decline"];
+ a4 [label="Experiment\nfirst"];
+ q1 -> q2 [label="no"]; q2 -> q3 [label="no"]; q3 -> q4 [label="yes"]; q4 -> test [label="yes"];
+ q1 -> a1 [label=" yes", style=dashed]; q2 -> a2 [label=" yes", style=dashed];
+ q3 -> a3 [label=" no", style=dashed]; q4 -> a4 [label=" no", style=dashed];
+}
