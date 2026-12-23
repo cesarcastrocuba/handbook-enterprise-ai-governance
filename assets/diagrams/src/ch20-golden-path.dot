@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ i [label="Idea"]; o [label="Operation"];
+ subgraph cluster_g { label="Golden path"; t [class="focal", label="Template\nfor the pattern"]; c [label="Built-in checks\nand evidence"]; h [label="Help and\nupdates"]; }
+ s [label="Own solution"]; e [label="Own evidence"]; r [label="Review"];
+ i -> t; t -> c; c -> h; h -> o; i -> s [style=dashed]; s -> e [style=dashed]; e -> r [style=dashed]; r -> o [style=dashed];
+}

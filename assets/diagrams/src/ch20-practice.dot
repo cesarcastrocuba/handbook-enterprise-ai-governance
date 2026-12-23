@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Repository,\nstandards, records"]; a [label="AI\ncollects, compares,\ndrafts"]; h [class="focal", label="Architect\nchecks, weighs,\ndecides"]; t [label="Teams"]; q [label="Questions without\na good answer"];
+ s -> a; a -> h; h -> t; a -> t [label="explains standards"]; t -> q [style=dashed]; q -> s [style=dashed, constraint=false];
+}

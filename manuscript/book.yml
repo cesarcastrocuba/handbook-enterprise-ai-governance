@@ -20,6 +20,7 @@ chapters:
   - chapters/ch17-data-and-knowledge-foundations.qmd
   - chapters/ch18-sourcing-models-and-vendors.qmd
   - chapters/ch19-enterprise-agent-architecture.qmd
+  - chapters/ch20-architecture-governance-for-ai.qmd
 back: []
 appendices: []
 references: []

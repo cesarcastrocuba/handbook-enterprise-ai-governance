@@ -134,6 +134,11 @@
       "title": "18.1 Governance Structures: Board, Design Authority and Domain Councils",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch18-enterprise-architecture-governance.html#sec-governance-structures"
     },
+    "EA:18.2": {
+      "number": "18.2",
+      "title": "18.2 Architecture Compliance Reviews",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch18-enterprise-architecture-governance.html#sec-compliance-reviews"
+    },
     "EA:18.5": {
       "number": "18.5",
       "title": "18.5 Integrating EA with IT Governance, Service Management and Portfolio Processes",
@@ -174,6 +179,11 @@
       "title": "22.2 AI Use-Case Portfolio",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-ai-portfolio"
     },
+    "EA:22.5": {
+      "number": "22.5",
+      "title": "22.5 AI in the EA Practice",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-ai-in-ea-practice"
+    },
     "EA:23.4": {
       "number": "23.4",
       "title": "23.4 Accessibility and Inclusion as Enterprise Standards",
@@ -184,10 +194,25 @@
       "title": "6. Enterprise Principles, Policies and Standards",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-principles-policies-standards"
     },
+    "EA:6.1": {
+      "number": "6.1",
+      "title": "6.1 From Principles to Standards: the Hierarchy",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-principles-hierarchy"
+    },
+    "EA:6.3": {
+      "number": "6.3",
+      "title": "6.3 Policy and Standard Lifecycle",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-standard-lifecycle"
+    },
     "EA:6.4": {
       "number": "6.4",
       "title": "6.4 Guardrails and Paved Roads",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-guardrails-paved-roads"
+    },
+    "EA:6.5": {
+      "number": "6.5",
+      "title": "6.5 Exceptions and Dispensations",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-exceptions-dispensations"
     },
     "EA:7.1": {
       "number": "7.1",
