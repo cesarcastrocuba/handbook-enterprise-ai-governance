@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ ent [class="focal", label="Enterprise level\nstrategy, portfolio, tiers, policy,\nplatform, assurance"];
+ sys [label="System level\nrequirements, pattern, model,\nevaluation, oversight, operation"];
+ sw [label="Software level\nprompts, contracts, tests,\ncoding agents, review"];
+ ent -> sys [label=" tier and controls"];
+ sys -> sw [label=" thresholds and limits"];
+ sw -> sys [label=" test results", style=dashed];
+ sys -> ent [label=" changes, incidents, evidence", style=dashed];
+}

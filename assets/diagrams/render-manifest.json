@@ -1,0 +1,61 @@
+{
+  "diagrams": {
+    "ch01-complements": {
+      "png_sha256": "073c54407a904880cba4d1c7a66fc1c36f954eb461ff974e77ccb238020648a5",
+      "source_sha256": "c6af219ba9a74d0e77b26508639be3848c9d605b22831cf9f11d206bca588f37",
+      "styled_source_sha256": "57205a0d66479a179a49631de7834a4e61384e3ec0c64ae9e82e59cf91b96a93"
+    },
+    "ch01-governance-scope": {
+      "png_sha256": "4743c890473cc6490f49263b880f5dd5ac2fd9ce53fb24d26c469e08921b9f8a",
+      "source_sha256": "d3b4297bcf7ae91b026fa66b2d9a4e0dafc1a93f8ea56abc9b2462d62170eb7a",
+      "styled_source_sha256": "a3c258ea632be02761498ff9978d73ab3cc3e5604353646f2fd9c0d05acf5851"
+    },
+    "ch01-lifecycle": {
+      "png_sha256": "068ba4cdd2bb124950f3aebb7c172617e5e4490ea16d70c0cfe0fdbdc1a163af",
+      "source_sha256": "bc0b1e002a034971564e8a9e972b7ac4d3339436b0dee58b8054ec3475a93cca",
+      "styled_source_sha256": "ba2a5c5040d1731a23c4938afbe50d7527ee4d7296d7ad70c0bf63d110064953"
+    },
+    "ch01-retailer-scope": {
+      "png_sha256": "cdf266c197fe3b92ab7bba0171c23a6be8545240731acdff026ae9fd2eb74d66",
+      "source_sha256": "3e6fc12070d4d49c1ba48e8e3d9111adea210f9bb7a0274ee047423029ef9dd6",
+      "styled_source_sha256": "58d37691f596ec7f6850bf2fc6b4f8946735714a19e6c38c541f45591da1fb5c"
+    },
+    "ch01-three-levels": {
+      "png_sha256": "ad63984dbdacba13bcb88dd05dd836853182880b63cf1940c63820b77841a55c",
+      "source_sha256": "9ed4298c83117ea12caf0e52e6079e302f6b16648bc960a15c6c56c1260c548a",
+      "styled_source_sha256": "347557145afa8effdc5d968852b05a26b77f18a080bff6da5caa4ff5b114970e"
+    },
+    "ch01-vocabulary": {
+      "png_sha256": "bffe49f03c4e5b5342902688a4d5c3c0cd35ddc8e55d9aa6e66fe420e32f1672",
+      "source_sha256": "c3f80ec5a8ae3b88f64372e20bb951c968948f568de92fbf17c61507abb51364",
+      "styled_source_sha256": "90dd7d1989c6c744d8387ced64e2a3e44810ff84626ec9b29b1d1bf5aae0bb54"
+    }
+  },
+  "style": {
+    "accent": "#0065b3",
+    "arrowsize": 0.7,
+    "background": "transparent",
+    "cluster_border": "#7f7f7f",
+    "cluster_fill": "#fafafa",
+    "diamond_fill": "#e6e6e6",
+    "dpi": 200,
+    "edge": "#7f7f7f",
+    "edge_label_fill": "#ffffff",
+    "edge_label_text": "#333333",
+    "focal_penwidth": 1.8,
+    "font": "Liberation Sans",
+    "fontsize": 11,
+    "margin": "0.14,0.07",
+    "max_width_px": 2000,
+    "name": "transparent",
+    "node_border": "#444444",
+    "node_fill": "#f2f2f2",
+    "nodesep": 0.3,
+    "pad": 0.15,
+    "penwidth": 1.0,
+    "ranksep": 0.4,
+    "target_width_px": 1700,
+    "text": "#000000"
+  },
+  "version": 3
+}

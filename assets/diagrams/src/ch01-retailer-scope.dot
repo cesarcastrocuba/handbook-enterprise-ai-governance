@@ -1,0 +1,17 @@
+digraph G {
+ rankdir=LR;
+ it [label="IT list\n12 systems"];
+ subgraph cluster_d {
+  label="Discovery by route";
+  built [label="Built or commissioned\n19"];
+  embedded [label="Embedded in products\n19"];
+  staff [label="Employee tools\n9"];
+ }
+ inv [class="focal", label="Inventory\n47 AI systems\nowner for each"];
+ high [label="High-risk 2"];
+ elev [label="Elevated 21"];
+ min [label="Minimal 24"];
+ it -> built [style=dashed]; it -> embedded [style=dashed]; it -> staff [style=dashed];
+ built -> inv; embedded -> inv; staff -> inv;
+ inv -> high; inv -> elev; inv -> min;
+}

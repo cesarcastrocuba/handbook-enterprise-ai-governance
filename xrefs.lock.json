@@ -1,0 +1,60 @@
+{
+  "books": {
+    "EA": {
+      "edition": "1.4.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
+      "slug": "enterprise-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.4.0/book-source.zip",
+      "source_sha256": "0ec347794cd910cf01cf28928bf26d1e7ba01a08b0c0ffc42e1969a47c2943ff",
+      "tag": "v1.4.0"
+    },
+    "SA": {
+      "edition": "6.5.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
+      "slug": "solutions-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.5.0/book-source.zip",
+      "source_sha256": "141a7053385cf952bfae9e0bdab1d8e0de471116ca2ccf6d0f7ce7f46aa15ab0",
+      "tag": "v6.5.0"
+    },
+    "SEC": {
+      "edition": "1.6.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
+      "slug": "security-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.6.0/book-source.zip",
+      "source_sha256": "b6f0498d78f7adf597640f5360d1d43ccddb12cce186ef685c1071ea5e2565a7",
+      "tag": "v1.6.0"
+    },
+    "SW": {
+      "edition": "1.4.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
+      "slug": "software-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.4.0/book-source.zip",
+      "source_sha256": "cbcb45e6f774b38f4e72bbe3ba0f1399c3ee5f77296a5483568f363b8cedb45f",
+      "tag": "v1.4.0"
+    }
+  },
+  "companions": [],
+  "schema_version": "1.1",
+  "targets": {
+    "EA:22": {
+      "number": "22",
+      "title": "22. Enterprise AI Strategy and Governance",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-enterprise-ai"
+    },
+    "SA:19": {
+      "number": "19",
+      "title": "19. AI and Machine Learning Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_ch_19"
+    },
+    "SEC:9.5": {
+      "number": "9.5",
+      "title": "9.5 Identity for AI Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch09-workload-and-machine-identity.html#sec-ai-agent-identity"
+    },
+    "SW:25": {
+      "number": "25",
+      "title": "25. AI in Software Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec-ai-software-architecture"
+    }
+  }
+}

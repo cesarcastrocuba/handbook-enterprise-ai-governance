@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=LR;
+ access [label="Access to AI\ncheap, similar\nfor competitors"];
+ subgraph cluster_c {
+  label="Complements the enterprise must build";
+  process [label="Redesigned\nprocesses"];
+  data [label="Data and\nknowledge"];
+  skills [label="Skills and\nroles"];
+  control [label="Trust and\ncontrols"];
+ }
+ value [class="focal", label="Lasting value\nmeasured against\na baseline"];
+ access -> process; access -> data; access -> skills; access -> control;
+ process -> value; data -> value; skills -> value; control -> value;
+}
