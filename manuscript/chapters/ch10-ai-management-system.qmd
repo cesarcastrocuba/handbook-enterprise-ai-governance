@@ -606,8 +606,9 @@ standards and laws that it serves.
 **What it includes.** A control with a clear description, an owner, a frequency and a source of
 evidence. Links to requirements in ISO/IEC 27001, ISO/IEC 42001, privacy law and the AI Act. A
 judgement on how completely each requirement is fulfilled, since similar words do not guarantee
-similar meaning. A process for changes in the standards. The security book describes a framework of
-this kind in {SEC:22.2}.
+similar meaning. A process for changes in the standards. The *Enterprise Architecture Handbook*
+describes
+frameworks of this kind in {EA:15.5}.
 
 **Why it is needed.** Access control for a training data set is examined by security, privacy and AI
 auditors. With separate lists, the owner explains it three times. With one list, the owner explains

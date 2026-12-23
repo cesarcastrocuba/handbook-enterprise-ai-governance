@@ -41,6 +41,11 @@
       "title": "12.6 Partner and Ecosystem Integration",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch12-enterprise-integration-and-api-strategy.html#sec-partner-integration"
     },
+    "EA:15.5": {
+      "number": "15.5",
+      "title": "15.5 Control Frameworks and Compliance Mapping",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-control-frameworks"
+    },
     "EA:15.6": {
       "number": "15.6",
       "title": "15.6 Operational Resilience and Continuity",
@@ -185,11 +190,6 @@
       "number": "20.3",
       "title": "20.3 Guardrails, Isolation and Tool Use for Agents",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-guardrails-agents"
-    },
-    "SEC:22.2": {
-      "number": "22.2",
-      "title": "22.2 The Regulatory Landscape",
-      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch22-security-governance-compliance-and-regulation.html#sec-regulatory-landscape"
     },
     "SEC:9.5": {
       "number": "9.5",
