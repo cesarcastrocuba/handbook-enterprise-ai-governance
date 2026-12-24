@@ -1,0 +1,212 @@
+# Appendix D — Enterprise AI Review Checklist
+
+This appendix turns the review criteria of the book into checklists for architecture boards, AI
+governance boards and auditors (Sections 20.2 and 21.3). It has three parts. D.1 and D.2 decide how
+deep a review should be. D.3 to D.9 examine one use. D.10 to D.12 examine the practice as a whole.
+
+**How to use the checklists.** Select by tier and novelty and not by habit. A minimal use on a
+golden path answers D.2 and nothing else. An elevated use is reviewed against D.3 to D.8 in about an
+hour. A high-risk use receives all of D.3 to D.9, by people who did not help to build it. Ask for
+evidence and not for confirmation: the second column names a record that would exist if the answer
+were yes. Close with at most five findings, each with a reason, an owner and a date (Section
+20.2.4).
+
+**Combined reviews.** AI questions belong in the review that already takes place. For general
+architecture, combine these lists with the checklists of the *Enterprise Architecture Handbook* and
+the *Solutions Architecture Handbook*. For the protection of AI systems, use the *Security
+Architecture Handbook* ({SEC:20}). A team should answer each question once.
+
+## D.1 Depth of Review
+
+Two questions decide the depth. How much harm can the use do? How much of it is new to the
+enterprise?
+
+|  | Known pattern | New pattern, model kind or data class |
+| :--- | :--- | :--- |
+| **Minimal tier** | Automatic checks, samples | Conversation of 30 minutes |
+| **Elevated tier** | Review of deviations only | Review with D.3 to D.8 |
+| **High-risk tier** | Full review with D.3 to D.9 | Full review, plus a limited trial |
+
+: Depth of review by tier and novelty
+
+A first conversation takes place before the first test, when a change is still cheap (Section
+20.2.2). A second one precedes the release. A review that takes place only at the end produces
+exceptions instead of improvements.
+
+## D.2 Triage Questions
+
+The questions take ten minutes. One answer in the right column is enough for more than the automatic
+path.
+
+| Question | Automatic path if | More if | Section |
+| :--- | :--- | :--- | :--- |
+| Which decision does the result feed? | None, or one with trivial effect | A decision about a person, money or safety | 20.6 |
+| Which other uses feed the same decision? | None | Two or more | 20.6 |
+| Who notices an error? | Only the user, at once | Customers, applicants, employees | 12.4.2 |
+| What may it do alone? | Inform or draft | Act, or recommend to outsiders | 7.2.2 |
+| Which data does it read? | Public or internal | Personal, confidential, third-party | 14.5.2, 17.4 |
+| Does it read content from outside? | No | Yes, and it can also act | 15.4.2 |
+| Is a prohibited practice or a high-risk area near? | Clearly not | Employment, credit, education, biometrics, emotion | 12.3 |
+| Is the pattern new here? | No | Yes | 20.2.1 |
+
+: Triage questions for AI uses
+
+## D.3 Purpose, Value and Ownership
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| The task, the action and the owner are described on one page | Use-case description (Appendix B.3) | 5.2 |
+| The use serves a goal of the strategy, or is openly financed as learning | Link to focus capability or experiment fund | 2.1, 4.4 |
+| At least one solution without AI was compared | Comparison with the same method | 4.3.4, 5.4 |
+| A baseline existed before the introduction | Measurement with a date | 4.1.3 |
+| The break-even rate is known, and the test reached it | Value case and test result | 4.3.2 |
+| A benefits owner has agreed on what happens with released time | Signature, staffing plan | 4.4.5 |
+| A measure shows what must not get worse | Counterpart in the dashboard | 4.1.5, 22.5 |
+| Stop criteria were written before the test | Dated experiment sheet | 5.5.3 |
+
+: Purpose, value and ownership checklist
+
+## D.4 Work, Decisions and People
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Each decision has a level of machine authority and an accountable role | Decision list | 7.2 |
+| The step after the AI has capacity for its output | Volumes before and after | 7.1.3 |
+| Reviewers have competence, information, time, authority and motivation | Test with planted errors | 14.4.3, 14.4.5 |
+| Supervision is planned as work | Hours in the staffing plan | 7.3.4 |
+| Customers know that they are dealing with AI and can reach a person | Monthly test as a customer | 7.4.1, 14.3.1 |
+| Employees and representatives were informed before the design was final | Dated information, agreement | 8.4 |
+| Nobody is assessed through usage data from any system | List of reports and their recipients | 8.4.3 |
+| The business can work without the use, and has practised it | Report of the last exercise | 7.5 |
+
+: Work, decisions and people checklist
+
+## D.5 Classification, Law and Risk
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| The inventory entry is complete and names who uses the result | Entry confirmed by the owner | 12.1, 12.6 |
+| Prohibited practices were examined, also for supplier updates | Written answer with date | 11.1.2, 11.6 |
+| The role of the enterprise and possible changes of it are recorded | Role with reason | 11.2 |
+| The class under the AI Act has a written reason | Classification record | 12.3.5 |
+| Data protection, consumer, labour and sector rules were included | Extract of the legal matrix | 11.3, 11.4 |
+| Risks are written as chains with an affected person | Risk statements | 13.1.5 |
+| Affected people were heard | Notes of the conversations | 13.3.4 |
+| The central assumption is measured from the first day | Indicator with threshold | 13.5.5 |
+| Residual risk is accepted by an authorized person, with an end date | Signed sentence | 13.5.3 |
+
+: Classification, law and risk checklist
+
+## D.6 Data and Knowledge
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Every source has an owner in the business | Name per source | 17.3.2 |
+| Permitted acts are recorded: read, search, summarize, quote | Field per source, clause for third parties | 17.4, 17.6 |
+| Users receive only content that they may see in the source | Test with two identities | 15.4.1, 17.1.3 |
+| Freshness fits the decision | Value on the connection | 15.3.3 |
+| Quality was examined per group and not on average | Results by group | 17.5 |
+| Deletion reaches indexes and stored answers in a defined time | Test with one document | 17.3.5 |
+| Personal data in prompts, logs and test sets have a purpose and an end | Retention rule in operation | 11.3.1, 17.4.1 |
+
+: Data and knowledge checklist
+
+## D.7 Architecture, Platform and Suppliers
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| The use follows a pattern, and deviations are named | Reference and list of deviations | 15.1.4, 15.5 |
+| Models are reached through the gateway with the identity of the use | Record in the gateway | 16.2 |
+| Business rules are enforced in services and not in the prompt | Test that tries to break a rule | 15.3 |
+| Untrusted content cannot trigger consequential actions | Test with an injected instruction | 15.4.2 |
+| Quality is tested with owned cases in each release | Last run with version | 16.3 |
+| A critical use has a tested alternative that shares no critical layer | Comparison by layer, last switch | 16.4.3, 18.4 |
+| The supplier announces changes, and somebody reads the notices | Role, last notice | 18.3.2 |
+| New AI functions of the supplier arrive inactive | Clause or configuration | 18.5.2 |
+| Costs are visible per use, and every identity has a limit | Report of the platform | 4.5 |
+
+: Architecture, platform and supplier checklist
+
+## D.8 Agents
+
+The items apply to every system that chooses its steps and causes effects (Section 19.1.1).
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| The agent has its own identity, a principal and an owner | Entry in the registry | 19.2 |
+| A mandate states actions, limits, totals and duration | One page, signed | 19.3.1 |
+| Limits are enforced outside the model | Rejected action in the record | 19.3.2 |
+| Totals over many small actions are limited | Limit per hour and day | 19.3 |
+| Tools come from the approved catalogue in a fixed version | List of tools | 19.4.2 |
+| Direct and indirect effects on others were examined | Answer to "who reads what it changes?" | 19.5.2, 19.6 |
+| The off switch works within the promised time | Date and time of the last exercise | 19.3.5 |
+| A business measure of the whole process has an owner | Name in the report | 19.6 |
+
+: Agent checklist
+
+## D.9 Operation, Evidence and Change
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| An assurance case states claim, evidence, doubts and limits | Case of three to five pages | 21.1 |
+| Behaviour is observed, and alarms reach a person | Last alarm and reaction | 16.3.3 |
+| Supervision records arise during the work, with a protected time | Sample of ten records | 21.6 |
+| AI incidents have classes, a channel and prepared deadlines | Last near miss reported | 21.5 |
+| Events that require a new evaluation are defined | List, last triggered event | 1.5.4, 12.5 |
+| The end of support of the model is in the calendar | Entry with date and capacity | 23.3 |
+| The use can be retired, with data and access removed | Retirement steps | 6.5.4, 23.3.5 |
+
+: Operation, evidence and change checklist
+
+## D.10 Review of the Practice: Direction and Portfolio
+
+The following lists examine the enterprise once a year. The answers should come from two or three
+real cases and not from the opinion of the people responsible.
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| The strategy fits on one page and has stopped proposals | Three proposals answered with *Not now* | 2.6 |
+| Each decision to wait has a trigger that a role observes | Last look at the triggers | 2.4.4 |
+| Maturity levels are supported by cases | Random case per level | 3.2 |
+| Foundations have named first and second uses | Roadmap | 6.4.2 |
+| Proposals receive an answer within the promised time | Median and longest time | 5.3.5 |
+| Uses are stopped, and their money moves within the quarter | Last stopped use | 6.5 |
+| Scarce roles appear on the roadmap | Hours per person and month | 6.4.4 |
+| Confirmed benefits are separated from estimates | Report | 22.2.3 |
+
+: Review of direction and portfolio
+
+## D.11 Review of the Practice: Governance and Foundations
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| One executive answers for AI governance, and everybody knows who may stop a system | Question to five managers | 9.1 |
+| Each recurring decision has one decider and a time | Decision list, median time | 9.2 |
+| Contributors do not review their own work | Two fields in the register | 9.3.3 |
+| The inventory estimates what is still unknown | Number with method | 12.2.5 |
+| Every control has been tested for its effect | Date of the last test | 14.6 |
+| The approved route is faster than the forbidden one | Measured time of both | 14.5.4 |
+| Teams choose the platform voluntarily | Share without obligation, reasons for not using it | 16.1.5 |
+| Common changes pass through the tests of all uses | Last change of a common rule | 16.6 |
+| Concentration is reported by model, platform and region | Figure in the board report | 18.4 |
+| Uses are grouped by the decision that they feed | View in the register | 20.6 |
+
+: Review of governance and foundations
+
+## D.12 Review of the Practice: Assurance and Evolution
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Audit examines the completeness of the register and not only its content | Audit plan | 21.3 |
+| Gaps are disclosed and not filled in afterwards | One example | 21.6 |
+| Public statements name the scope of a certificate | Text on the website | 10.6 |
+| The board report contains something that went badly | Last four reports | 22.4 |
+| Main measures have a counterpart | Pairs in the report | 22.5 |
+| Those who feel the consequences receive the report | Distribution list | 22.6 |
+| Lessons have changed a default | List of changed defaults | 23.4.2 |
+| Capacity for renewal is reserved before new work is planned | Share in the plan | 23.3.3 |
+
+: Review of assurance and evolution
+
+An enterprise that can show evidence for half of D.10 to D.12 is further than most. The missing half
+is a better agenda for the next year than any general maturity model.

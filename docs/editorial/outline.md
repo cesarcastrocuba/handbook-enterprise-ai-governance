@@ -162,7 +162,7 @@ Regulatory Applicability Matrix
 *General-Purpose AI Code of Practice*, July 2025; Regulation (EU) 2016/679 (GDPR); EDPB, *Opinion 28/2024 on
 data protection aspects of AI models*, 2024; Directive (EU) 2024/2853 on liability for defective products;
 Council of Europe, *Framework Convention on Artificial Intelligence* (CETS No. 225), 2024; South Korea, *AI
-Basic Act* (in force January 2026); Colorado SB 24-205, *Consumer Protections for Artificial Intelligence*
+Basic Act* (in force January 2026); Colorado SB 26-189
 (postponed).
 
 ### Chapter 12 — AI Inventory, Classification and Risk Tiering ⚠ EA 22.2, EA 22.3
@@ -317,8 +317,7 @@ and Vogel, M. *Governing the Machine*, 2025.
 Model and Platform Change · 23.4 Learning from Incidents and Experiments · 23.5 Emerging Directions · 23.6
 Worked Example — A Three-Year AI Roadmap
 
-**Sources:** South Korea, *AI Basic Act* (in force January 2026); Colorado SB 24-205, *Consumer Protections
-for Artificial Intelligence* (postponed); NIST, *SI RMF 2.0*, SP 2400-101, initial public draft, December
+**Sources:** South Korea, *AI Basic Act* (in force January 2026); Colorado SB 26-189 (postponed); NIST, *SI RMF 2.0*, SP 2400-101, initial public draft, December
 2026; Stanford HAI, *AI Index Report 2026*.
 
 ## Back matter and appendices

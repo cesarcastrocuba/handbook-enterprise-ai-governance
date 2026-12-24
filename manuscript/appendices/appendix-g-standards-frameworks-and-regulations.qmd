@@ -1,0 +1,160 @@
+# Appendix G — Standards, Frameworks and Regulations
+
+This appendix brings together the standards, frameworks, laws and guidelines used in the book. Each
+entry gives the edition on which the text relies, its use for enterprise AI and the chapters that
+discuss it. The chapters explain how to apply a reference. This appendix is the index to them, and
+the References give the full bibliographic details.
+
+**How to read the catalogue.** *Laws* bind, within their scope. *Standards* describe requirements or
+guidance that an organization can adopt, and only some of them can be certified. *Frameworks* give a
+structure for thinking. *Specifications* define protocols and formats. *Guidelines* state how an
+authority reads a law. A certificate or a framework never proves that a law has been complied with
+(Section 10.4).
+
+**Editions.** The state is December 2026. Several entries are drafts or will change soon, and they
+are marked. Check the current edition before you rely on a clause or a date.
+
+## G.1 AI Governance and Management
+
+| Reference | Issuer and edition | Use for enterprise AI | See |
+| :--- | :--- | :--- | :--- |
+| ISO/IEC 42001 | ISO/IEC, 2023 | Certifiable management system for AI | 10, 21 |
+| ISO/IEC 42006 | ISO/IEC, 2025 | Requirements for bodies that certify it | 10, 21 |
+| ISO/IEC 38507 | ISO/IEC, 2022 | Questions of the governing body about AI | 1, 9, 20, 22 |
+| ISO/IEC 38500 | ISO/IEC, 2024 | Governance of IT as the general frame | 9 |
+| EN 18286 | CEN and CENELEC, 2026 | Quality management system for providers; presumption of conformity for Article 17 of the AI Act | 10, 21 |
+| NIST AI RMF 1.0 | NIST AI 100-1, 2023 | Functions Govern, Map, Measure and Manage | 1, 9, 12, 13, 22 |
+| Generative AI Profile | NIST AI 600-1, 2024 | Risks and actions for generative AI | 13 |
+| SI RMF 2.0 | NIST SP 2400-101, initial public draft, December 2026 | Planned successor of AI RMF 1.0; draft | 13, 23 |
+| Model AI Governance Frameworks | IMDA, Singapore: generative AI 2024, agentic AI 2026 | Practical guidance, also for agents | 9, 14, 19 |
+| COBIT 2019 | ISACA, 2018 | Governance objectives for information and technology | 9, 20 |
+| Three Lines Model | Institute of Internal Auditors, 2020 | Roles of management, challenge and assurance | 9 |
+
+: AI governance and management references
+
+## G.2 Terms, Lifecycle, Risk and Impact
+
+| Reference | Issuer and edition | Use for enterprise AI | See |
+| :--- | :--- | :--- | :--- |
+| ISO/IEC 22989 | ISO/IEC, 2022 | Concepts and terminology | 1 |
+| ISO/IEC 5338 | ISO/IEC, 2023 | Life cycle processes of AI systems | 1, 10, 20 |
+| ISO/IEC TR 24028 | ISO/IEC, 2020 | Overview of trustworthiness | 1, 14 |
+| ISO/IEC 23894 | ISO/IEC, 2023 | Risk management for AI, based on ISO 31000 | 13 |
+| ISO 31000 | ISO, 2018 | General principles of risk management | 13 |
+| ISO/IEC 42005 | ISO/IEC, 2025 | Impact assessment of AI systems | 13 |
+| ISO/IEC TS 12791 | ISO/IEC, 2024 | Treatment of unwanted bias | 14 |
+| ISO/IEC 5259 series | ISO/IEC, 2024 and 2025 | Data quality for analytics and machine learning | 3, 17 |
+| OECD classification framework | OECD, 2022 | Dimensions for describing AI systems | 12 |
+| AI Risk Repository | MIT, 2024 | Catalogue of published AI risks, as a final check | 12, 13 |
+| Revised guidance on model risk (SR 26-2) | US banking agencies, April 2026; replaces SR 11-7 | Effective challenge and model inventory; excludes generative and agentic AI | 9, 12 |
+
+: Terms, lifecycle, risk and impact references
+
+## G.3 The EU AI Act and Its Guidance
+
+The Artificial Intelligence Act, Regulation (EU) 2024/1689, was amended by Regulation (EU)
+2026/1744, often called the Digital Omnibus on AI. The table gives the dates on which this book
+relies (Section 11.1).
+
+| Element | State in December 2026 | Meaning for the enterprise | See |
+| :--- | :--- | :--- | :--- |
+| Prohibited practices, Article 5 | In force since 2 February 2025; further practices added from 2 December 2026 | Examine every use and every supplier update | 11, 12 |
+| AI literacy, Article 4 | In force; wording changed in 2026 | Support the literacy of staff | 8 |
+| General-purpose models | Duties of providers since 2 August 2025 | Ask suppliers for documentation | 11, 18 |
+| Transparency, Article 50 | In force from 2 August 2026, from 2 December 2026 for marking by generators already on the market | Notices, marking and disclosure | 11, 14 |
+| High-risk uses of Annex III | From 2 December 2027 | Duties of deployers and providers, for example in recruitment | 11, 13 |
+| High-risk products of Annex I | From 2 August 2028 | Relevant for AI in regulated products | 11, 21 |
+| Guidelines on Article 50 | Final, July 2026 | Reading of transparency duties | 14 |
+| Code of practice on marking and labelling | Final, June 2026 | Voluntary methods for marking content | 14 |
+| Guidelines on high-risk classification | Draft of May 2026 | Reading of Article 6; may change | 11, 12 |
+| General-purpose AI code of practice | July 2025 | Voluntary commitments of model providers | 11, 18 |
+
+: The EU AI Act and its guidance
+
+## G.4 Other Laws
+
+| Reference | Edition | Why it matters for AI | See |
+| :--- | :--- | :--- | :--- |
+| General Data Protection Regulation | Regulation (EU) 2016/679 | Legal basis, information, automated decisions, impact assessment | 11, 13, 17 |
+| EDPB Opinion 28/2024 | December 2024 | Personal data in AI models | 11, 17 |
+| Product liability | Directive (EU) 2024/2853; for products placed on the market after 9 December 2026 | Software and AI are products | 11, 18 |
+| Data Act | Regulation (EU) 2023/2854; applicable since 12 September 2025 | Switching between data processing services | 18 |
+| Copyright in the digital single market | Directive (EU) 2019/790 | Text and data mining, reservations of rights | 17 |
+| Accessibility | Directive (EU) 2019/882 | Services that everybody can use, including assistants | 7, 11 |
+| NIS2, DORA and Cyber Resilience Act | Directive (EU) 2022/2555; Regulations (EU) 2022/2554 and 2024/2847 | Security, resilience and products around AI | 11 |
+| Cloud and AI Development Act | Proposal COM(2026) 502 of June 2026 | Criteria for sovereignty; not yet law | 18 |
+| Colorado SB 26-189 | 2026; replaces SB 24-205; from 1 January 2027 | Duties for consequential decisions in one US state | 11, 23 |
+| Korean AI Basic Act | In force since January 2026 | Transparency and high-impact AI | 11, 23 |
+| Framework Convention on AI | Council of Europe, CETS No. 225, 2024; not in force in December 2026 | Human rights, democracy and the rule of law | 11 |
+
+: Other laws that affect enterprise AI
+
+Two court decisions are used as well. The Court of Justice of the European Union decided in case
+C-634/21 (*SCHUFA*) when a score is itself an automated decision. The Civil Resolution Tribunal of
+British Columbia held in *Moffatt v. Air Canada* that a company answers for what its chatbot says
+(Sections 7.4 and 11.4).
+
+## G.5 Ethics, Fairness and Controls
+
+| Reference | Issuer and edition | Use for enterprise AI | See |
+| :--- | :--- | :--- | :--- |
+| Recommendation on AI | OECD, 2019, updated 2024 | Common values behind most principles | 1, 2, 14 |
+| Recommendation on the Ethics of AI | UNESCO, 2021 | Global reference for ethical impact | 14 |
+| AI Controls Matrix | Cloud Security Alliance, version 1.1, 2026 | Control catalogue for comparison | 14 |
+| EN 304 223 | ETSI, 2025 | Baseline security of AI models and systems | 14, 18 |
+| Code of Practice for the Cyber Security of AI | UK government, 2025 | Security principles for the AI supply chain | 18 |
+| Cyber AI Profile | NIST IR 8596, preliminary draft, 2025 | Connection of CSF 2.0 and AI | 14 |
+| Adversarial machine learning taxonomy | NIST AI 100-2 E2025; SP 2400-102 as a draft, November 2026 | Vocabulary for attacks | 13 |
+| Web Content Accessibility Guidelines | W3C, version 2.2, 2023 | Accessible notices and conversations | 14 |
+
+: Ethics, fairness and control references
+
+## G.6 Architecture, Platforms and Agents
+
+| Reference | Issuer and edition | Use for enterprise AI | See |
+| :--- | :--- | :--- | :--- |
+| TOGAF Standard | The Open Group, 10th edition, 2022, with Series Guides | Capabilities, value streams, reference architectures | 3, 7, 15, 20 |
+| BIZBOK Guide | Business Architecture Guild | Value streams and capability mapping | 7 |
+| BPMN and DMN | Object Management Group | Processes and decisions in a common notation | 5, 7 |
+| Well-architected and adoption frameworks | AWS, Google Cloud and Microsoft, as labelled examples | Questions for AI workloads and adoption | 2, 15, 16 |
+| Semantic conventions for generative AI | OpenTelemetry, in development | Common names for traces and measures | 15 |
+| Model Context Protocol | Agentic AI Foundation, version 2026-07-28 | Connection of agents with tools | 19, 20 |
+| Agent2Agent Protocol | Agentic AI Foundation, version 1.0, 2026 | Communication between agents | 19 |
+| OAuth 2.0 Token Exchange | IETF RFC 8693, 2020 | Acting on behalf of a person | 19 |
+| Top 10 for Agentic and for LLM Applications | OWASP, editions 2026 | Risks to test for | 19 |
+| ML-BOM | CycloneDX, version 1.5 and later | Machine-readable list of models and data | 12 |
+
+: Architecture, platform and agent references
+
+## G.7 Value, Assurance and Measurement
+
+| Reference | Issuer and edition | Use for enterprise AI | See |
+| :--- | :--- | :--- | :--- |
+| FinOps for AI | FinOps Foundation, 2026 | Allocation and control of AI cost | 4, 16, 22 |
+| DORA AI Capabilities Model | Google Cloud, 2025 | Capabilities that make AI useful in software work | 3, 8 |
+| AI maturity models | MITRE, 2023; MIT CISR, 2024 and 2025 | Comparison for the own capability map | 3 |
+| Artificial Intelligence Auditing Framework | Institute of Internal Auditors, updated 2024 | Structure for internal audit | 21 |
+| AI Audit Toolkit | ISACA, 2024 | Questions and tests for auditors | 21 |
+| ISO/IEC 27001, 27002 and 27701 | ISO/IEC, 2022, 2022 and 2025 | Security and privacy systems that AI can extend | 10 |
+| ISO 22301 | ISO, 2019 | Business continuity, including work without AI | 7 |
+| Balanced scorecard | Kaplan and Norton, 1996 | Several perspectives instead of one number | 4, 22 |
+| AI Index Report | Stanford HAI, 2026 | Data on use, incidents and policy | 1, 21–23 |
+| International AI Safety Report | Second edition, February 2026 | State of knowledge on risks of advanced AI | 23 |
+
+: Value, assurance and measurement references
+
+## G.8 Keeping the Catalogue Current
+
+**Watch what changes a control.** Most publications change nothing. The reference retailer counted
+160 signals in a year, and two of them changed a plan (Section 23.1). For laws and standards, note
+the date from which something applies, the role it addresses and the control that would have to
+change.
+
+**Write the status beside the name.** Draft, proposal, final, in force and applicable are five
+different things. Confusing them leads to wrong decisions, in both directions. A postponed date
+gives time for the slow tasks and is no reason to stop (Section 11.1).
+
+**Assign an owner.** One person in the legal department maintains the rules of the matrix. One
+person in the AI risk function maintains the list of standards. When Regulation (EU) 2026/1744 was
+published, the retailer changed nine rules in one afternoon. This was possible because rules had
+been kept apart from facts (Section 11.6).

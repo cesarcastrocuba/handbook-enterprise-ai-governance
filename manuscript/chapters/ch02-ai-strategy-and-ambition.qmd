@@ -771,3 +771,5 @@ person, and the quarterly review opens with the state of all triggers.
 - Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 5, on prohibited practices.
 - Microsoft. *Cloud Adoption Framework*: AI strategy guidance. Microsoft Learn, consulted December
   2026.
+- Object Management Group. *Business Motivation Model (BMM)*.
+- Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.

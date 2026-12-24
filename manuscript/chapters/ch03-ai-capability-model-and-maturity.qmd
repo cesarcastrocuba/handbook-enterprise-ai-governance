@@ -674,7 +674,7 @@ external budget, to deliver a profile that could carry an investment decision.
 | Review evidence in nine uses | Direct link to real obstacles | Chosen: affordable, and it taught the teams the method |
 
 **Outcome.** The architect took nine uses: both high-risk ones, four elevated and three minimal. For
-each claimed level she asked for one case.
+each claimed level the architect asked for one case.
 The table shows the profile. The average fell from 2.9 to 1.8.
 
 | Capability | Claimed | Evidenced | Target in 18 months | First increment |
@@ -772,3 +772,7 @@ the committee in the same meeting as the progress, which made the next reports m
   Intelligence*. Harvard Business Review Press, 2023.
 - Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard
   Business School Press, 2006.
+- Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
+  Revolution, 2018.
+- Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
+  Alignment*. SK Publishing, 2nd edition, 2021.

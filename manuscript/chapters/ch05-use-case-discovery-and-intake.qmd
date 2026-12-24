@@ -62,7 +62,8 @@ frequency, the information used and the cost of a wrong choice.
 
 **What it includes.** The table shows an extract for fresh food in the retailer's stores. Ajay
 Agrawal, Joshua Gans and Avi Goldfarb describe AI as a fall in the cost of prediction. Cheaper
-prediction raises the value of what accompanies it, such as judgement and data. The inventory applies
+prediction raises the value of what accompanies it, such as judgement and data. The inventory
+applies
 that
 idea. A decision that is frequent, depends on a guess and can be checked later is a promising
 candidate.
@@ -773,3 +774,7 @@ about the author's practice in writing. It says nothing about the value of the i
   2023.
 - Zinkevich, M. *Rules of Machine Learning: Best Practices for ML Engineering*. Google for
   Developers.
+- International Institute of Business Analysis. *A Guide to the Business Analysis Body of Knowledge
+  (BABOK Guide)*, version 3. 2015.
+- Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
+- Object Management Group. *Decision Model and Notation (DMN)*.

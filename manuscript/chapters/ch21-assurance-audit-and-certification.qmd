@@ -775,3 +775,6 @@ explained better why an empty field is worth more than a wrong one.
   Three-Layered Approach". *AI and Ethics*, 2023.
 - Mitchell, M. et al. "Model Cards for Model Reporting". *FAT\* '19*, 2019.
 - Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.
+- AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality,
+  and Privacy*. 2017, revised points of focus 2022.
+- ISO 22361:2022. *Security and Resilience: Crisis Management: Guidelines*.

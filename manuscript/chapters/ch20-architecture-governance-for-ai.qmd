@@ -748,3 +748,7 @@ usually a sign of enthusiasm, and enthusiasm deserves company.
 - Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
   AI Systems*. Addison-Wesley, 2023.
 - Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.
+- Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly
+  Media, 2nd edition, 2022.
+- MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.
+- Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.

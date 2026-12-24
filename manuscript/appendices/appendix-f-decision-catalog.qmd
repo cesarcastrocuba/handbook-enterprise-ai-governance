@@ -1,0 +1,294 @@
+# Appendix F — Decision Catalog
+
+This catalogue lists the recurring enterprise AI decisions from the Decision & Trade-off callouts of
+each chapter, with the options that the chapter compares. It is a starting point for a decision
+record. Find the decision and read the options and their consequences in the cited section. Then
+record the choice with its context, its reasons and the event that would reopen it.
+
+**Using the catalogue.** Most of these decisions return in every enterprise: what to register, how
+to fund a platform, who may release a use, how strictly a gateway is prescribed. The catalogue
+avoids starting each discussion from nothing. It does not replace the judgement on context. The best
+option of a large group may be the worst one of a company with 300 employees. Three habits make a
+record useful later. Name the person who decides. Write down the option that was rejected and why.
+Set a date or a trigger for review, since many AI decisions have a shelf life of a year or two
+(Section 1.3.4).
+
+**Which decisions belong where.** Roughly a quarter of these decisions should be taken once for the
+whole enterprise, by the board or the executive committee. The rest belong to domains, platform
+owners and use teams, within the limits that the central decisions set (Sections 1.1.5 and 9.2.1).
+
+## F.1 Chapter 1: Enterprise AI Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where to start building enterprise AI governance. | Direction first; Enablement first; Assurance first | 1.1 |
+| Choose the unit that the enterprise registers and governs. | Model; Application; Use of a system | 1.2 |
+| Choose how broadly to introduce AI in the first two years. | Broad access to general tools; Few capabilities, redesigned deeply; Both, with separate goals | 1.3 |
+| Choose how the enterprise level connects with system teams. | Central AI team builds the systems; Hub and spoke; Fully federated | 1.4 |
+| Choose how strictly the lifecycle controls release. | Same gates for every use; Gates by risk tier; Continuous controls with sampling | 1.5 |
+
+: Decisions from Chapter 1
+
+## F.2 Chapter 2: AI Strategy and Ambition
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose what form the AI strategy should take. | Separate AI strategy; Chapter inside the business strategy; Theme in the technology strategy | 2.1 |
+| Choose how to set the level of ambition. | One level for the whole enterprise; Level per capability; Level per use case | 2.2 |
+| Choose where to concentrate the AI investment. | Differentiating capabilities; High-volume efficiency; Broad employee productivity | 2.3 |
+| Choose the sourcing route for an AI application. | Buy a product or feature; Build on shared platform; Partner; Wait with a trigger | 2.4 |
+| Choose how to express the limits of AI use. | Principles only; Principles with guardrails and red lines; Detailed rules for each use | 2.5 |
+
+: Decisions from Chapter 2
+
+## F.3 Chapter 3: AI Capability Model and Maturity
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the reference for the AI capability map. | Compact map of your own; Published model as it stands; Own map with a reference to a published one | 3.1 |
+| Choose how to run the assessment. | Self-assessment by questionnaire; Evidence-based review by an internal team; External assessment | 3.2 |
+| Choose how to fund missing foundations. | Inside the first use that needs them; As a shared foundation with named customers; As a separate enterprise programme | 3.3 |
+| Choose the way to close capability gaps. | Led by uses; Led by foundations; Paired increments | 3.4 |
+| Choose the home for scarce AI specialists. | All in the hub; Hub with long assignments to domains; In the domains, linked by a community | 3.5 |
+
+: Decisions from Chapter 3
+
+## F.4 Chapter 4: AI Value, Economics and Funding
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the main evidence for the value of a use. | Before and after; Comparison group or staggered start; Expert estimate with a later check | 4.1 |
+| Choose the main unit for reporting the cost of AI uses. | Cost per successful outcome; Cost per active user; Total cost per use | 4.2 |
+| Choose how much to know before funding a use. | Full case before any spending; Small experiment, then the case; Direct funding from a small budget | 4.3 |
+| Choose who pays for shared AI services. | Central budget; Central base with charged variable cost; Full charge to domains | 4.4 |
+| Choose how to buy model capacity. | Pay per use; Committed spend across models; Reserved or own capacity | 4.5 |
+
+: Decisions from Chapter 4
+
+## F.5 Chapter 5: Use-Case Discovery and Intake
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the main source of AI use cases. | Value stream analysis in focus domains; Open call to all employees; Review of supplier and technology news | 5.1 |
+| Choose how much description to require at intake. | Two-minute note; One page with eight entries; Full assessment before the first review | 5.2 |
+| Choose who performs triage. | Central group for all proposals; Domains with shared criteria; Self-service for minimal-risk uses on approved tools | 5.3 |
+| Choose the kind of solution for a described problem. | Rule, form or process change; Conventional statistics or optimization; Generative model; Combination | 5.4 |
+| Choose the form of the first test. | Offline test on past cases; Silent operation beside today's process; Small group with checked results | 5.5 |
+
+: Decisions from Chapter 5
+
+## F.6 Chapter 6: Portfolio Prioritization and Roadmap
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to rank the uses. | Simple score with discussion; Economic ranking by cost of delay and duration; Strategic allocation first, ranking inside each group | 6.1 |
+| Choose how closely AI uses are managed as their own portfolio. | Separate AI portfolio; Marked group inside the enterprise portfolio; Domain portfolios with an enterprise view | 6.2 |
+| Choose how a use moves from pilot to full scale. | All users at once; In steps by unit or region; By share of cases or level of autonomy | 6.3 |
+| Choose the order between foundations and uses. | Uses first, foundations extracted later; Pairs of increments and first uses; Foundation first | 6.4 |
+| Choose what to do with a use that disappoints. | One repair with a date; Reduce to the part that works; Stop or retire | 6.5 |
+
+: Decisions from Chapter 6
+
+## F.7 Chapter 7: AI in the Business Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the scope of redesign around an AI use. | Improve one step; Redesign the flow; Rethink the stream | 7.1 |
+| Choose the form of human involvement in a type of decision. | Person decides, system informs; System prepares, person approves; System acts within limits, samples checked | 7.2 |
+| Choose how agents enter a process. | Beside each employee, as an assistant; As the first station, with hand-over; As the operator of the whole flow, supervised | 7.3 |
+| Choose how customers encounter an AI service. | AI as an offer beside existing channels; AI first, person on request at any time; Person first, AI behind the scenes | 7.4 |
+| Choose the main fallback for a critical AI use. | Second model or supplier; Simple rule or last good values; People with a reduced service | 7.5 |
+
+: Decisions from Chapter 7
+
+## F.8 Chapter 8: Workforce, Skills and Change
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to obtain AI competence. | Hire specialists; Develop own staff; Work with a partner | 8.1 |
+| Choose the emphasis of the literacy programme. | Broad basic course for all; Role modules with real cases; Learning in teams with protected time | 8.2 |
+| Choose what happens to the time that AI releases. | More volume with the same staff; Better quality and new tasks; Fewer hours or positions | 8.3 |
+| Choose how to involve employee representatives. | Case by case; Framework agreement with notification by tier; Permanent seat on the governance board | 8.4 |
+| Choose how strongly to require the use of an AI system. | Voluntary; Expected, with support; Part of the process | 8.5 |
+
+: Decisions from Chapter 8
+
+## F.9 Chapter 9: AI Governance Operating Model
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the executive who answers for AI governance. | Chief risk or compliance officer; Chief information, data or technology officer; Chief operating officer or business executive | 9.1 |
+| Choose the form of the central body. | New AI governance board; Permanent agenda item in an existing board; Accountable executive with advisers | 9.2 |
+| Choose how to organize independent challenge. | Dedicated AI risk team; Extended existing functions; Peer review between domains | 9.3 |
+| Choose the starting point for the distribution of authority. | Central, with planned transfer; Hybrid from the beginning; Federated with minimum rules | 9.4 |
+| Choose how to connect AI with existing governance. | Add questions to existing processes; Separate AI process with links; Integrated management system | 9.5 |
+
+: Decisions from Chapter 9
+
+## F.10 Chapter 10: The AI Management System
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how far to go with ISO/IEC 42001. | Use as a guide; Conform and declare; Certify | 10.1 |
+| Choose the scope for the first cycle. | One business process with its uses; All uses in the upper tiers; Entire enterprise | 10.2 |
+| Choose the source of the control list. | Annex A as the only list; Own common list, mapped to standards; Industry catalogue with mappings | 10.3 |
+| Choose the approach if the enterprise is a provider of high-risk systems. | Apply EN 18286; Extend an existing sector quality system; Own system without the standard | 10.4 |
+| Choose the degree of integration. | Separate system for AI; Common core, specific parts; One fully integrated system | 10.5 |
+
+: Decisions from Chapter 10
+
+## F.11 Chapter 11: The AI Regulatory Landscape
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to use the additional time for high-risk duties. | Continue as planned; Continue with slow tasks, wait for details; Stop until six months before the date | 11.1 |
+| Decide what to do when a desired change would make the enterprise a provider. | Do without the change; Ask the supplier to make the change; Become the provider deliberately | 11.2 |
+| Choose the data for evaluating an AI use. | Synthetic cases; Real cases, pseudonymized and limited; Mixture, with real cases as patterns | 11.3 |
+| Choose how to limit liability for statements to customers. | Answers only from approved content; Free answers with checks for risky topics; No AI for certain topics | 11.4 |
+| Choose the standard for uses in several countries. | Strictest rule everywhere; Common core with local additions; Separate solution per country | 11.5 |
+
+: Decisions from Chapter 11
+
+## F.12 Chapter 12: AI Inventory, Classification and Risk Tiering
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where the inventory lives. | Extension of the architecture repository; Module of the risk or compliance system; Special AI governance product | 12.1 |
+| Choose the main method of discovery. | Self-reporting with amnesty; Technical detection; Supplier and contract review | 12.2 |
+| Decide who performs the legal classification. | Legal department for every use; Trained domain leads, legal for doubtful cases; Supplier's classification adopted | 12.3 |
+| Choose the method for determining tiers. | Highest answer decides; Weighted points; Expert judgement | 12.4 |
+| Choose how strictly the register is enforced. | Voluntary, with reminders; Condition for release and funding; Technical block at the gateway | 12.5 |
+
+: Decisions from Chapter 12
+
+## F.13 Chapter 13: AI Risk and Impact Assessment
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to identify risks for a use. | Workshop with users and specialists; Standard list per pattern; Red team exercise | 13.1 |
+| Choose the form of risk estimation. | Descriptive levels with test data; Quantitative models with ranges; Scenarios without probability | 13.2 |
+| Choose how to include affected people. | Direct conversations; Representatives; Studies and complaints data | 13.3 |
+| Choose the organization of several assessments. | One file, one coordinator; DPIA extended with AI questions; Separate assessments with cross-references | 13.4 |
+| Decide what to do if a serious risk remains after treatment. | Reduce the purpose or authority; Limited operation with close monitoring; Do not release | 13.5 |
+
+: Decisions from Chapter 13
+
+## F.14 Chapter 14: Responsible AI Policies and Controls
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to build the control set. | From own risks, compared with a catalogue; From a catalogue, reduced to what is necessary; From the principles downwards | 14.1 |
+| Choose the leading definition of fairness for a selection. | Equal selection rates; Equal error rates; Equal meaning of a score | 14.2 |
+| Choose the policy for marking AI content where the law leaves room. | Mark only what the law requires; Mark everything created without human revision; Mark everything with any AI contribution | 14.3 |
+| Decide what to do when oversight finds too few errors. | Improve the conditions; Add a technical barrier; Lower the authority or end the use | 14.4 |
+| Choose the basic attitude towards public AI services. | Blocked, with approved alternative; Permitted for public data, with reminder; Open with monitoring of data flows | 14.5 |
+
+: Decisions from Chapter 14
+
+## F.15 Chapter 15: Enterprise AI Reference Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the starting point for the reference architecture. | Derived from the first real uses; Adapted from a provider's template; Designed from capabilities | 15.1 |
+| Choose the degree of commonality. | Thin shared layer: access, identity, logs; Medium: plus retrieval, evaluation, prompts; Thick: complete construction kit | 15.2 |
+| Choose how AI obtains data from core systems. | Direct interface to the system; Data product or copy; Service supplied by events | 15.3 |
+| Choose with which rights an AI use accesses data. | Rights of the current user; Own rights of the use, narrowly limited; Broad technical account | 15.4 |
+| Choose how binding the reference architecture is. | Recommendation; Binding for the upper tiers, recommended for others; Binding for all | 15.5 |
+
+: Decisions from Chapter 15
+
+## F.16 Chapter 16: Shared AI Platform Strategy
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the basis of the AI platform. | Services of the main cloud provider; Independent product; Own thin layer on standard components | 16.1 |
+| Decide how strictly the gateway is prescribed. | Mandatory for all own uses; Mandatory for upper tiers and customer data; Offer without obligation | 16.2 |
+| Choose the method of assessing answers. | Fixed rules and expected results; Assessment by people; Assessment by a model, calibrated with people | 16.3 |
+| Choose the provider strategy for models. | One main provider; Main provider with a tested second one; Several equal providers by task | 16.4 |
+| Choose the funding of the platform after the start-up phase. | Central, with visible consumption; Basic costs central, variable costs charged; Full charging | 16.5 |
+
+: Decisions from Chapter 16
+
+## F.17 Chapter 17: Data and Knowledge Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where governance of data for AI is located. | Extension of existing data governance; Part of AI governance; Joint team for the first year | 17.1 |
+| Choose how AI uses obtain operational data. | Direct query of the source through a service; Data product on the data platform; Extract for one use | 17.2 |
+| Choose the organization of enterprise knowledge. | One knowledge base for all; Knowledge areas with owners on a common platform; Knowledge graph for selected areas | 17.3 |
+| Decide on the use of personal data for adapting models. | None: synthetic or anonymized data; Personal data within the original purpose; New purpose with a separate legal basis | 17.4 |
+| Decide how to deal with a group that the data represents poorly. | Collect additional data; Limit the use and offer another way; Release with separate monitoring | 17.5 |
+
+: Decisions from Chapter 17
+
+## F.18 Chapter 18: Sourcing Models and Vendors
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the basic approach for a new use. | Buy a finished application; Build on a model as a service; Operate or train a model | 18.1 |
+| Decide how to deal with a supplier who does not disclose important information. | Refuse; Permit with limits; Accept the gap, documented | 18.2 |
+| Choose the contract period for AI services. | Pay per use, no commitment; One to two years with minimum volume; Three years or more | 18.3 |
+| Choose the answer to a recognized concentration. | Accept, with a manual fallback mode; Tested alternative on separate infrastructure; Own operation of a smaller model | 18.4 |
+| Choose between embedded and own AI for an ability that several products offer. | Function embedded in the main product; Own solution on the platform; One strategic supplier for the workplace | 18.5 |
+
+: Decisions from Chapter 18
+
+## F.19 Chapter 19: Enterprise Agent Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the form of automation for a task. | Fixed workflow, a model at individual steps; Agent that proposes, person decides; Agent that acts within limits | 19.1 |
+| Decide how to deal with agents that employees build themselves. | Not permitted; Permitted within a fixed frame: own data, no sending outside; Permitted after registration, with support | 19.2 |
+| Choose the form of control for the actions of an agent. | Approval before each action; Limits with samples afterwards; Delay with a right to object | 19.3 |
+| Choose the way of connecting agents with internal systems. | Existing interfaces, called directly; Open tool protocol with a catalogue of approved servers; Integration of a single supplier's agent platform | 19.4 |
+| Choose the organization for operating agents. | Each team operates its own; Teams operate, one group watches the whole; Central operation of all agents | 19.5 |
+
+: Decisions from Chapter 19
+
+## F.20 Chapter 20: Architecture Governance for AI
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the degree of standardization in the AI field. | Few binding standards at the interfaces; Complete reference stack; Recommendations only | 20.1 |
+| Choose the form of architecture review for AI solutions. | Central board; Architects in the domains, common questions; Mutual review by teams | 20.2 |
+| Decide how strongly guardrails intervene. | Report only; Block at release; Block in operation | 20.3 |
+| Decide how to react when a use violates a standard and is already in operation. | Stop until corrected; Exception with compensating measure and date; Change the standard | 20.4 |
+| Choose the role of AI in architecture reviews. | Preparation for reviewers only; Preliminary check for teams, before the conversation; Release without a person for the minimal tier | 20.5 |
+
+: Decisions from Chapter 20
+
+## F.21 Chapter 21: Assurance, Audit and Certification
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the form in which acceptability is shown. | Checklist with evidence; Assurance case with claims and doubts; Case with independent examination | 21.1 |
+| Choose how a provider prepares the assessment of a high-risk system. | Internal control by the project team; Internal control with independent second line; Voluntary examination by an external body | 21.2 |
+| Choose how internal audit builds its competence in AI. | Train the existing team; Specialist in the audit team; External support per audit | 21.3 |
+| Decide on external confirmation of AI governance. | Certification according to ISO/IEC 42001; Independent assessment without certificate; Internal audit only | 21.4 |
+| Decide where AI incidents are handled. | In the existing incident process, with an AI class; Own process of the AI team; Security incident process | 21.5 |
+
+: Decisions from Chapter 21
+
+## F.22 Chapter 22: Metrics and Board Reporting
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the scope of central measurement. | Few common measures, others local; Complete common set for all uses; Each area reports freely | 22.1 |
+| Choose how the value of a use is proved during operation. | Comparison with a group without AI; Comparison with the period before; Judgement of the owner with reasons | 22.2 |
+| Decide how AI risk is reported. | Within the enterprise risk report; Own AI report on value and risk; Both, with one common source | 22.3 |
+| Decide who presents AI to the board. | Executive responsible for AI; Owners of the uses, by turns; Head of the AI hub | 22.4 |
+| Decide how to use AI measures in the goals of managers. | Not at all, information only; Business goals to which AI contributes; AI goals as pairs of measures | 22.5 |
+
+: Decisions from Chapter 22
+
+## F.23 Chapter 23: Evolving the Enterprise AI Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how early the enterprise adopts new AI technology. | Early; After first proof by others; Late, when it is a standard function | 23.1 |
+| Decide how to react when an important assumption no longer holds. | Confirm the plan with a new reason; Adapt the roadmap, keep the strategy; Revise the strategy outside the rhythm | 23.2 |
+| Choose the rhythm for changing models. | At every new version; Twice a year, on fixed dates; Only at end of support | 23.3 |
+| Decide how openly the enterprise speaks about AI failures. | Only among those involved; Within the whole enterprise, without names; Publicly, in talks or databases | 23.4 |
+| Decide how to deal with an emerging direction whose importance is unclear. | Observe, with a trigger and an observer; Buy an option with a small test; Invest in the durable prerequisite | 23.5 |
+
+: Decisions from Chapter 23

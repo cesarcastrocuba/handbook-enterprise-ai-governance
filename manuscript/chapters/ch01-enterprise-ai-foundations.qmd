@@ -821,3 +821,4 @@ required notice before AI features are activated.
 - Eloundou, T., Manning, S., Mishkin, P. and Rock, D. "GPTs are GPTs: An Early Look at the Labor
   Market Impact Potential of Large Language Models". arXiv:2303.10130, 2023.
 - Iansiti, M. and Lakhani, K. R. *Competing in the Age of AI*. Harvard Business Review Press, 2020.
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.

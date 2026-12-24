@@ -753,3 +753,8 @@ failure and not after it.
 - Public Buyers Community. *EU Model Contractual Clauses for the Procurement of AI*, updated
   version. 2025.
 - Wardley, S. *Wardley Maps*. Online book, Creative Commons licence.
+- Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
+  Organizations*. NIST SP 800-161 Revision 1, 2022.
+- Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative
+  Questionnaire (CAIQ)*.
+- ISO/IEC 27036 series. *Cybersecurity: Supplier Relationships*.
