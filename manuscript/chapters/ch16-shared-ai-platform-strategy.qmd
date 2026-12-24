@@ -43,7 +43,8 @@ platform.
 
 **Purpose.** It provides a standard by which every function can be judged.
 
-**What it includes.** A benefit for the team and a benefit for the enterprise. For example: "A team runs a tested AI function within a month, and the enterprise knows what it does." A list
+**What it includes.** A benefit for the team and a benefit for the enterprise. For example: "A team
+runs a tested AI function within a month, and the enterprise knows what it does." A list
 of the needs that stand behind it. A statement of what is not promised. The promise
 is derived from conversations with teams, and not from the functions of a product that has already
 been bought.
@@ -483,7 +484,8 @@ dependencies around AI models.
 operation and uses that depend secretly on the results of others. Configuration in many places and
 prompts with patches for an old model also belong here. The article "Hidden Technical Debt in
 Machine Learning
-Systems" by Sculley and co-authors described the pattern in 2015. The model is a small part, and the surroundings are the large one. Reduction with a fixed share of capacity. Removal of old versions
+Systems" by Sculley and co-authors described the pattern in 2015. The model is a small part, and the
+surroundings are the large one. Reduction with a fixed share of capacity. Removal of old versions
 with a date.
 
 **Why it is needed.** Every quick solution was sensible on its day. After two years, a change of
@@ -735,3 +737,9 @@ live with a no. We cannot live with a surprise."
 - Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.
 - Microsoft. *Cloud Adoption Framework: AI Adoption*. Microsoft Learn.
 - FinOps Foundation. *FinOps for AI*. FinOps Foundation working group material.
+- CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation, 2023.
+- CNCF TAG App Delivery. *Platform Engineering Maturity Model*. Cloud Native Computing Foundation,
+  2023.
+- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People
+  Leaders*. O'Reilly Media, 2024.
+- Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.

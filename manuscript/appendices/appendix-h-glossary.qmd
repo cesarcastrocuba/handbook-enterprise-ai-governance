@@ -1,0 +1,157 @@
+# Appendix H — Glossary of Terms and Acronyms
+
+Terms are listed alphabetically, followed by the acronyms. The last column points to the section
+that defines or discusses each term. General terms of enterprise architecture, such as capability or
+roadmap, are defined in the glossary of the *Enterprise Architecture Handbook*. Terms for the design
+of one AI system, such as chunking, guard model or evaluation harness, belong to the *AI Systems
+Architecture Handbook*.
+
+The definitions describe how this book uses a term. Where a law or a standard defines the same term,
+that definition prevails in its own field.
+
+## H.1 Terms
+
+| Term | Meaning | See |
+| :--- | :--- | :--- |
+| Acceptance (of risk) | A recorded decision by an authorized person to carry a residual risk, with conditions and an end date. | 13.5.3 |
+| Adoption | Regular use of an AI function in the work for which it was intended, with a better result than before. | 8.5.4, 22.2.2 |
+| Affected person | Anybody on whom an AI system has an effect, whether that person uses it, knows about it or not. | 13.3.2 |
+| Agent | An AI system that chooses its own steps towards a goal and causes effects through tools. | 1.2.4, 19.1.1 |
+| Agent registry | The list of all agents with their owner, identity, mandate, tools and effects, connected with access rights. | 19.2.1 |
+| AI Act | Regulation (EU) 2024/1689, the European law on artificial intelligence, as amended in 2026. | 11.1 |
+| AI debt | Future effort caused by shortcuts in AI solutions, such as missing test cases or prompts adapted to an old model. | 20.4.2 |
+| AI governance board | The body that takes the few AI decisions which must be made jointly for the whole enterprise. | 9.2.2 |
+| AI hub | A small central team that provides scarce abilities to the domains and does not own their uses. | 3.5.2 |
+| AI literacy | The ability of people to use, question and limit AI in their own tasks. | 8.2 |
+| AI management system | The policies, objectives, processes and reviews with which an organization directs its AI, for example according to ISO/IEC 42001. | 10.1 |
+| AI portfolio | The set of all AI uses, managed together according to value, risk, cost and dependencies. | 6.2 |
+| AI system | A machine-based system that infers from its input how to generate outputs such as predictions, content, recommendations or decisions. | 1.2.1 |
+| Ambition | How far AI should change a capability: assist, redesign or reinvent. | 2.2.1 |
+| Annex A | The list of 38 reference controls in ISO/IEC 42001, arranged in nine groups. | 10.3.1 |
+| Annex III | The list of areas in the AI Act in which a use can be high-risk, such as employment or credit. | 11.1.3 |
+| Applicability matrix | A table of rules that leads from facts about a use to duties, dates and controls. | 11.6 |
+| Approval | The consent of a person before a system acts; useful only if refusal is possible and time is available. | 19.3.3 |
+| Assurance case | A structured argument, supported by evidence, that a use is acceptable for a defined purpose and environment. | 21.1 |
+| Authority level | One of five levels, from *informs* to *acts alone*, that state how far a system may go in a type of decision. | 7.2.2 |
+| Automated decision | A decision without meaningful human involvement that has legal or similarly significant effects on a person. | 11.3.3 |
+| Baseline | The measured state before an AI use is introduced, against which its effect is judged. | 4.1.3 |
+| Benefits owner | The person who answers for turning a calculated benefit into a real one. | 4.4.5 |
+| Break-even point | The rate of successful outcomes at which a use covers its cost. | 4.3.2 |
+| Central assumption | The sentence on which an approval rests, and which must therefore be measured from the first day. | 13.5.5, 13.6 |
+| Certification | Confirmation by an accredited body that a management system meets a standard within a stated scope. | 10.1.4, 21.4 |
+| Closing question | A yes-or-no question that can end the assessment of a proposal at once. | 5.3.2 |
+| Concentration | Dependence of many uses on the same supplier, model, platform, region or person. | 6.2.2, 18.4 |
+| Conformity assessment | The procedure that shows whether a high-risk system meets the requirements of the AI Act before it is placed on the market. | 21.2 |
+| Control | A safeguard with a testable sentence, a performer and evidence. | 14.1.2 |
+| Control profile | The set of controls that applies automatically to a risk tier. | 12.4.4, 14.6 |
+| Cost of delay | The value that is lost for each month in which a use is not available. | 6.1.2 |
+| Cost per successful outcome | Total cost divided by the number of results that achieved the purpose, with failed attempts included in the cost. | 4.2.2 |
+| Counterpart measure | A second measure that would become worse if somebody only optimized the first one. | 22.5.1 |
+| Data contract | An agreement between a data producer and its consumers on meaning, quality, freshness and changes. | 17.2.2 |
+| Data product | A maintained set of data with an owner, a description and a promise to its users. | 17.2.1 |
+| Decision list | A list of recurring decisions with one decider, the roles to be heard, a maximum time and the evidence. | 9.2.1 |
+| Decision point | One of four moments in the life of a use: fund, release, re-evaluate and retire. | 1.5.2, 1.5.4 |
+| Deployer | The role under the AI Act of an organization that uses an AI system under its authority. | 11.2.1 |
+| Digital sovereignty | The ability to decide independently on data, systems and suppliers, even under legal or political pressure. | 18.4.3 |
+| Drift | A gradual change in data, behaviour or context that makes an earlier evaluation less valid. | 13.1.4 |
+| Effective challenge | Critical examination by people with the competence, independence and standing to change a result. | 9.3.2 |
+| Embedded AI | AI functions inside a purchased product, often activated by an update. | 1.3.3, 18.5 |
+| Evaluation | Systematic testing of outputs against defined expectations, before release and in operation. | 16.3.1 |
+| Evaluation service | A shared platform service with tools, methods and storage for testing AI uses. | 16.3.1 |
+| Exception | A limited, documented permission to deviate from a standard, with a compensating measure and an end date. | 20.4.1 |
+| Exit plan | A description of how a use can leave its provider, in an orderly way or in an emergency. | 18.4.4 |
+| Fallback | The way in which work continues when an AI system is wrong, limited or absent. | 7.5.3 |
+| Fast path | An automatic route to approval for minimal uses, with a declaration, checks and later samples. | 14.5.4, 20.6 |
+| FinOps | The practice of making technology cost visible, assigning it and steering it together with those who cause it. | 4.5 |
+| Fitness for use | The quality of data in relation to one purpose, and not in general. | 17.5.1 |
+| Foundation increment | A limited improvement of a shared ability, delivered together with the first use that needs it. | 3.4.3, 6.4.2 |
+| Foundation model | A model trained on broad data that can be adapted to many tasks; the AI Act speaks of general-purpose AI models. | 1.2.2 |
+| Fundamental rights impact assessment (FRIA) | An assessment that Article 27 of the AI Act requires from certain deployers of high-risk systems. | 13.4.2 |
+| Gateway | The shared service through which uses reach models, with identity, limits, protection, records and fallback. | 16.2.1 |
+| General-purpose technology | A technology that spreads widely, keeps improving and depends on complementary changes for its benefits. | 1.3.1 |
+| Generative AI | AI that produces new content such as text, images, code or speech. | 1.2.3 |
+| Golden path | A supported, complete route from idea to operation in which the standards are already fulfilled. | 20.3.1 |
+| Grounded assistant | An assistant whose answers are based on approved sources and show them. | 15.1.4 |
+| Guardrail | A limit within which teams may decide freely; technically, a check that enforces such a limit. | 2.5.2, 20.3.2 |
+| Hand-over | The transfer of a case from AI to a person, with the facts and the open question. | 7.3.3 |
+| High-risk | The legal class of AI systems with extensive duties under the AI Act; in this book also the highest permitted enterprise tier. | 11.1.3, 12.4 |
+| Horizon scanning | Regular observation of technology, regulation and research, with a filter and a link to decisions. | 23.1 |
+| Human oversight | Supervision by a person who can recognize an error and act, under five conditions. | 14.4 |
+| Impact assessment | An examination of the effects of an AI system on individuals, groups and society. | 13.3 |
+| Incident (AI) | An event in which an AI system caused or nearly caused harm, or acted outside its limits. | 21.5.2 |
+| Intended purpose | The use for which a system is meant according to its provider; it determines the legal class. | 1.2.5, 12.3 |
+| Inventory | The register of all AI uses with the facts needed for decisions. | 12.1 |
+| Knowledge owner | The person in the business who answers for the content and validity of a knowledge source. | 17.3.2 |
+| Mandate (of an agent) | A one-page decision on what an agent may do, for whom, within which limits and until when. | 19.3.1 |
+| Marking | Machine-readable or visible information that content was generated or changed by AI. | 14.3.2 |
+| Maturity level | A state of a capability that an assessor can confirm or reject by looking at evidence. | 3.2.1 |
+| Model | The trained component that turns inputs into outputs; one part of an AI system. | 1.2.2 |
+| Model card | A short document on the purpose, results and limits of a model. | 14.3.4 |
+| Model catalogue | The list of approved models with versions, data classes, conditions and recommendations. | 16.2.2 |
+| Model Context Protocol (MCP) | An open protocol that connects AI applications with tools and data sources. | 19.4.2 |
+| Near miss | An event that could have caused harm and did not, reported for the sake of learning. | 22.3.3 |
+| Notified body | An independent organization designated by a Member State to assess the conformity of certain systems. | 21.2.2 |
+| Off switch | The tested ability of named roles to stop a system or an agent immediately. | 9.1.5, 19.3.5 |
+| Pattern | A combination of building blocks for a recurring kind of use. | 15.1.4 |
+| Permitted act | What may be done with a source: read, search, summarize or quote. | 17.6 |
+| Planted error | A known mistake that is inserted into supervised work in order to measure whether it is found. | 14.4.5 |
+| Portability | The ability to move a use to another model with reasonable effort and known quality. | 16.4.2 |
+| Post-market monitoring | The duty of providers of high-risk systems to collect and analyse experience from operation. | 21.5.1 |
+| Predictive AI | AI that estimates a value or a class, such as a demand forecast. | 1.2.3 |
+| Principal | The person or unit on whose behalf an agent acts. | 19.1.3 |
+| Productivity J-curve | The observation that a new general-purpose technology first costs productivity, because complements must be built. | 1.3.2 |
+| Prohibited practice | A use of AI that Article 5 of the AI Act forbids. | 11.1.2 |
+| Prompt | The instruction and context given to a generative model. | 15.1.2 |
+| Provider | The role under the AI Act of an organization that develops an AI system, or has it developed, and offers it under its own name. | 11.2.1 |
+| Re-evaluation | A renewed decision on whether a use is still acceptable and worth its cost. | 1.5.4 |
+| Red line | A use that the enterprise will not pursue, whatever its value. | 2.5.2 |
+| Reference architecture | A reusable description of building blocks, responsibilities and connections for a class of solutions. | 15.1.1 |
+| Renewal calendar | A common view of model versions, product changes, contracts, laws and peak seasons. | 23.3.1 |
+| Residual risk | The risk that remains after all measures. | 13.5 |
+| Retrieval | The search for relevant passages in approved sources, which are given to a model as context. | 15.1.2 |
+| Risk appetite | The amount and type of risk that the governing body will accept in pursuit of its goals. | 2.2.3 |
+| Risk statement | A description of a risk as a chain of cause, behaviour, effect and affected person. | 13.1.5 |
+| Risk tier | The enterprise's own class for a use, which determines controls, release and re-evaluation. | 12.4 |
+| Seam | A hand-off where a decision of one level must be applied at another, or a fact must be reported back. | 1.4.4 |
+| Shadow AI | AI tools that employees use for work without approval. | 12.2, 14.5.3 |
+| Stage gate | A moment at which a use continues, changes or stops, based on agreed evidence. | 6.3.1 |
+| Statement of applicability | The document that lists the chosen controls of a management system and justifies each inclusion and exclusion. | 10.3.2 |
+| Stop criterion | A result, agreed before a test, at which the work ends. | 5.5.3 |
+| Three lines model | The distinction between managing risk, supporting and challenging it, and assuring independently. | 9.3.1 |
+| Token | The unit in which language models process and bill text. | 4.5 |
+| Transition architecture | A stable state on the way to a target that brings benefit by itself. | 23.2.3 |
+| Triage | The quick decision on what happens next with a proposal or a use. | 5.3 |
+| Trigger | An observable event that reopens a decision and belongs to a role. | 2.4.4, 23.2.2 |
+| Trust zone | A class of content or components according to how far their origin can be trusted. | 15.4.2 |
+| Use | An AI system with a purpose, a context and a business owner; the unit of governance in this book. | 1.2.5 |
+| Value hypothesis | A testable statement about the effect of a use: measure, group, amount and date. | 4.1.1 |
+| Value stream | The sequence of stages through which an organization creates a result for a customer or stakeholder. | 5.1.1, 7.1 |
+| Warm alternative | A second model that carries a small share of real traffic, so that a switch is possible at any time. | 16.4.3 |
+
+: Terms used in this handbook
+
+## H.2 Acronyms
+
+| Acronym | Meaning | See |
+| :--- | :--- | :--- |
+| A2A | Agent2Agent Protocol | 19.4.3 |
+| AI RMF | Artificial Intelligence Risk Management Framework (NIST) | 13.2.1 |
+| BIZBOK | Business Architecture Body of Knowledge | 7.8 |
+| CETS | Council of Europe Treaty Series | 11.5.4 |
+| COBIT | Governance framework of ISACA for information and technology | 9.8 |
+| DMN | Decision Model and Notation | 5.8 |
+| DORA | DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union | 3.1.5, 11.4.5 |
+| DPIA | Data protection impact assessment | 13.4.1 |
+| EDPB | European Data Protection Board | 11.3 |
+| GDPR | General Data Protection Regulation | 11.3 |
+| GPAI | General-purpose artificial intelligence | 11.1.5 |
+| IIA | Institute of Internal Auditors | 9.3.1 |
+| IMDA | Infocomm Media Development Authority, Singapore | 19.4.5 |
+| NIST | National Institute of Standards and Technology, United States | 13.2.1 |
+| OECD | Organisation for Economic Co-operation and Development | 14.1.1 |
+| OWASP | Open Worldwide Application Security Project | 19.4.5 |
+| QMS | Quality management system | 10.4 |
+| RAG | Retrieval-augmented generation: a model answers with passages that a search has supplied | 15.1.2 |
+| TOGAF | The Open Group Architecture Framework | 15.1.1 |
+
+: Acronyms used in this handbook

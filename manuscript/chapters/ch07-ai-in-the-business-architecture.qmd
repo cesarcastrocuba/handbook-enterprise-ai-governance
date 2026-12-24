@@ -769,3 +769,7 @@ second it took four.
 - Court of Justice of the European Union. *Case C-634/21, SCHUFA Holding (Scoring)*. Judgment of 7
   December 2023.
 - Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.
+- ISO 22301:2019. *Security and Resilience: Business Continuity Management Systems: Requirements*.
+- Object Management Group. *Business Process Model and Notation (BPMN)*.
+- Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O'Reilly Media,
+  2020.

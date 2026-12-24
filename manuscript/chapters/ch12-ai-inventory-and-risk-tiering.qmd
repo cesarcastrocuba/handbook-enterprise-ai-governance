@@ -738,3 +738,5 @@ systems describes what was built. Risk arises from what people do with it.
   of Risks from Artificial Intelligence*. MIT, 2024.
 - NIST. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023. The
   MAP function.
+- CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and
+  later.

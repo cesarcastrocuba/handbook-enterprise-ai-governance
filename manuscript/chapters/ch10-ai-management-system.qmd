@@ -783,3 +783,6 @@ should not be the one that is shown to the public.
   Articles 17, 25, 26 and 40.
 - Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the Risks of AI
   and Unlock Its True Potential*. Bloomsbury, 2025.
+- ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection: Information
+  Security Controls*.
+- ISO/IEC 27701:2025. *Privacy Information Management Systems: Requirements and Guidance*.

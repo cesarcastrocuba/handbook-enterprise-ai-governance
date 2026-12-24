@@ -772,3 +772,4 @@ released time.
   Artificial Intelligence*. Harvard Business Review Press, 2022.
 - Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*.
   Harvard Business School Press, 1996.
+- Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.

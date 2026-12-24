@@ -701,11 +701,13 @@ owner.
 Only in the portfolio review in September did someone place them side by side. Eleven uses were
 affected by the first, all 21 by the second, and the third affected the instrument needed to test
 the other two. From 1 November, a change freeze for the Christmas season applied. Around 160 days of
-work had to be done within six weeks, by the same people who were to launch the shopping assistant.
+work had to be done within six weeks. The same people were to extend the shopping assistant to all
+categories.
 The roadmap of two pages contained 26 items. Not one was a renewal.
 
-The enterprise made a choice instead of trying to do everything. The shopping assistant was
-postponed until February. The contract for the evaluation tool was extended by six months, at an
+The enterprise made a choice instead of trying to do everything. The extension of the shopping
+assistant was postponed until February. The contract for the evaluation tool was extended by six
+months, at an
 additional cost of 22,000 euros. The model was changed in time for ten uses. For the eleventh, the
 policy search, the team had only 40 old test cases. It was switched off during the Christmas season,
 and stores telephoned again as in earlier times. The marketing director was not pleased, and said
@@ -762,3 +764,4 @@ one sentence: "Nothing happened, and it was planned."
 - State of Colorado. *SB 26-189*, 2026, replacing SB 24-205.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
   Information Processing Systems 28*, 2015.
+- Cunningham, W. "The WyCash Portfolio Management System". *OOPSLA '92 Experience Report*, 1992.

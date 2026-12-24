@@ -753,3 +753,7 @@ been on the distribution list.
   5(3), 1997.
 - Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine*. 2025.
 - Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.
+- Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of
+  Developer Productivity". *ACM Queue*, 19(1), 2021.
+- National Institute of Standards and Technology. *Measurement Guide for Information Security,
+  Volume 1: Identifying and Selecting Measures*. NIST SP 800-55 Volume 1, 2024.

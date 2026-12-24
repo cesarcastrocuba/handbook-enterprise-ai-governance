@@ -1,5 +1,8 @@
 # Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
-front: []
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/enterprise-ai-architect-role.qmd
 chapters:
   - chapters/ch01-enterprise-ai-foundations.qmd
   - chapters/ch02-ai-strategy-and-ambition.qmd
@@ -24,6 +27,16 @@ chapters:
   - chapters/ch21-assurance-audit-and-certification.qmd
   - chapters/ch22-metrics-and-board-reporting.qmd
   - chapters/ch23-evolving-the-enterprise-ai-architecture.qmd
-back: []
-appendices: []
-references: []
+back:
+  - back-matter/conclusions.qmd
+appendices:
+  - appendices/appendix-a-worked-ai-governance-cases.qmd
+  - appendices/appendix-b-artifact-schemas.qmd
+  - appendices/appendix-c-reference-models-and-viewpoints.qmd
+  - appendices/appendix-d-review-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+  - appendices/appendix-h-glossary.qmd
+references:
+  - back-matter/references.qmd

@@ -5,7 +5,7 @@ project:
 book:
   title: "Enterprise AI Governance Handbook"
   author: "Franz César Castro Cuba"
-  date: "2026-11-06"
+  date: "2026-12-23"
   search:
     type: overlay
     limit: 50

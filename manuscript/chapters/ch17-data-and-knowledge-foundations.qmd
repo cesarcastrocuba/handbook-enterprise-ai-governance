@@ -748,3 +748,9 @@ collection. Both were clarified before anyone wrote a letter.
   Platforms*. O'Reilly Media, 2024.
 - Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
+- DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd
+  edition, 2017.
+- Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.
+- Lewis, P. et al. "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks". *Advances in
+  Neural Information Processing Systems 33*, 2020.
+- Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.

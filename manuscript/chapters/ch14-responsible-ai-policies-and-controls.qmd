@@ -304,7 +304,8 @@ does not apply if the fact is obvious. The Commission's guidelines of July 2026 
 exception narrowly. According to them, agents that act for someone should also state on whose
 behalf. For voice systems, the notice must be audible.
 
-**Why it is needed.** A customer who believes that "Laura" is a colleague will tell her things that
+**Why it is needed.** A customer who believes that "Laura" is a colleague will tell "Laura" things
+that
 they would not tell a machine. When the truth emerges, the conversation is devalued in retrospect. A
 short sentence at the beginning costs nothing. In most tests, it hardly reduces use, if the answer
 is good.
@@ -771,3 +772,7 @@ their effect in addition to the proof of their existence.
 - ETSI EN 304 223. *Securing Artificial Intelligence (SAI): Baseline Cyber Security Requirements for
   AI Models and Systems*. 2025.
 - IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
+- National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial
+  Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
+- OWASP Foundation. *OWASP AI Exchange*. Current edition.
+- W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.

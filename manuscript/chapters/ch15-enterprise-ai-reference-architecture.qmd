@@ -733,3 +733,8 @@ arrows in no sentence.
 - Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.
 - OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing
   Foundation, in development.
+- Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.
+- Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*.
+  Springer, 4th edition, 2017.
+- Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd
+  edition, 2018.

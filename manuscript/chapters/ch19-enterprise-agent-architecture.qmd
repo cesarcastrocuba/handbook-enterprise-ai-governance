@@ -748,3 +748,7 @@ manager with the pencil now takes part in the approval of new agents, for two ho
 - National Institute of Standards and Technology, NCCoE. *Accelerating the Adoption of Software and
   AI Agent Identity and Authorization*. Concept paper, February 2026.
 - ISO/IEC 42001:2023. *Artificial Intelligence: Management System*. 2023.
+- Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
+  IETF RFC 8693, 2020.
+- OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.

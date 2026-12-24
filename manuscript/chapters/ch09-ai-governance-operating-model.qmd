@@ -663,7 +663,9 @@ chief operating officer remained responsible for the AI strategy.
 | Small board with a decision list | Fast, clear | Chosen, with yearly renewal of its charter |
 
 **Outcome.** The charter has one page. The board has seven members. The chief risk officer is the
-chair. The others are the chief architect and the heads of data, customer operations, human resources, legal and privacy, and security. The enterprise AI architect prepares the meetings. A representative of the works council
+chair. The others are the chief architect and the heads of data, customer operations, human
+resources, legal and privacy, and security. The enterprise AI architect prepares the meetings. A
+representative of the works council
 attends when a use
 affects employees. Internal audit receives all documents and does not vote. The nine central
 decisions form the entire agenda.
@@ -688,7 +690,9 @@ a year, and preparation by the architect and two specialists took 60 days. In th
 requests were refused. Items that did not belong to the nine decisions fell from 45% in the first
 quarter to 8% in the fourth. The chair had returned them.
 
-**Failure scenario.** In its fifth month, the board released a high-risk use. A feature of the workforce suite allocated shifts partly on the basis of individual performance. The assessment was excellent, and
+**Failure scenario.** In its fifth month, the board released a high-risk use. A feature of the
+workforce suite allocated shifts partly on the basis of individual performance. The assessment was
+excellent, and
 the second line had approved it without findings. Four months later, internal audit took a sample.
 The auditor asked who had written the assessment. It was one of the two AI risk specialists. The
 store operations department had been under pressure and had asked for help, and the same specialist
@@ -753,3 +757,4 @@ high-risk use, one member reads the evidence itself and not only the summary.
   and Unlock Its True Potential*. Bloomsbury, 2025.
 - Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
   AI Systems*. Addison-Wesley, 2023.
+- ISO/IEC 38500:2024. *Information Technology: Governance of IT for the Organization*.

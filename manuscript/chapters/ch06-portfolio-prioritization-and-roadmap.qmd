@@ -759,3 +759,6 @@ time. The next waves had different problems, and never this one again.
   Intelligence*. Harvard Business Review Press, 2023.
 - Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.
 - Narayanan, A. and Kapoor, S. *AI Snake Oil*. Princeton University Press, 2024.
+- Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise
+  Architecture Management*. Springer, 2012.
+- Kersten, M. *Project to Product*. IT Revolution, 2018.
