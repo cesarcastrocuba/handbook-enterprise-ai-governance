@@ -131,9 +131,9 @@ which criterion is missing.
 
 **Example.** Two uses had the same score at the retailer. The first extracted terms from supplier
 contracts. The second matched delivery notes from three carriers with orders. The second had half
-the yearly value. It took seven weeks instead of five months, and the peak season was four months
-away. The committee put it first and noted the reason in one sentence. It was running in time for
-the winter peak and saved 60 hours of typing a week in December.
+the yearly value. It took seven weeks instead of five months, and the spring garden season was four
+months away. The committee put it first and noted the reason in one sentence. It was running in time
+for the season and saved 60 hours of typing a week in April.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Seventeen weighted criteria. The model reflects every function's wish, results lie between 3.1 and
