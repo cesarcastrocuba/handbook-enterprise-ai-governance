@@ -75,8 +75,8 @@ selection. The data protection officer advises on personal data. Disputes go to 
 board. The AI board receives only cases that affect the tier of a use.
 
 **Why it is needed.** An enterprise that creates "AI data stewards" beside existing ones has two
-people for one table and none for the documents. The gap lies in unstructured content. There,
-new owners are really needed, and they are found in the business departments that write the texts.
+people for one table and none for the documents. The gap lies in unstructured content. There, new
+owners are really needed, and they are found in the business departments that write the texts.
 
 ### 17.1.3 Purpose and Permission
 
@@ -330,8 +330,7 @@ understood correctly without their surroundings.
 **What it includes.** One subject per section, with a heading that names it. Conditions in the same
 sentence as the rule. Exceptions next to the rule and not in an appendix. Complete names instead of
 "see above". Tables with headings, and no information in images alone. Validity, region and target
-group at the beginning. An example for difficult rules. Everything of this helps human readers as
-well.
+group at the beginning. An example for difficult rules. All of this helps human readers as well.
 
 **Why it is needed.** Retrieval gives a model a passage and not the entire document. If the passage
 says "in this case, the period is extended to 30 days", everything depends on which case is meant.
@@ -412,16 +411,16 @@ training data, prompts, sources, tests and records.
 
 **Purpose.** Recognizing it is the condition for lawful use.
 
-**What it includes.** Under the GDPR: a legal basis, a defined purpose, minimization, information of
-the persons, storage limits, and the rights of access, correction and deletion. In its Opinion
+**What it includes.** Under the GDPR: a legal basis, a defined purpose, minimization, informing the
+persons concerned, storage limits, and the rights of access, correction and deletion. In its Opinion
 28/2024, the European Data Protection Board dealt with models trained with personal data. Whether
 such a model is anonymous must be examined case by case. The legitimate interest can be a legal
 basis if a three-step test is passed. Unlawful processing in development can affect later use.
 
 **Why it is needed.** The second purpose is the most frequent problem. Conversations were recorded
-to solve complaints. Now they shall train a model. The data is there, the intention is good, and the
-purpose is a different one. The question must be asked before the first copy, because it can hardly
-be repaired afterwards.
+to solve complaints. Now they are to be used to train a model. The data is there, the intention is
+good, and the purpose is a different one. The question must be asked before the first copy, because
+it can hardly be repaired afterwards.
 
 ### 17.4.2 Copyright and Licences
 
@@ -431,10 +430,10 @@ used in training, as a source or in output.
 **Purpose.** Clarifying them prevents claims and respects the work of others.
 
 **What it includes.** In the European Union, Directive (EU) 2019/790 permits text and data mining of
-lawfully accessible works. The rights holder can reserve this use. Quoting to customers is
-another act and needs its own basis. A Munich court held in November 2025 that song lyrics stored in
-a model were copies; that decision was under appeal in 2026. Courts in other countries judge
-differently. Subscriptions often permit reading by employees and nothing else.
+lawfully accessible works. The rights holder can reserve this use. Quoting to customers is another
+act and needs its own basis. A Munich court held in November 2025 that song lyrics stored in a model
+were copies; that decision was under appeal in 2026. Courts in other countries judge differently.
+Subscriptions often permit reading by employees and nothing else.
 
 **Why it is needed.** "We have paid for it" is the most common misunderstanding. The enterprise has
 paid for one kind of use. An assistant changes the kind, from the reading of ten experts to the
@@ -465,11 +464,11 @@ their data.
 
 **Purpose.** They give persons influence and set limits that technology must be able to implement.
 
-**What it includes.** Consent that is voluntary, specific and revocable, and therefore rarely a
-stable basis for training. In relationships with employees, consent is usually not voluntary.
-Objection to processing on the basis of legitimate interest. Technical consequence: a mark on the
-person that reaches every copy, index and next training. An honest statement on what cannot be
-reversed, such as the influence on a finished model.
+**What it includes.** Consent that is freely given, specific, informed and revocable, and therefore
+rarely a stable basis for training. In relationships with employees, consent is usually not
+voluntary. Objection to processing on the basis of legitimate interest. Technical consequence: a
+mark on the person that reaches every copy, index and next training. An honest statement on what
+cannot be reversed, such as the influence on a finished model.
 
 **Why it is needed.** The legal department writes: "Customers may object at any time". The
 architecture must make this true. If nobody knows how an objection reaches the training data, the
@@ -576,9 +575,10 @@ Selection of assessors who know the subject. Fair payment and protection from di
 Documentation of who labelled what. Old decisions as labels only with care, because they contain old
 prejudices.
 
-**Why it is needed.** If two experts agree in only 70% of cases, a model cannot be 95% correct.
-There is no agreed truth to compare with. In this case, more data does not help. The rule must
-become clearer, and this is a task for the business and not for data science.
+**Why it is needed.** If two experts agree in only 70% of cases, a value of 95% for a model has no
+clear meaning. Somebody must first decide whose judgement counts as correct. In this case, more data
+does not help. The rule must become clearer, and this is a task for the business and not for data
+science.
 
 ### 17.5.4 Documenting Data Sets
 
@@ -676,8 +676,8 @@ texts for electronics rose from 34% to 72%, which exceeded the break-even value 
 **Costs and measures.** The work took 410 days, of which 260 were spent by category managers. This
 had been underestimated by half. Reports of errors go directly to the owner, and 90% are answered
 within three days. Returns for the reason "not as described" fell by 12% in the five categories.
-This saving, about 230,000 euros a year, was larger than the benefit of any of the three AI uses
-alone.
+This saving, about 230,000 euros a year, was larger than the net benefit of the order assistant
+(Section 4.6).
 
 **Failure scenario.** In the third month after the start, a letter arrived from a publisher of
 consumer tests. The store assistant had answered questions about vacuum cleaners and mattresses with
@@ -745,7 +745,7 @@ collection. Both were clarified before anyone wrote a letter.
 - Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*.
   2019.
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
-  Platforms*. O'Reilly Media, 2024.
+  Platforms*. O'Reilly Media, 2023.
 - Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
 - DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd

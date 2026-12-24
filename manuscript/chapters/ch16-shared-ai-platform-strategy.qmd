@@ -44,10 +44,9 @@ platform.
 **Purpose.** It provides a standard by which every function can be judged.
 
 **What it includes.** A benefit for the team and a benefit for the enterprise. For example: "A team
-runs a tested AI function within a month, and the enterprise knows what it does." A list
-of the needs that stand behind it. A statement of what is not promised. The promise
-is derived from conversations with teams, and not from the functions of a product that has already
-been bought.
+runs a tested AI function within a month, and the enterprise knows what it does." A list of the
+needs behind it. A statement of what is not promised. The promise is derived from conversations with
+teams, and not from the functions of a product that has already been bought.
 
 **Why it is needed.** Without a promise, control becomes the purpose: "all calls must go through
 us". Teams experience this as a toll station. A platform that saves time receives control as a gift,
@@ -126,10 +125,10 @@ designed use. The time of a new team cannot be embellished. If it rises, the pla
 complicated, no matter how many functions it offers.
 
 **Example.** The retailer's platform team observed a new team during its first day. After four
-hours, it had made no call to a model. It had requested access, waited for a confirmation, looked
-for the address of the gateway and copied an outdated example. None
-of the seven steps was difficult. The platform team replaced them with one command. The next team
-made its first call after 25 minutes. No new function in that year received as much praise.
+hours, it had made no call to a model. It had gone through seven steps, among them a request for
+access, a wait for confirmation and a copy of an outdated example. None of them was difficult. The
+platform team replaced them with one command. The next team made its first call after 25 minutes. No
+new function in that year received as much praise.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Platform by decree. The use of the platform becomes mandatory before it works well. Teams comply on
@@ -178,8 +177,7 @@ not know whether an answer is correct for the business.
 
 **Why it is needed.** Without a gateway, keys are stored in code and invoices arrive on credit
 cards. Nobody can say which systems use which model. An enterprise can live with three uses like
-this.
-With thirty, the first change of a supplier's terms becomes a research project.
+this. With thirty, the first change of a supplier's terms becomes a research project.
 
 ### 16.2.2 The Model Catalogue
 
@@ -483,10 +481,9 @@ dependencies around AI models.
 **What it includes.** Typical forms: connecting code that nobody owns, experiments still in
 operation and uses that depend secretly on the results of others. Configuration in many places and
 prompts with patches for an old model also belong here. The article "Hidden Technical Debt in
-Machine Learning
-Systems" by Sculley and co-authors described the pattern in 2015. The model is a small part, and the
-surroundings are the large one. Reduction with a fixed share of capacity. Removal of old versions
-with a date.
+Machine Learning Systems" by Sculley and co-authors described the pattern in 2015. The model is a
+small part, and the surroundings are the large one. Reduction with a fixed share of capacity.
+Removal of old versions with a date.
 
 **Why it is needed.** Every quick solution was sensible on its day. After two years, a change of
 model requires the examination of 60 small adaptations, whose reasons nobody knows. Prompts are
@@ -670,10 +667,10 @@ For the first time, all 12 uses had an owner on the invoice. The gateway added 3
 request. Availability in the first year was 99.94%.
 
 **Failure scenario.** In the eighth month, a customer persuaded the order assistant to describe how
-to use a kitchen knife as a weapon. The answer appeared in a
-social network. On the same evening, the platform team activated a stricter filter in the gateway:
-words connected with weapons, drugs and injuries were blocked. The change was made centrally, as
-this was the fastest way. It took effect immediately, for every use.
+to use a kitchen knife as a weapon. The answer appeared in a social network. On the same evening,
+the platform team activated a stricter filter in the gateway: words connected with weapons, drugs
+and injuries were blocked. The change was made centrally, as this was the fastest way. It took
+effect immediately, for every use.
 
 On the next morning, the store assistant refused to answer questions about knives, axes, medicine
 cabinets and painkillers. The product text generator stopped at 1,400 articles. The service copilot
@@ -732,7 +729,7 @@ live with a no. We cannot live with a surprise."
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
   Information Processing Systems 28*, 2015.
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
-  Platforms*. O'Reilly Media, 2024.
+  Platforms*. O'Reilly Media, 2023.
 - Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.
 - Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.
 - Microsoft. *Cloud Adoption Framework: AI Adoption*. Microsoft Learn.

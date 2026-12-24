@@ -252,11 +252,11 @@ an error. Beginning with stops also has a practical effect, because it creates t
 last item on the agenda needs.
 
 **Example.** The first portfolio view of the retailer contained an unpleasant fact. Eight of the
-twelve funded uses needed the same model supplier, and seven of them reached it through separate
-contracts. Volume discounts were lost, and a change of terms would have required seven negotiations.
-The committee kept the supplier. It ended the separate contracts, moved all traffic to the shared
-gateway and asked for a tested second model for the customer assistant. The concentration remained
-and became a decision.
+twelve funded uses needed the same model supplier, and they reached it through five separate
+accesses under three contracts. Volume discounts were lost, and a change of terms would have
+required three negotiations. The committee kept the supplier. It ended the separate contracts, moved
+all traffic to the shared gateway and asked for a tested second model for the customer assistant.
+The concentration remained and became a decision.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The portfolio as a collection. The page lists all AI activities under a common title, and its total
@@ -500,8 +500,8 @@ they describe why one thing comes before another.
 **Example.** The dependency map contained a surprise. Four uses were waiting for "the platform", and
 the platform team was working at full speed on automatic model selection. None of the four needed
 it. All four needed a limit on spending per use, which was planned for a later release. The team
-exchanged the two features. Three uses were able to start five weeks later, and automatic model
-selection was never requested again.
+exchanged the two features. Within five weeks, three of the four uses could start, and automatic
+model selection was never requested again.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 A platform roadmap and a use roadmap that never meet. Two teams publish two charts with different
@@ -622,11 +622,12 @@ for the domain. Managers then hide weak uses to protect the funds. If a share co
 has a reason to end things early. The incentive works better than any appeal to discipline.
 
 **Example.** The retailer's marketing team had tested generated images for campaigns. Quality met
-the criterion, but each image needed legal clearance that took longer than a photograph. The project
-had used 40,000 euros and asked for 30,000 more. The director of marketing had proposed it and
-argued for the extension. By rule, the finance partner led the discussion, and asked what the next
-30,000 would change about the legal review. The answer was nothing. The project ended, and half of
-the unspent money went to a marketing idea that customers noticed two months later.
+its criterion. The limit for the time per image was missed, because each image needed legal
+clearance that took longer than a photograph. The project had used 40,000 euros and asked for 30,000
+more. The director of marketing had proposed it and argued for the extension. By rule, the finance
+partner led the discussion, and asked what the next 30,000 would change about the legal review. The
+answer was nothing. The project ended, and half of the unspent money went to a marketing idea that
+customers noticed two months later.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Stopping by starvation. Nobody decides, so the budget is reduced and the best people are moved. The
@@ -647,12 +648,12 @@ Choose what to do with a use that disappoints.
 ## 6.6 Worked Example — From Thirty-One Proposals to Twelve Funded {#sec-thirty-one-to-twelve}
 
 **Context and constraints.** Chapter 5 followed the retailer's thirty-one proposals to eighteen
-tests. Six uses missed their criteria and were stopped. Twelve remained, and their sponsors all
-expected to begin at once. The AI budget for the year was 3.0 million euros. The strategy gave 1.8
-million to focus capabilities, 750,000 to foundations and 450,000 to literacy and experiments. The
-seven uses in the focus capabilities had asked for 2.6 million. The evaluation
-service could support three uses at the same time. The winter peak allowed no changes in
-production from mid-November until January.
+tests. Six uses were stopped, most of them because they missed their criteria. Twelve remained, and
+their sponsors all expected to begin at once. The AI budget for the year was 3.0 million euros. The
+strategy gave 1.8 million to focus capabilities, 750,000 to foundations and 450,000 to literacy and
+experiments. The seven uses in the focus capabilities had asked for 2.6 million. The evaluation
+service could support three uses at the same time. The winter peak allowed no changes in production
+from mid-November until January.
 
 **Alternatives considered.** The committee discussed three ways to divide the money.
 
@@ -694,20 +695,20 @@ year. Other uses outside the focus capabilities were paid by the functions that 
 **Costs and measures.** Scoring and sequencing took three weeks and about 25 working days. The
 portfolio had four measures. Two concerned flow: the median time to first release and the number of
 uses in progress. Two concerned value: the share of money in focus capabilities, and proven against
-planned value.
-After a year, the focus share had reached 58%. Active pilots across the company had fallen from 26
-to 11, because older pilots outside the list were also reviewed. The first wave was
+planned value. After a year, the focus share had reached 58%. Active pilots across the company had
+fallen from 26 to 11, because older pilots outside the list were also reviewed. The first wave was
 built during the peak and released in January, with one exception.
 
 **Failure scenario.** The exception was the order assistant, which reached customers seven weeks
-late. The gateway was ready, the evaluation service was ready, and the dependency map had been
-green. The delay came from a person. Three teams had asked for the specialist who owned the delivery
-policies, each for "a few days": the assistant, the copilot and the general assistant. Together they
-needed 45 days in two months. The specialist had 15,
-and nobody had asked for a deputy. The map had shown systems and data, but no people. The retailer
-added a section for scarce roles to the roadmap and trained two deputies for each policy area. It
-also changed the order of the second wave, so that no role was needed by more than two uses at a
-time. The next waves had different problems, and never this one again.
+late, although still before the date of the first plan (Section 3.3). The gateway was ready, the
+evaluation service was ready, and the dependency map had been green. The delay came from a person.
+Three teams had asked for the specialist who owned the delivery policies, each for "a few days": the
+assistant, the copilot and the new delivery messages to customers. Together they needed 45 days in
+two months. The specialist had 15, and nobody had asked for a deputy. The map had shown systems and
+data, but no people. The retailer added a section for scarce roles to the roadmap and trained two
+deputies for each policy area. It also changed the order of the second wave, so that no role was
+needed by more than two uses at a time. The next waves had different problems, and never this one
+again.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Portfolio Prioritization and Roadmap"}
 - [ ] Uses are scored with a few anchored questions, and disagreements are discussed.

@@ -10,11 +10,11 @@ enterprise ensures that they are used, that solutions fit together and that good
 repeated. Architecture governance exists in most enterprises, and it often has a mixed reputation.
 With AI, its weaknesses become more visible. There are more solutions, and the technology changes
 faster. A review every second Thursday is too late for a team that built its assistant in a week.
-The answer is not less governance. It is a different distribution: standards that are few
-and current, reviews for what is really new, and paths on which the right solution is also the
-easiest one. The chapter also looks at the architects themselves, who use AI for their own work. In
-the final example, the retailer creates a fast path for low-risk uses. A team then follows it five
-times in three weeks, correctly each time, and builds something that should never have been allowed.
+The answer is not less governance. It is a different distribution: standards that are few and
+current, reviews for what is really new, and paths on which the right solution is also the easiest
+one. The chapter also looks at the architects themselves, who use AI for their own work. In the
+final example, the retailer creates a fast path for low-risk uses. A team then follows it five times
+in three weeks, correctly each time, and builds something that should never have been allowed.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - AI solutions wait for weeks for an architecture review, or they avoid it.
@@ -129,10 +129,10 @@ measurement supports the decision? A record has one page and lies beside the sol
 several solutions go into a common, searchable collection. Rejected alternatives are described,
 since they return with new versions.
 
-**Why it is needed.** "Why do we split documents into sections of 400 words?" In 2024, there was a
-good reason. The models of that time could not process more. Without a record, the rule is still
-followed three years later, and it now reduces quality. A recorded assumption with a date would have
-reported itself.
+**Why it is needed.** "Why do we split documents into sections of 300 words?" In 2023, there was a
+good reason. The search model of that time read no more than 512 tokens. Without a record, the rule
+is still followed three years later, and nobody has tested whether it still helps. A recorded
+assumption with a date would have reported itself.
 
 **Example.** The retailer published its standard "all model calls through the gateway" as binding on
 1 March. A check in the build process searched for direct connections to model providers. It found
@@ -385,11 +385,12 @@ more is contained in shared components and the less in the copied part, the long
 golden.
 
 **Example.** The first golden path of the retailer was for assistants that answer from documents.
-Before it existed, a team needed eleven weeks from funding to operation. With it, the time was four
-weeks (Chapter 15). In the first year, nine of eleven new assistants used the path. Two left it. One
-needed a language that the search did not support, which was then added. The other had a chief
-developer who preferred to do everything alone. After seven months, this solution was moved to the
-path, when its developer went on parental leave and nobody else understood it.
+Before it existed, a team needed eleven weeks from funding to a version in the test environment.
+With it, the time was four weeks (Chapter 15). In the first year, nine of eleven new assistants used
+the path. Two left it. One needed a language that the search did not support, which was then added.
+The other had a chief developer who preferred to do everything alone. After seven months, this
+solution was moved to the path, when its developer went on parental leave and nobody else understood
+it.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 A path that only leads to the start. The template creates a running example within an hour, and then
@@ -647,22 +648,23 @@ Choose the role of AI in architecture reviews.
 
 **Context and constraints.** In the second year, the retailer's teams built small AI helpers in
 growing numbers: a translator for supplier e-mails, a search in manuals, a tool that sorts requests.
-The board released 41 uses in the year, and 24 of them were minimal. For these, the median time was
-still 19 days, although nothing was ever changed. A quick procedure for purchased tools already
-existed (Chapter 14). It did not cover solutions that teams build themselves. The architecture and
-AI governance functions were asked for a path of at most two days, without additional staff.
+The release procedure handled 46 new uses in the year, and 27 of them were minimal. For these, the
+median time was still 19 days, although nothing was ever changed. A quick procedure for purchased
+tools already existed (Chapter 14). It did not cover solutions that teams build themselves. The
+architecture and AI governance functions were asked for a path of at most two days, without
+additional staff.
 
 **Alternatives considered.** The working group had three proposals.
 
 | Option | Advantage | Reason for the decision |
 | :--- | :--- | :--- |
 | No examination of minimal uses | No effort | Rejected: the classification itself would be unchecked |
-| Delegation to domain architects | Knowledge of the business | Rejected as the only measure: 24 cases, still by hand |
+| Delegation to domain architects | Knowledge of the business | Rejected as the only measure: 27 cases, still by hand |
 | Automatic path with a declaration and samples | Hours instead of weeks | Chosen |
 
 **Outcome.** The team answers six questions, starts from a golden path, and the platform checks nine
-points. If everything is fulfilled, the use is released immediately. One in ten is examined by a
-person afterwards.
+points. The table shows the most important ones. If everything is fulfilled, the use is released
+immediately. One in ten is examined by a person afterwards.
 
 | Step | Content | Performed by |
 | :--- | :--- | :--- |
@@ -674,9 +676,9 @@ person afterwards.
 ![Figure 20.6 — The fast path, and the question that was missing at its beginning](../../assets/diagrams/rendered/ch20-retailer-fast-path.png){#fig-20-6 width="100%"}
 
 **Costs and measures.** The path cost 65 days to build. The median time for minimal uses fell from
-19 days to three hours. In the first half year, 52 uses took it. The board's agenda became shorter
-by a third, and the time per elevated use rose from 20 to 45 minutes. Of the six samples examined,
-five were in order. One had the wrong data class and was corrected.
+19 days to three hours. In the first half year, 52 uses took it. The agenda of the review meeting
+became shorter by a third, and the time per elevated use rose from 20 to 45 minutes. Of the six
+samples examined, five were in order. One had the wrong data class and was corrected.
 
 **Failure scenario.** In the seventh month, an owner of a small hotel complained. The hotel had
 bought bed linen from the retailer on account for eleven years. Now its order had been refused, "for
@@ -699,8 +701,8 @@ then went through the normal procedure and returned after four months, for compa
 
 The fast path was kept. Its first question changed. It had asked: "What does this tool do?" Now it
 asks: "Which decision does the result feed, and which other tools feed the same one?" The register
-groups uses by decision. Three uses for the same decision trigger a conversation. The samples
-are no longer drawn at random only. They prefer teams with several releases in a short time. This is
+groups uses by decision. Three uses for the same decision trigger a conversation. The samples are no
+longer drawn at random only. They prefer teams with several releases in a short time. This is
 usually a sign of enthusiasm, and enthusiasm deserves company.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Architecture Governance for AI"}

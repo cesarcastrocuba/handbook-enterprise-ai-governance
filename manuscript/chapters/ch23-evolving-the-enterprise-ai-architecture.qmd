@@ -106,9 +106,9 @@ that would use the result. No obligation to continue. Failed probes are publishe
 ones.
 
 **Why it is needed.** In meetings on new technology, whoever speaks with the greatest conviction
-prevails. An own test takes less time than two such meetings. The retailer tested an acclaimed model
-that was meant to plan entire supply chains by itself. After six days, it was clear: excellent
-explanations, wrong quantities.
+prevails. A test with one's own cases takes less time than two such meetings. The retailer tested an
+acclaimed model that was meant to plan entire supply chains by itself. After six days, it was clear:
+excellent explanations, wrong quantities.
 
 ### 23.1.5 Bringing Results Into Decisions
 
@@ -319,7 +319,7 @@ alternative or exception. Comparison of behaviour, not only of averages: length,
 language. Way back for at least four weeks. Completion only when the old version is no longer used
 anywhere.
 
-**Why it is needed.** The first change of model at the retailer took a quarter and occupied eleven
+**Why it is needed.** The first change of model at the retailer took a quarter and occupied seven
 teams. The fifth took five weeks and occupied three. The technology had not become simpler. The
 enterprise had learned to do the same thing repeatedly. This ability is worth more than any
 individual model.
@@ -405,7 +405,7 @@ Choose the rhythm for changing models.
 
 ## 23.4 Learning From Incidents and Experiments {#sec-learning-incidents-experiments}
 
-Two enterprises can make the same experiences, and only one becomes better through them. The
+Two enterprises can have the same experiences, and only one becomes better through them. The
 difference lies in how experience is recorded, shared and used. This section describes simple means
 for this.
 
@@ -564,9 +564,9 @@ desks. Preparation: test cases per task, a gateway that also knows local models,
 distributing updates to 180 stores. The decision follows the use and not the trend.
 
 **Why it is needed.** Architecture that knows only large models in distant data centres excludes
-part of the solutions. Conversely, a model on 7,000 devices is 7,000 times a version. The ability to
-distribute, observe and withdraw is the actual prerequisite. Most enterprises have it for cash desks
-and not yet for models.
+part of the solutions. Conversely, a model on 1,000 store devices is a version that must be updated
+1,000 times. The ability to distribute, observe and withdraw is the actual prerequisite. Most
+enterprises have it for cash desks and not yet for models.
 
 ### 23.5.3 AI Between Enterprises
 
@@ -596,10 +596,11 @@ court decisions and supervisory practice.
 
 **What it includes.** More harmonised standards for the AI Act. First decisions by authorities and
 courts. Revisions of frameworks: NIST published a first public draft of version 2.0 of its risk
-management framework in December 2026, with the title *SI RMF 2.0*. More requirements by customers
-and insurers. Different directions in different regions. Preparation: evidence from operation,
-modular controls with a mapping (Chapter 14), and a register that can answer new questions. A yearly
-budget for adaptation.
+management framework in December 2026. Its title is *Super Intelligence Risk Management Framework*
+(SI RMF 2.0). US agencies now use this term for artificial intelligence. More requirements by
+customers and insurers. Different directions in different regions. Preparation: evidence from
+operation, modular controls with a mapping (Chapter 14), and a register that can answer new
+questions. A yearly budget for adaptation.
 
 **Why it is needed.** The first wave asked for documents, and the next one will ask for effects. An
 authority will not only want to see that supervision is provided for. It will ask how many errors it
@@ -677,8 +678,8 @@ pages that would survive a change of technology.
 
 | State | Abilities | Business result | Condition for the next state |
 | :--- | :--- | :--- | :--- |
-| 1 Reliable, month 9 | Second model for critical uses, evidence by default, shopping assistant for two categories | 50% of order contacts solved | Repeated contact below 10% |
-| 2 Connected, month 21 | Agents in stores and logistics with mandates, one source of product knowledge | Food waste a fifth lower | Interactions tested, supervision above 85% |
+| 1 Reliable, month 9 | Second model exercised by region, evidence by default, shopping assistant for two categories | 50% of order contacts solved | Repeated contact below 10% |
+| 2 Connected, month 21 | Agents in stores and logistics with mandates, one source of product knowledge for all categories | Food waste a fifth lower | Interactions tested, supervision above 85% |
 | 3 Open, month 36 | Agents of partners and customers, local models where useful | To be determined in month 18 | Not applicable |
 
 For the third state, only direction, two options and four assumptions were written down. The board
@@ -692,26 +693,24 @@ and 31 participants. State 1 was reached after ten months instead of nine. The v
 missed, with 47% and repeated contact of 8%. The board considered this a success, because it now
 trusted the number.
 
-**Failure scenario.** In July of the third year, three messages arrived within two weeks. The main
-provider announced the end of a model version for 31 October. The gateway's supplier announced a new
-main version, with support for the old one until the end of the year. The contract for the
-evaluation tool ended in November. Each message had been expected in some form, and each had an
-owner.
+**Failure scenario.** By July of the third year, three messages had arrived. In April, the main
+provider had announced the end of a model version for 31 October, and the version list contained the
+date. In July, the gateway's supplier announced a new major version, with support for the old one
+until the end of the year. The contract for the evaluation tool ended in November. Each message had
+been expected in some form, and each had an owner.
 
 Only in the portfolio review in September did someone place them side by side. Eleven uses were
 affected by the first, all 21 by the second, and the third affected the instrument needed to test
 the other two. From 1 November, a change freeze for the Christmas season applied. Around 160 days of
 work had to be done within six weeks. The same people were to extend the shopping assistant to all
-categories.
-The roadmap of two pages contained 26 items. Not one was a renewal.
+categories. The roadmap of two pages contained 26 items. Not one was a renewal.
 
 The enterprise made a choice instead of trying to do everything. The extension of the shopping
 assistant was postponed until February. The contract for the evaluation tool was extended by six
-months, at an
-additional cost of 22,000 euros. The model was changed in time for ten uses. For the eleventh, the
-policy search, the team had only 40 old test cases. It was switched off during the Christmas season,
-and stores telephoned again as in earlier times. The marketing director was not pleased, and said
-so.
+months, at an additional cost of 22,000 euros. The model was changed in time for ten uses. For the
+eleventh, the search in contract terms, the team had only 40 old test cases. It was switched off
+during the Christmas season, and purchasers read the contracts themselves again. The marketing
+director, who had to wait for the shopping assistant, was not pleased and said so.
 
 In January, the roadmap received a third line across all states, with the name "Renewal". It shows
 the calendar from Section 23.3 and reserves 22% of capacity. New subjects may only use what remains

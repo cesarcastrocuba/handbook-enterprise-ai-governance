@@ -43,8 +43,8 @@ development and use of AI.
 **Purpose.** They provide a common orientation for cases that no rule has foreseen.
 
 **What it includes.** Two international sources are best known: the OECD AI Principles of 2019,
-updated in 2024, and the UNESCO Recommendation on the Ethics of Artificial Intelligence.
-They agree to a large extent: benefit for people, fairness, transparency, robustness and safety,
+updated in 2024, and the UNESCO Recommendation on the Ethics of Artificial Intelligence. They agree
+to a large extent: benefit for people, fairness, transparency, robustness and safety,
 accountability, respect for human rights. ISO/IEC TR 24028:2020 gives a technical overview of
 trustworthiness. An enterprise adds what follows from its own business. It needs no more than eight
 principles, and none that could be adopted by its competitor without change.
@@ -68,9 +68,9 @@ form of this demand.
 
 | Principle | Requirement | Control | Evidence |
 | :--- | :--- | :--- | :--- |
-| Fairness | No group is served noticeably worse | Comparison of error rates by group | Quarterly result, signed by the owner |
-| Transparency | People know that they are talking to AI | Notice at the start of the conversation | Screenshot test in every release |
-| Human control | Serious decisions are taken by a person | No release without individual opening of the file | Log of opened files |
+| Fairness | No group is served noticeably worse | Comparison of error rates by group | Quarterly result, signed by the use owner |
+| Transparency | People know that they are talking to AI | Notice at the start of the conversation | Screenshot test in every release, by the product team |
+| Human control | Serious decisions are taken by a person | No release without individual opening of the file | Log of opened files, read by the recruiting lead |
 
 **Why it is needed.** Without the translation, a principle reaches the team as an appeal: "please
 pay attention to fairness". The team agrees and carries on. With the translation, it receives a task
@@ -181,7 +181,7 @@ the system, in the way people use its results.
 | :--- | :--- |
 | Past decisions | Few women in earlier management selections |
 | Missing data | Few conversations in minority languages |
-| Substitute characteristics | Postcode as a sign of income or origin |
+| Proxy characteristics (proxies) | Postcode as a sign of income or origin |
 | Objective | Optimizing for a short call punishes complicated concerns |
 | Use | Recruiters read only the first page |
 
@@ -305,10 +305,9 @@ exception narrowly. According to them, agents that act for someone should also s
 behalf. For voice systems, the notice must be audible.
 
 **Why it is needed.** A customer who believes that "Laura" is a colleague will tell "Laura" things
-that
-they would not tell a machine. When the truth emerges, the conversation is devalued in retrospect. A
-short sentence at the beginning costs nothing. In most tests, it hardly reduces use, if the answer
-is good.
+that they would not tell a machine. When the truth emerges, the conversation is devalued in
+retrospect. A short sentence at the beginning costs nothing. In most tests, it hardly reduces use,
+if the answer is good.
 
 ### 14.3.2 Marking Generated Content
 
@@ -317,11 +316,11 @@ for machines, for people or for both.
 
 **Purpose.** It protects trust in what people see and read.
 
-**What it includes.** Two duties, explained in the table. The Code of Practice on marking and
-labelling of AI-generated content, published by the Commission in June 2026, offers a voluntary way
-to fulfil them. It recommends several technical layers for providers, such as metadata and
-watermarks, and a common icon for deployers. Internally: keep the marking when images are processed,
-record the origin and define who decides in borderline cases.
+**What it includes.** Two duties, explained in the table. The Code of Practice on Transparency of
+AI-Generated Content, published by the Commission in June 2026, offers a voluntary way to fulfil
+them. It recommends several technical layers for providers, such as metadata and watermarks, and a
+common icon for deployers. Internally: keep the marking when images are processed, record the origin
+and define who decides in borderline cases.
 
 | Duty | Who | Content |
 | :--- | :--- | :--- |
@@ -424,10 +423,9 @@ even when other information contradicts them.
 
 **What it includes.** Findings from aviation, medicine and administration point in the same
 direction: attention declines if a system is usually right. The researcher Ben Green examined 41
-policies that prescribe human oversight of government algorithms. He concluded
-that people are often unable to perform the desired function. Such rules can even create a false
-sense of security. His proposal: whoever relies on oversight should have to show evidence that it
-works.
+policies that prescribe human oversight of government algorithms. He concluded that people are often
+unable to perform the desired function. Such rules can even create a false sense of security. His
+proposal: whoever relies on oversight should have to show evidence that it works.
 
 **Why it is needed.** The finding is uncomfortable, because the human being was supposed to be the
 solution. It does not say that people are superfluous. It says that oversight is a technical and
@@ -628,10 +626,9 @@ openness is not leniency. It is the cheapest detection system that an enterprise
 
 **Example.** A buyer at the retailer reported a mistake. They had pasted a supplier's complete price
 list into a private assistant to compare it with last year's. The security team examined the case in
-a
-day. The supplier was informed, and no harm occurred. The buyer received thanks and an approved tool
-for comparing tables, which had existed for three months without anyone in purchasing knowing about
-it. The story was told in the department, with the buyer's consent. In the following month,
+a day. The supplier was informed, and no harm occurred. The buyer received thanks and an approved
+tool for comparing tables, which had existed for three months without anyone in purchasing knowing
+about it. The story was told in the department, with the buyer's consent. In the following month,
 purchasing reported eleven private uses. Previously, it had been one a year.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -671,7 +668,8 @@ controls.
 purpose, a performer, evidence and a place in the lifecycle. Profiles build on one another: four
 controls for minimal, 17 for elevated and all 31 for high-risk uses. Modules are added when a
 characteristic is present, for example "talks to customers", "acts through tools" or "generates
-images". Of the 31 controls, the platform performs 12 automatically.
+images". Their controls come from the same 31. A module brings a control forward that otherwise
+starts at high-risk. Of the 31 controls, the platform performs 12 automatically.
 
 | Subject | Minimal | Elevated adds | High-risk adds |
 | :--- | :--- | :--- | :--- |
@@ -695,10 +693,10 @@ terraces. The images carried the visible mark "created with AI". The module "gen
 been fulfilled in every point. Marking, origin and approval were documented.
 
 The generated terrace was too small. A table for four appeared beside flowerpots that were, in
-proportion, 70 centimetres high. The furniture looked a third larger than it was. Every single
-customer had been informed that the image was artificial, and nobody had been told that it was
-wrong. The control had tested whether the mark was present. The principle behind it had been that
-customers should be able to rely on what they see.
+proportion, only 20 centimetres high. Customers assumed pots of normal size, so the furniture looked
+a third larger than it was. Every single customer had been informed that the image was artificial,
+and nobody had been told that it was wrong. The control had tested whether the mark was present. The
+principle behind it had been that customers should be able to rely on what they see.
 
 The retailer replaced 340 images, accepted returns without a fee and lost about 190,000 euros. The
 control was rewritten. An image of a product must show size, colour and scope of delivery correctly,
@@ -758,8 +756,7 @@ their effect in addition to the proof of their existence.
   Opportunities*. MIT Press, 2023.
 - European Commission. *Guidelines on the Transparency Obligations under Article 50 of the AI Act*.
   C(2026) 5054 final, July 2026.
-- European Commission. *Code of Practice on Marking and Labelling of AI-Generated Content*. June
-  2026.
+- European Commission. *Code of Practice on Transparency of AI-Generated Content*. June 2026.
 - Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on Fairness,
   Accountability, and Transparency (FAT\*)*, 2019.
 - Green, B. "The Flaws of Policies Requiring Human Oversight of Government Algorithms". *Computer

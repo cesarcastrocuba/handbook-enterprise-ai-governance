@@ -115,7 +115,7 @@ this.
 
 ### 22.1.5 Targets and Thresholds
 
-**Definition.** Targets describe a desired value, while thresholds determine from which value on
+**Definition.** Targets describe a desired value, while thresholds determine the value at which
 somebody must act.
 
 **Purpose.** They give meaning to a number.
@@ -130,7 +130,7 @@ before a target. Review once a year.
 reader decides for themselves, usually in favour of their own project. If the threshold of 3.9 was
 set beforehand, a value of 3.8 begins a conversation and not a discussion about the scale.
 
-**Example.** The retailer reduced its dashboard from 64 numbers to eleven for the board. The
+**Example.** The AI hub reduced its own dashboard from 64 numbers to eleven for the board. The
 criterion was a sentence beginning "If this falls below...". For "number of employees trained",
 nobody could complete the sentence. It was replaced with "share of correct decisions in the
 practical exercise", from Chapter 8. The two people who had calculated the monthly report now have
@@ -228,10 +228,12 @@ as well. Comparison with the earlier procedure. Development when volume rises. S
 effects and design effects. For agents: cost per completed task, including failed attempts. An
 explanation for every change above 15%.
 
-**Why it is needed.** The total amount of the AI invoice always rises when AI is successful. If the
-board sees only the amount, success looks like a problem. In the retailer's order assistant, costs
-doubled within a year, and the cost per resolved contact fell from 2.31 to 1.64 euros. Only the
-second number says how well the team works.
+**Why it is needed.** The amount of the model invoice usually rises when AI is successful. If the
+board sees only the amount, success looks like a problem. In the retailer's order assistant, the
+model invoice rose by a third within a year. Lower costs for knowledge work and maintenance more
+than offset this. All running costs together fell from about 470,000 to 453,000 euros, and the cost
+per resolved contact fell from 2.31 to 1.64 euros. Only the last number says how well the team
+works, and only if "resolved" is counted honestly (Section 22.6).
 
 ### 22.2.5 Effects on Customers and Employees
 
@@ -298,8 +300,7 @@ how far away are we from it?
 
 **Why it is needed.** Suppose a year has no incidents, but the number of acting agents rises from
 three to 19. This was not a year of constant risk. Only the exposure shows this. It allows the board
-to decide
-on growth consciously, instead of learning about it in retrospect.
+to decide on growth consciously, instead of learning about it in retrospect.
 
 ### 22.3.2 Effectiveness of Controls
 
@@ -333,10 +334,10 @@ visible.
 **Purpose.** They show what has actually happened, and how quickly the enterprise reacts.
 
 **What it includes.** Incidents by class (Chapter 21). Ratio of near misses to incidents: a high
-value is a sign of attention. Time to discovery, to correction and to information of those affected.
-Who discovered it: technology, employees or customers? Recurring causes. Complaints with reference
-to automatic decisions, and how many were justified. Number of concerns raised by employees. The
-report always contains one case in detail.
+value is a sign of attention. Time to discovery, to correction and to informing those affected. Who
+discovered it: technology, employees or customers? Recurring causes. Complaints with reference to
+automatic decisions, and how many were justified. Number of concerns raised by employees. The report
+always contains one case in detail.
 
 **Why it is needed.** The most valuable number in this group is the share of incidents discovered by
 the enterprise itself. If customers discover most of them, the observation is not working. At the
@@ -473,8 +474,7 @@ three most probable questions.
 
 **Why it is needed.** "Quality 91%" causes no reaction. "Of 100 customers, nine receive an imperfect
 answer, and one of them notices it too late" leads to a conversation. Is this acceptable? This is
-exactly the conversation that the board should have, and
-it does not need any technical knowledge.
+exactly the conversation that the board should have, and it does not need any technical knowledge.
 
 ### 22.4.5 Reports to the Outside
 
@@ -494,7 +494,7 @@ person.
 risk report speaks of 46%. Both are read by the same journalist. It is cheaper to agree on one
 version of the truth beforehand than to explain two afterwards.
 
-**Example.** The first report by the retailer had 38 pages and was praised as comprehensive. In the
+**Example.** The first report by the AI hub had 38 pages and was praised as comprehensive. In the
 meeting, there were eleven minutes for it and no question. The next one had one page. Under "What
 went badly" was the outage of the assistant on the Saturday before Christmas, with three sentences
 on the cause. The discussion lasted 35 minutes and ended with two decisions. Afterwards, the chair
@@ -564,8 +564,8 @@ cases move to the assistant, difficult ones remain with people, and their handli
 is not a decline in performance. Weight by consequence and not only by number. Totals across
 different uses only if the unit really means the same.
 
-**Why it is needed.** The retailer's handling time per contact rose from six to nine minutes after
-the introduction of the assistant. A manager demanded measures. In fact, the simple cases had
+**Why it is needed.** The retailer's handling time per order contact rose from 6 to 6.5 minutes
+after the introduction of the assistant. A manager demanded measures. In fact, the simple cases had
 disappeared. For comparable cases, the time had fallen. Without the separation, the enterprise would
 have put its best employees under pressure for a success.
 
@@ -648,17 +648,17 @@ Decide how to use AI measures in the goals of managers.
 ## 22.6 Worked Example — The Quarterly AI Report {#sec-quarterly-ai-report}
 
 **Context and constraints.** At the end of the second year, the chief risk officer and the chief
-operating officer wanted a common report on AI. Until then, there had been four: from the AI hub,
-risk, finance and the digital team. They used 23 different numbers. The new report was to have one
-page, come from automatic sources and be ready within five working days after the end of the
-quarter. One analyst and the enterprise AI architect had six weeks.
+operating officer wanted a common report on AI. Until then, there had been four: the page of the AI
+hub and reports from risk, finance and the digital team. They used 23 different numbers. The new
+report was to have one page, come from automatic sources and be ready within five working days after
+the end of the quarter. One analyst and the enterprise AI architect had six weeks.
 
 **Alternatives considered.** Three designs were tried with members of the board.
 
 | Option | Advantage | Reason for the decision |
 | :--- | :--- | :--- |
-| Interactive dashboard | Always current, many details | Rejected for the board: opened by two of nine members |
-| Detailed report with all uses | Complete | Rejected: 47 lines, no message |
+| Interactive dashboard | Always current, many details | Rejected for the board: opened by two of the nine members of the executive board |
+| Detailed report with all uses | Complete | Rejected: one line per use, no message |
 | One page with twelve measures and text | Read completely by all | Chosen, dashboard as an appendix |
 
 **Outcome.** The page has the six parts from Section 22.4. The measures are assigned to the four
@@ -670,7 +670,7 @@ perspectives. An extract from the fourth quarter shows the form.
 | Error of the fresh-food forecast | 17% | 15% | 14% |
 | Confirmed benefit, last twelve months | 1.3 million | 1.5 million | 2.0 million |
 | Elevated uses with current evaluation | 91% | 96% | At least 95% |
-| Planted errors found by supervisors | 71% | 88% | At least 80% |
+| Planted errors found, weakest team | 71% | 88% | At least 80% |
 | Weeks from funding to operation | 7 | 5 | 4 |
 
 ![Figure 22.6 — The path of the report, and the signal that was missing in it](../../assets/diagrams/rendered/ch22-retailer-report.png){#fig-22-6 width="100%"}
@@ -686,25 +686,26 @@ team was invited to the board meeting. In the same week, the head of store opera
 something that did not fit. Employees at the service desks were busier than ever. Customers were
 coming to the stores with questions about their online orders, and many of them were in a bad mood.
 
-The analyst connected data that had never been considered together. Of the customers whose contact
-counted as solved, 21% contacted the retailer again within seven days, in a different channel. A
-year earlier, it had been 9%. The cause was found in the change log of the assistant. In June, the
-design had been revised to make it clearer. The option "speak to a person" had moved from the first
-level to a menu. It was still there, and the test for it was still passed. An internal target for
-the team had been in effect since May: 45% by the end of the year.
+The counter-measure from the business case counted repeat contacts in the assistant's own channels
+only. The analyst now connected all channels, which nobody had done before. Of the customers whose
+contact counted as solved, 21% contacted the retailer again within seven days, often in a different
+channel. A year earlier, it had been 9%. The cause was found in the change log of the assistant. In
+June, the design had been revised to make it clearer. The option "speak to a person" had moved from
+the first level to a menu. It was still there, and the test for it was still passed. An internal
+target for the team had been in effect since May: 45% by the end of the year.
 
 Nobody had wanted to hide the button. In the review, one designer said that the new version had
 simply produced better numbers in the test, and so it had been chosen. A corrected calculation,
-without repeated contacts, resulted in 37%. This was still more than at the beginning, and it was
-real.
+without repeated contacts, resulted in 37%. The cost per solved contact was corrected with it, from
+1.64 to 2.04 euros. Both values were still better than at the beginning, and they were real.
 
 The button was returned to its place on the same day. The next report began with the correction and
 contained a new second line below the first: repeated contact within seven days, in any channel.
 Since then, each main measure has had a counterpart in the report. A customer's silence now counts
-as "solved" only if it lasts for seven days. The internal target was replaced by
-a different one: solved at first attempt, in whatever way. The head of store operations has received
-the page in advance since then. They were the only person who had seen the problem, and they had not
-been on the distribution list.
+as "solved" only if it lasts for seven days. The internal target was replaced by a different one:
+solved at first attempt, in whatever way. The head of store operations has received the page in
+advance since then. They were the only person who had seen the problem, and they had not been on the
+distribution list.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Metrics and Board Reporting"}
 - [ ] Every measure in the report belongs to a decision and has an owner.

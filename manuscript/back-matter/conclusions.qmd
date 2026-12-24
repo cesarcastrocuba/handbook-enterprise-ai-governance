@@ -81,8 +81,8 @@ extended a certified management system. It condensed thirty-eight legal duties i
 controls, and each tier received a set that people can read in ten minutes. It built six new blocks
 on four existing platforms and turned five accesses to models into one. It prepared the knowledge
 behind most customer questions and learned to change models in an ordinary week. Its first store
-agents reduced waste. In its third year, it planned three stable states instead of thirty-six
-months.
+agents reduced waste. At the end of its second year, it planned three stable states instead of
+thirty-six months.
 
 None of this went smoothly, and the failures are the more useful half of the story. A score arrived
 with an update. Savings vanished because nobody owned them. A central filter that was meant to
@@ -94,8 +94,8 @@ a rule and its purpose. That is the space in which enterprise architecture works
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Almost no failure in this book was caused by a bad model. The causes were a missing owner, an
-undescribed connection, a borrowed measure or a rule without a purpose. All of them can be prevented
-by people who have no knowledge of machine learning.
+undescribed connection, a borrowed measure or a rule without a purpose. Most of them can be
+prevented without special knowledge of machine learning.
 :::
 
 Appendix A assembles the cases with the canonical facts.

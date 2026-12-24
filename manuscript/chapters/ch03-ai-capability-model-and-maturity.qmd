@@ -12,8 +12,8 @@ an assistant, nobody had authority to retire a dataset, nobody could say what a 
 chapter gives a map of those abilities. It shows how to assess them with evidence instead of
 opinion. It also shows how to judge whether data, platform and skills are ready for a specific use.
 It then explains how to choose a good-enough target, close the gaps in order and give each ability a
-home. In the last example, the retailer discovers that its
-maturity on paper was a full level above its maturity in practice.
+home. In the last example, the retailer discovers that its maturity on paper was a full level above
+its maturity in practice.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - An approved AI strategy exists, and nobody knows what must be built to carry it out.
@@ -41,8 +41,7 @@ for.
 ### 3.1.1 What an AI Capability Is
 
 **Definition.** An enterprise AI capability is an ability to direct, enable or assure the use of AI,
-and it serves many uses. It combines people, processes,
-information and technology.
+and it serves many uses. It combines people, processes, information and technology.
 
 **Purpose.** It gives a stable subject for assessment and investment while tools, teams and projects
 change.
@@ -84,7 +83,7 @@ capability needs an owner and a yearly assessment.
 | Assure | Audit and reporting | Claims about AI can be proved to an outsider |
 
 **Why it is needed.** Attention concentrates on the platform and on engineering, because they are
-visible and familiar. The map puts nine other abilities beside them at the same size. In many
+visible and familiar. The map puts ten other abilities beside them at the same size. In many
 enterprises the row with the weakest evidence is evaluation, and it stays unnoticed until the first
 dispute about quality.
 
@@ -134,9 +133,9 @@ organization gets from the same AI tools.
 organizations. Three concern direction and data: a clear and communicated position on AI, healthy
 data ecosystems, and internal data accessible to AI. Four concern ways of working: strong version
 control, small batches, a focus on users, and quality internal platforms. The research reports that
-these conditions amplify the benefits of AI. One finding
-deserves attention: without a focus on users, AI adoption can have a negative effect on team
-performance. The study covers software teams, so its use elsewhere is an analogy.
+these conditions amplify the benefits of AI. One finding deserves attention: without a focus on
+users, AI adoption can have a negative effect on team performance. The study covers software teams,
+so its use elsewhere is an analogy.
 
 **Why it is needed.** The finding supports a more general point: AI tends to amplify what an
 organization already is. A well-run process gains speed, and a confused one produces confusion
@@ -270,10 +269,10 @@ problem.
 
 **Example.** The retailer's first questionnaire went to eleven managers and returned an average of
 2.9. The enterprise AI architect then visited nine uses and asked for evidence. For evaluation,
-managers had claimed level 3. Of three elevated uses taken at random, one had a test set, one had a
-spreadsheet with ten questions, and one had nothing. The level was recorded as 1. The manager
-responsible thanked the architect. She had asked for an evaluation role in two successive budgets,
-and now had a reason that others could see.
+managers had claimed level 3. Of three elevated uses taken at random, none had a test set. One had a
+spreadsheet with ten questions, one had notes from a demonstration, and one had nothing. The level
+was recorded as 1. The manager responsible thanked the architect. She had asked for an evaluation
+role in two successive budgets, and now had a reason that others could see.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Maturity as a competition. The enterprise announces that it will reach level 4 by the end of the
@@ -394,9 +393,9 @@ region is enough to learn, and it asks far less of the foundations.
 **Example.** The retailer tested its order assistant for readiness. The order and stock data were
 ready. Knowledge was not: 140 documents described returns, delivery and refunds, and several
 contradicted each other. The team did not wait for all of them to be repaired. It began with order
-status and delivery questions, which depended on data alone, and which made up most contacts.
-Customer operations consolidated the returns policies in the meantime. The first topic was released
-ten weeks earlier than the original plan had foreseen.
+status and delivery questions, which depended mostly on data, and which made up most contacts.
+Customer operations consolidated the returns policies in the meantime. The first topic was now
+planned ten weeks earlier than before.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Readiness for everything. The enterprise decides that all its data must be clean before AI can
@@ -436,7 +435,7 @@ date. Permission to stay where one is, stated openly. Consider an enterprise wit
 uses. A reasonable target is three capabilities at level 4, most at level 3 and some at level 2.
 
 **Why it is needed.** Each additional level costs more than the previous one and brings less. An
-enterprise with 47 systems does not need the audit apparatus of an international bank. Saying so
+enterprise with 47 AI uses does not need the audit apparatus of an international bank. Saying so
 protects the budget. It also makes the high targets believable, since they are visibly chosen.
 
 ### 3.4.2 Describing Gaps
@@ -510,11 +509,12 @@ products change, and an inventory decays with every supplier release. An enterpr
 only once keeps a photograph of its best moment and mistakes it for a mirror.
 
 **Example.** The retailer identified ten gaps and closed them in three waves. The first wave
-contained notice clauses for supplier features, evaluation for customer-facing uses, and ownership
-of customer policies. All three served the order assistant, and one also reduced the legal exposure
-in human resources. A proposal to begin with a feature store was moved to the third wave. Only
-forecasting would have used it, and forecasting was working well enough. The data science lead
-disagreed in writing, and the note was kept with the decision.
+contained the model gateway, evaluation for customer-facing uses, ownership of customer policies and
+notice clauses for supplier features. The notice clauses began when the first of the other three was
+finished, so that no more than three ran together. The first three served the order assistant, and
+the notice clauses reduced the legal exposure in human resources. A proposal to begin with a feature
+store was moved to the third wave. Only forecasting would have used it, and forecasting was working
+well enough. The data science lead disagreed in writing, and the note was kept with the decision.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The target without a customer. A capability is raised because the model shows a higher level, and no
@@ -674,8 +674,8 @@ external budget, to deliver a profile that could carry an investment decision.
 | Review evidence in nine uses | Direct link to real obstacles | Chosen: affordable, and it taught the teams the method |
 
 **Outcome.** The architect took nine uses: both high-risk ones, four elevated and three minimal. For
-each claimed level the architect asked for one case.
-The table shows the profile. The average fell from 2.9 to 1.8.
+each claimed level the architect asked for one case. The table shows the profile. The average fell
+from 2.9 to 1.8.
 
 | Capability | Claimed | Evidenced | Target in 18 months | First increment |
 | :--- | :--- | :--- | :--- | :--- |

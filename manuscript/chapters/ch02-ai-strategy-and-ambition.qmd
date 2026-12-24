@@ -332,8 +332,10 @@ constraint that no model can remove.
 
 ### 2.3.3 Point, Application and System Solutions
 
-**Definition.** In *Power and Prediction*, the same authors contrast two kinds of solution. One
-improves a decision in isolation; a system solution also requires changing the related decisions.
+**Definition.** In *Power and Prediction*, the same authors distinguish three kinds of solution. A
+point solution improves an existing decision. An application solution makes a new decision possible.
+Both can be adopted without changing the system around them. A system solution creates value only
+when related decisions change too.
 
 **Purpose.** The distinction explains why many successful pilots produce no visible business result.
 
@@ -342,9 +344,9 @@ difficulty.
 
 | Kind | Example | What else must change |
 | :--- | :--- | :--- |
-| Improve one decision | Better forecast shown to the same planner | Almost nothing |
-| New application of the prediction | Automatic order proposals for each store | Planner role, order tool, exception rules |
-| Changed system of decisions | Supplier contracts, store layout and delivery rhythm follow the forecast | Contracts, logistics, store work, incentives |
+| Point: improve one decision | Better forecast shown to the same planner | Almost nothing |
+| Application: a new decision | Daily order proposals for small stores, which had none | Little: a new tool and simple exception rules |
+| System: changed decisions together | Supplier contracts, store layout and delivery rhythm follow the forecast | Contracts, logistics, store work, incentives |
 
 **Why it is needed.** An organization can celebrate twenty point solutions and see no movement in
 its results, because the surrounding system absorbs each gain. Strategy should name the one or two
@@ -518,7 +520,7 @@ platform. It built the order assistant, because no product could use its Orders 
 For forecasting it kept its own model and bought the infrastructure. Finance and workforce
 scheduling took the AI features of their suites. It chose to *wait* on an open shopping assistant
 that recommends products, with two triggers: a stock view that covers 80% of online orders, and an
-evaluation method for recommendations. The marketing director watched the triggers and reported
+evaluation method for recommendations. The marketing director was to watch the triggers and report
 twice a year.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -579,8 +581,8 @@ the reason, the owner, the way to check it and the route to an exception. Red li
 approved by the board, because they renounce value on purpose.
 
 **Why it is needed.** Unspoken red lines surface at the end of a project, when a director says "we
-would never do that". The team has then lost months, and the reason sounds like a
-whim. A short list, published early, costs one uncomfortable meeting.
+would never do that". The team has then lost months, and the reason sounds like a whim. A short
+list, published early, costs one uncomfortable meeting.
 
 ### 2.5.3 From Principle to Control
 

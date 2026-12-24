@@ -129,7 +129,7 @@ three kinds. Some remain the same for AI, some must be adapted and some are new.
 | Standard | Contribution | Chapter |
 | :--- | :--- | :--- |
 | ISO/IEC 38507:2022 | Duties of the governing body | 9 |
-| ISO/IEC 23894:2023 | Risk management for AI | 12 |
+| ISO/IEC 23894:2023 | Risk management for AI | 13 |
 | ISO/IEC 42005:2025 | Impact assessment | 13 |
 | ISO/IEC 5338:2023 | Life cycle processes | 20 |
 | ISO/IEC 42006:2025 | Requirements for certification bodies | 21 |
@@ -211,7 +211,7 @@ develop, buy and use AI.
 Red lines. Duties of every employee, on half a page: register, use approved tools, protect data,
 check results, report problems. Roles and escalation. The relation to security, privacy and conduct
 policies. An owner and a review date. Details such as lists of tools belong in annexes that change
-more often. Policies as controls are treated in Chapter 13.
+more often. Policies as controls are treated in Chapter 14.
 
 **Why it is needed.** An employee wants to know at four in the afternoon whether a customer's letter
 may be placed in an assistant. A policy about "human-centred innovation" does not help. Test every
@@ -392,11 +392,12 @@ whether the measure lasted. Chapter 21 describes assurance in detail.
 performed, with a click for every case. Only a test shows whether anybody is still reading. The
 third question is inconvenient, and it is the one that protects people.
 
-**Example.** The retailer's own list of controls had 52 entries, collected from security, privacy
-and AI. The comparison with Annex A gave a mixed picture. Thirty-one of the 38 reference controls
-were covered, four partly and three not at all. All three concerned information for others: external
-reports of problems, communication of incidents to users and documentation for the franchise stores.
-The team also found nine own controls without any connection to a risk. Six of them were abolished.
+**Example.** The retailer's controls relevant to AI had 52 entries, drawn from its list for security
+and privacy and from the first AI rules. The comparison with Annex A gave a mixed picture.
+Thirty-one of the 38 reference controls were covered, four partly and three not at all. All three
+concerned information for others: external reports of problems, communication of incidents to users
+and documentation for the franchise stores. The team also found nine own controls without any
+connection to a risk. Six of them were abolished.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Annex A as a work plan. The project starts with control A.2.2 and ends with the last one. Every
@@ -542,7 +543,7 @@ Choose the approach if the enterprise is a provider of high-risk systems.
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | Apply EN 18286 | New system, European market | Presumption for Article 17; other articles need separate proof |
-| Extend an existing sector quality system | Medical, machinery or similar products | Uses certified processes; gaps must be shown and closed |
+| Extend an existing sector quality system | Medical devices or other products under Annex I, Section A | Uses certified processes; gaps must be shown and closed |
 | Own system without the standard | Special circumstances | Freedom; full burden of proof |
 :::
 
@@ -607,8 +608,7 @@ standards and laws that it serves.
 evidence. Links to requirements in ISO/IEC 27001, ISO/IEC 42001, privacy law and the AI Act. A
 judgement on how completely each requirement is fulfilled, since similar words do not guarantee
 similar meaning. A process for changes in the standards. The *Enterprise Architecture Handbook*
-describes
-frameworks of this kind in {EA:15.5}.
+describes frameworks of this kind in {EA:15.5}.
 
 **Why it is needed.** Access control for a training data set is examined by security, privacy and AI
 auditors. With separate lists, the owner explains it three times. With one list, the owner explains

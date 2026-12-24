@@ -154,8 +154,7 @@ in the version that was current in December
   Purposes*. CEN and CENELEC.
 - ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
   Requirements for AI Models and Systems*. 2025.
-- European Commission. *Code of Practice on Marking and Labelling of AI-Generated Content*. June
-  2026.
+- European Commission. *Code of Practice on Transparency of AI-Generated Content*. June 2026.
 - European Commission. *Draft Guidelines on the Classification of High-Risk AI Systems*. May 2026.
 - European Commission. *Guidelines on the Transparency Obligations under Article 50 of the AI Act*.
   C(2026) 5054 final, July 2026.
@@ -199,7 +198,7 @@ in the version that was current in December
   Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.
 - National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial
   Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
-- National Institute of Standards and Technology. *NIST Privacy Framework*, version 1.0. 2020.
+- National Institute of Standards and Technology. *NIST Privacy Framework*, version 1.1. 2026.
 - National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public
   draft, December 2026.
 - OECD. *OECD Framework for the Classification of AI Systems*. OECD Digital Economy Papers, No. 323,
@@ -209,8 +208,8 @@ in the version that was current in December
 - Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
 - Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
   elements (Cyber Resilience Act).
-- Republic of Korea. *Framework Act on the Development of Artificial Intelligence* (AI Basic Act),
-  in force since January 2026.
+- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
+  of Trust* (AI Basic Act), in force since January 2026.
 - Slattery, P. et al. *The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy
   of Risks from Artificial Intelligence*. MIT, 2024.
 - State of Colorado. *Senate Bill 26-189*, 2026, replacing *Senate Bill 24-205*.
@@ -269,7 +268,7 @@ in the version that was current in December
 - Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.
 - The Open Group. *The TOGAF Standard, 10th Edition*. 2022.
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
-  Platforms*. O'Reilly Media, 2024.
+  Platforms*. O'Reilly Media, 2023.
 - UK Department for Science, Innovation and Technology. *Code of Practice for the Cyber Security of
   AI*. 2025.
 

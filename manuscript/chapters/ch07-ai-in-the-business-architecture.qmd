@@ -185,8 +185,7 @@ outside.
 
 **What it includes.** Raja Parasuraman, Thomas Sheridan and Christopher Wickens divided automation
 in 2000 into four functions: gathering information, analysing it, deciding and acting. Each of the
-four can be automated to a different degree. For portfolio purposes, five levels
-are sufficient.
+four can be automated to a different degree. For portfolio purposes, five levels are sufficient.
 
 | Level | The system | The person | Example |
 | :--- | :--- | :--- | :--- |
@@ -658,12 +657,12 @@ Choose the main fallback for a critical AI use.
 ## 7.6 Worked Example — Redesigning Customer Order Service {#sec-redesigning-order-service}
 
 **Context and constraints.** The strategy had chosen the ambition *redesign* for order service, and
-the assistant had been funded (Chapter 4). The head of customer service led about 230 agents, who
-answered 600,000 contacts a year. The first project plan added the assistant in front of the
-existing process. Everything behind it remained: six queues, three approval steps for refunds and a
-target of six minutes per contact. The chief operating officer asked for a redesign of the flow
-within ten weeks and without additional staff. Works council representatives took part from the
-first day.
+the assistant had been funded (Chapter 4). The head of customer service led about 230 agents. They
+answered about 2.6 million contacts a year, of which 600,000 concerned orders. The first project
+plan added the assistant in front of the existing process. Everything behind it remained: six
+queues, three approval steps for refunds and a target of six minutes per contact. The chief
+operating officer asked for a redesign of the flow within ten weeks and without additional staff.
+Works council representatives took part from the first day.
 
 **Alternatives considered.** Three designs were compared on the same 400 real cases.
 
@@ -682,7 +681,7 @@ simplest solution.
 | Where is my order? | 45% | Message before the question; assistant answers the rest | 1 Informs |
 | Return and refund | 22% | One conversation; refund starts when the parcel is scanned | 4 Acts up to 20 euros |
 | Change or cancel | 17% | Assistant acts until the order is packed | 4 Acts within limits |
-| Damaged or missing item | 10% | Person decides, assistant collects facts and photos | 3 Acts after approval |
+| Damaged or missing item | 10% | Assistant collects facts and photos and prepares the solution; a person approves it | 3 Acts after approval |
 | Other and sensitive topics | 6% | Straight to a person | None |
 
 Three approval steps for refunds became one limit and one weekly sample. Six queues became two, one
@@ -696,9 +695,10 @@ received the same knowledge base, so that customers heard the same answer in eve
 **Costs and measures.** The redesign itself took nine weeks and about 140 working days, most of them
 from customer service. Messages before the question reduced contacts by 8%, or 48,000 a year. The
 median time from a return request to the refund fell from four days to one. The share of customers
-who needed a second contact fell from 27% to 16%. Average handling time for agents rose from six to
-nine minutes, as expected for harder cases. Satisfaction among agents rose slightly in the yearly
-survey, and the number who wanted to leave the team fell.
+who needed a second contact for one matter, over the whole flow, fell from 27% to 16%. For order
+contacts, the average handling time of agents rose from six minutes to six and a half. The short
+contacts had gone to the assistant, and the business case had valued them as short. Satisfaction
+among agents rose slightly in the yearly survey, and the number who wanted to leave the team fell.
 
 **Failure scenario.** On a Saturday in the second peak season, the model supplier was unavailable
 for three hours. The fallback was one line in the plan: "transfer to agents". Seasonal hiring had

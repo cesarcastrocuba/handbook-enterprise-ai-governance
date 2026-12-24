@@ -49,8 +49,7 @@ success unnecessary.
 **What it includes.** Five elements: the change in work, the measure, the baseline, the expected
 range and the date of the check. For example: "The assistant will answer delivery questions. Six
 months after release, contacts handled by staff will fall from 50,000 a month to at most 42,000".
-The hypothesis also names what must not get worse, such as complaints or repeat
-contacts.
+The hypothesis also names what must not get worse, such as complaints or repeat contacts.
 
 **Why it is needed.** "The assistant will improve customer service" cannot fail, so it teaches
 nothing. A statement that can fail focuses the experiment, the monitoring and the decision to
@@ -266,8 +265,7 @@ before the money is needed.
 each. The use record showed a different sum. Agents needed 25 seconds to check each summary, and one
 person maintained the categories. The privacy assessment had to be repeated, because recordings
 would serve a new aim. Total cost was 19 cents per usable summary. The benefit was still higher,
-because
-writing by hand took 70 seconds. The use was approved with the higher figure, and nobody was
+because writing by hand took 70 seconds. The use was approved with the higher figure, and nobody was
 surprised later.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -320,9 +318,10 @@ costs.
 
 **What it includes.** The calculation, which needs only the recurring cost, the value per successful
 result and the volume. Suppose that a use costs 100,000 euros a year, that each successful case is
-worth 2 euros, and that 200,000 cases arrive. It must succeed in 25% of them. The next questions
-follow naturally. Has any test reached this rate? How far is the expected rate from it? What happens
-if the price per case doubles?
+worth 2 euros, and that 200,000 cases arrive. It must succeed in 25% of them. This covers the
+recurring cost only; add the yearly share of the build cost to see when the investment itself is
+recovered. The next questions follow naturally. Has any test reached this rate? How far is the
+expected rate from it? What happens if the price per case doubles?
 
 **Why it is needed.** Decision-makers rarely have the background to judge whether a success rate of
 34% is good. They can judge at once whether 34% is far enough above 25%. The break-even point
@@ -374,8 +373,7 @@ process correctly, even if no model is deployed.
 
 **What it includes.** One page with the hypothesis, the range, the break-even point, the total cost
 and the alternatives. It also shows the risk tier with its main controls, the stages and the owners.
-A
-sentence that begins with "We would stop if". An appendix for the calculation. The benefits owner
+A sentence that begins with "We would stop if". An appendix for the calculation. The benefits owner
 signs, because that person will have to deliver the result.
 
 **Why it is needed.** Long cases are read selectively, and each reader finds a different fact. The
@@ -543,9 +541,9 @@ hardware and AI features in products.
 **What it includes.** What remains the same: cost is price multiplied by quantity, and owners, tags
 and forecasts still matter. What differs, according to the FinOps Foundation's overview: new billing
 units such as tokens, frequent price changes, thin allocation data and scarce capacity. A far larger
-group of people outside IT also causes cost. Model choice also becomes a decision about cost
-and quality at the same time. The general FinOps practice is covered in *Cloud FinOps* by J.R.
-Storment and Mike Fuller.
+group of people outside IT also causes cost. Model choice also becomes a decision about cost and
+quality at the same time. The general FinOps practice is covered in *Cloud FinOps* by J.R. Storment
+and Mike Fuller.
 
 **Why it is needed.** Cloud cost teams know how to find idle servers. They cannot know whether a
 cheaper model still answers well. The new element is therefore a partnership: the person who sees
@@ -654,11 +652,12 @@ Choose how to buy model capacity.
 ## 4.6 Worked Example — Funding the Customer Service Assistant {#sec-funding-assistant}
 
 **Context and constraints.** The order assistant was the first focus use of the retailer's strategy.
-Customer service handled about 600,000 contacts a year on orders, deliveries and returns. A contact
-handled by a person cost 3.80 euros in full, of which 3.10 could actually be avoided, because
-buildings and management would remain. The first proposal, prepared with a supplier, promised to
-automate 50% of contacts and to save 1.14 million euros a year. It showed one cost line, 50,000
-euros for model use. The finance partner declined to bring it to the committee.
+Customer service handled about 600,000 contacts a year on orders, deliveries and returns. A simple
+contact, the kind that an assistant could resolve, cost 3.80 euros in full. Of this, 3.10 could
+actually be avoided, because buildings and management would remain. The first proposal, prepared
+with a supplier, promised to automate 50% of contacts and to save 1.14 million euros a year. It
+showed one cost line, 50,000 euros for model use. The finance partner declined to bring it to the
+committee.
 
 **Alternatives considered.** The team compared four options with the same method.
 
@@ -683,7 +682,9 @@ with the assistant.
 
 Model consumption, the only cost in the first proposal, was 11% of the total. Break-even followed
 directly. Resolving one contact was worth 3.10 euros, so the assistant had to resolve 25% of the
-600,000 contacts to cover its yearly cost. The committee saw three scenarios.
+600,000 contacts to cover its yearly cost. The volume was kept at 600,000, because growth in online
+sales was expected to replace what the messages would remove. Without that growth, break-even would
+be at 27%. The committee saw three scenarios.
 
 | Scenario | Share resolved | Yearly benefit | Yearly net |
 | :--- | ---: | ---: | ---: |
@@ -706,17 +707,20 @@ the knowledge base would also serve the agents' copilot.
 after the full release the assistant resolved 34% of order contacts, or 204,000 a year at that rate.
 The yearly benefit was therefore about 632,000 euros, the net about 162,000, and the cost per
 resolved contact 2.31 euros. The build would be paid back in a little under three years. Repeat
-contacts within seven days served as the counter-measure and remained at the earlier level.
+contacts within seven days in the assistant's own channels served as the counter-measure and
+remained at the earlier level.
 
 **Failure scenario.** Nine months after release, the finance partner compared the case with the
 accounts. Contacts had fallen as planned, and only about 40% of the calculated benefit had reached
-the budget. The head of customer service had used the free hours to answer difficult cases more
-carefully. That was a sensible choice, and nobody had been asked to make it openly. The case had
-named a system owner and a sponsor, but no benefits owner. The committee then settled the matter.
-Sixty percent of the released time would reduce seasonal hiring, and forty percent would shorten
-waiting times. Both effects were written into the staffing plan. Since then, no use at the retailer
-passes the funding decision without a benefits owner and a sentence on what will happen with
-released time.
+the budget. That was 253,000 euros against a running cost of 470,400, so in the accounts the use
+cost more than it returned. The head of customer service had used the free hours to answer difficult
+cases more carefully. That was a sensible choice, and nobody had been asked to make it openly. The
+case had named a system owner and a sponsor, but no benefits owner. The committee then settled the
+matter. Sixty percent of the released time would reduce seasonal hiring, and forty percent would
+shorten waiting times. Both effects were written into the staffing plan. The first brings about
+379,000 euros a year. The remaining gap of about 91,000 is what the committee now pays, knowingly,
+for shorter waiting times. Since then, no use at the retailer passes the funding decision without a
+benefits owner and a sentence on what will happen with released time.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — AI Value, Economics and Funding"}
 - [ ] The value hypothesis names the measure, baseline, range, date and what must not get worse.

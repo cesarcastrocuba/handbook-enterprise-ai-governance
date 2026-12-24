@@ -12,10 +12,9 @@ No enterprise can follow this by reading headlines. It needs a method that trans
 roles, duties, dates and controls for each use. This chapter describes that method with the European
 Union as the main case. It explains the AI Act and its amended timetable, and the roles along the
 value chain. It connects them with data protection and with the rules on liability and consumers. It
-then looks
-beyond Europe. The final example builds the retailer's applicability matrix. The chapter reflects
-the law as of December 2026. It is an orientation for architects and managers, and it does not
-replace legal advice.
+then looks beyond Europe. The final example builds the retailer's applicability matrix. The chapter
+reflects the law as of December 2026. It is an orientation for architects and managers, and it does
+not replace legal advice.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Nobody can say which AI rules apply to which uses, and from which date.
@@ -74,7 +73,8 @@ enterprises, three deserve attention: manipulation that causes significant harm,
 vulnerability and inference of emotions in the workplace or in education, except for medical or
 safety reasons. The 2026 amendments added prohibitions on systems that generate intimate images
 without consent and child sexual abuse material, applicable from 2 December 2026. The highest level
-of fines applies: up to 35 million euros or 7% of worldwide turnover.
+of fines applies: up to 35 million euros or 7% of worldwide yearly turnover, whichever is higher.
+For smaller companies, the lower of the two is the limit.
 
 **Why it is needed.** No enterprise plans to buy a prohibited system. It receives one as a function
 of a product that has other purposes. Software for call centres that rates the mood of agents is a
@@ -110,7 +110,8 @@ supplier's written reasoning in its files.
 
 **What it includes.** The table summarizes the dates as of December 2026. The amendments postponed
 the duties for high-risk systems. They did not postpone the prohibitions, the literacy provision or
-the general transparency duties.
+the general transparency duties. They also moved machinery to Section B of Annex I. AI in machinery
+now follows machinery law, which a delegated act will extend.
 
 | Date | What applies |
 | :--- | :--- |
@@ -119,7 +120,7 @@ the general transparency duties.
 | 2 August 2026 | Transparency duties in Article 50, general application |
 | 2 December 2026 | New prohibitions; marking of output for generative systems that were already on the market |
 | 2 December 2027 | High-risk systems listed in Annex III |
-| 2 August 2028 | High-risk systems in products under Annex I |
+| 2 August 2028 | High-risk systems in products under Annex I, Section A |
 
 **Why it is needed.** Outdated dates are widespread in presentations and project plans. A
 postponement of 16 months is also tempting. Supplier contracts signed today will still run in
@@ -139,8 +140,7 @@ downstream providers, a copyright policy and a summary of training content. Addi
 to models with systemic risk. The General-Purpose AI Code of Practice of July 2025 offers providers
 a voluntary way to demonstrate compliance. Its chapters cover transparency, copyright, and safety
 and security. An enterprise that only uses a model is not its provider. A substantial modification,
-such
-as very extensive further training, can change this.
+such as very extensive further training, can change this.
 
 **Why it is needed.** The documentation of the model provider is the raw material for the
 enterprise's own assessment. Ask whether a supplier has signed the code, and use the information
@@ -352,8 +352,8 @@ being.
 **What it includes.** A general prohibition with exceptions for contract, law and explicit consent.
 In these cases, there are safeguards such as human intervention and the right to contest. The Court
 of Justice decided the SCHUFA case (C-634/21) in December 2023. A score can itself be such a
-decision if a third party draws strongly on it. A nominal human confirmation therefore does
-not help. Proposals to amend Article 22 are under discussion in the European legislature and had not
+decision if a third party draws strongly on it. A nominal human confirmation therefore does not
+help. Proposals to amend Article 22 are under discussion in the European legislature and had not
 been adopted in December 2026.
 
 **Why it is needed.** Many processes place a person at the end so that the decision is not "solely
@@ -371,13 +371,13 @@ other assessments that an AI use requires.
 **What it includes.** The data protection impact assessment under Article 35 GDPR, required if a
 high risk is likely. For some deployers, the fundamental rights impact assessment under Article 27
 of the AI Act, which may refer to the former. The enterprise's own impact assessment. One
-description of the use as a common basis, followed by specific questions. The information of the
+description of the use as a common basis, followed by specific questions. Information from the
 provider as input. A result with measures, and not only with a signature. Chapter 13 describes the
 method.
 
-**Why it is needed.** Three teams describe the same system in three ways. One assumes that names are
-removed from the prompts, and another describes their use. Contradictions of this kind are found by
-authorities more quickly than by the enterprise. A common description removes them.
+**Why it is needed.** One team assumes that names are removed from the prompts, and another
+describes their use. Authorities find such contradictions more quickly than the enterprise does. A
+common file, described in Section 13.4.4, removes them.
 
 ### 11.3.5 Models and Suppliers
 
@@ -431,7 +431,7 @@ section covers rules that are often discovered late, because they do not contain
 **Definition.** Responsibility for statements means that an enterprise answers for what its AI tells
 customers, as it does for every other statement in its name.
 
-**Purpose.** It protects customers who rely on the information of the enterprise.
+**Purpose.** It protects customers who rely on what the enterprise tells them.
 
 **What it includes.** General rules of contract, information duties and compensation. A well-known
 case is *Moffatt v. Air Canada* of February 2024. A tribunal in British Columbia ordered the airline
@@ -525,8 +525,7 @@ can be fatal. Bringing them together for one hour per use in the upper tiers is 
 **Example.** The retailer's product text generator had passed the AI review as a minimal use. In a
 sample of 400 texts, the consumer law specialist found 14 statements that would have needed proof.
 Among them were "dermatologically tested" and "the most sustainable choice". The supplier data did
-not
-contain any of them. The model had learned that such sentences belong to product texts. The team
+not contain any of them. The model had learned that such sentences belong to product texts. The team
 added a list of claims that need evidence, and the generator now marks them for a human editor. The
 use was moved to the elevated tier for cosmetics and food.
 
@@ -568,8 +567,8 @@ Korea's law also addresses conduct abroad that affects users in the country. Rem
 applicants from abroad are easily overlooked.
 
 **Why it is needed.** A European retailer that advertises one remote position worldwide may face the
-rules of a city that it has never visited. This does not call for fear of all laws of the
-world. It calls for one question in the register: in which countries are the affected people?
+rules of a city that it has never visited. This does not call for fear of all laws of the world. It
+calls for one question in the register: in which countries are the affected people?
 
 ### 11.5.2 The United States
 
@@ -626,8 +625,8 @@ legal systems.
 The Framework Convention on Artificial Intelligence of the Council of Europe (CETS No. 225), opened
 for signature in September 2024. It addresses states and not companies. The European Union consented
 to be bound by it in May 2026. In autumn 2026, the convention still lacked the ratifications
-necessary for entry into force. International standards such as ISO/IEC 42001 and
-frameworks such as the NIST AI RMF.
+necessary for entry into force. International standards such as ISO/IEC 42001 and frameworks such as
+the NIST AI RMF.
 
 **Why it is needed.** The terms of these documents reappear in laws, contracts and audits. Whoever
 builds internal rules on them has fewer translations to make. Principles alone are not enough for a
@@ -677,7 +676,7 @@ Choose the standard for uses in several countries.
 
 **Context and constraints.** The retailer's legal department had written 19 opinions on AI in one
 year. Each was correct, and the average length was 14 pages. Teams still asked the same question:
-what do we have to do? The governance board requested one overview for all 47 systems that a product
+what do we have to do? The governance board requested one overview for all 47 uses that a product
 manager could understand. It had to be ready before the budget round, in ten weeks. The legal
 department could contribute 25 days.
 
@@ -698,7 +697,7 @@ rules, and the owners maintain the facts. The extract shows four uses.
 | :--- | :--- | :--- | :--- | :--- |
 | Candidate ranking | Deployer, high-risk | Information, supervision, logs; GDPR; equal treatment | Partly now, high-risk duties 2 December 2027 | Notice, trained recruiter, yearly fairness test |
 | Order assistant | Provider and deployer | Notice of AI; consumer law; GDPR | Now | Notice at start, answers from policy, hand-over |
-| Product texts | Deployer | Consumer law; copyright | Now | List of claims, editor |
+| Product texts | Provider and deployer | Consumer law; copyright; marking of generated text unless an exception applies (Article 50) | Now; marking 2 December 2026 | List of claims, editor, check of marking |
 | Demand forecast | Own system, minimal | Literacy | Now | Training of planners |
 
 The rules contained 38 duties from eleven laws. They led to only 21 different controls, because many
@@ -785,8 +784,8 @@ does the system produce?
 - Council of Europe. *Framework Convention on Artificial Intelligence and Human Rights, Democracy
   and the Rule of Law* (CETS No. 225). 2024.
 - State of Colorado. *Senate Bill 26-189*, 2026, replacing *Senate Bill 24-205*.
-- Republic of Korea. *Framework Act on the Development of Artificial Intelligence* (AI Basic Act),
-  in force since January 2026.
+- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
+  of Trust* (AI Basic Act), in force since January 2026.
 - Directive (EU) 2019/882 on the accessibility requirements for products and services (European
   Accessibility Act).
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
