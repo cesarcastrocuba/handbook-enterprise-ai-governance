@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ p [label="Principles\n2 to 3 years"]; s [label="Strategy\nyearly"]; r [class="focal", label="Roadmap\nevery 6 months"]; f [label="Portfolio\nquarterly"]; w [label="Work\nweeks"]; t [label="Assumptions\nand triggers"];
+ p -> s; s -> r; r -> f; f -> w; w -> t [style=dashed, constraint=false]; t -> s [style=dashed, constraint=false]; {rank=same; r t}
+}

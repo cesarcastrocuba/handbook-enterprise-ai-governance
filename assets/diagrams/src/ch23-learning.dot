@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ e [label="Incident, experiment,\nreview"]; c [label="Half a page\nsituation, cause,\nrecommendation"]; d [class="focal", label="Changed default\ntechnology, check,\ntemplate, clause"]; n [label="New team\nwithout the history"]; r [label="Error is\nnot repeated"]; o [label="Experience\nof others"];
+ e -> c; c -> d; d -> n; n -> r; o -> c [style=dashed, constraint=false]; {rank=same; c o}
+}

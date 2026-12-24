@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ d [class="focal", label="Decision\nwho, when"]; q [label="Question"]; m [label="Measure\nwith definition"]; t [label="Target or\nthreshold"]; s [label="Source\nregister, gateway,\nevaluation"]; a [label="Action"];
+ d -> q; q -> m; m -> t; t -> a; s -> m [constraint=false]; {rank=same; m s} a -> d [style=dashed, constraint=false];
+}

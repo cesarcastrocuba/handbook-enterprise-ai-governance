@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ subgraph cluster_s { label="Changes quickly"; m [label="Models"]; p [label="Prompts"]; f [label="Products and\nframeworks"]; }
+ l [class="focal", label="Thin layer\ngateway, contracts,\ninterfaces"];
+ subgraph cluster_d { label="Keeps its value"; t [label="Test cases"]; k [label="Knowledge\nwith owners"]; j [label="Limits, roles,\njudgement"]; }
+ m -> l; p -> l; f -> l; l -> t; l -> k; l -> j;
+}

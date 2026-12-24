@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ a [label="State 1 Reliable\nmonth 9"]; b [label="State 2 Connected\nmonth 21"]; c [label="State 3 Open\nmonth 36, direction only"];
+ n [class="focal", label="Renewal line\n22% of capacity"]; m [label="Model versions,\nplatform, contracts"]; s [label="Change freeze\nbefore Christmas"];
+ a -> b [label="condition met"]; b -> c [label="condition met"]; n -> a [style=dashed, constraint=false]; m -> n; n -> s [style=dashed]; {rank=same; a n}
+}

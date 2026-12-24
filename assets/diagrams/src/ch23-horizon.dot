@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Signals\ntechnology, regulation,\nsuppliers, customers"]; q [class="focal", label="Which assumption\ndoes it change?"]; i [label="Ignore"]; o [label="Observe\nwith a date"]; t [label="Test\nown cases, days"]; a [label="Act\nwith a name"]; b [label="AI board\nfive a quarter"];
+ s -> q; q -> i; q -> o; q -> t; q -> a; o -> b; t -> b; a -> b;
+}

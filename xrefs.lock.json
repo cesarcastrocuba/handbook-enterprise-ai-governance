@@ -109,6 +109,11 @@
       "title": "15.6 Operational Resilience and Continuity",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-operational-resilience"
     },
+    "EA:16.4": {
+      "number": "16.4",
+      "title": "16.4 Transition Architectures",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch16-gap-analysis-roadmaps-and-transition-architectures.html#sec-transition-architectures"
+    },
     "EA:16.5": {
       "number": "16.5",
       "title": "16.5 Roadmap Formats and Communication",
@@ -173,6 +178,16 @@
       "number": "21.1",
       "title": "21.1 EA Maturity Models",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch21-measuring-enterprise-architecture.html#sec-ea-maturity"
+    },
+    "EA:21.2": {
+      "number": "21.2",
+      "title": "21.2 EA Performance Indicators",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch21-measuring-enterprise-architecture.html#sec-ea-indicators"
+    },
+    "EA:21.5": {
+      "number": "21.5",
+      "title": "21.5 Using Measures Without Gaming Them",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch21-measuring-enterprise-architecture.html#sec-measures-without-gaming"
     },
     "EA:22": {
       "number": "22",
@@ -308,6 +323,16 @@
       "number": "22.3",
       "title": "22.3 Compliance as Code and Continuous Control Monitoring",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch22-security-governance-compliance-and-regulation.html#sec-compliance-as-code"
+    },
+    "SEC:22.5": {
+      "number": "22.5",
+      "title": "22.5 Reporting to the Board",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch22-security-governance-compliance-and-regulation.html#sec-board-reporting"
+    },
+    "SEC:23.1": {
+      "number": "23.1",
+      "title": "23.1 Metrics, KPIs and Risk Indicators",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch23-measuring-and-evolving-security-architecture.html#sec-security-metrics"
     },
     "SEC:9.5": {
       "number": "9.5",

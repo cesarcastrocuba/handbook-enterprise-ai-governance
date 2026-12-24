@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ e [label="Exposure\ntiers, agents,\nconcentration"]; c [class="focal", label="Controls\nplanted errors,\nage of evidence"]; v [label="Events\nincidents, near misses,\ncomplaints"]; p [label="Picture of\nremaining risk"]; w [label="Confirmed value"]; d [label="Extend, improve,\nsimplify, end"];
+ e -> p; c -> p; v -> p; p -> d; w -> d;
+}

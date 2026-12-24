@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ t [label="Team target 45%"]; b [label="Button moved\nto a menu"]; n [class="focal", label="Solved without staff\n34% to 46%"]; r [label="Quarterly report"]; c [label="Customers go\nto the stores"]; k [label="Repeated contact\n9% to 21%"]; h [label="Corrected value\n37%"];
+ t -> b; b -> n; n -> r; b -> c; c -> k; k -> h; k -> r [style=dashed, label="missing signal", constraint=false];
+}
