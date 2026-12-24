@@ -9,11 +9,10 @@ An enterprise cannot protect people from systems that it does not know, and it c
 system the same attention. The inventory solves the first problem and the tiers solve the second.
 Both look like administration, and both fail for the same reason: they are completed once, praised
 and forgotten. This chapter treats them as instruments that are used every day. It defines what an
-inventory must record and how to find AI that nobody has reported. It separates two classifications,
-one that the law prescribes and one that the enterprise chooses for itself. It then shows how to
-keep both current when suppliers, models and purposes change. The final example follows the
-classification of the retailer's 47 AI uses, including the cases on which experienced people
-disagreed.
+inventory must record and how to find unreported AI. It separates two classifications, one that the
+law prescribes and one that the enterprise chooses for itself. It then shows how to keep both
+current when suppliers, models and purposes change. The final example follows the classification of
+the retailer's 47 AI uses, including the cases on which experienced people disagreed.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Several lists of AI systems exist, and they contradict each other.
@@ -75,9 +74,9 @@ assessments, evaluation results and approvals, which are linked and not copied.
 | Tier, date | Which controls are required, and since when? |
 | Status | Is it in test, in operation or retired? |
 
-**Why it is needed.** Every additional field costs time in every entry and in every update. Fields
-that nobody uses are filled with guesses, and guesses reduce trust in the other fields. An inventory
-with nine reliable facts is better than one with 80 uncertain ones.
+**Why it is needed.** Every additional field costs time in every entry and in every update. Unused
+fields are filled with guesses, and guesses reduce trust in the other fields. An inventory with nine
+reliable facts is better than one with 80 uncertain ones.
 
 ### 12.1.3 Models, Agents and Dependencies
 
@@ -192,8 +191,8 @@ in a conversation. Data protection and employee representation limit what may be
 per department are usually sufficient.
 
 **Why it is needed.** Employees sometimes do not know that a product uses AI. Network data know
-neither intentions nor purposes, and yet they show that 300 people use a service that nobody has
-approved. This is not a disciplinary matter. It is an unfulfilled need with 300 witnesses.
+neither intentions nor purposes, and yet they show that 300 people use an unapproved service. This
+is not a disciplinary matter. It is an unfulfilled need with 300 witnesses.
 
 ### 12.2.3 Procurement and Supplier Notes
 
@@ -227,9 +226,9 @@ on the first day. Publication of the results in totals. Open interviews in depar
 text or data work.
 
 **Why it is needed.** Those who fear a warning will keep silent and continue. The survey then
-reports that nobody uses private tools, and everybody is satisfied. A reported private use, by
-contrast, contains three valuable pieces of information: a real task, a motivated employee and a
-risk that can be ended.
+reports no private tools at all, and everybody is satisfied. A reported private use, by contrast,
+contains three valuable pieces of information: a real task, a motivated employee and a risk that can
+be ended.
 
 ### 12.2.5 Estimating What Is Missing
 
@@ -323,7 +322,15 @@ the enterprise. If there is a match, an examination of the exceptions in Article
 natural persons excludes them. The assessment of the provider, requested in writing. The role of the
 enterprise. A decision by the legal department, and not by the project team. Reference to the
 version of the guidelines that was used, since the Commission's guidelines were still in draft at
-the end of 2026.
+the end of 2026. The table shows typical pairs from retail.
+
+| Use | In Annex III? | Reason |
+| :--- | :--- | :--- |
+| Ranking of applicants | Yes, point 4 | Selection of people; profiling excludes the exception |
+| Shifts by individual punctuality | Yes, point 4 | Tasks allocated by personal behaviour |
+| Hours per store from a forecast | No, with a review date | No data on individuals |
+| Credit check for purchase on invoice | Yes, point 5 | Creditworthiness of a person |
+| Detection of payment fraud | No | Point 5 excludes financial fraud detection |
 
 **Why it is needed.** This step contains real difficulty, because words like "intended to be used
 for" leave room. Two mistakes are possible. An overcautious classification wastes effort, and a
@@ -419,19 +426,19 @@ spelling aid.
 
 **Purpose.** They replace impressions with comparable questions.
 
-**What it includes.** Six dimensions, with one question each. The table shows the threshold for the
-elevated tier. The OECD Framework for the Classification of AI Systems of 2022 offers a wider set.
-It is ordered by people and planet, economic context, data and input, model, and task and output. It
-is a good source for the enterprise's own selection.
+**What it includes.** Six dimensions, each with thresholds for the two upper tiers. A use below all
+of them is minimal. The OECD Framework for the Classification of AI Systems of 2022 offers a wider
+set. It is ordered by people and planet, economic context, data and input, model, and task and
+output. It is a good source for the enterprise's own selection.
 
-| Dimension | Question | Elevated if |
-| :--- | :--- | :--- |
-| People | Who is affected, and how strongly? | Customers or employees notice an error |
-| Authority | What may the system do alone? | It acts or recommends to outsiders |
-| Data | Which data does it process? | Personal or confidential data |
-| Reversibility | Can an error be undone? | Only with effort or after days |
-| Scale | How many cases per day? | More than people can check |
-| Dependence | What happens if it fails? | A service is interrupted |
+| Dimension | Question | Elevated if | High-risk if |
+| :--- | :--- | :--- | :--- |
+| People | Who is affected, and how strongly? | An error costs customers or employees effort or money | Access to work, income, health or essential services depends on it |
+| Authority | What may the system do alone? | It acts or recommends to outsiders | Serious effects occur before a person can intervene |
+| Data | Which data does it process? | Customer or personnel records, trade secrets | Special categories, or profiles used to judge people |
+| Reversibility | Can an error be undone? | Only with effort or after days | Not for the affected person |
+| Scale | How many cases per day? | More than people can check | Never alone; it strengthens other answers |
+| Dependence | What happens if it fails? | A service is interrupted | Safety is endangered |
 
 **Why it is needed.** Without dimensions, the tier depends on who is sitting at the table. A sceptic
 sees danger, and an enthusiast sees a tool. Six questions do not remove judgement. They ensure that
@@ -610,7 +617,7 @@ be able to explain what the system did. Deleting the entry deletes the memory.
 day, the list of differences contained 17 lines. Eleven were old test accounts. Four were uses with
 a new model version. Two were unknown: a developer had connected a private project, and a pilot that
 had been "ended" ten months earlier was still translating product texts for a partner. The pilot had
-cost 9,300 euros since then, and nobody had missed the money.
+cost 9,300 euros since then, and the invoices had been paid without a question.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The yearly campaign. In November, 47 owners receive a spreadsheet. In December, 30 have answered, of

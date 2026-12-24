@@ -127,8 +127,11 @@ examples.
 **What it includes.** Order of attempts: better instructions, better sources, another model and only
 then adaptation. Good reasons: fixed style, special terms, smaller and faster model for a frequent
 task. Consequences: own test and renewal with each new base version, binding to the provider, data
-in the model. In law, a changed model can lead to additional duties. Article 25 of the AI Act names
-cases in which a deployer becomes a provider. Chapter 11 describes the roles.
+in the model. Two legal questions must be kept apart. Article 25 of the AI Act names cases in which
+a deployer becomes the provider of a high-risk system. For general-purpose models, the Commission's
+guidelines of July 2025 use an indicative threshold. An adaptation makes the enterprise a model
+provider only if it uses more than a third of the original training compute. Ordinary adaptation
+stays far below this. Chapter 11 describes the roles.
 
 **Why it is needed.** Adaptation sounds like quality and ownership. In fact, it creates a product
 that must be maintained. When the provider retires the base model, the work begins again. A use
@@ -195,8 +198,9 @@ regard to the intended uses.
 purpose, known limits, evaluation, training data in summary. For general-purpose models in the EU,
 providers must supply documentation to those who integrate them. The General-Purpose AI Code of
 Practice of July 2025 contains a form for this, and it covers transparency, copyright and, for the
-largest models, safety. Test of attack resistance. Speed under load. Behaviour of successive
-versions. The result is an entry in the catalogue with conditions.
+largest models, safety. The Commission has been able to enforce these duties since 2 August 2026.
+Test of attack resistance. Speed under load. Behaviour of successive versions. The result is an
+entry in the catalogue with conditions.
 
 **Why it is needed.** Presentations show what a model can do. For approval, it matters what it
 cannot do. The retailer's most useful question to providers was: "In which tasks do your customers
@@ -260,8 +264,8 @@ each review: continue, set conditions, reduce or leave.
 
 **Why it is needed.** The examination before the purchase describes one day. AI suppliers change
 their products monthly. One of the retailer's suppliers altered its list of subcontractors three
-times in a year. The third change moved processing to another country. An automatic message to a
-mailbox that nobody read had announced it correctly.
+times in a year. The third change moved processing to another country. An automatic message to an
+unread mailbox had announced it correctly.
 
 **Example.** Two providers applied to supply the software for call summaries. The first had a
 complete questionnaire, two certificates and a well-known name. The second was small and left 14
@@ -288,9 +292,9 @@ Decide how to deal with a supplier who does not disclose important information.
 
 ## 18.3 Contracts and Service Terms {#sec-contracts-service-terms}
 
-Many AI services are used under standard terms that nobody has read completely. For important uses,
-this is not enough. This section explains the clauses that make a difference in practice. The
-wording is the task of lawyers.
+Many AI services are used under standard terms that were accepted unread. For important uses, this
+is not enough. This section explains the clauses that make a difference in practice. The wording is
+the task of lawyers.
 
 ![Figure 18.3 — Contract subjects along the life of an AI service](../../assets/diagrams/rendered/ch18-contract.png){#fig-18-3 width="100%"}
 
@@ -452,9 +456,9 @@ Limits set by the board, for example: no more than half of the critical uses wit
 alternative. A yearly report with the development.
 
 **Why it is needed.** Concentration is not wrong in itself. It brings better prices, deeper
-knowledge and simpler operation. It becomes a problem when nobody has decided on it. The board
-should be able to say: "We know that these six uses stop when this provider fails, and we have a
-plan for four of them."
+knowledge and simpler operation. It becomes a problem when it was never decided. The board should be
+able to say: "We know that these six uses stop when this provider fails, and we have a plan for four
+of them."
 
 ### 18.4.3 Digital Sovereignty
 
@@ -492,8 +496,8 @@ year for critical uses.
 
 **Why it is needed.** Exit plans are written for the auditor and usually contain the sentence
 "change to an equivalent provider". Which one? With which data? The rehearsal shows the gaps. In the
-retailer's case, nobody could export the prompts from a supplier's interface, since the function did
-not exist.
+retailer's case, the prompts could not be exported from a supplier's interface, since the function
+did not exist.
 
 ### 18.4.5 The Relationship With Strategic Providers
 
@@ -557,10 +561,10 @@ which functions use AI, now or in the next twelve months? Functions with other n
 suggestions" or "insights". Entry in the register as a use of its own, not as a property of the
 product (Chapter 12). Responsible person: the product owner in the business.
 
-**Why it is needed.** Nobody approves embedded AI, because nobody introduces it. It appears on a
-Tuesday with an update. In the personnel system, a function for ranking applicants was active before
-anyone knew of its existence. The law does not distinguish whether a high-risk function was ordered
-or received as a gift.
+**Why it is needed.** Embedded AI passes no approval, because it is never formally introduced. It
+appears on a Tuesday with an update. In the personnel system, a function for ranking applicants was
+active before anyone knew of its existence. The law does not distinguish whether a high-risk
+function was ordered or received as a gift.
 
 ### 18.5.2 Deciding on Activation
 
@@ -698,9 +702,9 @@ worked with the manual mode that had been practised in October. The waiting time
 
 The cause was a network failure in one cloud region. The first provider operated its European
 service there. Provider B was obtained through a platform in the same region. In the selection,
-there had been a question about the location, and both had answered correctly: "in the EU". Nobody
-had asked for the region, and nobody had compared the answers. The evaluation matrix had 34 criteria
-for each provider and none for the combination of providers.
+there had been a question about the location, and both had answered correctly: "in the EU". The
+question about the region was missing, and so was a comparison of the two answers. The evaluation
+matrix had 34 criteria for each provider and none for the combination of providers.
 
 The retailer had B's access moved to a different region, which took one week and cost nothing. The
 second model in the first region remained as an additional option. Selection of an alternative now
@@ -750,6 +754,8 @@ failure and not after it.
 - UK Department for Science, Innovation and Technology. *Code of Practice for the Cyber Security of
   AI*. 2025.
 - European Commission. *The General-Purpose AI Code of Practice*. July 2025.
+- European Commission. *Guidelines on the Scope of the Obligations for General-Purpose AI Models*.
+  July 2025.
 - Regulation (EU) 2023/2854. *Data Act*. 2023.
 - Directive (EU) 2024/2853. *Directive on Liability for Defective Products*. 2024.
 - European Commission. *Proposal for a Cloud and AI Development Act*, COM(2026) 502. 3 June 2026.

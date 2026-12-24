@@ -59,7 +59,7 @@ collection is a source of questions and not a form to be completed.
 | Organization | No owner, no fallback, lost skills |
 
 **Why it is needed.** A workshop without structure finds eight variants of "the model makes
-mistakes". It overlooks that nobody can perform the task by hand any longer. Families direct
+mistakes". It overlooks that the staff can no longer perform the task by hand. Families direct
 attention to quiet subjects, and dependence and lost skills are usually the quietest.
 
 ### 13.1.2 Risks of Generative AI
@@ -206,7 +206,7 @@ data, volume and supervision. Two pages are enough, and most of the content come
 
 **Why it is needed.** Many disagreements about risk are disagreements about the context. One person
 thinks of the pilot with 20 users, and another of the entire customer base. The present process
-deserves particular honesty. It has errors as well, and nobody has measured them.
+deserves particular honesty. It has errors as well, and they were never measured.
 
 ### 13.2.3 Estimating With Evidence
 
@@ -244,6 +244,18 @@ levels with its risk function, and then leave them unchanged for some time.
 | 3 Serious | Lost opportunity, exposure of private data | Up to 5 million euros, authority involved |
 | 4 Severe | Loss of income, health or rights | Survival of a business area |
 
+The number of affected people then gives the risk level. Severity counts more than frequency.
+
+| Severity | Under 10 people a month | 10 to 1,000 | Over 1,000 |
+| :--- | :--- | :--- | :--- |
+| 1 Slight | Slight | Slight | Noticeable |
+| 2 Noticeable | Slight | Noticeable | Serious |
+| 3 Serious | Noticeable | Serious | Serious |
+| 4 Severe | Serious | Severe | Severe |
+
+The level decides who may accept the risk (Section 13.5.3). The limits are an example, and each
+enterprise sets its own.
+
 **Why it is needed.** On a purely financial scale, one wrongly rejected applicant costs nothing. The
 applicant would see that differently. If the scale has no place for this harm, no assessment can
 show it, however conscientious the team may be.
@@ -269,8 +281,9 @@ The depth can be increased when a first pass reveals surprises.
 customers" as unlikely. The evaluation lead tested the copilot with 1,200 real questions and found
 3.1% wrong answers. Agents noticed about two thirds of them. The remaining 1% meant roughly 380
 customers a month with wrong information. Severity was slight in most cases and serious in one
-category, statutory warranty. The treatment concentrated there: warranty answers now come from an
-approved text. The other categories stayed as they were, with a monthly check.
+category, statutory warranty. By the table above, that category was a serious risk and the others
+were slight ones. The treatment concentrated there: warranty answers now come from an approved text.
+The other categories stayed as they were, with a monthly check.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The coloured matrix as a result. Twelve points are distributed over a red, yellow and green field.
@@ -689,8 +702,9 @@ recruiters had assessed independently.
 
 The board approved the use for twelve months, for stores and logistics only. The conditions were a
 notice to applicants, a human decision on every rejection, a quarterly comparison of groups and a
-trained recruiter. The residual risk was written in one sentence: some suitable applicants would be
-placed in the lowest group, and the samples should find them.
+trained recruiter. In the comparison, a ratio below 0.90 is examined, and below 0.80 the use stops.
+The residual risk was written in one sentence: some suitable applicants would be placed in the
+lowest group, and the samples should find them.
 
 ![Figure 13.6 — The assessment of candidate screening from question to conditional approval](../../assets/diagrams/rendered/ch13-retailer-screening.png){#fig-13-6 width="100%"}
 
@@ -699,8 +713,8 @@ first answer took nine days instead of 23. The share of accepted offers rose fro
 quarterly comparison of the groups showed no significant differences. The figures looked excellent.
 
 **Failure scenario.** In the second quarterly review, the AI risk specialist asked for a number that
-nobody had reported: how many applications in the lowest group had actually been opened? The logs
-gave the answer. In the first month, it had been 94%. In the sixth, it was 22%. The recruiters
+was missing from the report: how many applications in the lowest group had actually been opened? The
+logs gave the answer. In the first month, it had been 94%. In the sixth, it was 22%. The recruiters
 selected all entries of the group and rejected them with one click. The system permitted this,
 because it had always permitted it. The random samples had been checked by the same recruiters,
 under the same pressure of time.
@@ -709,7 +723,11 @@ The assessment had stated that a person decides on every rejection. This was the
 both legally and ethically, and it was no longer true. In substance, about 2,400 people had been
 rejected by the system. The team stopped the group rejection on the same day and reopened the
 applications of the past eight weeks for positions that were still vacant. Of 640 applications
-examined again, 41 were invited, and 17 people were hired.
+examined again, 41 were invited, and 17 people were hired. For the other 1,760 people, the positions
+had been filled. They received a letter that explained the error and offered a review by a person
+for open positions. The data protection officer examined whether these had been automated decisions
+under Article 22 GDPR, and recorded the result and the reasons. The supplier was informed that its
+group function made such rejections possible.
 
 The approval was renewed with changes. The function for rejecting groups was removed. The groups are
 no longer shown in order: files from the lowest group appear at random between the others, without a

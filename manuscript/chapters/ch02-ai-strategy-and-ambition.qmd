@@ -217,9 +217,9 @@ table shows the form.
 | Consequence | Statement that helps nobody | Statement that settles cases |
 | :--- | :--- | :--- |
 | Harm to people | We take ethics seriously | No AI system decides alone on hiring, dismissal or access to credit |
-| Wrong information to customers | We aim for high accuracy | Below an agreed error rate per topic, or the topic goes to a person |
+| Wrong information to customers | We aim for high accuracy | Wrong policy answers stay below 0.5% of the daily sample per topic, or the topic goes to a person |
 | Loss of confidential data | Data protection is a priority | No personal data to a model without an approved contract |
-| Financial loss | We manage costs carefully | An agent may commit the enterprise up to a fixed amount per case and per day |
+| Financial loss | We manage costs carefully | An agent may commit at most 20 euros per case and 5,000 euros a day |
 | Missed opportunity | We must not fall behind | Up to 15% of the AI budget may go to experiments that can fail |
 
 **Why it is needed.** Without an appetite, every reviewer applies a private one. The cautious
@@ -642,10 +642,11 @@ that day. If it stops one, the principles need no further campaign.
 
 **Example.** The retailer adopted seven AI principles and four red lines. Two red lines came from
 the law. The other two were its own: no personalized prices, a rule that its data policy already
-contained, and no analysis of emotions in calls or stores. The second one was tested within five
-months. A supplier of call-centre software offered a mood score for each customer at no extra cost.
-The operations director turned it off in one afternoon, and referred to the page instead of asking
-for a meeting.
+contained, and no analysis of emotions in calls or stores. For employees at work, Article 5 of the
+AI Act already prohibits the second, apart from medical and safety reasons. The second one was
+tested within five months. A supplier of call-centre software offered a mood score for each customer
+at no extra cost. The operations director turned it off in one afternoon, and referred to the page
+instead of asking for a meeting.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Principles as public relations. The list is written by communications, published with a photograph
@@ -695,6 +696,16 @@ basic literacy and one approved writing tool. The page below is the strategy as 
 | Not now | Shopping assistant, store robots, AI in finance beyond the suite's own features |
 | Money | 60% focus capabilities, 25% foundations, 15% literacy and experiments |
 | Measures | Order contacts solved without staff; forecast error in fresh food; hours per product launch |
+
+The limits filled the back of the page. The five statements on risk were those of Section 2.2.3. The
+four red lines were short.
+
+| Red line: we do not | Source |
+| :--- | :--- |
+| Manipulate people or exploit their vulnerability | Article 5 of the AI Act |
+| Build face databases, or sort people by sensitive traits from biometric data | Article 5 of the AI Act |
+| Set prices by person | Own choice |
+| Analyse emotions in calls or stores | Own choice, and the law for employees at work |
 
 ![Figure 2.6 — The retailer's strategic choices and what each one ruled out](../../assets/diagrams/rendered/ch02-retailer-strategy.png){#fig-2-6 width="100%"}
 

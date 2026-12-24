@@ -126,7 +126,7 @@ A search for sensitive content before a collection is indexed. The controls for 
 in {SEC:14.5}, and the analysis of threats to privacy in {SEC:16.1}.
 
 **Why it is needed.** An index makes everything easy to find, including things that were safe only
-because nobody found them. Many enterprises learned this with their first general assistant. A
+because they were hard to find. Many enterprises learned this with their first general assistant. A
 folder with salary lists had been open to everybody for years. The assistant did not create the
 hole. It put a signpost in front of it.
 
@@ -139,8 +139,8 @@ with people from the business.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 First clean up everything. The enterprise decides that AI must wait until all data has been cleaned.
-The programme takes three years and has no measurable goal, because nobody knows which quality is
-needed for what. Clean the sources of the funded uses, in the order of the roadmap.
+The programme takes three years and has no measurable goal, because the uses never said which
+quality they need. Clean the sources of the funded uses, in the order of the roadmap.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -235,8 +235,8 @@ forgotten extracts.
 
 **Why it is needed.** AI experiments create copies like no other work. Six months after the end of a
 pilot, a file with customer conversations is still lying in a storage area. A request for deletion
-by a customer cannot be fulfilled if nobody knows of the copy. The register of uses helps here too:
-when a use ends, its copies end.
+by a customer cannot be fulfilled for an unknown copy. The register of uses helps here too: when a
+use ends, its copies end.
 
 ### 17.2.5 Feedback From Uses to Sources
 
@@ -263,7 +263,7 @@ notice was given four times, and nothing happened four times.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Contracts for everything. A programme writes contracts for 200 data sets, most of which have one
-consumer. The effort is immense, and nobody checks compliance. Begin where a use of an upper tier
+consumer. The effort is immense, and compliance is never checked. Begin where a use of an upper tier
 depends on data from another team. There, five promises with automatic checks are worth more than
 200 documents.
 :::
@@ -368,9 +368,10 @@ change of law. Removal that reaches indexes and stored answers. The previous ver
 archive, outside the search, for evidence. Measures: share of items within their review date, and
 time from change to correct answer.
 
-**Why it is needed.** Creating documents is satisfying, and removing them is nobody's task. In the
-retailer's service handbook, 38% of pages described processes that no longer existed. The assistant
-quoted them politely. Removal improved the quality of answers more than the addition of new texts.
+**Why it is needed.** Creating documents is satisfying, and removing them is not in any job
+description. In the retailer's service handbook, 38% of pages described processes that no longer
+existed. The assistant quoted them politely. Removal improved the quality of answers more than the
+addition of new texts.
 
 **Example.** The service handbook had 2,300 pages. Three knowledge owners and two experienced agents
 reviewed it for five weeks, beginning with the pages quoted most often. They deleted 870 pages,
@@ -430,10 +431,15 @@ used in training, as a source or in output.
 **Purpose.** Clarifying them prevents claims and respects the work of others.
 
 **What it includes.** In the European Union, Directive (EU) 2019/790 permits text and data mining of
-lawfully accessible works. The rights holder can reserve this use. Quoting to customers is another
-act and needs its own basis. A Munich court held in November 2025 that song lyrics stored in a model
-were copies; that decision was under appeal in 2026. Courts in other countries judge differently.
-Subscriptions often permit reading by employees and nothing else.
+lawfully accessible works. The rights holder can reserve this use, for online content in a
+machine-readable way. A crawler must therefore read and record such reservations. Quoting to
+customers is another act and needs its own basis. A Munich court held in November 2025 that song
+lyrics stored in a model were copies; that decision was under appeal in 2026. In November 2026, an
+Advocate General gave an opinion on chatbot answers from press articles in case C-250/25, *Like
+Company*. In that opinion, an answer that recognizably reuses the expression of an article can
+infringe the publisher's rights. A report of mere facts does not. The judgment was still pending in
+December 2026. Courts in other countries judge differently. Subscriptions often permit reading by
+employees and nothing else.
 
 **Why it is needed.** "We have paid for it" is the most common misunderstanding. The enterprise has
 paid for one kind of use. An assistant changes the kind, from the reading of ten experts to the
@@ -471,8 +477,8 @@ mark on the person that reaches every copy, index and next training. An honest s
 cannot be reversed, such as the influence on a finished model.
 
 **Why it is needed.** The legal department writes: "Customers may object at any time". The
-architecture must make this true. If nobody knows how an objection reaches the training data, the
-sentence is a promise without a basis. The simplest solution is often to avoid personal data in
+architecture must make this true. If the route from an objection to the training data is unknown,
+the sentence is a promise without a basis. The simplest solution is often to avoid personal data in
 training altogether.
 
 ### 17.4.5 Rights in the Results
@@ -541,8 +547,8 @@ governance. For high-risk systems, Article 10 of the AI Act requires suitable go
 training, validation and test data.
 
 **Why it is needed.** A sales table can be perfect for the balance sheet and mislead a forecast. If
-the shelf was empty, sales were zero, and the model learns that nobody wanted the product. Nobody
-made an error in the table. It answers a different question from the one the model is asking.
+the shelf was empty, sales were zero, and the model learns that there was no demand. The table
+contains no error. It answers a different question from the one the model is asking.
 
 ### 17.5.2 Representativeness
 
@@ -594,9 +600,8 @@ data of high-risk systems, the documentation is part of the technical documentat
 together with the data set, and it is stored in the same place.
 
 **Why it is needed.** Data sets survive the people who know them. Three years later, somebody finds
-"customers_final_v2" and trains a model with it. Nobody remembers that it contained only online
-customers from one country. One sentence would have been enough, and only one person could have
-written it.
+"customers_final_v2" and trains a model with it. Its limit, online customers from one country, is
+forgotten. One sentence would have been enough, and only one person could have written it.
 
 ### 17.5.5 Synthetic Data
 
@@ -688,8 +693,8 @@ product documents, and the folder had been indexed.
 The log files showed 2,300 answers with quotations in five weeks. The field "purpose" had been
 filled in for all documents. For the reports, it said "internal use permitted", and this was correct
 as far as it went. The person who had entered it was thinking of a colleague who reads. The
-assistant was used by employees, so it seemed internal as well. Nobody had asked whether reading and
-quoting to customers are the same.
+assistant was used by employees, so it seemed internal as well. The difference between reading and
+quoting to customers had not come up.
 
 The reports were removed on the same day, and thanks to the new process, they had disappeared from
 all answers after four hours. The retailer paid 26,000 euros and later agreed on a licence for
@@ -744,6 +749,8 @@ collection. Both were clarified before anyone wrote a letter.
   Processing of Personal Data in the Context of AI Models*. 2024.
 - Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*.
   2019.
+- Court of Justice of the European Union. *Like Company v Google Ireland*, Case C-250/25. Opinion of
+  the Advocate General, 3 November 2026.
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
   Platforms*. O'Reilly Media, 2023.
 - Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.

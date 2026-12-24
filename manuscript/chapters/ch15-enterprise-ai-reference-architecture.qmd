@@ -7,13 +7,13 @@ profile: standard
 
 After the third AI project, an enterprise has three ways of calling a model, three places for
 prompts and three opinions on logging. Each team decided sensibly, and together they produced a
-landscape that nobody would have designed. A reference architecture prevents this without turning
-every team into a customer waiting in line. It describes the building blocks that AI uses have in
-common and says who provides them. It also shows how they connect with the systems that already
-exist. This chapter develops such an architecture for the whole enterprise. It stays at the level of
-blocks, responsibilities and connections. The design of a single system belongs to the *AI Systems
-Architecture Handbook*, and the platform as a product follows in Chapter 16. The final example shows
-the retailer's architecture, and the one line on the diagram that lacked a number.
+landscape that no architect would have designed. A reference architecture prevents this without
+turning every team into a customer waiting in line. It describes the building blocks that AI uses
+have in common and says who provides them. It also shows how they connect with the systems that
+already exist. This chapter develops such an architecture for the whole enterprise. It stays at the
+level of blocks, responsibilities and connections. The design of a single system belongs to the *AI
+Systems Architecture Handbook*, and the platform as a product follows in Chapter 16. The final
+example shows the retailer's architecture, and the one line on the diagram that lacked a number.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Teams solve model access, logging and evaluation separately, each in its own way.
@@ -65,7 +65,8 @@ has been copied and not designed.
 
 **What it includes.** The table describes the layers. Experience changes with products, and models
 change with the market. Data and knowledge change slowly and have the highest long-term value. The
-layers are a thinking aid. A simple use may need only three of them.
+layers are a thinking aid. A simple use may need only three of them. Orchestration calls the model
+and the sources. The model proposes, and it calls nothing itself.
 
 | Layer | Building blocks | Changes |
 | :--- | :--- | :--- |
@@ -199,7 +200,7 @@ cloud provider and its customers.
 
 **Why it is needed.** Teams assume that "the platform evaluates". The platform offers a tool, and it
 does not know what a good answer about a delivery is. The same misunderstanding occurs in the other
-direction. The platform team assumes that teams react to alarms, and nobody has told them.
+direction. The platform team assumes that teams react to alarms, and the teams do not know it.
 
 ### 15.2.3 Who Is Called at Night
 
@@ -213,7 +214,7 @@ identifiers across all layers. A fallback for each use if a shared block fails. 
 list that shows which uses depend on which block (Chapter 12).
 
 **Why it is needed.** An assistant gives strange answers on Sunday. The application is running, the
-gateway is running, the model responds. Nobody is responsible for "strange". The use team must be,
+gateway is running, the model responds. No role is responsible for "strange". The use team must be,
 since only it knows what normal looks like. It needs the means to look into the shared blocks.
 
 ### 15.2.4 Extension Points
@@ -351,7 +352,7 @@ evaluation. The process remains visible in the workflow system and does not disa
 conversation.
 
 **Why it is needed.** Many AI uses begin as a window in which somebody asks a question. The greater
-benefit lies in cases in which nobody has to ask. A delayed delivery triggers a message, and the
+benefit lies in the questions that need not be asked. A delayed delivery triggers a message, and the
 customer does not call. This requires integration, and not a better model.
 
 ### 15.3.5 Older Systems
@@ -600,7 +601,7 @@ presentations by teams that have used it, and not only by its author.
 
 **Why it is needed.** The same picture with 15 blocks causes a headache in the executive committee
 and a shrug in a development team. An architect who explains it to both in the same way reaches
-nobody. Three views from one source take a day of work and avoid many misunderstandings.
+neither. Three views from one source take a day of work and avoid many misunderstandings.
 
 **Example.** After one year, the retailer examined 14 uses in the elevated tier. Nine followed the
 reference in all blocks. The others had together eleven deviations. Seven were justified, and five
@@ -652,8 +653,13 @@ Six are new.
 | Data | Data platform, event stream | None |
 | Cross-cutting | Identity | Prompt storage, evaluation, register of uses |
 
-Four patterns accompany it, each with one use as the living example. The template for the grounded
-assistant contains everything from the register entry to the first evaluation.
+Three functions have no block of their own. Protection of inputs and outputs and the records of
+model calls belong to the gateway. Other logs and alarms use the monitoring of the developer
+platform. A block for tool registration was marked "observe" until the first agents with
+consequences (Section 16.1.2).
+
+Four patterns accompany the architecture, each with one use as the living example. The template for
+the grounded assistant contains everything from the register entry to the first evaluation.
 
 ![Figure 15.6 — The retailer's reference architecture: six new blocks on four existing platforms](../../assets/diagrams/rendered/ch15-retailer-reference.png){#fig-15-6 width="100%"}
 
@@ -690,7 +696,7 @@ arrows not at all.
 - [ ] Every connection states freshness, response time, availability and completeness.
 - [ ] Writing access goes through services that enforce the business rules.
 - [ ] The user's identity and rights reach retrieval and tools.
-- [ ] Untrusted content cannot trigger consequential actions alone.
+- [ ] Untrusted content triggers actions only within limits that the service enforces.
 - [ ] Templates and living examples exist for the most important patterns.
 - [ ] Deviations are decided within days and evaluated together.
 - [ ] Records from all blocks allow a request to be reconstructed.

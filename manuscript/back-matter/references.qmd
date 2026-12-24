@@ -93,11 +93,15 @@ in the version that was current in December
   edition, 2017.
 - Court of Justice of the European Union. *Case C-634/21, SCHUFA Holding (Scoring)*. Judgment of 7
   December 2023.
+- Court of Justice of the European Union. *Case C-203/22, Dun & Bradstreet Austria*. Judgment of 27
+  February 2025.
 - Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier: Field Experimental Evidence
   of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality".
   *Organization Science*, 37(2), 2026; first published as a Harvard Business School working paper,
   2023.
 - European Commission. *AI Literacy: Questions and Answers*. Consulted December 2026.
+- European Union. *Directive 2002/14/EC Establishing a General Framework for Informing and
+  Consulting Employees in the European Community*. 2002.
 - Hammer, M. "Reengineering Work: Don't Automate, Obliterate". *Harvard Business Review*,
   July–August 1990.
 - Hiatt, J. *ADKAR: A Model for Change in Business, Government and Our Community*. Prosci, 2006.
@@ -156,6 +160,8 @@ in the version that was current in December
   Requirements for AI Models and Systems*. 2025.
 - European Commission. *Code of Practice on Transparency of AI-Generated Content*. June 2026.
 - European Commission. *Draft Guidelines on the Classification of High-Risk AI Systems*. May 2026.
+- European Commission. *Guidelines on the Definition of an Artificial Intelligence System
+  Established by Regulation (EU) 2024/1689 (AI Act)*. February 2025.
 - European Commission. *Guidelines on the Transparency Obligations under Article 50 of the AI Act*.
   C(2026) 5054 final, July 2026.
 - European Commission. *Implementing Decision (EU) 2026/2274* on the harmonised standard for quality
@@ -238,6 +244,10 @@ in the version that was current in December
 - Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.
 - Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*.
   2019.
+- Court of Justice of the European Union. *Case C-250/25, Like Company v Google Ireland*. Opinion of
+  the Advocate General, 3 November 2026.
+- European Commission. *Guidelines on the Scope of the Obligations for General-Purpose AI Models*.
+  July 2025.
 - European Commission. *Proposal for a Cloud and AI Development Act*, COM(2026) 502. 3 June 2026.
 - FinOps Foundation. *FinOps for AI*. FinOps Foundation working group material.
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People
@@ -299,3 +309,6 @@ in the version that was current in December
   5(3), 1997.
 - The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
   September 2024.
+- US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making False and
+  Misleading Statements about Their Use of Artificial Intelligence*. Press release 2024-36, March
+  2024.

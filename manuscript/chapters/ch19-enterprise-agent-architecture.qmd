@@ -106,7 +106,7 @@ by a model.
 
 **What it includes.** Suitable tasks: many variants, several systems, clear goal, verifiable result,
 errors that can be corrected. Unsuitable tasks: fixed sequence, few variants, irreversible
-consequences, results that nobody can check. Order of solutions: rule, workflow, workflow with a
+consequences, results that cannot be checked. Order of solutions: rule, workflow, workflow with a
 model, agent. Comparison of cost, since an agent often needs many model calls for one task.
 Beginning with an agent that proposes, followed by greater authority after evidence.
 
@@ -135,10 +135,10 @@ for everyone.
 
 **Example.** The first count at the retailer produced 23 systems called "agent" by suppliers or
 teams. According to the two features, nine were agents. Eleven were workflows, and three were
-assistants without effects. At the same time, the count found six agents that nobody had called
-that. One of them, inside a tool for social networks, answered customers' comments publicly. The
-board received two lists: nine plus six agents, each with an owner, and 14 systems that needed no
-mandate and stayed ordinary entries in the register.
+assistants without effects. At the same time, the count found six agents under other names. One of
+them, inside a tool for social networks, answered customers' comments publicly. The board received
+two lists: nine plus six agents, each with an owner, and 14 systems that needed no mandate and
+stayed ordinary entries in the register.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Agents as digital colleagues. They receive names, pictures and a place on the organization chart.
@@ -204,7 +204,7 @@ to apply existing identity standards to agents.
 
 **Why it is needed.** In the first pilots, agents often work with the account of the developer. They
 can then do everything that the developer can do, and the records show a person who was asleep at
-the time. After an error, nobody can block the agent without locking out the colleague.
+the time. After an error, blocking the agent also locks out the colleague.
 
 ### 19.2.3 Discovery of Unknown Agents
 
@@ -239,7 +239,7 @@ leaves the enterprise or does not confirm the need every six months.
 **Why it is needed.** People leave the enterprise with a procedure, and even that is not always
 successful. Agents do not leave. They continue working after the project ends, with rights that no
 one remembers granting. The question every six months takes the owner one click. For one in seven
-agents at the retailer, nobody clicked.
+agents at the retailer, the click never came.
 
 ### 19.2.5 Agents From Outside
 
@@ -339,7 +339,7 @@ freedom to say no.
 Information for the decision: what, why, on what basis, what happens if it is refused. Groups of
 similar small actions instead of individual questions. Measurement: share of refusals, time per
 decision. A refusal rate of zero with three seconds per case is a sign that nobody is examining.
-Occasional planted errors, as in Chapter 14. A deputy, and a rule for the case that nobody answers.
+Occasional planted errors, as in Chapter 14. A deputy, and a rule for the case that no answer comes.
 
 **Why it is needed.** The number of approvals is often used as proof of safety. In truth, attention
 falls with every further request. A supervisor who confirms 400 actions a day is not controlling the
@@ -358,9 +358,9 @@ Automatic reduction: if quality falls below a limit, the agent returns to propos
 levels for different cases, such as low values and regular customers. Changes of model or tools
 reset the evidence in part. Every change is recorded with a reason.
 
-**Why it is needed.** Authority is usually only ever increased. After a year without problems,
-nobody asks whether the conditions still exist. If reduction happens automatically and often in
-small steps, it loses its drama. For the owner, it is a setting and not a defeat.
+**Why it is needed.** Authority is usually only ever increased. After a year without problems, the
+conditions are no longer questioned. If reduction happens automatically and often in small steps, it
+loses its drama. For the owner, it is a setting and not a defeat.
 
 ### 19.3.5 The Off Switch
 
@@ -565,9 +565,9 @@ resource. Chain: an error passes through several stations and looks more credibl
 Countermeasures: the field "effects" in the registry, a check with every new agent, joint tests,
 marking of data created by agents, and delays between related actions.
 
-**Why it is needed.** Each agent is tested alone and passes. Nobody is responsible for the space
-between them. On financial markets, automatic systems have shown for years how quickly they can
-reinforce each other. In a warehouse it is slower, and therefore it is noticed later.
+**Why it is needed.** Each agent is tested alone and passes. The space between them has no owner. On
+financial markets, automatic systems have shown for years how quickly they can reinforce each other.
+In a warehouse it is slower, and therefore it is noticed later.
 
 ### 19.5.3 Evaluation of Behaviour Over Time
 
@@ -600,10 +600,10 @@ Maintenance with each change of a model or an interface. An annual review: which
 tasks, and which can be merged? Retirement as a success and not as a failure. The calculation
 methods are described in Chapter 4.
 
-**Why it is needed.** A single agent costs a few cents per task, and nobody calculates. With 50
-agents, there is an amount that somebody must explain. The retailer found that three agents caused
-70% of the cost. One of them checked every two minutes whether there was something to do. Usually,
-there was not.
+**Why it is needed.** A single agent costs a few cents per task, which seems not worth a
+calculation. With 50 agents, there is an amount that somebody must explain. The retailer found that
+three agents caused 70% of the cost. One of them checked every two minutes whether there was
+something to do. Usually, there was not.
 
 ### 19.5.5 People Among Agents
 
@@ -669,7 +669,7 @@ the model.
 | Agent | May act alone | Must ask | Off switch |
 | :--- | :--- | :--- | :--- |
 | Orders | Up to 300 euros per article and day | Above, or new article | Store manager |
-| Price reductions | Up to 40%, from two days before expiry | More than 40% | Store manager |
+| Price reductions | Up to 40%, from two days before expiry; 1,500 euros per store and day | More than 40%, or above the daily total | Store manager |
 | Repairs | Orders up to 200 euros | Above, or second order in a week | Store manager, head of technology |
 
 The pilot began in 24 stores. Employees saw all actions on their handheld devices, marked with a
@@ -694,9 +694,9 @@ following Thursday, there was too much salmon again, so the price fell again and
 The order agent had learned that customers in this town love salmon. They love salmon at 40% less.
 
 The two agents had been examined by two different people, in the same week. In the registry, the
-field "effects" of the price agent contained "sales prices". Nobody had added that prices change
-sales, and that sales are the most important input of the order agent. The ordering function was
-switched back to proposals for nine days. The loss amounted to 52,000 euros.
+field "effects" of the price agent contained "sales prices". The entry stopped there. Prices change
+sales, and sales are the most important input of the order agent. The ordering function was switched
+back to proposals for nine days. The loss amounted to 52,000 euros.
 
 The correction was simple. Sales at reduced prices are marked, and the order agent counts them with
 a lower weight. The organizational change was more important. In the registry, "effects" now also

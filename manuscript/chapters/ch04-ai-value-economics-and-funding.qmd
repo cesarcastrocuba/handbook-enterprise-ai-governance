@@ -480,9 +480,9 @@ An expectation that a good share will stop. If every experiment succeeds, the fu
 safe projects.
 
 **Why it is needed.** Without such a fund, experiments hide in other budgets and tools, where nobody
-learns from their failure. In the retailer's portfolio, six experiments ended because they missed
-their criteria. Their published results prevented at least two later repetitions of the same idea by
-other departments.
+learns from their failure. In the retailer's portfolio, six uses were stopped after their tests,
+most of them because they missed their criteria. Their published results prevented at least two
+later repetitions of the same idea by other departments.
 
 ### 4.4.5 Realizing the Benefits
 
@@ -684,7 +684,9 @@ Model consumption, the only cost in the first proposal, was 11% of the total. Br
 directly. Resolving one contact was worth 3.10 euros, so the assistant had to resolve 25% of the
 600,000 contacts to cover its yearly cost. The volume was kept at 600,000, because growth in online
 sales was expected to replace what the messages would remove. Without that growth, break-even would
-be at 27%. The committee saw three scenarios.
+be at 27%. Only 360,000 contacts start with the assistant, so it must resolve 42% of its own
+conversations. The pilot is judged on this second rate, because a test sees only conversations. The
+committee saw three scenarios.
 
 | Scenario | Share resolved | Yearly benefit | Yearly net |
 | :--- | ---: | ---: | ---: |
@@ -693,8 +695,9 @@ be at 27%. The committee saw three scenarios.
 | High | 45% | 837,000 | 366,600 |
 
 The build was estimated at 450,000 euros, released in three stages. An experiment for 60,000 euros
-had to resolve at least 20% of a set of real, anonymized questions correctly. A pilot on delivery
-questions for 190,000 had to reach the break-even rate, with stable complaints. The last 200,000
+had to resolve at least 20% of a set of real, anonymized questions correctly. It used policies that
+nobody had prepared, so it asked only whether the approach works. A pilot on delivery questions for
+190,000 asked whether it pays: 42% of real conversations, with stable complaints. The last 200,000
 paid for returns, further channels, security tests and integration with the contact centre.
 
 ![Figure 4.6 — The assistant's break-even point and what each stage had to prove](../../assets/diagrams/rendered/ch04-retailer-funding.png){#fig-4-6 width="100%"}
@@ -705,10 +708,11 @@ the knowledge base would also serve the agents' copilot.
 
 **Costs and measures.** The build took about five months and stayed within 450,000 euros. Six months
 after the full release the assistant resolved 34% of order contacts, or 204,000 a year at that rate.
-The yearly benefit was therefore about 632,000 euros, the net about 162,000, and the cost per
-resolved contact 2.31 euros. The build would be paid back in a little under three years. Repeat
-contacts within seven days in the assistant's own channels served as the counter-measure and
-remained at the earlier level.
+That was 57% of the conversations that it started. The yearly benefit was therefore about 632,000
+euros, the net about 162,000, and the cost per resolved contact 2.31 euros. If every released hour
+were used, the build would be paid back in a little under three years. Repeat contacts within seven
+days in the assistant's own channels served as the counter-measure and remained at the earlier
+level.
 
 **Failure scenario.** Nine months after release, the finance partner compared the case with the
 accounts. Contacts had fallen as planned, and only about 40% of the calculated benefit had reached
@@ -719,8 +723,11 @@ case had named a system owner and a sponsor, but no benefits owner. The committe
 matter. Sixty percent of the released time would reduce seasonal hiring, and forty percent would
 shorten waiting times. Both effects were written into the staffing plan. The first brings about
 379,000 euros a year. The remaining gap of about 91,000 is what the committee now pays, knowingly,
-for shorter waiting times. Since then, no use at the retailer passes the funding decision without a
-benefits owner and a sentence on what will happen with released time.
+for shorter waiting times. In the accounts, the 450,000 euros of build cost are not recovered
+either. The committee recorded this and kept the use, because shorter waiting times served the
+strategy. It set a condition for the next yearly review: the money returned must cover the running
+cost, or the scope is reduced. Since then, no use at the retailer passes the funding decision
+without a benefits owner and a sentence on what will happen with released time.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — AI Value, Economics and Funding"}
 - [ ] The value hypothesis names the measure, baseline, range, date and what must not get worse.

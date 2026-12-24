@@ -64,6 +64,8 @@ relies (Section 11.1).
 | Transparency, Article 50 | In force from 2 August 2026, from 2 December 2026 for marking by generators already on the market | Notices, marking and disclosure | 11, 14 |
 | High-risk uses of Annex III | From 2 December 2027 | Duties of deployers and providers, for example in recruitment | 11, 13 |
 | High-risk products of Annex I | From 2 August 2028 | Relevant for AI in regulated products; machinery follows its own law since the amendment | 11, 21 |
+| Guidelines on the definition of an AI system | February 2025 | What falls under the law, and four groups that do not | 1, 12 |
+| Guidelines on general-purpose models | July 2025 | When an adaptation makes an enterprise a model provider | 18 |
 | Guidelines on Article 50 | Final, July 2026 | Reading of transparency duties | 14 |
 | Code of Practice on Transparency of AI-Generated Content | Final, June 2026 | Voluntary methods for marking content | 14 |
 | Guidelines on high-risk classification | Draft of May 2026 | Reading of Article 6; may change | 11, 12 |
@@ -77,6 +79,7 @@ relies (Section 11.1).
 | :--- | :--- | :--- | :--- |
 | General Data Protection Regulation | Regulation (EU) 2016/679 | Legal basis, information, automated decisions, impact assessment | 11, 13, 17 |
 | EDPB Opinion 28/2024 | December 2024 | Personal data in AI models | 11, 17 |
+| Informing and consulting employees | Directive 2002/14/EC | A framework for decisions that change the organization of work | 8 |
 | Product liability | Directive (EU) 2024/2853; for products placed on the market after 9 December 2026 | Software and AI are products | 11, 18 |
 | Data Act | Regulation (EU) 2023/2854; applicable since 12 September 2025 | Switching between data processing services | 18 |
 | Copyright in the digital single market | Directive (EU) 2019/790 | Text and data mining, reservations of rights | 17 |
@@ -89,10 +92,12 @@ relies (Section 11.1).
 
 : Other laws that affect enterprise AI
 
-Two court decisions are used as well. The Court of Justice of the European Union decided in case
-C-634/21 (*SCHUFA*) when a score is itself an automated decision. The Civil Resolution Tribunal of
-British Columbia held in *Moffatt v. Air Canada* that a company answers for what its chatbot says
-(Sections 7.4 and 11.4).
+Four cases are used as well. The Court of Justice of the European Union decided in case C-634/21
+(*SCHUFA*) when a score is itself an automated decision. In case C-203/22 (*Dun & Bradstreet
+Austria*) it decided what must be explained. Case C-250/25 (*Like Company*) on chatbot answers was
+pending in December 2026, after the opinion of the Advocate General. The Civil Resolution Tribunal
+of British Columbia held in *Moffatt v. Air Canada* that a company answers for what its chatbot says
+(Sections 7.4, 11.3, 11.4 and 17.4).
 
 ## G.5 Ethics, Fairness and Controls
 

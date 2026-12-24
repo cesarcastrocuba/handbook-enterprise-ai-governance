@@ -1,7 +1,7 @@
 digraph G { rankdir=TB;
  {rank=same; a b c d}
  {rank=same; x y z w}
- a [label="1 Is it an\nAI system?"]; b [label="2 Prohibited\npractice?"]; c [class="focal", label="3 High-risk\npurpose?"]; d [label="4 Transparency\nduties?"];
+ a [label="1 Is it an\nAI system?"]; b [label="2 Prohibited\npractice?"]; c [class="focal", label="3 High-risk purpose?\nexception only\nwithout profiling"]; d [label="4 Transparency\nduties?"];
  x [label="Other rules only"]; y [label="Stop, legal review"]; z [label="Provider or deployer\nduties"]; w [label="Notice or marking"];
  a -> b [label="yes"]; b -> c [label="no"]; c -> d [label="always"];
  a -> x [label=" no"]; b -> y [label=" yes"]; c -> z [label=" yes"]; d -> w [label=" yes"];

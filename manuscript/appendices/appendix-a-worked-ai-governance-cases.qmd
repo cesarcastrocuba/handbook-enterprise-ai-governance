@@ -55,8 +55,8 @@ strategy then made order service a focus capability with the ambition *redesign*
 
 **The business case.** The first proposal promised a saving of 1.14 million euros and showed one
 cost line of 50,000. The second counted everything. Recurring cost was 470,400 euros a year, of
-which model use was 11%. The assistant had to resolve 25% of contacts to break even. The build of
-450,000 euros was released in three stages (Section 4.6).
+which model use was 11%. The assistant had to resolve 25% of all order contacts, or 42% of its own
+conversations, to break even. The build of 450,000 euros was released in three stages (Section 4.6).
 
 **The redesign.** The team compared three designs on 400 real cases and redesigned the flow. Contact
 reasons were sorted, and each received a level of machine authority. The assistant informs about

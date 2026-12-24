@@ -1,5 +1,11 @@
 digraph G { rankdir=LR;
- p [label="Person\nidentity, rights"]; i [label="Input check\ntrust zone"]; g [class="focal", label="Gateway\ndata class and model"]; s [label="Sources and tools\nrights of the person"]; o [label="Output check"]; r [label="Record\nof the request"];
- p -> i; i -> g; g -> s; s -> o; o -> r; 
- {rank=same; o r}
+ p [label="Person\nidentity, rights"];
+ u [label="AI use\nown identity, trust zones,\nspecific checks"];
+ g [class="focal", label="Gateway\ndata class, input and\noutput protection"];
+ m [label="Approved model"];
+ s [label="Sources and tools\nrights of the person,\nlimits in the service"];
+ r [label="Record\nof the request"];
+ p -> u; u -> s [dir=both, label="retrieves, acts"];
+ u -> g [dir=both, label="calls"]; g -> m [dir=both];
+ u -> r [style=dashed]; g -> r [style=dashed]; s -> r [style=dashed];
 }

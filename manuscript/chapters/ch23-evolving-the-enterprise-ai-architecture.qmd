@@ -51,9 +51,9 @@ risks: the *International AI Safety Report*, whose second edition appeared in Fe
 regulation: official journals, authorities and professional associations. Observations from one's
 own operation are the sixth source and often the best.
 
-**Why it is needed.** If everybody observes everything, a stream of links arises that nobody
-evaluates. If nobody does it, the enterprise learns about important changes from its customers. A
-total of one or two days of work per month, well distributed, is sufficient for most enterprises.
+**Why it is needed.** If everybody observes everything, a stream of links arises without an
+evaluation. Without it, the enterprise learns about important changes from its customers. A total of
+one or two days of work per month, well distributed, is sufficient for most enterprises.
 
 ### 23.1.2 Separating Signals From Noise
 
@@ -125,8 +125,8 @@ overestimate? The list is open to all employees.
 
 **Why it is needed.** Observation without a connection becomes a newsletter. The retailer's wait for
 a shopping assistant had shown it: the triggers had been met for months, and somebody had even read
-about it. Nobody was obliged to do anything with this knowledge. Since then, each entry in the state
-"act" has a name.
+about it. The knowledge came without an obligation to act. Since then, each entry in the state "act"
+has a name.
 
 **Example.** In spring, three members of the retailer's board independently sent the same article
 about agents that shop on behalf of customers. The observer for customers and competitors answered
@@ -198,9 +198,10 @@ least a quarter each year". "Customers accept answers from an assistant if a per
 Assumptions are written down before the plan is approved. When a trigger occurs, a conversation
 takes place within four weeks. The conversation can also confirm the plan.
 
-**Why it is needed.** Plans fail less because of poor execution than because of assumptions that
-nobody expressed. If they are written down, nobody has to admit an error. An assumption has not been
-confirmed, and this was foreseen. The sentence "we were wrong" becomes "trigger three has occurred".
+**Why it is needed.** Plans fail less because of poor execution than because of unspoken
+assumptions. If they are written down, a change is not an admission of error. An assumption has not
+been confirmed, and this was foreseen. The sentence "we were wrong" becomes "trigger three has
+occurred".
 
 ### 23.2.3 Transition Architectures
 
@@ -424,9 +425,9 @@ by those involved, edited by one person. Accessible through the standards assist
 that experiences appear when somebody is planning something similar. Contradictory experiences are
 welcome. A yearly review removes what is outdated.
 
-**Why it is needed.** Projects end with a file of 60 slides that nobody opens again. The next team
-asks a colleague, if it knows whom. Half a page, found at the right moment, is worth more. The third
-most frequent question to the retailer's assistant is: "Has anyone tried this before?"
+**Why it is needed.** Projects end with a file of 60 slides that is never opened again. The next
+team asks a colleague, if it knows whom. Half a page, found at the right moment, is worth more. The
+third most frequent question to the retailer's assistant is: "Has anyone tried this before?"
 
 ### 23.4.2 From Lesson to Default
 
@@ -460,9 +461,9 @@ for experiments whose result is uncertain (Chapter 2). A success rate of 30% to 
 enterprise is testing what it already knows.
 
 **Why it is needed.** Pilots are often demonstrations with an open end. They are "successful"
-because nobody defined failure, and they are not continued because nobody defined success either. An
-experiment with a clear question ends after six weeks with an answer. "No" is one, and it is often
-the more valuable.
+because failure was not defined, and they are not continued because success was not defined either.
+An experiment with a clear question ends after six weeks with an answer. "No" is one, and it is
+often the more valuable.
 
 ### 23.4.4 Learning With Others
 
@@ -545,8 +546,8 @@ security. The *International AI Safety Report 2026* describes both the progress 
 evidence. Sensible preparation: mandates, control points and a registry (Chapter 19), interfaces
 with business meaning, reversible actions. These help regardless of how quickly autonomy increases.
 
-**Why it is needed.** The step from ten minutes to ten hours is not only a matter of quantity.
-Nobody watches for ten hours. Supervision must move from observing each step to setting limits,
+**Why it is needed.** The step from ten minutes to ten hours is not only a matter of quantity. No
+person can watch for ten hours. Supervision must move from observing each step to setting limits,
 checking results and sampling. Whoever has learned this with small agents is prepared for larger
 ones.
 
@@ -643,8 +644,8 @@ every budget. In the following year, it was 52%, without any instruction.
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Waiting for maturity. "In two years, this will be a standard function." This is often true for
 technology. Knowledge without owners, processes without measurement and employees without practice
-will not be standard functions. Use the time in which the technology matures for the part that
-nobody can deliver.
+will not be standard functions. Use the time in which the technology matures for the part that no
+supplier can deliver.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}

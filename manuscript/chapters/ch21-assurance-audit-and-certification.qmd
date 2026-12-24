@@ -136,7 +136,15 @@ The main claim had six sub-claims. In five, the evidence was already available. 
 "customers with little knowledge of the language receive equally good answers", there was only an
 opinion. The team tested 200 questions from such customers. The result was 11 points below the
 average. It was corrected in three weeks with shorter sentences and a question for confirmation. The
-file of 140 pages had mentioned this group on page 87, with the remark "is taken into account".
+file of 140 pages had mentioned this group on page 87, with the remark "is taken into account". An
+extract shows the form.
+
+| Sub-claim | Evidence that could fail | Doubt | State |
+| :--- | :--- | :--- | :--- |
+| Little knowledge of the language is no disadvantage | 200 questions, 11 points below average | Only two languages tested | Weakened, then corrected |
+| Refunds stay within the mandate | Series stopped after 26 refunds, 494 euros | Slow series over several days | Supported |
+| Service continues if the model fails | Switch in nine minutes | Both models in one region | Open |
+| Answers use valid sources | Deletion effective after four hours | New product groups | Supported |
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Writing the case after the decision. The use is in operation, an audit is coming, and somebody
@@ -175,8 +183,8 @@ system fulfils the requirements of the regulation.
 technical documentation, records, information for deployers, human oversight, accuracy, robustness
 and security. In addition, a quality management system of the provider. After the amendment by
 Regulation (EU) 2026/1744, these rules apply from 2 December 2027 to the uses listed in Annex III.
-For AI in products under Annex I, they apply from 2 August 2028. The time until then is needed, as
-the experience of early projects shows: six to twelve months per system.
+For AI in products under Annex I, they apply from 2 August 2028. The time until then is needed. The
+retailer's supplier planned twelve months for one system.
 
 **Why it is needed.** The dates sound far away. A provider that begins in the summer of 2027 will
 not be ready. Data governance cannot be added afterwards to a model that was trained two years
@@ -197,9 +205,9 @@ for the AI Act. It supports the presumption of conformity for that part. Others 
 development at the end of 2026.
 
 **Why it is needed.** "Internal control" sounds like less strictness. In fact, the provider takes
-full responsibility, and no one shares it. An authority can demand the documents at any time. Some
-enterprises therefore commission an independent examination voluntarily, for one system, in order to
-learn how strangers read their documents.
+full responsibility alone. An authority can demand the documents at any time. Some enterprises
+therefore commission an independent examination voluntarily, for one system, in order to learn how
+strangers read their documents.
 
 ### 21.2.3 From Assessment to Market
 
@@ -252,8 +260,8 @@ examinations. {SEC:22.3} describes how evidence for several frameworks is collec
 
 **Why it is needed.** One of the retailer's AI suppliers was examined four times in one year: by
 security, data protection, purchasing and the AI team. Three of them asked for the same penetration
-test. The supplier sent it three times, in three versions. Nobody noticed that the versions
-differed.
+test. The supplier sent it three times, in three versions. The difference between the versions went
+unnoticed.
 
 **Example.** The retailer reviewed the documents of its supplier for candidate screening, 20 months
 before the duties applied. There was a good quality management system and a detailed description of
@@ -302,9 +310,9 @@ start, but does not decide. It does not test models in place of the teams. It ex
 are tested properly.
 
 **Why it is needed.** The second line writes the rules and would like them to work. The first line
-would like to be finished. Only a third party can say without interest: this rule is followed by
-nobody. In the retailer's case, internal audit made the most important remark of the first year in
-one sentence: "Your register has 47 entries, and your invoices show 53 suppliers."
+would like to be finished. Only a third party can say without interest: no employee follows this
+rule. In the retailer's case, internal audit made the most important remark of the first year in one
+sentence: "Your register has 47 entries, and your invoices show 53 suppliers."
 
 ### 21.3.2 Three Layers of Audit
 
@@ -386,7 +394,7 @@ returned every year.
 **Example.** Internal audit examined the supervision of the invoice reader. According to the
 documents, a person confirmed every invoice above 5,000 euros. The auditor followed ten invoices and
 asked the clerks to explain what they were doing. They looked at the amount. The bank account, the
-more frequent target of fraud, was displayed on a second page. Nobody opened it. The finding led to
+more frequent target of fraud, was displayed on a second page. It stayed closed. The finding led to
 a change of the screen. The new account number of a supplier is now displayed in red at the top. In
 the following quarter, two attempted frauds were discovered. The documents had been correct before
 and after.
@@ -554,14 +562,14 @@ often, who evaluates it, and what triggers action?
 
 **Why it is needed.** Before the start, there are 600 test cases, and afterwards there are 6,000
 real ones a day. Reality is the larger test. It would be negligent not to look at its result. Most
-enterprises collect the data and do not evaluate it, because the evaluation was assigned to nobody.
+enterprises collect the data and do not evaluate it, because the evaluation was never assigned.
 
 ### 21.5.2 What Counts as an AI Incident
 
 **Definition.** An AI incident is an event in which the use of AI has caused harm, or could have
 caused it.
 
-**Purpose.** The definition ensures that events are reported which nobody would call an IT fault.
+**Purpose.** The definition ensures that events are reported which would not count as an IT fault.
 
 **What it includes.** Harm to people, rights, money or reputation. Wrong results in larger numbers.
 Discrimination. Exceeding of a mandate by an agent. Disclosure of data. Use for a forbidden purpose.
@@ -592,9 +600,12 @@ periods.
 **What it includes.** Article 73 of the AI Act obliges providers of high-risk systems to report
 serious incidents. The general period is 15 days after becoming aware. It is ten days in the case of
 a death, and two for a widespread infringement or a serious disruption of critical infrastructure.
-Deployers inform the provider without delay. The Commission's guidelines on this were still a draft
-in 2026. Other duties may apply at the same time, such as data protection with 72 hours or NIS2 with
-its first warning after 24 hours. One table shows all periods, recipients and responsible persons.
+Deployers of high-risk systems have a duty of their own under Article 26. They immediately inform
+the provider first, and then the importer or distributor and the market surveillance authority. For
+uses under Annex III, both duties apply from 2 December 2027. The Commission's guidelines on this
+were still a draft in 2026. Other duties may apply at the same time, such as data protection with 72
+hours or NIS2 with its first warning after 24 hours. One table shows all periods, recipients and
+responsible persons.
 
 **Why it is needed.** The period begins when the enterprise becomes aware, and not when it is
 certain. In the exercise at the retailer, it took four days until the legal department heard of the
@@ -714,14 +725,17 @@ The preparation team discussed for a long time. Deleting the entries would have 
 falsification. Saying nothing was suggested by one participant and rejected by all others. The
 records were marked with their true date of creation and a note. In the opening meeting, the
 compliance lead told the auditors about them, before any question had been asked. The auditors
-examined the subject thoroughly for half a day, extended their sample and found no further cases. It
-became one of the four minor nonconformities: sample not taken for 16 weeks, and not noticed.
+examined the subject thoroughly for half a day, extended their sample and found no further cases.
+They considered a major nonconformity, since a control had failed for 16 weeks and no alarm had been
+raised. They rated it as minor for three reasons. It concerned one of 14 uses, the extended sample
+showed no second case, and the retailer had found and disclosed it itself. A discovery by the
+auditors would probably have ended differently.
 
-Three things were changed. Records of supervision now carry a time stamp that nobody can alter, and
+Three things were changed. Records of supervision now carry a time stamp that cannot be altered, and
 later additions are marked automatically. A missing sample triggers a message after one week, and a
 deputy takes it over. And the sentence in the e-mail was replaced. It now reads: "Show us what is
-missing." The team leader explains the case themselves in the training for new owners. Nobody has
-explained better why an empty field is worth more than a wrong one.
+missing." The team leader explains the case themselves in the training for new owners. They explain
+better than any guideline why an empty field is worth more than a wrong one.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Assurance, Audit and Certification"}
 - [ ] Each use of an upper tier has an assurance case with claims, evidence and doubts.

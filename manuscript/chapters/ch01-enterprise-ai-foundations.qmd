@@ -203,6 +203,11 @@ The OECD text adds that systems vary in autonomy and in how far they adapt after
 contains more than its model: data pipelines, prompts, tools, user interface, human steps and
 monitoring all belong to it.
 
+In February 2025, the European Commission published guidelines on the definition in the AI Act. They
+place four groups outside it: systems for mathematical optimization, basic data processing,
+classical heuristics and simple prediction systems. The guidelines settle the legal question only.
+An enterprise may still register such a system when it affects people.
+
 **Why it is needed.** Too narrow a definition lets systems escape by relabelling. Too wide a one
 fills the inventory with spreadsheets and exhausts the people who maintain it. When a case is
 unclear, record it with the reasoning. Ten documented borderline cases teach an organization more
@@ -512,14 +517,15 @@ a fact must be reported back.
 **Purpose.** Naming seams gives each one an owner, so that rules arrive below and facts arrive
 above.
 
-**What it includes.** Four seams account for most problems. The table lists them with a simple test.
+**What it includes.** Four seams account for most problems. The table lists them with an owner and a
+simple test.
 
-| Seam | What passes across it | Test |
-| :--- | :--- | :--- |
-| Tier to design | Required controls for the use | Can the architect show the tier and its controls in the design? |
-| Design to code | Thresholds, oversight points, tool limits | Does an automated test fail when a limit is exceeded? |
-| Operation to inventory | Changes of use, model or autonomy | When did the register entry last change, and why? |
-| Incident to policy | What failed and which rule was missing | Which policy changed after the last incident? |
+| Seam | What passes across it | Owner | Test |
+| :--- | :--- | :--- | :--- |
+| Tier to design | Required controls for the use | Architect of the system | Can the architect show the tier and its controls in the design? |
+| Design to code | Thresholds, oversight points, tool limits | Technical lead | Does an automated test fail when a limit is exceeded? |
+| Operation to inventory | Changes of use, model or autonomy | Business owner | When did the register entry last change, and why? |
+| Incident to policy | What failed and which rule was missing | Enterprise AI architect | Which policy changed after the last incident? |
 
 **Why it is needed.** Failures of governance often have the same form: every level did its part, and
 each believed that another one held the control. Walking one system through all four seams takes an
@@ -809,6 +815,8 @@ required notice before AI features are activated.
   trustworthiness in artificial intelligence*.
 - Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 3, as amended by Regulation (EU)
   2026/1744.
+- European Commission. *Guidelines on the Definition of an Artificial Intelligence System
+  Established by Regulation (EU) 2024/1689 (AI Act)*. February 2025.
 - OECD. *Recommendation of the Council on Artificial Intelligence*. 2019, updated 2024.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework
   (AI RMF 1.0)*. NIST AI 100-1, 2023.

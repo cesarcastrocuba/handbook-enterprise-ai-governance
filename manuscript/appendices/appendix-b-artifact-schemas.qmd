@@ -26,6 +26,7 @@ link to it from the others.
 | Assurance case | Business owner | Elevated and high-risk uses | B.10 |
 | Exception | Requesting team | Each deviation | B.11 |
 | Quarterly board report | Enterprise AI architect | The enterprise | B.12 |
+| Source record | Knowledge or data owner | Every source that a use reads | B.14 |
 
 : Artifacts of the enterprise AI practice
 
@@ -252,8 +253,8 @@ the reference retailer, after the correction described in Section 19.6.
 | Identity | AGT-017, version 1.3, store agents platform |
 | Principal and owner | Acts for each store; owner is the head of fresh goods |
 | Task | Reduces prices of fresh goods close to their expiry date |
-| May do alone | Reductions up to 40%, from two days before expiry |
-| Must ask | Store manager, for more than 40% |
+| May do alone | Reductions up to 40%, from two days before expiry; at most 60 articles and 1,500 euros of reductions per store and day |
+| Must ask | Store manager, for more than 40% or above the daily total |
 | May never do | Raise a price; change goods that are not fresh; read customer data |
 | Tools and data | Price service, stock events; internal data only |
 | Effects | Sales, waste, till prices; read by the order agent, which gives reduced sales a lower weight |
@@ -264,3 +265,20 @@ the reference retailer, after the correction described in Section 19.6.
 
 The line on effects is the most valuable one. It was empty of indirect effects in the first version,
 and that gap cost 52,000 euros.
+
+## B.14 Source Record
+
+The record states who answers for a source and what may be done with it (Sections 17.3, 17.4 and
+17.6). One source has one record, however many uses read it.
+
+| Section | What to write | Quality check |
+| :--- | :--- | :--- |
+| Source and class | Name and place; binding, approved or experience | No unclassified content |
+| Owner and deputy | Two people in the business | They answer reports of errors |
+| Validity | From, until, next review | A date and an event |
+| Permitted acts | Read, search, summarize, quote to customers | Contract clause for third parties |
+| Ways of use | Training, context, test, records | "Not yet decided" is allowed |
+| Personal data | Categories, purpose, legal basis | Covers the new purpose |
+| Removal | Copies and indexes, time until deletion takes effect | Tested with one document |
+
+: Schema for a source record

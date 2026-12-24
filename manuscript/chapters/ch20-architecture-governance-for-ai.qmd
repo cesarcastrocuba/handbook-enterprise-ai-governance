@@ -74,7 +74,15 @@ records. Minimum of evaluation before release. Connection of tools with an appro
 example the Model Context Protocol in a fixed version. Storage of prompts. Marking of AI-generated
 content. Not standardized: development framework, prompt style, user interface, as long as the
 principles are respected. Each standard fits on one page and names its owner, its scope and the
-automatic check.
+automatic check. Five of the retailer's standards show the form.
+
+| Standard | Binding sentence | Automatic check |
+| :--- | :--- | :--- |
+| Model access | Every call passes through the gateway | Build searches for direct connections |
+| Identity | Each use and agent has its own identity | Gateway refuses shared accounts |
+| Evaluation | No release without owned cases and a threshold | Release needs a result for this version |
+| Tools | Only servers from the catalogue, in a fixed version | Comparison of configuration and catalogue |
+| Records | Version, sources and action are stored for each answer | Daily sample for empty fields |
 
 **Why it is needed.** The first catalogue is often too long. Forty standards are written because
 forty questions are conceivable. Teams read none of them. The retailer began with seven and has
@@ -97,7 +105,7 @@ general life cycle of standards is described in {EA:6.3}.
 **Why it is needed.** A binding standard that everybody knows to be outdated harms all the others.
 Teams learn that rules are not meant seriously. The automatic fallback reverses the burden: not the
 abolition of a standard needs effort but its continuation. After the first year, two of nine
-standards had fallen back, and nobody missed them.
+standards had fallen back, and no team missed them.
 
 ### 20.1.4 Mapping to External Frameworks
 
@@ -131,8 +139,8 @@ since they return with new versions.
 
 **Why it is needed.** "Why do we split documents into sections of 300 words?" In 2023, there was a
 good reason. The search model of that time read no more than 512 tokens. Without a record, the rule
-is still followed three years later, and nobody has tested whether it still helps. A recorded
-assumption with a date would have reported itself.
+is still followed three years later, whether it helps or not. A recorded assumption with a date
+would have reported itself.
 
 **Example.** The retailer published its standard "all model calls through the gateway" as binding on
 1 March. A check in the build process searched for direct connections to model providers. It found
@@ -173,10 +181,12 @@ depth.
 **Purpose.** They concentrate scarce expertise on solutions in which it changes something.
 
 **What it includes.** Two dimensions. Tier: how serious are the consequences? Novelty: is there an
-approved pattern for it? Low and known: automatic checks only. Medium: one architect, one hour. High
-or new: a small group, two dates. The team classifies itself, and samples check this. The decision
-on risk and release is made by the AI governance bodies (Chapter 9). The architecture review
-provides its technical contribution, and it is held once for both.
+approved pattern for it? Minimal and known: automatic checks only. Minimal and new: a conversation
+of 30 minutes. Elevated and known: one architect, one hour, for the deviations. Elevated and new, or
+high-risk: a small group, two dates. Appendix D.1 shows the same rule as a table. The team
+classifies itself, and samples check this. The decision on risk and release is made by the AI
+governance bodies (Chapter 9). The architecture review provides its technical contribution, and it
+is held once for both.
 
 **Why it is needed.** If all solutions are reviewed, each receives 20 minutes, and the dangerous
 ones are not distinguished from the others. The retailer's board had 26 AI subjects in one quarter.
@@ -273,8 +283,8 @@ machine-generated, show the three sentences on which they are based and expire a
 change took one afternoon. Two months later, it would have affected 400,000 records.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-The board as an exam. Teams prepare slides for two weeks, present a perfect world and hope that
-nobody asks. Reviewers look for errors in the slides. Both sides have learned nothing about the
+The board as an exam. Teams prepare slides for two weeks, present a perfect world and hope for no
+questions. Reviewers look for errors in the slides. Both sides have learned nothing about the
 solution. Look at the running system together, with real inputs and with one that the team did not
 expect.
 :::
@@ -389,8 +399,7 @@ Before it existed, a team needed eleven weeks from funding to a version in the t
 With it, the time was four weeks (Chapter 15). In the first year, nine of eleven new assistants used
 the path. Two left it. One needed a language that the search did not support, which was then added.
 The other had a chief developer who preferred to do everything alone. After seven months, this
-solution was moved to the path, when its developer went on parental leave and nobody else understood
-it.
+solution was moved to the path, when the only person who understood it went on parental leave.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 A path that only leads to the start. The template creates a running example within an hour, and then
@@ -442,8 +451,9 @@ tests and connections.
 **What it includes.** Typical forms: missing test cases, prompts with patches, copies of data,
 models before their end of support, knowledge in one head, manual steps in evaluation. For each:
 interest, meaning how much extra effort arises per month, and the event at which it falls due. A
-short list per use, reviewed every quarter. A share of capacity for repayment, 15% to 20%. The
-shared platform has debts as well (Chapter 16).
+short list per use, reviewed every quarter. A share of capacity for repayment. It is part of the
+capacity for renewal in Section 23.3.3 and is not added to it. The shared platform has debts as well
+(Chapter 16).
 
 **Why it is needed.** AI debt has a special property: it falls due at a date set by others. If the
 provider retires the model in September, the missing test cases are due in August. Teams that knew
@@ -463,8 +473,9 @@ end, the experiment is deleted or enters the normal procedure. The environment e
 automatically. A page with results, including those that failed.
 
 **Why it is needed.** Standards protect operation and hinder discovery. If an experiment needs an
-exception with a plan for return, nobody will experiment. The opposite danger is the experiment that
-quietly becomes operation. The automatic expiry solves both, and it needs no discussion with anyone.
+exception with a plan for return, there will be no experiments. The opposite danger is the
+experiment that quietly becomes operation. The automatic expiry solves both, and it needs no
+discussion with anyone.
 
 ### 20.4.4 Collective Deviations
 
@@ -497,8 +508,8 @@ off is active again after the end date. Measure: share of exceptions beyond thei
 
 **Why it is needed.** At the beginning, the retailer's register contained 41 exceptions, 29 of them
 expired. The oldest came from a person who had left four years earlier. The re-activation of the
-check was announced eight weeks in advance. In these weeks, 22 of the 29 were corrected. Nobody had
-been unwilling. There had simply never been a day on which it was necessary.
+check was announced eight weeks in advance. In these weeks, 22 of the 29 were corrected. Good will
+had not been the problem. There had simply never been a day on which it was necessary.
 
 **Example.** The team for the invoice reader requested an exception from the standard on evaluation.
 Its supplier did not permit automatic access to the results. The compensating measure was a manual
@@ -594,13 +605,13 @@ where relevant disclosed, by the responsible person.
 
 **What it includes.** Whoever signs has read, understood and checked. Facts on systems come from the
 repository and not from the model. Sources are opened and not only listed. Drafts are marked until
-they have been checked. Shorter documents: a text that nobody wanted to write probably does not need
-to be read. Confidential information only in approved tools. The same rules apply to external
-consultants.
+they have been checked. Shorter documents: a text that its author did not want to write probably
+does not need to be read. Confidential information only in approved tools. The same rules apply to
+external consultants.
 
 **Why it is needed.** A consultant delivered an analysis with 60 pages in two days. It was well
-written and contained three systems that the retailer had never owned. Nobody had noticed for a
-week, since nobody had read it to the end. Both facts deserved attention.
+written and contained three systems that the retailer had never owned. It took a week to notice,
+since no reader had reached the end. Both facts deserved attention.
 
 ### 20.5.5 The Changing Role of Architects
 
@@ -694,7 +705,7 @@ accepted the suggestion in 96% of cases. Together, the five had assessed the cre
 this is a high-risk use under the AI Act. It had no assessment, no information for those affected
 and no effective supervision.
 
-Nobody had intended to avoid the rules. The team was proud of its simple parts, and the path had
+The team had not tried to avoid the rules. It was proud of its simple parts, and the path had
 praised it five times. The suggestion function was switched off on the same day. All refusals of the
 previous ten weeks were examined by people, and 37 were corrected, the hotel among them. The use
 then went through the normal procedure and returned after four months, for companies only.

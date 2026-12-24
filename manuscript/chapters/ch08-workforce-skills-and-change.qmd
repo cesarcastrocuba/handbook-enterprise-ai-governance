@@ -109,11 +109,11 @@ develops internally, hires or obtains from partners.
 
 **Purpose.** It obtains scarce knowledge in time and keeps the critical part in the enterprise.
 
-**What it includes.** Hiring for a few leading specialists who will teach others. Development for
-the large majority, since knowledge of the business takes years and knowledge of AI tools takes
-weeks. Partners for peaks and for special tasks, with an agreed transfer of knowledge. A list of
-competencies that must never be only external: ownership of uses, evaluation and the judgement of
-risk. Pay and career paths that allow experts to stay experts.
+**What it includes.** Section 3.5.4 sets the plan: build broadly, hire a few and borrow with a
+transfer. This unit adds a test for each choice. Hire when nobody inside could judge the candidate's
+work after a year. Develop when knowledge of the process decides the quality of the result. Borrow
+when the need ends on a known date. Ownership of uses, evaluation and the judgement of risk are
+never only external. Pay and career paths allow experts to stay experts.
 
 **Why it is needed.** The market offers many people who know the tools and few who know both the
 tools and the returns process. The second group can be created from the enterprise's own staff. A
@@ -442,11 +442,14 @@ representatives to be informed, heard or asked for consent.
 **Purpose.** They balance the interests of employer and employees when technology affects work.
 
 **What it includes.** National rules differ widely, so local advice is necessary. In the European
-Union, Article 26 of the AI Act adds a common minimum for high-risk systems. From 2 December 2027,
-employers who deploy one at the workplace must inform the affected workers and their representatives
-before use. Data protection law applies whenever performance or behaviour can be observed. Many
-enterprises conclude a framework agreement on AI. It covers purposes, data, evaluation of
-performance and training, so that each use needs only a short supplement.
+Union, Directive 2002/14/EC sets a general framework, which national law fills in. It includes
+information and consultation on decisions that may substantially change the organization of work.
+Many AI uses can meet that description, whatever their risk tier. Article 26 of the AI Act adds a
+common minimum for high-risk systems. From 2 December 2027, employers who deploy one at the
+workplace must inform the affected workers and their representatives before use. Data protection law
+applies whenever performance or behaviour can be observed. Many enterprises conclude a framework
+agreement on AI. It covers purposes, data, evaluation of performance and training, so that each use
+needs only a short supplement.
 
 **Why it is needed.** Late consultation is expensive. A works council that learns about a system
 after the contract has been signed can only delay it or give in. Both damage the relationship. If it
@@ -757,6 +760,8 @@ not only to the data of the AI system.
 - European Commission. *AI Literacy: Questions and Answers*. Consulted December 2026.
 - European Union. *Regulation (EU) 2024/1689 (AI Act)*, Articles 4 and 26, as amended by Regulation
   (EU) 2026/1744.
+- European Union. *Directive 2002/14/EC Establishing a General Framework for Informing and
+  Consulting Employees in the European Community*. 2002.
 - Brynjolfsson, E., Li, D. and Raymond, L. R. "Generative AI at Work". *The Quarterly Journal of
   Economics*, 140(2), 2025.
 - Humlum, A. and Vestergaard, E. *Still Waters, Rapid Currents: Early Labor Market Transformation
