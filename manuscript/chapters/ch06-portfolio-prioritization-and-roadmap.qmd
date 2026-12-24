@@ -131,9 +131,9 @@ which criterion is missing.
 
 **Example.** Two uses had the same score at the retailer. The first extracted terms from supplier
 contracts. The second matched delivery notes from three carriers with orders. The second had half
-the yearly value. It took seven weeks instead of five months, and the peak season was four months
-away. The committee put it first and noted the reason in one sentence. It was running in time for
-the winter peak and saved 60 hours of typing a week in December.
+the yearly value. It took seven weeks instead of five months, and the spring garden season was four
+months away. The committee put it first and noted the reason in one sentence. It was running in time
+for the season and saved 60 hours of typing a week in April.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Seventeen weighted criteria. The model reflects every function's wish, results lie between 3.1 and
@@ -651,8 +651,8 @@ tests. Six uses missed their criteria and were stopped. Twelve remained, and the
 expected to begin at once. The AI budget for the year was 3.0 million euros. The strategy gave 1.8
 million to focus capabilities, 750,000 to foundations and 450,000 to literacy and experiments. The
 seven uses in the focus capabilities had asked for 2.6 million. The evaluation
-service could support three uses at the same time. The winter peak allowed no changes from
-mid-November until January.
+service could support three uses at the same time. The winter peak allowed no changes in
+production from mid-November until January.
 
 **Alternatives considered.** The committee discussed three ways to divide the money.
 
@@ -679,8 +679,8 @@ in three waves.
 
 | Wave | Uses | Condition for the start |
 | :--- | :--- | :--- |
-| 1, before the peak | Order assistant for deliveries; fresh-food forecast; product descriptions; delivery-note matching; general assistant for office staff | Gateway and evaluation service available |
-| 2, from January | Agents' copilot; order assistant for returns; store order proposals; policy search for stores; call summaries; invoice reader | Knowledge base complete; forecast error below target |
+| 1, released right after the peak | Order assistant for deliveries; fresh-food forecast; product descriptions; delivery-note matching; general assistant for office staff | Gateway and evaluation service available |
+| 2, from March | Agents' copilot; order assistant for returns; store order proposals; policy search for stores; call summaries; invoice reader | Knowledge base complete; forecast error below target |
 | 3, second year | Substitution suggestions; contract terms | Live stock view covers 60% of orders |
 
 The order assistant appears in two waves and counts once. Within the focus capabilities, the first
@@ -696,8 +696,8 @@ portfolio had four measures. Two concerned flow: the median time to first releas
 uses in progress. Two concerned value: the share of money in focus capabilities, and proven against
 planned value.
 After a year, the focus share had reached 58%. Active pilots across the company had fallen from 26
-to 11, because older pilots outside the list were also reviewed. The first wave was complete before
-the peak, with one exception.
+to 11, because older pilots outside the list were also reviewed. The first wave was
+built during the peak and released in January, with one exception.
 
 **Failure scenario.** The exception was the order assistant, which reached customers seven weeks
 late. The gateway was ready, the evaluation service was ready, and the dependency map had been
