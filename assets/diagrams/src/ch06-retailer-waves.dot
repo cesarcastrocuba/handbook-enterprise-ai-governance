@@ -5,8 +5,8 @@ digraph G {
  f1 [label="Gateway and\nevaluation service"];
  f2 [label="Complete knowledge base,\nforecast error below target"];
  f3 [label="Stock view covers\n60% of orders"];
- w1 [class="focal", label="Wave 1, before the peak\norder assistant for deliveries,\nfresh-food forecast,\nproduct descriptions,\ndelivery-note matching,\ngeneral assistant"];
- w2 [class="focal", label="Wave 2, from January\nagents' copilot, assistant for\nreturns, store order proposals,\npolicy search for stores,\ncall summaries, invoice reader"];
+ w1 [class="focal", label="Wave 1, right after the peak\norder assistant for deliveries,\nfresh-food forecast,\nproduct descriptions,\ndelivery-note matching,\ngeneral assistant"];
+ w2 [class="focal", label="Wave 2, from March\nagents' copilot, assistant for\nreturns, store order proposals,\npolicy search for stores,\ncall summaries, invoice reader"];
  w3 [class="focal", label="Wave 3, second year\nsubstitution suggestions,\ncontract terms"];
  w1 -> w2 -> w3;
  f1 -> w1; f2 -> w2; f3 -> w3;
