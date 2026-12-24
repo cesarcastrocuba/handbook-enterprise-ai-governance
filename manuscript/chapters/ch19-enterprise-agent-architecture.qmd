@@ -664,7 +664,9 @@ of authority.
 | Limits per agent, confirmation above them | Balance of both | Chosen, with lower limits in the first month |
 
 **Outcome.** Each agent received one page. The control point enforced the limits, independently of
-the model.
+the model. The general ceiling of 20 euros per case and 5,000 euros a day (Section 2.2) was made for
+refunds and was too low for ordering goods. The board of directors therefore set a separate, higher
+ceiling for the store agents of the pilot.
 
 | Agent | May act alone | Must ask | Off switch |
 | :--- | :--- | :--- | :--- |
