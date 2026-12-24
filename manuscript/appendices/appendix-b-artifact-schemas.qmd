@@ -2,8 +2,8 @@
 
 The schemas in this appendix describe what each enterprise AI artifact should contain and how to
 recognize a good one. They are lists of sections and not a mandate to fill them all. Match the depth
-to the risk tier: a minimal use needs an inventory entry and nothing else from this appendix. Most
-artifacts fit on one page, and the longest should not exceed five.
+to the risk tier: a minimal use needs its description and an inventory entry, and a mandate if it is
+an agent. Most artifacts fit on one page, and the longest should not exceed five.
 
 **Using a schema.** Copy the section names into the tool that people already use. Keep one stable
 identifier per use, so that the entry, the assessment, the mandate and the evidence can link to each

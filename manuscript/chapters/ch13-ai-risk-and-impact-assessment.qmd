@@ -139,7 +139,7 @@ statement contains half of its treatment. The other half is a person who feels r
 single words. The team rewrote each as a chain and noticed three things. Nine entries were variants
 of the same cause, an outdated policy source. Four had no affected person and were dropped. And one
 risk was missing: a customer could persuade the assistant to reveal the order of a neighbour. The
-final list had eleven statements. Eight of them were connected to a test within the same week.
+final list had fifteen statements. Eleven of them were connected to a test within the same week.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Importing a catalogue. The register contains 180 risks from a published list, all rated "medium".
@@ -176,9 +176,10 @@ NIST framework as a check for completeness.
 **What it includes.** ISO/IEC 23894 contributes the process: context, identification, analysis,
 evaluation, treatment, monitoring and communication. Its annexes describe objectives, sources of
 risk and the relation to the life cycle. NIST contributes four functions with concrete activities:
-Govern, Map, Measure and Manage. In December 2026, NIST published a draft successor under the name
-SI RMF 2.0 (SP 2400-101), open for comments until February 2027. It keeps the four functions. The
-enterprise's general risk method is described in {EA:15.2}.
+Govern, Map, Measure and Manage. In December 2026, NIST published a draft successor, SI RMF 2.0 (SP
+2400-101), open for comments until February 2027. SI stands for *super intelligence*, the term that
+US federal agencies now use for AI. The draft keeps the four functions. The enterprise's general
+risk method is described in {EA:15.2}.
 
 | Step | ISO/IEC 23894 | NIST function |
 | :--- | :--- | :--- |
@@ -188,7 +189,7 @@ enterprise's general risk method is described in {EA:15.2}.
 | What do we do about it? | Treatment, monitoring | Manage |
 
 **Why it is needed.** Specialists can debate for months which framework is the right one. Teams need
-five steps and an example. If the procedure contains the elements of both, any auditor can be
+four steps and an example. If the procedure contains the elements of both, any auditor can be
 answered in the auditor's own language.
 
 ### 13.2.2 Setting the Context
@@ -449,8 +450,7 @@ categories of affected persons and the specific risks for them. Human supervisio
 risk occurs, including complaints. The duty applies to public bodies and private providers of public
 services. It also applies to deployers that use high-risk systems for credit scoring or the pricing
 of life and health insurance. It applies together with the other high-risk duties. The result is
-notified to the
-authority.
+notified to the authority.
 
 **Why it is needed.** An ordinary retailer that ranks applicants is not among the obliged deployers.
 The questions are excellent all the same. Many enterprises use them voluntarily for the highest
@@ -626,8 +626,8 @@ measurements and alarms.
 **What it includes.** For every important assumption, a measurement: is supervision taking place, is
 the volume within the plan, is the error rate stable for all groups? Risk indicators on the
 dashboard of the service. Incidents and complaints compared with the assessment: was this risk
-foreseen? A yearly comparison of estimate and reality, which improves the next estimates. Monitoring
-is the subject of Chapter 20.
+foreseen? A yearly comparison of estimate and reality, which improves the next estimates.
+Observation in operation is described in Section 16.3, and post-market monitoring in Section 21.5.
 
 **Why it is needed.** Every assessment rests on assumptions such as "the recruiter examines every
 application". They are true on the day of writing. If nobody measures them, the enterprise will
@@ -780,4 +780,4 @@ It should have been part of the dashboard.
   Butterworth-Heinemann, 2014.
 - ISO 31000:2018. *Risk Management: Guidelines*.
 - ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.
-- National Institute of Standards and Technology. *NIST Privacy Framework*, version 1.0. 2020.
+- National Institute of Standards and Technology. *NIST Privacy Framework*, version 1.1. 2026.

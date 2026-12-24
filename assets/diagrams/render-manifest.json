@@ -16,9 +16,9 @@
       "styled_source_sha256": "ba2a5c5040d1731a23c4938afbe50d7527ee4d7296d7ad70c0bf63d110064953"
     },
     "ch01-retailer-scope": {
-      "png_sha256": "cdf266c197fe3b92ab7bba0171c23a6be8545240731acdff026ae9fd2eb74d66",
-      "source_sha256": "3e6fc12070d4d49c1ba48e8e3d9111adea210f9bb7a0274ee047423029ef9dd6",
-      "styled_source_sha256": "58d37691f596ec7f6850bf2fc6b4f8946735714a19e6c38c541f45591da1fb5c"
+      "png_sha256": "f7952e13ace2ccf2cf1c376a9277de69ea8095f2c3cc23d9d0d9e7fd28ca3fb7",
+      "source_sha256": "d37b93db3d34f5b1c6211d7148eeb539dd9550852a16b04d9f9080ce2e7c7ce2",
+      "styled_source_sha256": "8c552408bbeb19bbfa4e0894ec649a796fd78a43d9396d392d72856bc22aac58"
     },
     "ch01-three-levels": {
       "png_sha256": "ad63984dbdacba13bcb88dd05dd836853182880b63cf1940c63820b77841a55c",
@@ -71,9 +71,9 @@
       "styled_source_sha256": "2ee4e427f3e912f5d6792758be428cfb5ba1601d13f7fd06d3c4c904e4afe3fb"
     },
     "ch03-increments": {
-      "png_sha256": "dee0db098f75c33428c802d4d0e0704d5838365dad88ad8de2ae401e054603e3",
-      "source_sha256": "b98ef0846d3da278a0f2c64da7afc39e3601dd24c8f182ae3d74133afa13870c",
-      "styled_source_sha256": "77941304e276b5be6c83b9006bc8a39697ed30b0964e7ef4d6422bf80bee8817"
+      "png_sha256": "a7f50549e278037df4749190d8cfc0f8bf110be1d831308021f9b0d2aa90aacc",
+      "source_sha256": "66a0603d4f07ec60598280d6dccb81cb50451a8d48bacca7ed6b581676e566a5",
+      "styled_source_sha256": "7fd893dba92e13de1630b18bcb9caae96eaea51ad46f9ddc5bbecb8145bba54b"
     },
     "ch03-organization": {
       "png_sha256": "0a50f8946125fd45b2041174279d1a44a8332eee28af0e33a43615e341c067c0",
@@ -346,9 +346,9 @@
       "styled_source_sha256": "f5d1cfc26a8ce25ff385a9485be3b169ca0b3cd9e94eed56fd2e6194d6bd628e"
     },
     "ch12-retailer-funnel": {
-      "png_sha256": "d76dfcc901030b3747044f15ef6703f14b677194a18c831aa15420ba97443395",
-      "source_sha256": "e8b16205515cc26f10c7edb3412f76016642044260879f8eb5b541eb749a6e58",
-      "styled_source_sha256": "40da002abfbde1d0459e0862a65970d16ced661ad8c59498e00234f56800ab76"
+      "png_sha256": "9527b6638b3f74cc93b0442355ff7dd0ec42bf73ae924aca25bd92b91c4f3579",
+      "source_sha256": "f017c5b2e3c5f1eaa04954333500ff332b5ccfe21ae44ac3bee6e296126d9d4b",
+      "styled_source_sha256": "fa13a0121a48895425ea5f8522c8a742aff22996bc726251a9db5c07632c5138"
     },
     "ch12-tiering": {
       "png_sha256": "726418cbb4a14768eaaa6b19d41707faa9b7354f3a63a043e0c6d1bfdae0e7e7",

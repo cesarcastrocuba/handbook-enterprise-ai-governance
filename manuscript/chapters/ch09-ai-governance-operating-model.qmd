@@ -503,11 +503,12 @@ brand. On the other hand, a rule from the head office may violate local law. Som
 both.
 
 **Example.** The retailer measured how long decisions took in the first year. The release of an
-elevated use took 26 days, of which 19 were spent waiting for the board. The board transferred this
-decision to domains with a trained lead and three samples without serious findings. Customer service
-qualified first and logistics followed after five months. Human resources did not apply, because its
-uses are mostly high-risk. The median fell to nine days. In the first ten samples, the central team
-agreed with nine decisions and discussed the tenth with the domain.
+elevated use took 26 days, of which 19 were spent waiting for the central risk specialists. The
+board allowed domains with a trained lead and three samples without serious findings to use their
+own reviewer. Customer service qualified first and logistics followed after five months. Human
+resources did not apply, because its uses are mostly high-risk. The median fell to nine days. In the
+first ten samples, the central team agreed with nine decisions and discussed the tenth with the
+domain.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Hybrid as a word for undecided. The presentation shows a circle in the centre and circles around it,
@@ -665,10 +666,8 @@ chief operating officer remained responsible for the AI strategy.
 **Outcome.** The charter has one page. The board has seven members. The chief risk officer is the
 chair. The others are the chief architect and the heads of data, customer operations, human
 resources, legal and privacy, and security. The enterprise AI architect prepares the meetings. A
-representative of the works council
-attends when a use
-affects employees. Internal audit receives all documents and does not vote. The nine central
-decisions form the entire agenda.
+representative of the works council attends when a use affects employees. Internal audit receives
+all documents and does not vote. The nine central decisions form the entire agenda.
 
 | Group | Decisions of the board |
 | :--- | :--- |
@@ -692,13 +691,13 @@ quarter to 8% in the fourth. The chair had returned them.
 
 **Failure scenario.** In its fifth month, the board released a high-risk use. A feature of the
 workforce suite allocated shifts partly on the basis of individual performance. The assessment was
-excellent, and
-the second line had approved it without findings. Four months later, internal audit took a sample.
-The auditor asked who had written the assessment. It was one of the two AI risk specialists. The
-store operations department had been under pressure and had asked for help, and the same specialist
-had later signed the review. The document stated that results had been compared for part-time and
-full-time employees. The comparison had been planned and never carried out. When it was carried out,
-it showed that part-time employees received the less popular shifts 1.4 times as often.
+excellent, and the second line had approved it without findings. Four months later, internal audit
+took a sample. The auditor asked who had written the assessment. It was one of the two AI risk
+specialists. The store operations department had been under pressure and had asked for help, and the
+same specialist had later signed the review. The document stated that results had been compared for
+part-time and full-time employees. The comparison had been planned and never carried out. When it
+was carried out, it showed that part-time employees received the less popular shifts 1.4 times as
+often.
 
 The feature's use of performance data was suspended for eight weeks. The cause was not dishonesty.
 Two people had tried to help each other. The charter received one new sentence: whoever contributes

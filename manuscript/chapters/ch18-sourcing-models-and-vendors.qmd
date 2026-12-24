@@ -346,8 +346,8 @@ compensate the damage. The right to terminate after repeated failures is worth m
 
 **Why it is needed.** An availability of 99.5% sounds solid and permits 3.6 hours of failure per
 month. For the store assistant this is acceptable. For the order assistant on the Saturday before
-Christmas it is not. The contract does not prevent the failure, but it shows how much own provision
-is necessary.
+Christmas it is not. The contract does not prevent the failure, but it shows how much the enterprise
+must provide for itself.
 
 ### 18.3.4 Clauses on Compliance and Liability
 
@@ -433,9 +433,10 @@ most enterprises, and they are noted, not managed. The register of uses provides
 contains supplier and model. Concentration risk with suppliers in general is described in
 {SEC:19.3}.
 
-**Why it is needed.** The retailer's list of suppliers showed 31 names for AI and looked diverse.
-The view by model showed that 22 of them rested on two providers. By cloud region, 26 of 31 were in
-the same one. No report had shown this before, since each contract had been considered separately.
+**Why it is needed.** After the invoices had been cleaned, the retailer's list of suppliers showed
+31 names for AI and looked diverse. The view by model showed that 22 of them rested on two
+providers. By cloud region, 26 of 31 were in the same one. No report had shown this before, since
+each contract had been considered separately.
 
 ### 18.4.2 Judging Concentration
 
@@ -537,9 +538,9 @@ Choose the answer to a recognized concentration.
 
 ## 18.5 Embedded AI in Purchased Products {#sec-embedded-ai}
 
-Nineteen of the retailer's 47 AI systems had not been bought as AI. They were functions in software
-for personnel, office work, customer service and accounting. This section describes how an
-enterprise keeps control over AI that it did not request.
+Nineteen of the retailer's 47 AI uses had not been bought as AI. They were functions in software for
+personnel, office work, customer service and accounting. This section describes how an enterprise
+keeps control over AI that it did not request.
 
 ![Figure 18.5 — From the announcement of a function to a controlled activation](../../assets/diagrams/rendered/ch18-embedded.png){#fig-18-5 width="100%"}
 
@@ -634,9 +635,9 @@ important question of which text counts.
 **Example.** In its second year, the retailer counted 96 new AI functions in its 20 largest
 products. Of these, 58 were activated for all, 21 for certain groups or with changed settings, and
 17 remained off. The median duration of the decision was four days. In two cases, the examination
-found functions that evaluated employees, although the product had been bought to plan routes.
-The supplier was asked to deliver it without this function. It did so for all its customers in
-Europe, since the retailer was the fourth to ask.
+found functions that evaluated employees. One of the products had been bought to plan routes. Its
+supplier was asked to deliver it without this function. It did so for all its customers in Europe,
+since the retailer was the fourth to ask.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 A list of prohibited products. The enterprise blocks everything with AI and considers the subject
@@ -664,21 +665,23 @@ the first model. The additional budget was limited to 90,000 euros a year, and t
 be completed in four months.
 
 **Alternatives considered.** Eleven offers were reduced to four by means of the knock-out criteria.
-These were tested with 600 cases from the six uses.
+These were tested with 2,400 cases, at least 40 for each use and language. The first provider is
+called A in this book.
 
 | Candidate | Quality compared with the first | Notice for versions | Annual cost |
 | :--- | :--- | :--- | :--- |
-| A, large provider, direct | -1 point | 6 months | 84,000 euros |
 | B, large provider, through a cloud platform | -2 points | 12 months | 71,000 euros |
 | C, European provider | -4 points | 12 months | 66,000 euros |
-| D, open-weight model in own operation | -7 points | Unlimited | 210,000 euros |
+| D, large provider, direct | -1 point | 6 months | 84,000 euros |
+| E, open-weight model in own operation | -7 points | Unlimited | 210,000 euros |
 
-**Outcome.** Provider B was chosen. It fulfilled all conditions, had the longest notice period and
-could be added to an existing contract. Provider C was preferred by the board for reasons of
-sovereignty. It failed the threshold because of three languages. The team agreed to repeat the test
-after a year. It also chose C for the two uses of class A, which needed only four languages. The
-result
-was a main model, a second one for critical uses and a third for sensitive ones.
+**Outcome.** Provider B was chosen. It fulfilled all conditions, had a notice period twice as long
+as D and could be added to an existing contract. The difference of one point between B and D lay
+within the random range and played no part. Provider C was preferred by the board for reasons of
+sovereignty. It failed the threshold because of three languages, in which it was more than eight
+points worse. The team agreed to repeat the test after a year. It also chose C for the two uses of
+class A, which needed only four languages. The result was a main model, a second one for critical
+uses and a third for sensitive ones.
 
 ![Figure 18.6 — The chosen structure, after the correction of the region](../../assets/diagrams/rendered/ch18-retailer-providers.png){#fig-18-6 width="100%"}
 

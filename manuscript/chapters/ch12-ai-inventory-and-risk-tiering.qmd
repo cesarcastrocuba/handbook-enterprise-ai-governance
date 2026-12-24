@@ -12,7 +12,7 @@ and forgotten. This chapter treats them as instruments that are used every day. 
 inventory must record and how to find AI that nobody has reported. It separates two classifications,
 one that the law prescribes and one that the enterprise chooses for itself. It then shows how to
 keep both current when suppliers, models and purposes change. The final example follows the
-classification of the retailer's 47 AI systems, including the cases on which experienced people
+classification of the retailer's 47 AI uses, including the cases on which experienced people
 disagreed.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -132,8 +132,8 @@ will report that it is still running in their department.
 **Example.** The first version of the retailer's register had 41 fields. After six months, the
 architect examined how they were used. Nine fields had supported at least one decision. Eighteen had
 never been opened by anyone except the person who filled them. The register was reduced to the nine
-facts in the table and to links. The time for an update fell from 25 minutes to six. The
-share of entries that had been confirmed on time rose from 58% to 91% within two quarters.
+facts in the table and to links. The time for an update fell from 25 minutes to six. The share of
+entries that had been confirmed on time rose from 58% to 91% within two quarters.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Buying a tool before knowing the questions. The governance platform offers 200 fields and a
@@ -164,8 +164,8 @@ section describes sources of discovery and the attitude that makes people cooper
 
 **Purpose.** Knowledge of the routes shows where to search.
 
-**What it includes.** The table describes four routes. The first is the smallest in number and
-receives the most attention. The second grows fastest, since nearly every software product is
+**What it includes.** The table describes four routes. The first receives the most attention,
+although it is seldom the largest. The second grows fastest, since nearly every software product is
 receiving AI functions.
 
 | Route | Example | Who notices it first |
@@ -186,10 +186,10 @@ all have been created by AI. Their quality and origin affect the enterprise's ow
 **Purpose.** It supplements memory and willingness with observation.
 
 **What it includes.** Connections to known AI services in network and identity data. Expenses for AI
-services on company cards. Application programming keys in code and configuration. Browser
-extensions on managed devices. Cloud accounts with AI services. Results show services, and purposes
-have to be clarified in a conversation. Data protection and employee representation limit what may
-be evaluated. Totals per department are usually sufficient.
+services on company cards. API keys in code and configuration. Browser extensions on managed
+devices. Cloud accounts with AI services. Results show services, and purposes have to be clarified
+in a conversation. Data protection and employee representation limit what may be evaluated. Totals
+per department are usually sufficient.
 
 **Why it is needed.** Employees sometimes do not know that a product uses AI. Network data know
 neither intentions nor purposes, and yet they show that 300 people use a service that nobody has
@@ -243,7 +243,7 @@ compared with the register. The number of uses found outside the process per qua
 with the report, such as "we expect three to six unknown uses". An explanation of the areas that
 have not been examined.
 
-**Why it is needed.** "We have 47 systems" sounds like a fact, and it is the result of a search. The
+**Why it is needed.** "We have 47 AI uses" sounds like a fact, and it is the result of a search. The
 governing body should know how thorough the search was. An honest estimate also protects the team
 when the forty-eighth system appears on a Monday morning.
 
@@ -251,8 +251,8 @@ when the forty-eighth system appears on a Monday morning.
 the 28 embedded and private uses, and the supplier review had named 19. Nine appeared in both. If
 the sources were independent, this suggests a total of about 30, so two were probably missing. A
 closer examination of two departments found one: an image tool of a marketing agency, paid for
-through its invoices. The estimate was rough, and it changed the tone of the report. The board now
-receives a number and a range.
+through its invoices. It was entered after the first count had been closed at 47. The estimate was
+rough, and it changed the tone of the report. The board now receives a number and a range.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Discovery as an investigation. The security team presents a list of names with private AI use to
@@ -422,8 +422,7 @@ spelling aid.
 **What it includes.** Six dimensions, with one question each. The table shows the threshold for the
 elevated tier. The OECD Framework for the Classification of AI Systems of 2022 offers a wider set.
 It is ordered by people and planet, economic context, data and input, model, and task and output. It
-is a
-good source for the enterprise's own selection.
+is a good source for the enterprise's own selection.
 
 | Dimension | Question | Elevated if |
 | :--- | :--- | :--- |
@@ -463,7 +462,7 @@ and little to discuss.
 
 **What it includes.** The table shows a summary, and Chapter 14 the complete set. Additional
 controls follow from the individual risk assessment. For the minimal tier, the effort must be so low
-that nobody has a reason to avoid it. Four fields and one confirmation are enough.
+that nobody has a reason to avoid it. Nine short facts and one confirmation are enough.
 
 | Subject | Minimal | Elevated | High-risk |
 | :--- | :--- | :--- | :--- |
@@ -631,9 +630,9 @@ Choose how strictly the register is enforced.
 
 ## 12.6 Worked Example — Classifying Forty-Seven AI Systems {#sec-classifying-forty-seven}
 
-**Context and constraints.** Chapter 1 reported how the retailer found 47 AI systems. Finding them
-was the smaller task. The governance board wanted every one to have a tier within eight weeks. Two
-AI risk specialists and three domain leads were available for one day a week. The descriptions came
+**Context and constraints.** Chapter 1 reported how the retailer found 47 AI uses. Finding them was
+the smaller task. The governance board wanted every one to have a tier within eight weeks. Two AI
+risk specialists and three domain leads were available for one day a week. The descriptions came
 from five sources and varied between one line and 40 pages. Several departments expected that their
 systems would be "certainly minimal".
 
@@ -660,16 +659,17 @@ Of the nine disputed cases, three became minimal and six elevated. The final dis
 prohibited system, two high-risk, 21 elevated and 24 minimal. The most instructive dispute concerned
 the fraud rules. The payment team regarded them as internal. A customer whose order is stopped sees
 this differently, so the use became elevated. The second dispute concerned the forecast for fresh
-food. It had no direct contact with people, and it was classified as minimal.
+food. The rule proposed elevated because of its scale. The second line approved minimal, since it
+had no direct contact with people and planners confirmed every order.
 
-![Figure 12.6 — How 47 systems passed through the classification](../../assets/diagrams/rendered/ch12-retailer-funnel.png){#fig-12-6 width="100%"}
+![Figure 12.6 — How 47 uses passed through the classification](../../assets/diagrams/rendered/ch12-retailer-funnel.png){#fig-12-6 width="100%"}
 
-**Costs and measures.** The classification took seven weeks and 52 days of work, including the time
-of the owners. The control profiles then
-showed the actual consequence. Only 23 systems needed more than the minimum, and 14 of them already
-fulfilled more than half of the requirements. The board received a plan with nine months for the
-gaps, beginning with the two high-risk uses. A sample six months later examined 12 entries. Eleven
-tiers were still correct.
+**Costs and measures.** The classification took seven weeks and 52 days of work. The steps in the
+table account for about 17 of them. The rest went into descriptions, coordination and the time of
+the owners. The control profiles then showed the actual consequence. Only 23 systems needed more
+than the minimum, and 14 of them already fulfilled more than half of the requirements. The board
+received a plan with nine months for the gaps, beginning with the two high-risk uses. A sample six
+months later examined 12 entries. Eleven tiers were still correct.
 
 **Failure scenario.** The twelfth was the forecast for fresh food. It predicted quantities per store
 and day, it was accurate and nobody had complained. In spring, the store operations team had
@@ -683,11 +683,14 @@ flexible contracts, it had become a system that influenced their income. The mod
 changed by a single line. In weeks with bad weather, the forecast was systematically too low. In
 those weeks, employees lost hours that were in fact needed, and those who worked had to do more.
 
-The planning of hours with the forecast was suspended, and it was examined as a separate use. It was
-classified as elevated and returned after three months with a lower limit for hours and with
-corrections by the store manager. The works council took part. The retailer added one question to
-the owner confirmation: who uses the result for something else? It also learned that a register of
-systems describes what was built. Risk arises from what people do with it.
+The planning of hours with the forecast was suspended, and it was examined as a separate use. The
+legal department compared it with the employment area of Annex III. The forecast used no data about
+individual employees and only proposed a total per store. The use was therefore recorded as
+elevated, with this reason and a review date after the final guidelines. It returned after three
+months with a lower limit for hours and with corrections by the store manager. The works council
+took part. The retailer added one question to the owner confirmation: who uses the result for
+something else? It also learned that a register of systems describes what was built. Risk arises
+from what people do with it.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — AI Inventory, Classification and Risk Tiering"}
 - [ ] Each entry describes one use with one purpose and one owner.

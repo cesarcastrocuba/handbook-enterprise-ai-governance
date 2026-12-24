@@ -1,7 +1,7 @@
 digraph G {
  rankdir=LR;
  subgraph cluster_f { label="Capability increments";
-  i1 [class="focal", label="Wave 1\nevaluation, policy owners,\nnotice clauses"]; i2 [label="Wave 2\ngateway, incident route,\nsupervisor training"]; i3 [label="Wave 3\nfeature store,\naudit sample"]; }
+  i1 [class="focal", label="Wave 1\ngateway, evaluation,\npolicy owners, notice clauses"]; i2 [label="Wave 2\nincident route,\nsupervisor training"]; i3 [label="Wave 3\nfeature store,\naudit sample"]; }
  subgraph cluster_u { label="Uses that need them";
   u1 [label="Order assistant"]; u2 [label="Agent copilot"]; u3 [label="Forecasting"]; }
  i1 -> u1; i2 -> u2; i3 -> u3;

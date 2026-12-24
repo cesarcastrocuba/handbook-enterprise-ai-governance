@@ -10,9 +10,8 @@ prompts and three opinions on logging. Each team decided sensibly, and together 
 landscape that nobody would have designed. A reference architecture prevents this without turning
 every team into a customer waiting in line. It describes the building blocks that AI uses have in
 common and says who provides them. It also shows how they connect with the systems that already
-exist. This
-chapter develops such an architecture for the whole enterprise. It stays at the level of blocks,
-responsibilities and connections. The design of a single system belongs to the *AI Systems
+exist. This chapter develops such an architecture for the whole enterprise. It stays at the level of
+blocks, responsibilities and connections. The design of a single system belongs to the *AI Systems
 Architecture Handbook*, and the platform as a product follows in Chapter 16. The final example shows
 the retailer's architecture, and the one line on the diagram that lacked a number.
 
@@ -133,10 +132,10 @@ Prescribing something that cannot be offered produces exceptions from the first 
 that says "we do not decide this yet" gains trust, because its other statements then mean something.
 
 **Example.** The first draft of the retailer's reference architecture contained 34 blocks. The
-architect placed the twelve funded uses beside it and marked which blocks each one needed. Nineteen
-blocks were needed by no use or by one only. They were removed or moved to the pattern concerned.
-The remaining 15 fitted on one page. Two blocks were missing in the original draft, and seven uses
-needed them: a place for approved texts and a way to hand over to a person.
+architect placed the twelve funded uses beside it and marked which blocks each one needed.
+Twenty-one blocks were needed by no use or by one only. They were removed or moved to the pattern
+concerned. Two blocks were missing in the original draft, and seven uses needed them: a place for
+approved texts and a way to hand over to a person. The resulting 15 fitted on one page.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The cathedral. A team of architects works for nine months on a complete AI architecture with 80
@@ -209,9 +208,9 @@ direction. The platform team assumes that teams react to alarms, and nobody has 
 **Purpose.** It ensures that shared services do not lead to shared helplessness.
 
 **What it includes.** For each block: operator, service hours, target times, contact. A common way
-to find out where the fault lies: application, model access, model, source or data. Trace numbers
-across all layers. A fallback for each use if a shared block fails. Joint exercises. A list that
-shows which uses depend on which block (Chapter 12).
+to find out where the fault lies: application, model access, model, source or data. Trace
+identifiers across all layers. A fallback for each use if a shared block fails. Joint exercises. A
+list that shows which uses depend on which block (Chapter 12).
 
 **Why it is needed.** An assistant gives strange answers on Sunday. The application is running, the
 gateway is running, the model responds. Nobody is responsible for "strange". The use team must be,
@@ -291,9 +290,9 @@ triggering of actions as different kinds of access.
 
 **What it includes.** Reading: data products, search, interfaces with the rights of the user.
 Writing: only through services with their own business rules, never directly into a database. Checks
-in the service and not in the prompt. Unique numbers for each action, so that a repetition has no
-double effect. Limits in amount and value. A record of who triggered what on whose behalf.
-Integration in general is described in {EA:12}.
+in the service and not in the prompt. A unique key for each action (idempotency key), so that a
+repetition has no double effect. Limits in amount and value. A record of who triggered what on whose
+behalf. Integration in general is described in {EA:12}.
 
 **Why it is needed.** A model can propose any action, including a wrong one, ten times in a row. The
 service that executes it must treat it like an unknown caller. If the refund limit is enforced in
@@ -368,9 +367,9 @@ operate user interfaces like people. They are a transitional solution with speci
 the same registration and limits. A connection with the modernization plan: which interface will
 remain when the system is replaced?
 
-**Why it is needed.** An agent that clicks its way through an old mask impresses everybody in a
+**Why it is needed.** An agent that clicks its way through an old screen impresses everybody in a
 demonstration. In operation, a new message window appears, and the agent confirms it. An interface
-costs more at the beginning. It is still working after the third change of the mask.
+costs more at the beginning. It is still working after the third change of the screen.
 
 **Example.** For the order assistant, the retailer had planned a direct connection to the order
 system. The architect asked how many requests were to be expected. The answer was 40 per minute, and
@@ -429,10 +428,10 @@ trusted.
 **Purpose.** They limit the damage that manipulated content can cause.
 
 **What it includes.** Trusted: the enterprise's own instructions and approved sources. Limited:
-input from employees and partners. Untrusted: web pages, e-mails, files from outside, user reviews.
-The rule: a use that reads untrusted content may not perform consequential actions without
-additional confirmation. A marking of origin that remains through all layers. Separate processes for
-reading and acting, if both are needed.
+input from employees and partners. Untrusted: customer input, web pages, e-mails, files from
+outside, user reviews. The rule: a use that reads untrusted content acts only within limits that the
+executing service enforces. Beyond them, a person confirms. A marking of origin that remains through
+all layers. Separate processes for reading and acting, if both are needed.
 
 **Why it is needed.** For a model, everything is text. An instruction in the enterprise's prompt and
 an instruction in a customer's e-mail look alike. As the model cannot separate them reliably, the
@@ -682,7 +681,7 @@ The architect changed the picture. Every line now has four values: freshness, re
 availability and completeness. The template asks the team for its needs and compares them. In the
 following months, the comparison found two more conflicts before the start. The lesson for the
 reference architecture was modest and expensive: the boxes had been described on 40 pages, and the
-arrows in no sentence.
+arrows not at all.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Enterprise AI Reference Architecture"}
 - [ ] The architecture fits on one page and was tested against real uses.
@@ -728,7 +727,7 @@ arrows in no sentence.
 - Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard
   Business School Press, 2006.
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
-  Platforms*. O'Reilly Media, 2024.
+  Platforms*. O'Reilly Media, 2023.
 - Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.
 - Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.
 - OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing

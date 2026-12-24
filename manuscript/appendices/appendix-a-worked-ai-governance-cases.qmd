@@ -13,9 +13,9 @@ All figures are illustrative. They describe a fictitious company and are not ben
 
 **Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the
 companion trilogies. It sells through about 180 own stores with 7,200 employees, a web shop, a
-mobile app and a marketplace. A contact centre with 230 agents answers about 600,000 contacts on
-orders a year. The company runs about 150 applications, supplies 62 franchise stores and hires staff
-in nine countries.
+mobile app and a marketplace. A contact centre with 230 agents answers about 2.6 million contacts a
+year, of which 600,000 concern orders. The company runs about 150 applications, supplies 62
+franchise stores and hires staff in nine countries.
 
 **Starting point.** Three events in one quarter raised the question of AI governance. Two
 departments asked for the same assistant. A supplier had activated AI in the human resources suite.
@@ -39,8 +39,8 @@ service holds the test cases of all uses.
 | Year | Main steps | Chapters |
 | :--- | :--- | :--- |
 | First year | Scope and inventory, strategy, intake, funding, board, first wave with the order assistant, gateway | 1–9, 12, 16 |
-| Second year | Certification, controls by tier, copilot and store assistant, second provider, first store agents, board report | 7, 8, 10, 13–22 |
-| Third year | Three-state roadmap, renewal calendar, agents under mandate, preparation for the high-risk rules of December 2027 | 19, 23 |
+| Second year | Certification, controls by tier, copilot and store assistant, second provider, first store agents, board report, three-state roadmap | 7, 8, 10, 13–23 |
+| Third year | First state of the roadmap, renewal calendar, agents under mandate, preparation for the high-risk rules of December 2027 | 19, 23 |
 
 : The retailer's AI practice over three years
 
@@ -68,8 +68,9 @@ Customers learn at the start that they are speaking with AI (Sections 11.6 and 1
 controls plus the modules for uses that talk to customers and act through tools (Section 14.6).
 
 **The results.** Six months after release, it resolved 34% of order contacts at 2.31 euros each. By
-the fourth quarter of the second year, 46% were reported, and the cost had fallen to 1.64 euros
-(Sections 4.6 and 22.2).
+the fourth quarter of the second year, 46% were reported, and the cost had fallen to 1.64 euros.
+After the correction described below, the values were 37% and 2.04 euros (Sections 4.6, 22.2 and
+22.6).
 
 **The corrections.** Five corrections changed the use, and each one also changed a rule for all
 others.
@@ -132,8 +133,8 @@ time from funding to a version in the test environment fell from eleven weeks to
 
 **The knowledge.** The retailer prepared the 6,200 articles behind 80% of the questions, not all
 48,000. Usable product texts for electronics rose from 34% to 72%. Fewer returns for "not as
-described" saved about 230,000 euros a year. This was more than any of the three AI uses that had
-triggered the work (Section 17.6).
+described" saved about 230,000 euros a year. This was more than the net benefit of the order
+assistant (Section 17.6).
 
 **The sourcing.** Provider B became the tested second model for six critical uses. Provider C serves
 the two uses with the highest demands on sovereignty. The share of calls to the first provider fell
@@ -187,23 +188,24 @@ of uses, the enterprise must examine what the parts achieve together.
 
 ## A.6 What the Failures Have in Common
 
-Every worked example of this book contains a failure. Read together, the 23 failures fall into five
-groups.
+Every worked example of this book contains a failure. Read together, 21 of the 23 failures fall into
+five groups. The other two concern trust.
 
 | Group | Cases | Common remedy |
 | :--- | :--- | :--- |
 | The use changed and nobody noticed | HR ranking (1), agent mood (11), forecast for staff hours (12), five helpers (20) | Events that reopen a decision; ask who uses the result |
-| A number hid the truth | Maturity level (3), benefits (4), correct image marks (14), solved contacts (22), completed records (21) | Test the effect, add a counterpart, protect honest gaps |
+| A number hid the truth | Maturity level (3), benefits (4), group rejection (13), correct image marks (14), solved contacts (22), completed records (21) | Test the effect, add a counterpart, protect honest gaps |
 | A person or role was missing | Waiting triggers (2), scarce specialist (6), the same reviewer (9), rejected proposal (5) | Tie duties to roles with deputies; talk to people |
 | Shared parts failed together | Peak outage (7), central filter (16), one region (18), renewal wave (23) | Fallbacks, staged releases, a common calendar |
 | A connection was not described | Old stock data (15), quotation rights (17), two agents (19) | Describe the arrows as carefully as the boxes |
 
-: The 23 failures by group
+: Twenty-one of the 23 failures by group
 
 Two cases belong to a sixth theme that runs through all groups, which is trust. A ranking of stores
-from device data cost the store assistant more than half of its regular users (Section 8.6). A
-careless sentence on a career page turned a certificate into a misleading claim (Section 10.6). Both
-were repaired by an honest correction, and both repairs took longer than any technical one.
+from device data cost the store assistant more than half of its regular users in one region (Section
+8.6). A careless sentence on a career page turned a certificate into a misleading claim (Section
+10.6). Both were repaired by an honest correction, and both repairs took longer than any technical
+one.
 
 In none of the 23 cases did somebody act in bad faith. In most of them, every single person had
 followed the rules. The design of the whole was the cause, and the design of the whole is the
@@ -221,7 +223,7 @@ change of the reference scenario.
 | Proposals and funded uses | 31 proposed, 18 tested, 6 stopped, 12 funded | 5.6 |
 | AI budget | 3.0 million euros a year: 1.8 focus, 0.75 foundations, 0.45 literacy and experiments | 6.6 |
 | Waves of the 12 funded uses | 5, 6 and 2 entries; the order assistant appears twice | 6.6 |
-| Order contacts | About 600,000 a year; 230 agents | 4.6, 7.6 |
+| Order contacts | About 600,000 of 2.6 million contacts a year; 230 agents | 4.6, 7.6 |
 | Order assistant | 450,000 euros to build; 470,400 a year; 34% resolved after six months | 4.6 |
 | Refund limit of the assistant | 20 euros without a person | 7.6 |
 | Store assistant | 180 stores, 7,200 employees; 94% correct; 54% regular users | 8.6 |
@@ -261,7 +263,7 @@ Architecture Handbook* and the *Security Architecture Handbook*.
 | 9 | Setting up the board | 41 decisions, median 12 days | Author and reviewer were the same person |
 | 10 | One system for two standards | 64 shared controls | "Our AI is certified" on the career page |
 | 11 | A regulatory matrix | 38 duties, 21 controls | Emotion score in a supplier update |
-| 12 | Classifying 47 systems | 52 days of work | Forecast used to plan working hours |
+| 12 | Classifying 47 uses | 52 days of work | Forecast used to plan working hours |
 | 13 | Assessing candidate screening | Ratio 0.71 to 0.93 | Group rejection without reading |
 | 14 | Controls by tier | 74 requirements to 31 controls | Marked images that showed the wrong size |
 | 15 | The reference architecture | Six new blocks | Stock data 14 hours old |

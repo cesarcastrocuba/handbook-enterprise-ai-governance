@@ -7,7 +7,7 @@ digraph G {
   embedded [label="Embedded in products\n19"];
   staff [label="Employee tools\n9"];
  }
- inv [class="focal", label="Inventory\n47 AI systems\nowner for each"];
+ inv [class="focal", label="Inventory\n47 AI uses\nowner for each"];
  high [label="High-risk 2"];
  elev [label="Elevated 21"];
  min [label="Minimal 24"];

@@ -157,8 +157,10 @@ Choose the form in which acceptability is shown.
 ## 21.2 Conformity Assessment {#sec-conformity-assessment}
 
 For high-risk AI systems, the European Union requires an examination before they are placed on the
-market. The duty falls mainly on providers. Enterprises that only use such systems must understand
-it too, since they rely on its result. The duties by role are explained in Chapter 11.
+market or put into service. The duty falls mainly on providers. An enterprise that develops such a
+system for its own use is a provider and has the same duty. Enterprises that only use such systems
+must understand it too, since they rely on its result. The duties by role are explained in Chapter
+11.
 
 ![Figure 21.2 — The way of a high-risk system to the market and beyond](../../assets/diagrams/rendered/ch21-conformity.png){#fig-21-2 width="100%"}
 
@@ -227,7 +229,7 @@ assessed correctly and suits the intended use.
 **What it includes.** Before the purchase: the declaration, the entry in the database, the
 instructions for use, the described purpose. Comparison with one's own use: same purpose, similar
 people, similar data? Own tests with own cases. Preparation of the deployer's duties: competent
-supervision, monitoring, storage of records, information of employees and affected people. For
+supervision, monitoring, storage of records, and informing employees and affected people. For
 certain deployers, an assessment of the impact on fundamental rights (Chapter 13).
 
 **Why it is needed.** The marking says that the provider declares conformity for a purpose. If the
@@ -461,8 +463,8 @@ one for the day of the audit.
 **What it includes.** Internal audit of all parts at least three months earlier. Management review
 with real decisions. A rehearsal with an examiner from a different department. Orientation for
 employees: explain the procedure, encourage honest answers, no texts to memorize. A list of known
-gaps with measures, which is shown to the auditors. A clear rule: records are never created,
-supplemented or dated later. If something is missing, the absence itself is documented.
+gaps with measures, which is shown to the auditors. A clear rule: records are never backdated, and
+later additions are marked as such. If something is missing, the absence itself is documented.
 
 **Why it is needed.** Audits put people under pressure, and helpful people want to help. Gaps in
 records are normal, and every auditor knows this. A subsequently completed record is a deception,
@@ -505,12 +507,11 @@ whether a management system was introduced or a project was completed.
 
 **Example.** In stage two of the retailer's audit, the auditor visited the service centre. They
 asked for the last case in which somebody had contradicted the copilot. The agent opened a
-conversation from the
-previous day and showed the correction, with the reason. Then they added: "On Fridays I often do not
-enter the reason, we have too much to do then." The compliance lead turned pale. The auditor wrote a
-minor nonconformity and praised the openness in the closing meeting. The solution was a selection
-list with four reasons, which takes two seconds. Since then, 97% of corrections have a reason,
-including those on Fridays.
+conversation from the previous day and showed the correction, with the reason. Then they added: "On
+Fridays I often do not enter the reason, we have too much to do then." The compliance lead turned
+pale. The auditor wrote a minor nonconformity and praised the openness in the closing meeting. The
+solution was a selection list with four reasons, which takes two seconds. Since then, 97% of
+corrections have a reason, including those on Fridays.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Certification as a deadline. The sales department has promised the certificate for the first of
@@ -560,8 +561,7 @@ enterprises collect the data and do not evaluate it, because the evaluation was 
 **Definition.** An AI incident is an event in which the use of AI has caused harm, or could have
 caused it.
 
-**Purpose.** The definition ensures that events are reported which nobody would call an IT
-disturbance.
+**Purpose.** The definition ensures that events are reported which nobody would call an IT fault.
 
 **What it includes.** Harm to people, rights, money or reputation. Wrong results in larger numbers.
 Discrimination. Exceeding of a mandate by an agent. Disclosure of data. Use for a forbidden purpose.
@@ -578,9 +578,9 @@ larger.
 | 4 Reportable | Serious incident within the meaning of the law | As 3, plus report to the authority |
 
 **Why it is needed.** The system runs, all servers are green, and the assistant has been giving
-wrong information about guarantees for a week. No technical definition of a disturbance fits.
-Without a separate class, the event lands with the service centre as "customer complaint,
-miscellaneous". It was there that the retailer found eleven incidents of the previous year.
+wrong information about guarantees for a week. No technical definition of an outage fits. Without a
+separate class, the event lands with the service centre as "customer complaint, miscellaneous". It
+was there that the retailer found eleven incidents of the previous year.
 
 ### 21.5.3 Reporting to Authorities
 
@@ -648,7 +648,7 @@ management and not by the AI team.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Zero incidents as a success. A dashboard shows "0 AI incidents" for four quarters, and the board is
-satisfied. With 47 systems, this number means that nobody is reporting. Expect near misses, thank
+satisfied. With 47 AI uses, this number means that nobody is reporting. Expect near misses, thank
 those who report them, and become suspicious when a busy use is silent for months.
 :::
 
@@ -695,14 +695,14 @@ examiner for three days. The rehearsal traced 200 records and included eleven co
 **Costs and measures.** The preparation took 34 days, and the audit itself cost 38,000 euros. The
 auditors found no major nonconformity and four minor ones. Three of the four were already on the
 retailer's own list. The time to collect evidence for one use fell from five days to two hours. Most
-of it is now linked from the assurance cases. In the first surveillance audit, a year
-later, it was 40 minutes.
+of it is now linked from the assurance cases. In the first surveillance audit, a year later, it was
+40 minutes.
 
 **Failure scenario.** On the second day of the rehearsal, the examiner sorted the supervision
 records of the call summaries by time of creation. For every week since April, a team leader was
 supposed to assess 20 summaries and enter the result. The entries were complete, with dates and
-values. Yet 31 of them, from the months of June to September, had been created on one evening in
-November, between 18:10 and 19:25.
+values. Yet 31 entries in the sample of 40, all from June to September, had been created on one
+evening in November. So had all the others of these 16 weeks.
 
 The team leader was not trying to hide a failure. In summer, a colleague had been ill, and the
 samples had not been taken. An e-mail from the project then announced: "All records must be complete

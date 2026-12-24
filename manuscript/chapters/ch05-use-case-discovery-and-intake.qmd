@@ -10,8 +10,8 @@ arrive as product names, as demonstrations seen at a conference or as a wish to 
 agents". Meanwhile the best opportunities remain unmentioned, because the people who know them do
 not think of their daily trouble as a use case. This chapter builds the front door of the portfolio.
 It shows how to look for uses where value is created. It describes each one on a single page that a
-stranger can judge. It sets up an intake that answers within days, and it takes seriously the
-most valuable answer of all: that AI is not needed. It ends with experiments that are designed to be
+stranger can judge. It sets up an intake that answers within days, and it takes seriously the most
+valuable answer of all: that AI is not needed. It ends with experiments that are designed to be
 stopped. In the final example, the retailer sorts thirty-one proposals and sends eighteen of them to
 a test.
 
@@ -63,10 +63,8 @@ frequency, the information used and the cost of a wrong choice.
 **What it includes.** The table shows an extract for fresh food in the retailer's stores. Ajay
 Agrawal, Joshua Gans and Avi Goldfarb describe AI as a fall in the cost of prediction. Cheaper
 prediction raises the value of what accompanies it, such as judgement and data. The inventory
-applies
-that
-idea. A decision that is frequent, depends on a guess and can be checked later is a promising
-candidate.
+applies that idea. A decision that is frequent, depends on a guess and can be checked later is a
+promising candidate.
 
 | Decision | Frequency | Based today on | Cost of a wrong choice |
 | :--- | :--- | :--- | :--- |
@@ -260,8 +258,7 @@ door to all of this.
 
 **Why it is needed.** "The data exists" is true for almost every proposal and says little. The owner
 may not have agreed, the format may be unreadable, or the outcome may never have been recorded. An
-hour with the person who uses it brings more clarity than a week of
-architecture diagrams.
+hour with the person who uses it brings more clarity than a week of architecture diagrams.
 
 **Example.** The first description for the returns idea read: "AI-powered smart returns using
 computer vision". The analyst asked the head of returns to complete the eight entries. The problem
@@ -310,9 +307,9 @@ built in-house.
 
 **Why it is needed.** The *Enterprise Architecture Handbook* introduces intake in {EA:22.2}. Without
 a single entrance, a team completes the security form, waits, learns about the privacy form and
-waits again. At each desk the same questions appear in different words. The delay
-then becomes an argument for avoiding all of them. One entrance is a service to proposers and also
-the cheapest source for the inventory.
+waits again. At each desk the same questions appear in different words. The delay then becomes an
+argument for avoiding all of them. One entrance is a service to proposers and also the cheapest
+source for the inventory.
 
 ### 5.3.2 Closing Questions
 
@@ -453,8 +450,8 @@ enter the data. The exact component produces the result itself.
 
 **Why it is needed.** An accuracy of 99% sounds excellent. With 40,000 price labels a week, it means
 400 wrong prices. If a system of record already holds the correct answer, a language model that
-repeats it from memory adds only possible errors. Let the model retrieve the value, and
-show it unchanged.
+repeats it from memory adds only possible errors. Let the model retrieve the value, and show it
+unchanged.
 
 ### 5.4.3 Predictions That Do Not Work
 
@@ -559,9 +556,8 @@ be left out.
 
 **What it includes.** A sentence that ends with a question mark. "Can two photos send at least 95%
 of partner returns to the right warehouse?" is one example. The assumption from the business case
-that
-it tests (Chapter 4). A list of what the experiment will not
-show, such as adoption or performance under load. A separate experiment for a second question.
+that it tests (Chapter 4). A list of what the experiment will not show, such as adoption or
+performance under load. A separate experiment for a second question.
 
 **Why it is needed.** Teams like to show progress, so tests grow a user interface, a login and an
 integration. After three months there is an impressive prototype, and the original question is still
@@ -700,9 +696,10 @@ on approved tools, to a short check with real users.
 
 ![Figure 5.6 — Thirty-one proposals, their answers and what followed](../../assets/diagrams/rendered/ch05-retailer-triage.png){#fig-5-6 width="100%"}
 
-Every test had a question, a sample and a stop criterion. Six missed their criterion and were
-stopped. Twelve were funded, among them the customer assistant, better demand forecasts and product
-descriptions. How those twelve were ranked and ordered in time is the subject of Chapter 6.
+Every test had a question, a sample and a stop criterion. Six were stopped, most of them because
+they missed their criterion. Twelve were funded, among them the customer assistant, better demand
+forecasts and product descriptions. How those twelve were ranked and ordered in time is the subject
+of Chapter 6.
 
 **Costs and measures.** Describing the proposals took 20 analyst days, and the sessions took 4 days
 in total from the four members. The 18 tests cost 310,000 euros, or about 17,000 each. The six

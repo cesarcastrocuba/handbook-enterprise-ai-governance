@@ -274,8 +274,8 @@ enterprise architecture for them, and the *Security Architecture Handbook* cover
 ### 1.2.5 Uses and Intended Purpose
 
 **Definition.** A use, or use case, is an AI system applied to a purpose, by certain people, in a
-context, with effects on certain parties. The intended purpose is the use for which the
-provider designed the system.
+context, with effects on certain parties. The intended purpose is the use for which the provider
+designed the system.
 
 **Purpose.** The use is the unit of governance. Value, risk and obligations belong to it rather than
 to the technology.
@@ -382,7 +382,7 @@ table links each route to the control that can influence it.
 | Adopted by employees | A browser and an e-mail address | Network and expense records, surveys | Approved alternatives, training and data rules |
 
 **Why it is needed.** Most governance processes are attached to project funding and see only the
-first route. In the retailer's inventory of 47 systems, 19 were embedded in purchased products and 9
+first route. In the retailer's inventory of 47 uses, 19 were embedded in purchased products and 9
 were employee tools in use without approval. A process attached to funding would have missed 28 of
 the 47.
 
@@ -530,7 +530,7 @@ afternoon. It reveals more than a survey of all systems does.
 **Definition.** Roles across levels are the people who hold decisions at each level, together with
 the few who connect them.
 
-**Purpose.** It ensures that each decision has one accountable person, and that nobody needs to
+**Purpose.** They ensure that each decision has one accountable person, and that nobody needs to
 attend every meeting.
 
 **What it includes.** At enterprise level: an accountable executive, the governance board and the
@@ -716,7 +716,7 @@ minutes.
 **Outcome.** The scope was written on one page. It covers every use of a system that infers,
 whichever route it came by. The unit is the use, not the product. Discovery combined the application
 catalogue, contracts, cloud accounts, network records and a short survey without sanctions. It found
-47 AI systems, 19 of them embedded in purchased products and 9 of them employee tools used without
+47 AI uses, 19 of them embedded in purchased products and 9 of them employee tools used without
 approval. The other 19 were built or commissioned by the retailer. No use was prohibited, 2 were
 high-risk with the retailer as deployer, 21 were elevated and 24 minimal. The two requests for an
 order assistant became one use with one owner in customer operations.

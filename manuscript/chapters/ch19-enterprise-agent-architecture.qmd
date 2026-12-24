@@ -52,7 +52,7 @@ the effect decides. Systems that can send, buy, change or delete are registered 
 
 | System | Chooses its steps | Causes effects | Treated as an agent |
 | :--- | :--- | :--- | :--- |
-| Workflow with a model for classification | No | Yes | No, normal software rules |
+| Workflow with a model for classification | No | Yes | No; the rules for AI uses (Chapter 12) are enough |
 | Assistant that searches documents | Partly | No | No, an assistant |
 | Assistant that can create a refund | Partly | Yes | Yes |
 | System that plans and orders goods | Yes | Yes | Yes |
@@ -128,8 +128,8 @@ preview mode that shows the effect of an action. Reversal as a normal function. 
 repeated execution. Limits of volume, because an agent asks faster than a person clicks. Clear error
 messages that a model can interpret. Marking of actions as performed by an agent.
 
-**Why it is needed.** Many systems trust their users, since these see a mask with warnings. An agent
-sees no mask. It finds that an order for 10,000 instead of 10 is technically possible. The
+**Why it is needed.** Many systems trust their users, since they see a screen with warnings. An
+agent sees no screen. It finds that an order for 10,000 instead of 10 is technically possible. The
 protection that used to lie in human attention must move into the interface, and there it is useful
 for everyone.
 
@@ -138,7 +138,7 @@ teams. According to the two features, nine were agents. Eleven were workflows, a
 assistants without effects. At the same time, the count found six agents that nobody had called
 that. One of them, inside a tool for social networks, answered customers' comments publicly. The
 board received two lists: nine plus six agents, each with an owner, and 14 systems that needed no
-further attention.
+mandate and stayed ordinary entries in the register.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Agents as digital colleagues. They receive names, pictures and a place on the organization chart.
@@ -377,8 +377,8 @@ switching on again?
 
 **Why it is needed.** During an incident, two questions cost the most time: "May I do this?" and
 "What happens then?" Stopping an agent took the retailer 47 minutes in the first exercise, of which
-three were technical. In the remaining 44 minutes, people looked for someone who was allowed
-to decide.
+three were technical. In the remaining 44 minutes, people looked for someone who was allowed to
+decide.
 
 **Example.** The order assistant was permitted to refund up to 20 euros by itself. A fraudster
 discovered this and requested 19 euros for each of 60 orders from different accounts. Every single

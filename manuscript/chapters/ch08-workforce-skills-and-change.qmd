@@ -181,8 +181,9 @@ support AI literacy. It covers their staff and others who operate AI systems for
 level of literacy; the present one asks for supporting measures and guarantees no level for an
 individual. The European Commission's guidance requires neither a certificate nor an AI officer, and
 it recommends internal records. For high-risk systems, a stricter rule remains. Article 26 demands
-that oversight be assigned to people with the necessary competence, training and authority. Chapter
-11 covers the legal framework.
+that oversight be assigned to people with the necessary competence, training and authority. For the
+systems listed in Annex III, this applies from 2 December 2027. Chapter 11 covers the legal
+framework.
 
 **Why it is needed.** Many programmes were designed for proof of attendance. The law never asked for
 that, and it asks for it even less now. An enterprise that can show which group learned what, and
@@ -338,9 +339,9 @@ different groups of employees.
 
 **What it includes.** Results by experience, location, language and type of case. In the customer
 support study of Chapter 4, less experienced workers gained much and the most experienced gained
-little. This has consequences. Experts supply the
-knowledge that the system passes on, and they gain little themselves. Bonuses based on relative
-performance may suddenly punish them. Part-time staff may miss the training.
+little. This has consequences. Experts supply the knowledge that the system passes on, and they gain
+little themselves. Bonuses based on relative performance may suddenly punish them. Part-time staff
+may miss the training.
 
 **Why it is needed.** Averages hide dissatisfaction. If the best specialist earns less because the
 system has lifted everybody else, that person will stop sharing knowledge. An agreement on
@@ -441,16 +442,16 @@ representatives to be informed, heard or asked for consent.
 **Purpose.** They balance the interests of employer and employees when technology affects work.
 
 **What it includes.** National rules differ widely, so local advice is necessary. In the European
-Union, Article 26 of the AI Act adds a common minimum for high-risk systems. Employers who deploy
-one at the workplace must inform the affected workers and their representatives before use. Data
-protection law applies whenever performance or behaviour can be observed. Many enterprises conclude
-a framework agreement on AI. It covers purposes, data, evaluation of performance and training, so
-that each use needs only a short supplement.
+Union, Article 26 of the AI Act adds a common minimum for high-risk systems. From 2 December 2027,
+employers who deploy one at the workplace must inform the affected workers and their representatives
+before use. Data protection law applies whenever performance or behaviour can be observed. Many
+enterprises conclude a framework agreement on AI. It covers purposes, data, evaluation of
+performance and training, so that each use needs only a short supplement.
 
 **Why it is needed.** Late consultation is expensive. A works council that learns about a system
-after the contract has been signed can only delay it or give in. Both damage the relationship.
-If it knows the plan at intake, its questions often improve the design. At the retailer, the best
-list of exceptions for returns came from an employee representative.
+after the contract has been signed can only delay it or give in. Both damage the relationship. If it
+knows the plan at intake, its questions often improve the design. At the retailer, the best list of
+exceptions for returns came from an employee representative.
 
 ### 8.4.3 Limits on Monitoring
 
@@ -688,9 +689,10 @@ serious error was open and the contact persons agreed.
 
 **Costs and measures.** Training used 3,000 working hours, and the contact persons needed 720 hours
 a month across all stores. This was the largest cost of the whole use, larger than the technology.
-The first pilot weeks had shown that 14% of the questions had no answer in the manuals. Store
-operations wrote 86 missing rules before the third step. The table shows the results six months
-after the last step.
+Measured by avoided calls alone, the use would not have paid. It was justified by shorter waits for
+customers and by correct answers on food safety. The first pilot weeks had shown that 14% of the
+questions had no answer in the manuals. Store operations wrote 86 missing rules before the third
+step. The table shows the results six months after the last step.
 
 | Measure | Before | After |
 | :--- | ---: | ---: |
@@ -760,8 +762,8 @@ not only to the data of the AI system.
 - Humlum, A. and Vestergaard, E. *Still Waters, Rapid Currents: Early Labor Market Transformation
   under Generative AI*. NBER Working Paper 33777, 2025.
 - Budzyń, K. et al. "Endoscopist Deskilling Risk after Exposure to Artificial Intelligence in
-  Colonoscopy: A Multicentre, Observational Study". *The
-  Lancet Gastroenterology & Hepatology*, 2025.
+  Colonoscopy: A Multicentre, Observational Study". *The Lancet Gastroenterology & Hepatology*,
+  2025.
 - Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier". *Organization Science*,
   37(2), 2026.
 - DORA. *State of AI-assisted Software Development* and *DORA AI Capabilities Model*. Google Cloud,
