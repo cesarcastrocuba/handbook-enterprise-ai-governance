@@ -129,7 +129,7 @@ measurement supports the decision? A record has one page and lies beside the sol
 several solutions go into a common, searchable collection. Rejected alternatives are described,
 since they return with new versions.
 
-**Why it is needed.** "Why do we split documents into sections of 400 words?" In 2023, there was a
+**Why it is needed.** "Why do we split documents into sections of 300 words?" In 2023, there was a
 good reason. The search model of that time read no more than 512 tokens. Without a record, the rule
 is still followed three years later, and nobody has tested whether it still helps. A recorded
 assumption with a date would have reported itself.
@@ -659,7 +659,7 @@ additional staff.
 | Option | Advantage | Reason for the decision |
 | :--- | :--- | :--- |
 | No examination of minimal uses | No effort | Rejected: the classification itself would be unchecked |
-| Delegation to domain architects | Knowledge of the business | Rejected as the only measure: 24 cases, still by hand |
+| Delegation to domain architects | Knowledge of the business | Rejected as the only measure: 27 cases, still by hand |
 | Automatic path with a declaration and samples | Hours instead of weeks | Chosen |
 
 **Outcome.** The team answers six questions, starts from a golden path, and the platform checks nine

@@ -65,7 +65,7 @@ relies (Section 11.1).
 | High-risk uses of Annex III | From 2 December 2027 | Duties of deployers and providers, for example in recruitment | 11, 13 |
 | High-risk products of Annex I | From 2 August 2028 | Relevant for AI in regulated products; machinery follows its own law since the amendment | 11, 21 |
 | Guidelines on Article 50 | Final, July 2026 | Reading of transparency duties | 14 |
-| Code of practice on marking and labelling | Final, June 2026 | Voluntary methods for marking content | 14 |
+| Code of Practice on Transparency of AI-Generated Content | Final, June 2026 | Voluntary methods for marking content | 14 |
 | Guidelines on high-risk classification | Draft of May 2026 | Reading of Article 6; may change | 11, 12 |
 | General-purpose AI code of practice | July 2025 | Voluntary commitments of model providers | 11, 18 |
 

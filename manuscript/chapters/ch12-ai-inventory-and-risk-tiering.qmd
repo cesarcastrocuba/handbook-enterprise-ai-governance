@@ -628,7 +628,7 @@ Choose how strictly the register is enforced.
 | Technical block at the gateway | Common platform is established | Highest accuracy; needs a fast registration and an emergency route |
 :::
 
-## 12.6 Worked Example — Classifying Forty-Seven AI Systems {#sec-classifying-forty-seven}
+## 12.6 Worked Example — Classifying Forty-Seven AI Uses {#sec-classifying-forty-seven}
 
 **Context and constraints.** Chapter 1 reported how the retailer found 47 AI uses. Finding them was
 the smaller task. The governance board wanted every one to have a tier within eight weeks. Two AI
@@ -648,7 +648,7 @@ systems would be "certainly minimal".
 and dependence. The rule produced a proposal. Two persons confirmed it independently of each other.
 If they differed, or if a system reached the upper tiers, a third person joined them.
 
-| Step | Number of systems | Effort |
+| Step | Number of uses | Effort |
 | :--- | :--- | :--- |
 | Clear result, both persons agree, minimal | 21 | 20 minutes each |
 | Clear result, elevated | 15 | 2 hours each |
@@ -666,10 +666,10 @@ had no direct contact with people and planners confirmed every order.
 
 **Costs and measures.** The classification took seven weeks and 52 days of work. The steps in the
 table account for about 17 of them. The rest went into descriptions, coordination and the time of
-the owners. The control profiles then showed the actual consequence. Only 23 systems needed more
-than the minimum, and 14 of them already fulfilled more than half of the requirements. The board
-received a plan with nine months for the gaps, beginning with the two high-risk uses. A sample six
-months later examined 12 entries. Eleven tiers were still correct.
+the owners. The control profiles then showed the actual consequence. Only 23 uses needed more than
+the minimum, and 14 of them already fulfilled more than half of the requirements. The board received
+a plan with nine months for the gaps, beginning with the two high-risk uses. A sample six months
+later examined 12 entries. Eleven tiers were still correct.
 
 **Failure scenario.** The twelfth was the forecast for fresh food. It predicted quantities per store
 and day, it was accurate and nobody had complained. In spring, the store operations team had

@@ -510,10 +510,11 @@ only once keeps a photograph of its best moment and mistakes it for a mirror.
 
 **Example.** The retailer identified ten gaps and closed them in three waves. The first wave
 contained the model gateway, evaluation for customer-facing uses, ownership of customer policies and
-notice clauses for supplier features. The first three served the order assistant, and the notice
-clauses reduced the legal exposure in human resources. A proposal to begin with a feature store was
-moved to the third wave. Only forecasting would have used it, and forecasting was working well
-enough. The data science lead disagreed in writing, and the note was kept with the decision.
+notice clauses for supplier features. The notice clauses began when the first of the other three was
+finished, so that no more than three ran together. The first three served the order assistant, and
+the notice clauses reduced the legal exposure in human resources. A proposal to begin with a feature
+store was moved to the third wave. Only forecasting would have used it, and forecasting was working
+well enough. The data science lead disagreed in writing, and the note was kept with the decision.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The target without a customer. A capability is raised because the model shows a higher level, and no

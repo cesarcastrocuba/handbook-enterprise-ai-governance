@@ -130,7 +130,7 @@ before a target. Review once a year.
 reader decides for themselves, usually in favour of their own project. If the threshold of 3.9 was
 set beforehand, a value of 3.8 begins a conversation and not a discussion about the scale.
 
-****Example.** The AI hub reduced its own dashboard from 64 numbers to eleven for the board. The
+**Example.** The AI hub reduced its own dashboard from 64 numbers to eleven for the board. The
 criterion was a sentence beginning "If this falls below...". For "number of employees trained",
 nobody could complete the sentence. It was replaced with "share of correct decisions in the
 practical exercise", from Chapter 8. The two people who had calculated the monthly report now have
@@ -230,9 +230,10 @@ explanation for every change above 15%.
 
 **Why it is needed.** The amount of the model invoice usually rises when AI is successful. If the
 board sees only the amount, success looks like a problem. In the retailer's order assistant, the
-model invoice rose by a third within a year. All running costs together stayed near 450,000 euros,
-and the cost per resolved contact fell from 2.31 to 1.64 euros. Only the last number says how well
-the team works, and only if "resolved" is counted honestly (Section 22.6).
+model invoice rose by a third within a year. Lower costs for knowledge work and maintenance more
+than offset this. All running costs together fell from about 470,000 to 453,000 euros, and the cost
+per resolved contact fell from 2.31 to 1.64 euros. Only the last number says how well the team
+works, and only if "resolved" is counted honestly (Section 22.6).
 
 ### 22.2.5 Effects on Customers and Employees
 
@@ -333,10 +334,10 @@ visible.
 **Purpose.** They show what has actually happened, and how quickly the enterprise reacts.
 
 **What it includes.** Incidents by class (Chapter 21). Ratio of near misses to incidents: a high
-value is a sign of attention. Time to discovery, to correction and to information of those affected.
-Who discovered it: technology, employees or customers? Recurring causes. Complaints with reference
-to automatic decisions, and how many were justified. Number of concerns raised by employees. The
-report always contains one case in detail.
+value is a sign of attention. Time to discovery, to correction and to informing those affected. Who
+discovered it: technology, employees or customers? Recurring causes. Complaints with reference to
+automatic decisions, and how many were justified. Number of concerns raised by employees. The report
+always contains one case in detail.
 
 **Why it is needed.** The most valuable number in this group is the share of incidents discovered by
 the enterprise itself. If customers discover most of them, the observation is not working. At the
@@ -563,10 +564,10 @@ cases move to the assistant, difficult ones remain with people, and their handli
 is not a decline in performance. Weight by consequence and not only by number. Totals across
 different uses only if the unit really means the same.
 
-**Why it is needed.** The retailer's handling time per contact rose from six minutes to six and a
-half after the introduction of the assistant. A manager demanded measures. In fact, the simple cases
-had disappeared. For comparable cases, the time had fallen. Without the separation, the enterprise
-would have put its best employees under pressure for a success.
+**Why it is needed.** The retailer's handling time per order contact rose from 6 to 6.5 minutes
+after the introduction of the assistant. A manager demanded measures. In fact, the simple cases had
+disappeared. For comparable cases, the time had fallen. Without the separation, the enterprise would
+have put its best employees under pressure for a success.
 
 ### 22.5.3 Quality Scores of Models
 
@@ -657,7 +658,7 @@ the end of the quarter. One analyst and the enterprise AI architect had six week
 | Option | Advantage | Reason for the decision |
 | :--- | :--- | :--- |
 | Interactive dashboard | Always current, many details | Rejected for the board: opened by two of the nine members of the executive board |
-| Detailed report with all uses | Complete | Rejected: 47 lines, no message |
+| Detailed report with all uses | Complete | Rejected: one line per use, no message |
 | One page with twelve measures and text | Read completely by all | Chosen, dashboard as an appendix |
 
 **Outcome.** The page has the six parts from Section 22.4. The measures are assigned to the four

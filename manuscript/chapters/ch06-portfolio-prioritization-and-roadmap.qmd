@@ -703,12 +703,12 @@ built during the peak and released in January, with one exception.
 late, although still before the date of the first plan (Section 3.3). The gateway was ready, the
 evaluation service was ready, and the dependency map had been green. The delay came from a person.
 Three teams had asked for the specialist who owned the delivery policies, each for "a few days": the
-assistant, the copilot and the store order proposals, which also cover deliveries to customers.
-Together they needed 45 days in two months. The specialist had 15, and nobody had asked for a
-deputy. The map had shown systems and data, but no people. The retailer added a section for scarce
-roles to the roadmap and trained two deputies for each policy area. It also changed the order of the
-second wave, so that no role was needed by more than two uses at a time. The next waves had
-different problems, and never this one again.
+assistant, the copilot and the new delivery messages to customers. Together they needed 45 days in
+two months. The specialist had 15, and nobody had asked for a deputy. The map had shown systems and
+data, but no people. The retailer added a section for scarce roles to the roadmap and trained two
+deputies for each policy area. It also changed the order of the second wave, so that no role was
+needed by more than two uses at a time. The next waves had different problems, and never this one
+again.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Portfolio Prioritization and Roadmap"}
 - [ ] Uses are scored with a few anchored questions, and disagreements are discussed.

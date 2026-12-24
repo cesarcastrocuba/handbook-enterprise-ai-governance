@@ -351,9 +351,9 @@
       "styled_source_sha256": "fa13a0121a48895425ea5f8522c8a742aff22996bc726251a9db5c07632c5138"
     },
     "ch12-tiering": {
-      "png_sha256": "726418cbb4a14768eaaa6b19d41707faa9b7354f3a63a043e0c6d1bfdae0e7e7",
-      "source_sha256": "dfba02fab1ea251d256325a18ebecd3b8ac161d08afd8edf7f3c238b4c5827b2",
-      "styled_source_sha256": "371a696b41354180e10776611f3e67a66a03a588925ad98955ca91d6afff4989"
+      "png_sha256": "2c555a936dac849033fdce7c14d1ebb8966d6d27a62c31de45e851da21313c46",
+      "source_sha256": "595d6ac33d24e535f034f9c00002e9e168eabee22c11a50b53047e5dcb4a5a03",
+      "styled_source_sha256": "68bd9679dd5b3a450351113bfea9d9de6b904414d1eedaaf846970e88468fbdc"
     },
     "ch12-use-record": {
       "png_sha256": "73ff61b4fb62704992d84a4a7e6db8c65e8f573490fcf64ca79857272f8163b6",

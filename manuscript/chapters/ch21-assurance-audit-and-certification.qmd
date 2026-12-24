@@ -467,9 +467,9 @@ gaps with measures, which is shown to the auditors. A clear rule: records are ne
 later additions are marked as such. If something is missing, the absence itself is documented.
 
 **Why it is needed.** Audits put people under pressure, and helpful people want to help. Gaps in
-records are normal, and every auditor knows this. A subsequently completed record is a deception,
-even if its content is correct. It raises the question of which other records came into being in
-this way.
+records are normal, and every auditor knows this. A record that hides its later origin is a
+deception, even if its content is correct. It raises the question of which other records came into
+being in this way.
 
 ### 21.4.4 During the Audit
 
@@ -611,8 +611,8 @@ informing those affected.
 **What it includes.** Order: stop, preserve evidence, determine extent, correct results, remove the
 cause. For AI, determining the extent is special. Which decisions were made with the faulty version?
 This requires records with version and result. Correction of decisions already made, not only of the
-system. Information of affected people in clear language, with a way to a person. Resumption only
-after a test with the triggering cases. A named person makes the decision.
+system. Informing affected people in clear language, with a way to a person. Resumption only after a
+test with the triggering cases. A named person makes the decision.
 
 **Why it is needed.** After a software error, a new version is installed, and the subject is closed.
 After an AI error, there may be 1,300 decisions in the world that were wrong. If the enterprise
@@ -707,8 +707,8 @@ evening in November. So had all the others of these 16 weeks.
 The team leader was not trying to hide a failure. In summer, a colleague had been ill, and the
 samples had not been taken. An e-mail from the project then announced: "All records must be complete
 by the 15th." The team leader had understood this as an instruction. They listened to some old
-conversations and filled in plausible values. They had stayed an hour and a half longer for it. The
-values were probably even correct.
+conversations and filled in plausible values. They had stayed until late at night for it. The values
+were probably even correct.
 
 The preparation team discussed for a long time. Deleting the entries would have been a second
 falsification. Saying nothing was suggested by one participant and rejected by all others. The

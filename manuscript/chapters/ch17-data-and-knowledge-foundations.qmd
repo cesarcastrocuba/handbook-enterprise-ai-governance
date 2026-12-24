@@ -411,8 +411,8 @@ training data, prompts, sources, tests and records.
 
 **Purpose.** Recognizing it is the condition for lawful use.
 
-**What it includes.** Under the GDPR: a legal basis, a defined purpose, minimization, information of
-the persons, storage limits, and the rights of access, correction and deletion. In its Opinion
+**What it includes.** Under the GDPR: a legal basis, a defined purpose, minimization, informing the
+persons concerned, storage limits, and the rights of access, correction and deletion. In its Opinion
 28/2024, the European Data Protection Board dealt with models trained with personal data. Whether
 such a model is anonymous must be examined case by case. The legitimate interest can be a legal
 basis if a three-step test is passed. Unlawful processing in development can affect later use.

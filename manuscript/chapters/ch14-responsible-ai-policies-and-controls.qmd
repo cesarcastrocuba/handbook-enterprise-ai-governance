@@ -316,11 +316,11 @@ for machines, for people or for both.
 
 **Purpose.** It protects trust in what people see and read.
 
-**What it includes.** Two duties, explained in the table. The Code of Practice on marking and
-labelling of AI-generated content, published by the Commission in June 2026, offers a voluntary way
-to fulfil them. It recommends several technical layers for providers, such as metadata and
-watermarks, and a common icon for deployers. Internally: keep the marking when images are processed,
-record the origin and define who decides in borderline cases.
+**What it includes.** Two duties, explained in the table. The Code of Practice on Transparency of
+AI-Generated Content, published by the Commission in June 2026, offers a voluntary way to fulfil
+them. It recommends several technical layers for providers, such as metadata and watermarks, and a
+common icon for deployers. Internally: keep the marking when images are processed, record the origin
+and define who decides in borderline cases.
 
 | Duty | Who | Content |
 | :--- | :--- | :--- |

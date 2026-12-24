@@ -140,8 +140,8 @@ is usually shared and what stays with the use.
 
 Every connection between two blocks carries four values: freshness, response time, availability and
 completeness (Section 15.3.3). Every input carries one of three marks: trusted, limited or
-untrusted. A use that reads untrusted content performs no consequential action without an additional
-confirmation (Section 15.4.2).
+untrusted. A use that reads untrusted content acts only within limits that the executing service
+enforces. Beyond them, a person confirms (Section 15.4.2).
 
 Four patterns cover most uses. The *AI Systems Architecture Handbook* describes their design.
 
@@ -200,7 +200,7 @@ reader who comes from one of them. It is an orientation and not a claim of confo
 | This book | NIST AI RMF 1.0 | ISO/IEC 42001:2023 | EU AI Act (Regulation (EU) 2024/1689) |
 | :--- | :--- | :--- | :--- |
 | Direction (Chapters 1–4) | Govern | Clauses 4 to 6: context, leadership, planning | Article 4: AI literacy as context |
-| Portfolio and business (5–8) | Map | Clause 8: operation | Article 26: use according to instructions, oversight, information of workers |
+| Portfolio and business (5–8) | Map | Clause 8: operation | Article 26: use according to instructions, oversight, informing workers |
 | Governance and tiers (9, 10, 12) | Govern, Map | Clauses 5 and 6; Annex A on policies and organization | Articles 5 and 6, Annex III |
 | Assessment (13) | Map, Measure | Risk and impact assessment in clauses 6 and 8 | Articles 9 and 27 |
 | Controls (14) | Manage | Annex A | Articles 10, 13, 14 and 50 |

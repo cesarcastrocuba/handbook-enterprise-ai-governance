@@ -587,10 +587,10 @@ when it uses AI that others have developed.
 **Purpose.** It clarifies what can be expected from the supplier and what must be done internally.
 
 **What it includes.** Supplier: development, documentation, tests, correction of errors. Enterprise:
-suitable purpose, settings, supervision by competent people, information of those affected,
-observation of results. For the gaps, compensating measures: samples, limitation of data, additional
-approval. In the case of high-risk systems, use according to the instructions, monitoring and
-storage of records. If the enterprise changes the purpose, it can become a provider with all duties.
+suitable purpose, settings, supervision by competent people, informing those affected, observation
+of results. For the gaps, compensating measures: samples, limitation of data, additional approval.
+In the case of high-risk systems, use according to the instructions, monitoring and storage of
+records. If the enterprise changes the purpose, it can become a provider with all duties.
 
 **Why it is needed.** "The supplier is responsible" is true for the software and false for its use.
 An applicant who was wrongly rejected applied to the retailer and not to a software company. The

@@ -695,10 +695,10 @@ received the same knowledge base, so that customers heard the same answer in eve
 **Costs and measures.** The redesign itself took nine weeks and about 140 working days, most of them
 from customer service. Messages before the question reduced contacts by 8%, or 48,000 a year. The
 median time from a return request to the refund fell from four days to one. The share of customers
-who needed a second contact for one matter, over the whole flow, fell from 27% to 16%. Average
-handling time for agents rose from six minutes to six and a half. The short contacts had gone to the
-assistant, and the business case had valued them as short. Satisfaction among agents rose slightly
-in the yearly survey, and the number who wanted to leave the team fell.
+who needed a second contact for one matter, over the whole flow, fell from 27% to 16%. For order
+contacts, the average handling time of agents rose from six minutes to six and a half. The short
+contacts had gone to the assistant, and the business case had valued them as short. Satisfaction
+among agents rose slightly in the yearly survey, and the number who wanted to leave the team fell.
 
 **Failure scenario.** On a Saturday in the second peak season, the model supplier was unavailable
 for three hours. The fallback was one line in the plan: "transfer to agents". Seasonal hiring had

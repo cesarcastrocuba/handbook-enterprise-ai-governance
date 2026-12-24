@@ -604,8 +604,9 @@ baseline. A short experiment when uncertainty is high, with a stop criterion agr
 begins. Chapters 5 and 6 describe intake and prioritization.
 
 **Why it is needed.** Stopping early is a result. Of the 31 uses proposed at the retailer, 12 were
-funded, and 6 were stopped after experiments missed criteria agreed in advance. Those six cost a few
-weeks each. Stopped after launch, they would have cost contracts, integrations and reputations.
+funded. Six were stopped after their tests, most of them because they missed criteria agreed in
+advance. Those six cost a few weeks each. Stopped after launch, they would have cost contracts,
+integrations and reputations.
 
 ### 1.5.3 From Design to Release
 
@@ -727,8 +728,8 @@ The table records how the scope answered the questions that had started the work
 
 | Question | Before | After the scoping work |
 | :--- | :--- | :--- |
-| Known AI systems | 12, from IT | 47, from five discovery sources |
-| Systems with a named business owner | 5 | 47 |
+| Known AI uses | 12, from IT | 47, from five discovery sources |
+| Uses with a named business owner | 5 | 47 |
 | Central decisions about AI | Not defined | 9, held by the governance board |
 | Time to register a minimal-risk use | No process | Under 15 minutes |
 | Order assistants requested | 2, separately | 1, shared |
