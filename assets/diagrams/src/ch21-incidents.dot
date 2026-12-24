@@ -1,4 +1,4 @@
 digraph G { rankdir=LR;
- o [label="Observation\nresults, corrections,\ncomplaints"]; k [class="focal", label="Classification\n1 to 4"]; s [label="Stop and\npreserve evidence"]; a [label="Report to\nauthority and provider"]; d [label="Correct past\ndecisions"]; i [label="Inform people\naffected"]; l [label="Test cases,\npatterns, controls"];
+ o [label="Observation\nresults, corrections,\ncomplaints"]; k [class="focal", label="Classification\n1 to 4"]; s [label="Stop and\npreserve evidence"]; a [label="Report to\nprovider, then\nauthority"]; d [label="Correct past\ndecisions"]; i [label="Inform people\naffected"]; l [label="Test cases,\npatterns, controls"];
  o -> k; k -> s; k -> a [label="class 4"]; s -> d; d -> i; i -> l; l -> o [style=dashed, constraint=false];
 }

@@ -1,4 +1,4 @@
 digraph G { rankdir=LR;
- q [label="Tier and\nnovelty"]; a [label="Low and known\nautomatic checks"]; b [class="focal", label="Medium\none architect,\none hour"]; c [label="High or new\nsmall group,\ntwo dates"]; r [label="At most five\nfindings"]; l [label="Better templates\nand standards"];
+ q [label="Tier and\nnovelty"]; a [label="Minimal\nautomatic checks;\nif new, 30 minutes"]; b [class="focal", label="Elevated, known\none architect,\none hour"]; c [label="High-risk, or\nelevated and new\nsmall group, two dates"]; r [label="At most five\nfindings"]; l [label="Better templates\nand standards"];
  q -> a; q -> b; q -> c; a -> l [style=dashed]; b -> r; c -> r; r -> l;
 }

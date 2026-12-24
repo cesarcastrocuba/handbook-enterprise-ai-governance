@@ -1,9 +1,9 @@
 digraph G {
  rankdir=LR;
- e [label="Experiment\n60,000 EUR\n20% on real questions"];
- p [class="focal", label="Pilot\n190,000 EUR\n25% break-even"];
+ e [label="Experiment\n60,000 EUR\n20% of real questions,\nunprepared policies"];
+ p [class="focal", label="Pilot\n190,000 EUR\n42% of conversations"];
  s [label="Full release\n200,000 EUR\nall order topics"];
- r [label="Result after\nsix months\n34% resolved"];
+ r [label="Result after\nsix months\n34% of contacts,\n57% of conversations"];
  b [label="Benefits owner\nstaffing plan"];
  e -> p -> s -> r -> b;
 }

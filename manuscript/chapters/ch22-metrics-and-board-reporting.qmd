@@ -90,10 +90,10 @@ each lagging measure in the report, at least one leading one. A documented assum
 leading measure influences the lagging one, and a yearly check of whether this is true. The
 connection is often weaker than believed.
 
-**Why it is needed.** Benefits from AI appear after nine to eighteen months. If the board only sees
-results, it learns in the second year that the first one was lost. The share of uses with a baseline
-before their start is unspectacular. In the retailer's experience, it is the best predictor of
-whether anyone will ever know what a use has achieved.
+**Why it is needed.** At the retailer, confirmed benefits appeared nine to eighteen months after
+funding. If the board only sees results, it learns in the second year that the first one was lost.
+The share of uses with a baseline before their start is unspectacular. In the retailer's experience,
+it is the best predictor of whether anyone will ever know what a use has achieved.
 
 ### 22.1.4 Definition and Origin
 
@@ -108,10 +108,10 @@ to the definition are recorded, and the old series is not simply continued. Auto
 from the register, the gateway and the evaluation service (Chapter 16). Manual numbers are marked.
 Values without a sufficient basis are reported as "not yet known".
 
-**Why it is needed.** "Number of AI uses" was 47, 52 and 118 in three reports of the same month. All
-were correct. One counted systems, the second uses, and the third functions within products. The
-board concluded that nobody knew anything about AI. A definition of three lines would have prevented
-this.
+**Why it is needed.** "Number of AI uses" was 47, 38 and 118 in three reports of the same month. All
+were correct. One counted uses, the second the products in which they run, and the third every
+single function. The board concluded that nobody knew anything about AI. A definition of three lines
+would have prevented this.
 
 ### 22.1.5 Targets and Thresholds
 
@@ -131,11 +131,11 @@ reader decides for themselves, usually in favour of their own project. If the th
 set beforehand, a value of 3.8 begins a conversation and not a discussion about the scale.
 
 **Example.** The AI hub reduced its own dashboard from 64 numbers to eleven for the board. The
-criterion was a sentence beginning "If this falls below...". For "number of employees trained",
-nobody could complete the sentence. It was replaced with "share of correct decisions in the
-practical exercise", from Chapter 8. The two people who had calculated the monthly report now have
-time for a quarterly examination of causes. Three months later, a board member asked about one of
-the deleted numbers. It was the only question, and the answer was in the system.
+criterion was a sentence beginning "If this falls below...". For "number of employees trained", the
+sentence stayed unfinished. It was replaced with "share of correct decisions in the practical
+exercise", from Chapter 8. The two people who had calculated the monthly report now have time for a
+quarterly examination of causes. Three months later, a board member asked about one of the deleted
+numbers. It was the only question, and the answer was in the system.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Measuring what the tool offers. The platform supplies calls, tokens and active users, so these are
@@ -373,9 +373,9 @@ simplify or leave alone. Low value and high risk: end. Position is discussed and
 the decimal. Movement since the last quarter. Used in the portfolio review (Chapter 6).
 
 **Why it is needed.** Value is reported by the business, and risk by the risk function, on different
-days and to different committees. Nobody sees that a use with a minor benefit requires the greatest
-supervision. The retailer found two of these in its first joint picture. Both were ended within the
-quarter, with relief on all sides.
+days and to different committees. A use with a minor benefit and the greatest need for supervision
+stays invisible. The retailer found two of these in its first joint picture. Both were ended within
+the quarter, with relief on all sides.
 
 **Example.** The retailer planted errors in the work of eight supervising teams every quarter. In
 the third quarter, the discovery rate for the order proposals fell from 86% to 71%. The threshold
@@ -439,8 +439,8 @@ full of bullet points. Sent one week before the meeting.
 
 **Why it is needed.** The fixed form has two effects. Readers find what they are looking for, and
 authors cannot leave out what is unpleasant. The field "What went badly" is empty only once. On the
-second occasion, a member asks whether the enterprise really made no mistakes, or whether nobody
-noticed them.
+second occasion, a member asks whether the enterprise really made no mistakes, or failed to notice
+them.
 
 ### 22.4.3 Rhythm and Occasions
 
@@ -487,7 +487,8 @@ the use of AI.
 for customers on where AI is used. Answers to questionnaires from partners. Voluntary transparency
 reports. The same numbers as internally, with the same definitions. Examination by legal and
 compliance functions. No claims that cannot be proved. Exaggerated statements on AI abilities have
-led to proceedings by financial supervisory authorities. One approved text, maintained by one
+led to proceedings. In March 2024, the US Securities and Exchange Commission announced settled
+charges against two investment advisers for this reason. One approved text, maintained by one
 person.
 
 **Why it is needed.** The marketing department writes "our AI solves every request in seconds". The
@@ -687,14 +688,14 @@ something that did not fit. Employees at the service desks were busier than ever
 coming to the stores with questions about their online orders, and many of them were in a bad mood.
 
 The counter-measure from the business case counted repeat contacts in the assistant's own channels
-only. The analyst now connected all channels, which nobody had done before. Of the customers whose
-contact counted as solved, 21% contacted the retailer again within seven days, often in a different
-channel. A year earlier, it had been 9%. The cause was found in the change log of the assistant. In
-June, the design had been revised to make it clearer. The option "speak to a person" had moved from
-the first level to a menu. It was still there, and the test for it was still passed. An internal
-target for the team had been in effect since May: 45% by the end of the year.
+only. The analyst now connected all channels for the first time. Of the customers whose contact
+counted as solved, 20% contacted the retailer again within seven days, often in a different channel.
+A year earlier, it had been 9%. The cause was found in the change log of the assistant. In June, the
+design had been revised to make it clearer. The option "speak to a person" had moved from the first
+level to a menu. It was still there, and the test for it was still passed. An internal target for
+the team had been in effect since May: 45% by the end of the year.
 
-Nobody had wanted to hide the button. In the review, one designer said that the new version had
+The button had not been hidden on purpose. In the review, one designer said that the new version had
 simply produced better numbers in the test, and so it had been chosen. A corrected calculation,
 without repeated contacts, resulted in 37%. The cost per solved contact was corrected with it, from
 1.64 to 2.04 euros. Both values were still better than at the beginning, and they were real.
@@ -706,6 +707,16 @@ as "solved" only if it lasts for seven days. The internal target was replaced by
 solved at first attempt, in whatever way. The head of store operations has received the page in
 advance since then. They were the only person who had seen the problem, and they had not been on the
 distribution list.
+
+The corrected page shows how the other parts are written.
+
+| Part | Text |
+| :--- | :--- |
+| Summary | We overstated our best number. The assistant solves 37% of order contacts, not 46%. It still costs less than at the beginning. |
+| Most important change | Repeated contacts are now counted in all channels, for seven days. |
+| What went badly | The way to a person was hidden in a menu. Stores noticed it, and our report did not. |
+| Outlook | High-risk rules apply from 2 December 2027. Supplier evidence is in progress. |
+| Request | Replace the target of 45% with "solved at first attempt". Recommendation: approve. |
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Metrics and Board Reporting"}
 - [ ] Every measure in the report belongs to a decision and has an owner.
@@ -756,5 +767,8 @@ distribution list.
 - Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.
 - Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of
   Developer Productivity". *ACM Queue*, 19(1), 2021.
+- US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making False and
+  Misleading Statements about Their Use of Artificial Intelligence*. Press release 2024-36, March
+  2024.
 - National Institute of Standards and Technology. *Measurement Guide for Information Security,
   Volume 1: Identifying and Selecting Measures*. NIST SP 800-55 Volume 1, 2024.

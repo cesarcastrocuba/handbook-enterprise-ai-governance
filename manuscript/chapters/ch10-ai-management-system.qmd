@@ -142,7 +142,10 @@ working instructions. They should not receive a reading list.
 tiers and inventory were in place. Two clauses were nearly empty. No internal audit had been
 planned, and corrections were not followed up. Of eleven measures agreed after incidents, four had
 been completed. The others had been forgotten without a decision. The gap analysis took nine days.
-Its result was not a list of missing documents but a calendar with six recurring dates.
+Its result was not a list of missing documents but a calendar with six recurring dates. Open
+measures are checked monthly, and register entries are sampled quarterly. The management review
+takes place half-yearly. Internal audit, calibration of the tiers and review of the policy follow
+once a year.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The purchased system. A consultant supplies 60 templates with the enterprise's logo. The audit is
@@ -315,7 +318,7 @@ add controls of their own and take others from different sources.
 
 **Why it is needed.** Every organization has blind spots. Technology companies often forget group
 A.8, and companies that buy AI forget A.7, because "the supplier has the data". The comparison takes
-a day and regularly finds one or two subjects that nobody has considered.
+a day and regularly finds one or two subjects that were never considered.
 
 ### 10.3.2 The Statement of Applicability
 
@@ -327,11 +330,17 @@ necessary, with reasons for including or excluding each reference control.
 **What it includes.** Each control of Annex A with a decision and a reason. Additional controls. The
 state of implementation, the owner and a link to the evidence. A review when risks, uses or roles
 change. For a company that only buys AI, some controls for development may be limited to what is
-demanded from suppliers. This is an adaptation and seldom an exclusion.
+demanded from suppliers. This is an adaptation and seldom an exclusion. Three lines show the form.
+
+| Control subject | Decision | Reason | Evidence |
+| :--- | :--- | :--- | :--- |
+| Origin of data (A.7) | Included, adapted | Models are bought; own sources and test data remain | Source list, supplier statement |
+| Communication of incidents (A.8) | Included | Customers act on wrong answers | Template, incident record |
+| Suppliers (A.10) | Included | Most uses are purchased | Supplier record with role |
 
 **Why it is needed.** Without the statement, two mistakes are possible. Everything is implemented,
-including things that make no sense. Or something is missing and nobody remembers whether this was
-intended. The reason is more valuable than the tick. "Not applicable" without a reason is the
+including things that make no sense. Or something is missing, and the intention behind it is
+forgotten. The reason is more valuable than the tick. "Not applicable" without a reason is the
 sentence that auditors like to begin with.
 
 ### 10.3.3 Controls in the Lifecycle
@@ -577,8 +586,9 @@ basis, because both standards use risk treatment and a statement of applicabilit
 | Impact assessment | Partly, with privacy | Groups, society, non-personal effects |
 
 **Why it is needed.** An enterprise with four separate systems holds four management reviews with
-the same participants. In the fourth, nobody listens. A joint review of two hours receives more
-attention, and it reveals connections between the subjects that separate meetings hide.
+the same participants. In the fourth, the audience has stopped listening. A joint review of two
+hours receives more attention, and it reveals connections between the subjects that separate
+meetings hide.
 
 ### 10.5.2 What Must Stay Specific
 
@@ -719,13 +729,13 @@ applicant asked in writing whether the certificate covered the ranking of applic
 The scope named online trade and marketplace, and human resources had been excluded deliberately.
 The sentence had been online for 16 days.
 
-Nobody had wanted to deceive, and the statement was still misleading at the place where it mattered
-most. The page was corrected on the same day, and the applicant received an honest answer. The
-compliance lead then wrote one approved sentence for all publications. It names the standard, the
-scope and the year, and it says what is not included. The board also reconsidered the order of its
-extension. It had excluded the two most sensitive uses because they were difficult. They were moved
-forward by six months, and the board recorded the reason: a system that leaves out the highest risks
-should not be the one that is shown to the public.
+The sentence was true for online trade, and it was misleading at the place where it mattered most.
+The page was corrected on the same day, and the applicant received an honest answer. The compliance
+lead then wrote one approved sentence for all publications. It names the standard, the scope and the
+year, and it says what is not included. The board also reconsidered the order of its extension. It
+had excluded the two most sensitive uses because they were difficult. They were moved forward by six
+months, and the board recorded the reason: a system that leaves out the highest risks should not be
+the one that is shown to the public.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — The AI Management System"}
 - [ ] The management system serves decisions of the enterprise and not only the audit.

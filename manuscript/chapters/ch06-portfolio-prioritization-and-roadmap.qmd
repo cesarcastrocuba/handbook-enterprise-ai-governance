@@ -67,7 +67,14 @@ available.
 focus capability. What others can build on the result. For the cost of delay: benefits that end on a
 date, seasonal windows, and contracts that expire. Donald Reinertsen advises that if an organization
 quantifies only one thing, it should quantify this cost. When two uses have a similar cost of delay,
-the shorter one goes first. Its benefit starts while the longer one is still being built.
+the shorter one goes first. Its benefit starts while the longer one is still being built. The table
+gives anchors for the three questions on value.
+
+| Question | Score 1 | Score 3 | Score 5 |
+| :--- | :--- | :--- | :--- |
+| How large is the yearly net benefit? | Covers its cost at best | Clear in the expected case | Clear even in the low case |
+| Does it serve the strategy? | No link | Supports a focus capability | Changes a focus capability |
+| What does a delay cost? | Nothing noticeable | A steady monthly loss | A date or season is lost |
 
 **Why it is needed.** Rankings by total value favour large and slow projects. A use worth 160,000
 euros a year that needs two months may deserve to precede one worth 400,000 that needs a year. In
@@ -676,7 +683,19 @@ instructive, since technology alone explains only half of them.
 | Theft patterns in till data | Alarms could not be followed up by staff |
 
 The twelve funded uses were scored by two people each, connected with their foundations and placed
-in three waves.
+in three waves. Each dimension had three questions, and the score is their average. Five uses show
+how scores became an order.
+
+| Use | Value | Feasibility | Wave | Reason for the place |
+| :--- | ---: | ---: | :--- | :--- |
+| Order assistant | 4.7 | 3.3 | 1 and 2 | Highest value; delivery is ready, returns are not |
+| Fresh-food forecast | 4.7 | 3.7 | 1 | Opens the way for store order proposals |
+| Delivery-note matching | 2.7 | 4.7 | 1 | Seven weeks of work before the garden season |
+| Contract terms | 3.7 | 3.7 | 3 | Same total, but five months of work |
+| Substitution suggestions | 4.0 | 1.7 | 3 | Live stock view missing |
+
+The highest value did not decide alone. Substitution suggestions had a high one and had to wait for
+their data. The table shows all three waves.
 
 | Wave | Uses | Condition for the start |
 | :--- | :--- | :--- |
@@ -684,11 +703,15 @@ in three waves.
 | 2, from March | Agents' copilot; order assistant for returns; store order proposals; policy search for stores; call summaries; invoice reader | Knowledge base complete; forecast error below target |
 | 3, second year | Substitution suggestions; contract terms | Live stock view covers 60% of orders |
 
-The order assistant appears in two waves and counts once. Within the focus capabilities, the first
-year cost 1.75 million euros. The assistant received 650,000, the forecast 520,000, store order
-proposals 230,000, the copilot 190,000 and product descriptions 160,000. The service supplier's call
-summaries were paid by customer service, and the substitution suggestions waited for the second
-year. Other uses outside the focus capabilities were paid by the functions that wanted them.
+The order assistant appears in two waves and counts once. The limit of three uses in the evaluation
+service was respected. In the first wave, only the order assistant, the product descriptions and the
+general assistant needed it. The forecast and the matching of delivery notes were tested against
+recorded results. In the second wave, a use entered evaluation only when another had left it. Within
+the focus capabilities, the first year cost 1.75 million euros. The assistant received 650,000, the
+forecast 520,000, store order proposals 230,000, the copilot 190,000 and product descriptions
+160,000. The service supplier's call summaries were paid by customer service, and the substitution
+suggestions waited for the second year. Other uses outside the focus capabilities were paid by the
+functions that wanted them.
 
 ![Figure 6.6 — The retailer's three waves and the foundations between them](../../assets/diagrams/rendered/ch06-retailer-waves.png){#fig-6-6 width="100%"}
 

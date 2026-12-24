@@ -133,8 +133,8 @@ new function in that year received as much praise.
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Platform by decree. The use of the platform becomes mandatory before it works well. Teams comply on
 paper and keep their own access "for the transition". The platform team does not learn about its
-defects, because nobody dares to say that they left. Earn the first ten users before making anything
-mandatory.
+defects, because the teams do not dare to say that they left. Earn the first ten users before making
+anything mandatory.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -245,9 +245,9 @@ in purchased products usually does not pass through the gateway and needs other 
 18).
 
 **Why it is needed.** The integration platforms of the past teach a lesson. They began as simple
-connections and ended as places where nobody understood the business logic any longer. A gateway
-attracts logic in the same way, since it is so convenient. Whoever keeps it small can still change
-it in three years.
+connections and ended as places full of business logic that had lost its authors. A gateway attracts
+logic in the same way, since it is so convenient. Whoever keeps it small can still change it in
+three years.
 
 **Example.** The retailer examined the costs of its first five uses. The product text generator
 caused 46% of them. It used the largest model for everything, including shortening texts to 160
@@ -292,9 +292,9 @@ assessment by people, assessment by another model. Reports in the common format 
 Storage of results as evidence. Protection of test data. Help with the first test set, since this is
 where most teams get stuck.
 
-**Why it is needed.** Every team can write a test script, and most write one. Six months later,
-nobody knows what it tested or where the results are. The service turns a single effort into a
-habit. Its value lies less in the tool than in the fact that the next test costs nothing.
+**Why it is needed.** Every team can write a test script, and most write one. Six months later, its
+questions and its results cannot be found. The service turns a single effort into a habit. Its value
+lies less in the tool than in the fact that the next test costs nothing.
 
 ### 16.3.2 Test Cases as an Asset
 
@@ -467,9 +467,9 @@ differ considerably. A comparison over three years at realistic utilization. A h
 small models in own operation, large ones as a service.
 
 **Why it is needed.** The calculation per call often shows own operation as cheaper, at 80%
-utilization. The real figure is 15%, as offices sleep at night. On the other hand, a model that
-nobody can switch off or change has a value that does not appear in the calculation. Both sides
-belong in the decision.
+utilization. The real figure is 15%, as offices sleep at night. On the other hand, a model that the
+enterprise cannot switch off or change has a value that does not appear in the calculation. Both
+sides belong in the decision.
 
 ### 16.4.5 Avoiding Hidden Debt
 
@@ -478,7 +478,7 @@ dependencies around AI models.
 
 **Purpose.** Recognizing it keeps the platform able to change.
 
-**What it includes.** Typical forms: connecting code that nobody owns, experiments still in
+**What it includes.** Typical forms: connecting code without an owner, experiments still in
 operation and uses that depend secretly on the results of others. Configuration in many places and
 prompts with patches for an old model also belong here. The article "Hidden Technical Debt in
 Machine Learning Systems" by Sculley and co-authors described the pattern in 2015. The model is a
@@ -486,7 +486,7 @@ small part, and the surroundings are the large one. Reduction with a fixed share
 Removal of old versions with a date.
 
 **Why it is needed.** Every quick solution was sensible on its day. After two years, a change of
-model requires the examination of 60 small adaptations, whose reasons nobody knows. Prompts are
+model requires the examination of 60 small adaptations, whose reasons are lost. Prompts are
 especially affected. They contain sentences such as "do not begin with 'Certainly'", written for a
 model that was replaced long ago.
 
@@ -532,9 +532,9 @@ for something that does not exist. Middle: showback, so that each domain sees it
 without paying. Later: variable costs charged to the domains, with basic costs remaining central. A
 forecast of volume, updated quarterly. An agreement in advance on when the phases change.
 
-**Why it is needed.** If the first user has to pay for the entire platform, nobody wants to be the
-first. If the platform is free forever, nobody asks whether the largest model is necessary. The
-order of phases solves both problems, provided it was announced and nobody is surprised.
+**Why it is needed.** If the first user has to pay for the entire platform, every team waits to be
+the second. If the platform is free forever, every use runs on the largest model. The order of
+phases solves both problems, provided it was announced in time.
 
 ### 16.5.2 Prices That Teach
 
@@ -597,9 +597,8 @@ refuses.
 
 **What it includes.** A public list of wishes with their state. Criteria: number of uses,
 contribution to the promise, cost of operation. A decision every two weeks. A friendly no with a
-reason and an alternative. Room for improvements that nobody requested because nobody complains
-about them, such as reliability. A yearly removal of functions with few users. Conversations with
-teams that do not use the platform.
+reason and an alternative. Room for improvements that users never request, such as reliability. A
+yearly removal of functions with few users. Conversations with teams that do not use the platform.
 
 **Why it is needed.** A platform that says yes to everything has 80 functions after two years, and
 none of them is good. A platform that never listens has no users. The public list solves half of the
@@ -663,8 +662,12 @@ weeks away.
 
 **Costs and measures.** The change took 164 days of work. The combined contract reduced the price
 per call by 18%, and better choice of models by a further 31%. This was about 140,000 euros a year.
-For the first time, all 12 uses had an owner on the invoice. The gateway added 38 milliseconds to a
-request. Availability in the first year was 99.94%.
+The six new blocks cost 310,000 a year (Section 15.6), so the savings cover less than half. The
+board accepted the difference for two reasons. A new use reaches the test environment in four weeks
+instead of eleven, and evidence arises without extra work. It asked for a new calculation every year
+and set a limit: the uncovered cost per use must fall. For the first time, all 12 uses had an owner
+on the invoice. The gateway added 38 milliseconds to a request. Availability in the first year was
+99.94%.
 
 **Failure scenario.** In the eighth month, a customer persuaded the order assistant to describe how
 to use a kitchen knife as a weapon. The answer appeared in a social network. On the same evening,

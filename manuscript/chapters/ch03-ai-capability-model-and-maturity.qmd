@@ -227,7 +227,22 @@ measurement, or behaviour seen in a real case.
 **What it includes.** A short list of accepted evidence per capability. A sampling rule, for example
 three uses per tier. Interviews with the people who do the work as well as with their managers. A
 distinction between *exists*, *is used* and *has an effect*. A recorded reason whenever the assessor
-lowers a claimed level.
+lowers a claimed level. The table gives one test for level 3, the most frequent target, for eleven
+capabilities. The twelfth, evaluation, appears in Section 3.2.1.
+
+| Capability | Level 3 is confirmed when |
+| :--- | :--- |
+| Strategy and portfolio | Three funded uses trace to a goal |
+| Policy and risk tiers | Two teams name the same controls for one use |
+| Value management | Three uses have a baseline from before their release |
+| Sourcing | Three recent contracts contain the AI clauses |
+| Data and knowledge | Three sources have an owner who has answered a report |
+| Platform | No sampled use calls a model directly |
+| Engineering and delivery | A release was reversed in a test |
+| Skills and change | Supervisors find planted errors |
+| Inventory and classification | Five uses found by other means are registered |
+| Monitoring and incidents | The last incident followed the agreed route |
+| Audit and reporting | One claim is proved without interviews |
 
 **Why it is needed.** Self-assessments drift upwards, and rarely from dishonesty. A manager
 remembers the policy that was approved, not the project that ignored it. When each claim must point
@@ -659,7 +674,7 @@ Choose the home for scarce AI specialists.
 
 ## 3.6 Worked Example — A Maturity Baseline and Its Gaps {#sec-maturity-baseline}
 
-**Context and constraints.** Two months after approving its AI strategy, the retailer planned its
+**Context and constraints.** Five months after approving its AI strategy, the retailer planned its
 foundation budget for the coming 18 months. The questionnaire described in Section 3.2 had returned
 a comfortable 2.9. The chief operating officer doubted it, since four of the twelve funded uses were
 already waiting for something. The committee gave the enterprise AI architect five weeks, with no

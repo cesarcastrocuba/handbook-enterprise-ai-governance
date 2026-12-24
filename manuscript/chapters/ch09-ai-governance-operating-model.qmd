@@ -85,7 +85,8 @@ its results and its effects.
 **What it includes.** One owner per use, in the business and not in IT. Duties: confirm the purpose,
 accept the thresholds, provide supervision, react to incidents, propose retirement. The right to
 receive the information necessary for this. A successor when the owner moves on, confirmed in the
-register. A limit on the number of uses per owner, since nobody can seriously answer for fifteen.
+register. A limit on the number of uses per owner, since one person cannot seriously answer for
+fifteen.
 
 **Why it is needed.** Technical teams can explain how a system works. They cannot decide whether a
 3% error rate is acceptable to customers, and they should not be asked to. Without a business owner,
@@ -361,7 +362,7 @@ depth.
 
 **Why it is needed.** The first and the second line know what should happen. Audit looks at what
 happened. It takes three systems at random and asks for the evidence. This simple method regularly
-finds what no report has mentioned, because nobody had an interest in looking there.
+finds what no report has mentioned, because no reporting line had an interest in looking there.
 
 ### 9.3.5 Proportion
 
@@ -622,8 +623,8 @@ three questions. A yearly review in which at least one rule is removed. Signs of
 are described in {EA:18.6}.
 
 **Why it is needed.** Governance measures everybody except itself. Its costs appear in other
-people's projects, so nobody adds them up. A function that reports its own waiting times and removes
-its own rules earns the right to insist on the remaining ones.
+people's projects, and no report adds them up. A function that reports its own waiting times and
+removes its own rules earns the right to insist on the remaining ones.
 
 **Example.** The retailer followed one use, the invoice reader, through its old processes. It had
 answered 143 questions in five forms, and 61 of them were duplicates. Together with the owners of
@@ -650,8 +651,9 @@ Choose how to connect AI with existing governance.
 ## 9.6 Worked Example — Setting Up the AI Governance Board {#sec-setting-up-board}
 
 **Context and constraints.** After the scoping work, the retailer had a list of 34 decisions, nine
-of them central, and nobody to take them. The executive committee wanted a board within eight weeks.
-It set three conditions: no new full-time positions, no more than two hours a month for its members,
+of them central, and nobody to take them. Seventeen belonged to the domains, and eight stayed with
+security, privacy or data governance. The executive committee wanted a board within eight weeks. It
+set three conditions: no new full-time positions, no more than two hours a month for its members,
 and no delay for uses that were already funded. The chief risk officer was asked to chair it. The
 chief operating officer remained responsible for the AI strategy.
 
@@ -674,7 +676,7 @@ all documents and does not vote. The nine central decisions form the entire agen
 | Limits | Prohibited uses and red lines; proposals on risk appetite for the governing body |
 | Rules | AI policy; risk tiers and their controls |
 | Common choices | Approved models; approved suppliers of AI services; scope of the shared platform |
-| Individual cases | Release of high-risk uses; exceptions from controls |
+| Individual cases | Release of high-risk uses, with acceptance of serious residual risks; exceptions from controls |
 
 The first meeting decided on the tiers and the red lines, using texts that had been sent two weeks
 earlier. The second approved three models for the gateway. From the third meeting onwards, every

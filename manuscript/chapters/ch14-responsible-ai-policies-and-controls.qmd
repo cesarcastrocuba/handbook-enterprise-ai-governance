@@ -10,9 +10,9 @@ and human control, and hardly anyone disagrees with them. The difficulty begins 
 day, when a team asks how fair is fair enough. This chapter crosses the distance between a principle
 and a control that somebody can perform and somebody else can check. It treats the three subjects on
 which most promises are made: fairness, transparency and human oversight. It adds the daily rules
-for employees, including those who use tools that nobody has approved. The security of AI systems is
-not repeated here, since {SEC:20.3} covers its controls. The final example builds the retailer's
-control set by risk tier and shows how a control can be fulfilled while its purpose is missed.
+for employees, including those who use unapproved tools. The security of AI systems is not repeated
+here, since {SEC:20.3} covers its controls. The final example builds the retailer's control set by
+risk tier and shows how a control can be fulfilled while its purpose is missed.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - The enterprise has AI principles, and teams do not know what to do differently.
@@ -199,8 +199,21 @@ significant difference.
 **What it includes.** Three common families. Equal selection: groups are chosen at similar rates.
 Equal errors: suitable people are overlooked equally often in all groups. Equal meaning: a score of
 70 means the same for everyone. In general, they cannot all be fulfilled at the same time if the
-groups differ in the underlying rates, as Barocas, Hardt and Narayanan explain. The choice depends
-on the harm. It belongs to the owner, with advice from legal, representatives and affected people.
+groups differ in the underlying rates, as Barocas, Hardt and Narayanan explain. An example shows it.
+Two groups have 100 applicants each. In group A 50 are suitable, and in group B 30. The system finds
+80% of the suitable people and wrongly selects 10% of the others, in both groups. The errors are
+therefore equal, and the results are not.
+
+| Measure | Group A | Group B |
+| :--- | :--- | :--- |
+| Suitable people selected | 40 of 50 | 24 of 30 |
+| Unsuitable people selected | 5 of 50 | 7 of 70 |
+| Selection rate | 45% | 31% |
+| Suitable among those selected | 89% | 77% |
+
+The ratio of the selection rates is 0.69, although the same rule was applied to everybody. The
+choice depends on the harm. It belongs to the owner, with advice from legal, representatives and
+affected people.
 
 **Why it is needed.** A data scientist who must choose alone will take the measure that the software
 library offers. This is a decision about people, taken by default. The chosen definition should be
@@ -262,10 +275,10 @@ step. It is the only one that helps the people who have already been disadvantag
 
 **Example.** The retailer tested the order assistant with 600 questions, each written in standard
 language and as a learner of the language would write it. The meaning was identical. In standard
-language, 93% were answered correctly, and in the other version 81%. No one had been treated
-unfairly on purpose. The test set had contained only well-written questions, because the team had
-written them. After 150 real questions of this kind had been added and the prompt had been changed,
-the figures were 94% and 91%. The board set a limit of five percentage points for all assistants.
+language, 93% were answered correctly, and in the other version 81%. The cause lay in the test set.
+It had contained only well-written questions, because the team had written them. After 150 real
+questions of this kind had been added and the prompt had been changed, the figures were 94% and 91%.
+The board set a limit of five percentage points for all assistants.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Fairness as a certificate. A consultant examines the model once and confirms that it is "free of
@@ -451,8 +464,8 @@ people can supervise them effectively (Article 14).
 | Limits set in advance | Very fast or small decisions | Unforeseen cases, needs strong technical controls |
 
 **Why it is needed.** The first form is chosen reflexively, as it sounds the safest. With 900 cases
-per day and person, it is the least safe one, since nobody can think about a case in 30 seconds. An
-honest limit on the amount for a machine can protect people better than a tired person.
+per day and person, it is the least safe one, since 30 seconds are not enough to think about a case.
+An honest limit on the amount for a machine can protect people better than a tired person.
 
 ### 14.4.3 Five Conditions
 
@@ -501,7 +514,7 @@ case. A warning if nearly everything is confirmed or if the time per case falls 
 requires. Results per team and never per person. Consequences for the design and not for employees.
 Repetition with the frequency that the tier prescribes.
 
-**Why it is needed.** A fire alarm is tested, although nobody doubts its manufacturer. Oversight
+**Why it is needed.** A fire alarm is tested, although its manufacturer is trusted. Oversight
 deserves the same. The first test is usually sobering, and it changes the discussion. Instead of
 asking whether there is a human in the loop, the board asks what this human being finds.
 
@@ -669,7 +682,18 @@ purpose, a performer, evidence and a place in the lifecycle. Profiles build on o
 controls for minimal, 17 for elevated and all 31 for high-risk uses. Modules are added when a
 characteristic is present, for example "talks to customers", "acts through tools" or "generates
 images". Their controls come from the same 31. A module brings a control forward that otherwise
-starts at high-risk. Of the 31 controls, the platform performs 12 automatically.
+starts at high-risk. Of the 31 controls, the platform performs 12 automatically. They are the part
+of the common list (Section 10.6) that concerns a single use. The others concern the organization,
+the infrastructure and general security. The four controls for minimal uses read as follows.
+
+| Control | Performer | Evidence |
+| :--- | :--- | :--- |
+| The use is registered with nine facts and a named owner | Owner | Register entry with date |
+| It calls only approved models, within its data class | Platform | Gateway record |
+| Its users have confirmed the internal rules of use | Domain AI lead | Confirmation in the training record |
+| The owner examines samples once a year | Owner | Result in the register |
+
+The next table shows by subject what each profile adds.
 
 | Subject | Minimal | Elevated adds | High-risk adds |
 | :--- | :--- | :--- | :--- |
@@ -695,8 +719,8 @@ been fulfilled in every point. Marking, origin and approval were documented.
 The generated terrace was too small. A table for four appeared beside flowerpots that were, in
 proportion, only 20 centimetres high. Customers assumed pots of normal size, so the furniture looked
 a third larger than it was. Every single customer had been informed that the image was artificial,
-and nobody had been told that it was wrong. The control had tested whether the mark was present. The
-principle behind it had been that customers should be able to rely on what they see.
+and none that it was wrong. The control had tested whether the mark was present. The principle
+behind it had been that customers should be able to rely on what they see.
 
 The retailer replaced 340 images, accepted returns without a fee and lost about 190,000 euros. The
 control was rewritten. An image of a product must show size, colour and scope of delivery correctly,

@@ -26,8 +26,9 @@ not replace legal advice.
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Determine for every use the country, the role, the tier and the affected people. The duties follow
-from these four facts. Record them in one matrix with dates and controls, and design for the stable
-core of all laws. Assign somebody to watch what changes.
+from these four facts. The data categories and the kind of output complete them. Record them in one
+matrix with dates and controls, and design for the stable core of all laws. Assign somebody to watch
+what changes.
 :::
 
 ## 11.1 The EU AI Act and Its Timeline {#sec-eu-ai-act-timeline}
@@ -197,8 +198,8 @@ made with certain high-risk systems.
 | Distributor | Makes a system available without being provider or importer | Checks marking and instructions |
 
 **Why it is needed.** "We only use it" is correct for most purchased systems and still not the end
-of the analysis. A deployer has duties of its own, and nobody else can fulfil them. Only the
-deployer knows who is supervising, on which data the system works and whom it affects.
+of the analysis. A deployer has duties of its own and cannot pass them on. Only the deployer knows
+who is supervising, on which data the system works and whom it affects.
 
 ### 11.2.2 Duties of Deployers
 
@@ -213,7 +214,10 @@ controls them. Monitoring, and suspension of use in case of risk. Reporting of s
 Retention of logs for at least six months, if they are under the deployer's control. Information for
 employees and for persons who are subject to decisions. For certain deployers, such as public bodies
 or users of credit scoring, there is also an assessment of the impact on fundamental rights (Article
-27).
+27). Violations of Article 26 or of the transparency duties can cost up to 15 million euros or 3% of
+worldwide yearly turnover, whichever is higher. Incorrect information to authorities can cost up to
+7.5 million euros or 1%. For smaller companies, the lower value is the limit. National authorities
+supervise the rules, so record the responsible one for each country.
 
 **Why it is needed.** Each of these duties needs an organizational or technical solution. Logs
 require an interface, supervision requires time in the shift plan and information requires a text in
@@ -235,8 +239,8 @@ process and a question at intake detect most cases.
 
 **Why it is needed.** The change happens in the project and not in the legal department. A product
 manager renames a function, or a team adds its own training data. Each step seems small. The
-consequence is a conformity assessment that nobody has planned, for a system whose internals the
-enterprise does not know.
+consequence is an unplanned conformity assessment, for a system whose internals the enterprise does
+not know.
 
 ### 11.2.4 Information Along the Chain
 
@@ -353,8 +357,11 @@ being.
 In these cases, there are safeguards such as human intervention and the right to contest. The Court
 of Justice decided the SCHUFA case (C-634/21) in December 2023. A score can itself be such a
 decision if a third party draws strongly on it. A nominal human confirmation therefore does not
-help. Proposals to amend Article 22 are under discussion in the European legislature and had not
-been adopted in December 2026.
+help. In February 2025, the Court decided what must be explained (C-203/22, *Dun & Bradstreet
+Austria*). The person learns which data were used, and how, in an understandable form. The algorithm
+alone is not enough. A trade secret does not end the matter: an authority or court then weighs the
+interests. Proposals to amend Article 22 are under discussion in the European legislature and had
+not been adopted in December 2026.
 
 **Why it is needed.** Many processes place a person at the end so that the decision is not "solely
 automated". If this person confirms 99.8% of the proposals in four seconds each, a court will look
@@ -689,9 +696,18 @@ department could contribute 25 days.
 | Matrix from register facts to controls | Reusable, understandable | Chosen, kept in the register |
 
 **Outcome.** The matrix works in two steps. In the first, four facts are recorded for each use:
-country of the affected persons, role, tier and groups of affected persons. In the second, rules
-connect combinations of facts with duties, dates and controls. The legal department maintains the
-rules, and the owners maintain the facts. The extract shows four uses.
+country of the affected persons, role, tier and groups of affected persons. Two entries of the
+register complete them: the data categories, and whether the use talks to people or generates
+content. In the second, rules connect combinations of facts with duties, dates and controls. The
+legal department maintains the rules, and the owners maintain the facts. Three rules show the form.
+
+| If | Then | From | Control |
+| :--- | :--- | :--- | :--- |
+| Provider, talks to people | Inform them about AI (Article 50) | 2 August 2026 | Notice at the start |
+| Deployer, high-risk | Keep logs for at least six months (Article 26) | 2 December 2027 | Log interface, retention rule |
+| Personal data, high risk likely | Data protection impact assessment (Article 35 GDPR) | Now | Common assessment file |
+
+The extract shows the result for four uses.
 
 | Use | Role | Main duties | Earliest date | Control |
 | :--- | :--- | :--- | :--- | :--- |
@@ -779,6 +795,8 @@ does the system produce?
   Processing of Personal Data in the Context of AI Models*. December 2024.
 - Court of Justice of the European Union. *SCHUFA Holding (Scoring)*, Case C-634/21, judgment of 7
   December 2023.
+- Court of Justice of the European Union. *Dun & Bradstreet Austria*, Case C-203/22, judgment of 27
+  February 2025.
 - Directive (EU) 2024/2853 on liability for defective products.
 - Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.
 - Council of Europe. *Framework Convention on Artificial Intelligence and Human Rights, Democracy

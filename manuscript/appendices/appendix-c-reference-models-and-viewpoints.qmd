@@ -114,7 +114,7 @@ points are never added up. The control profiles then follow.
 | :--- | :--- | :--- | :--- | :--- |
 | Minimal | Tier questions, declaration | Automatic, with samples | Yearly | 4 |
 | Elevated | Risk assessment, test set | Business owner with specialists | Half-yearly and on change | 17, plus modules |
-| High-risk | Risk and impact assessment, independent test | AI governance board | Quarterly and on change | 31, plus modules |
+| High-risk | Risk and impact assessment, independent test | AI governance board | Quarterly and on change | All 31 |
 
 : Control profiles of the reference retailer
 

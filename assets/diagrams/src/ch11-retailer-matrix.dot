@@ -1,5 +1,5 @@
 digraph G { rankdir=LR;
- subgraph cluster_f { label="Facts, kept by owners"; f1 [label="Country"]; f2 [label="Role"]; f3 [label="Tier"]; f4 [label="Affected groups"]; }
+ subgraph cluster_f { label="Facts, kept by owners"; f1 [label="Country"]; f2 [label="Role"]; f3 [label="Tier"]; f4 [label="Affected groups,\ndata, output"]; }
  r [class="focal", label="Rules, kept by legal\n38 duties, 11 laws"]; c [label="21 controls\nwith dates"]; s [label="Supplier updates\nand changes in law"];
  f1 -> r; f2 -> r; f3 -> r; f4 -> r; r -> c; s -> r [style=dashed];
 }

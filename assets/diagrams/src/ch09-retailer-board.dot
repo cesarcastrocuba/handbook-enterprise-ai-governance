@@ -7,7 +7,7 @@ digraph G {
  audit [label="Internal audit\nreads everything,\nno vote"];
  {rank=same; dom risk hub}
  dom [label="Domains\n17 decisions, AI leads,\nbusiness owners"];
- risk [label="Second line\n2 AI risk, 1 privacy"];
+ risk [label="Second line\n2 AI risk, 1 privacy\n8 decisions stay with\nexisting functions"];
  hub [label="AI hub\nplatform, evaluation,\nregister"];
  gb -> coo; gb -> aib; audit -> gb [style=dashed, constraint=false]; gb -> audit [style=invis];
  aib -> dom [label=" limits"]; aib -> risk [dir=back, label=" reviews"]; aib -> hub [label=" common choices"];

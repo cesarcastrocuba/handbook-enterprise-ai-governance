@@ -5,12 +5,13 @@ governance boards and auditors (Sections 20.2 and 21.3). It has three parts. D.1
 deep a review should be. D.3 to D.9 examine one use. D.10 to D.12 examine the practice as a whole.
 
 **How to use the checklists.** Select by tier and novelty and not by habit. A minimal use on a
-golden path answers D.2 and nothing else. An elevated use is reviewed against D.3 to D.9, without
-D.8 if it is not an agent. The team prepares the evidence. The conversation takes about an hour and
-concentrates on the open items. A high-risk use receives all of D.3 to D.9, by people who did not
-help to build it. Ask for evidence and not for confirmation: the second column names a record that
-would exist if the answer were yes. Close with at most five findings, each with a reason, an owner
-and a date (Section 20.2.4).
+golden path answers D.2 and nothing else. An elevated use with a new pattern is reviewed against D.3
+to D.9, without D.8 if it is not an agent. With a known pattern, only its deviations are reviewed.
+The team prepares the evidence. The conversation takes about an hour and concentrates on the open
+items. A high-risk use receives all of D.3 to D.9, by people who did not help to build it. Ask for
+evidence and not for confirmation: the second column names a record that would exist if the answer
+were yes. Close with at most five findings, each with a reason, an owner and a date (Section
+20.2.4).
 
 **Combined reviews.** AI questions belong in the review that already takes place. For general
 architecture, combine these lists with the checklists of the *Enterprise Architecture Handbook* and
@@ -119,7 +120,7 @@ path.
 | The use follows a pattern, and deviations are named | Reference and list of deviations | 15.1.4, 15.5 |
 | Models are reached through the gateway with the identity of the use | Record in the gateway | 16.2 |
 | Business rules are enforced in services and not in the prompt | Test that tries to break a rule | 15.3 |
-| Untrusted content cannot trigger consequential actions | Test with an injected instruction | 15.4.2 |
+| Untrusted content triggers actions only within limits that the service enforces | Test with an injected instruction above the limit | 15.4.2 |
 | Quality is tested with owned cases in each release | Last run with version | 16.3 |
 | A critical use has a tested alternative that shares no critical layer | Comparison by layer, last switch | 16.4.3, 18.4 |
 | The supplier announces changes, and somebody reads the notices | Role, last notice | 18.3.2 |

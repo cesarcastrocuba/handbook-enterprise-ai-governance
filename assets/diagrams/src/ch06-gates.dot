@@ -10,6 +10,6 @@ digraph G {
  stop [label="Stop\npublish and\nrelease capacity"];
  repair [label="Repair\nonce, with a date"];
  g1 -> stop [style=dashed]; g2 -> stop [style=dashed];
- g2 -> repair [style=dashed];
+ g2 -> repair [style=dashed]; g1 -> repair [style=dashed]; repair -> exp [style=dashed, constraint=false];
  repair -> pilot [style=dashed, constraint=false];
 }

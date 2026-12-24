@@ -60,10 +60,9 @@ frequency, the information used and the cost of a wrong choice.
 
 **Purpose.** It locates the places where better predictions would change what the enterprise does.
 
-**What it includes.** The table shows an extract for fresh food in the retailer's stores. Ajay
-Agrawal, Joshua Gans and Avi Goldfarb describe AI as a fall in the cost of prediction. Cheaper
-prediction raises the value of what accompanies it, such as judgement and data. The inventory
-applies that idea. A decision that is frequent, depends on a guess and can be checked later is a
+**What it includes.** The table shows an extract for fresh food in the retailer's stores. The
+inventory applies the economic view of Section 2.3.2: cheap prediction adds value to the decisions
+that wait for it. A decision that is frequent, depends on a guess and can be checked later is a
 promising candidate.
 
 | Decision | Frequency | Based today on | Cost of a wrong choice |
@@ -345,7 +344,9 @@ decline.
 directly* applies to low-risk uses on approved tools, where a test would cost more than an
 introduction. *Merge* joins ideas that share a task. *Defer* names the missing condition, the role
 that watches it and the date of the next look. *Decline* gives the reason and, where possible, a
-better route to the same aim.
+better route to the same aim. The closing questions use the same five answers. A refusal and a
+redirection are recorded as *decline*, with the better route. A return is recorded as *defer*: its
+condition is the missing entry, and an analyst watches it.
 
 **Why it is needed.** Unofficial answers do more harm than negative ones. "Interesting, let us stay
 in contact" means no to the speaker and yes to the listener. "Defer" without a condition is equally
@@ -691,8 +692,9 @@ problem. The origin of the ideas also explained much of what followed.
 In the two sessions, the closing questions settled nine proposals. Five were solved without AI,
 three were merged into others, and one was refused because it set prices for individual customers.
 Four more were deferred: two waited for data with a known owner, one for the shared platform, and
-one was returned as incomplete. The remaining 18 went to a test or, in the case of three simple uses
-on approved tools, to a short check with real users.
+one was returned as incomplete. This last one had no role and no date, against the group's own rule.
+The remaining 18 went to a test or, in the case of three simple uses on approved tools, to a short
+check with real users.
 
 ![Figure 5.6 — Thirty-one proposals, their answers and what followed](../../assets/diagrams/rendered/ch05-retailer-triage.png){#fig-5-6 width="100%"}
 

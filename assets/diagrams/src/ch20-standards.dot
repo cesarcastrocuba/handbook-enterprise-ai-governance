@@ -1,4 +1,4 @@
 digraph G { rankdir=LR;
- p [label="Principles\n3 to 5 years"]; s [class="focal", label="Standards\n6 to 12 months"]; r [label="Recommendations\nproducts, versions"]; c [label="Automatic\nchecks"]; e [label="Exceptions,\nincidents"];
+ p [label="Principles\n2 to 3 years"]; s [class="focal", label="Standards\n6 to 12 months"]; r [label="Recommendations\nproducts, versions"]; c [label="Automatic\nchecks"]; e [label="Exceptions,\nincidents"];
  p -> s; s -> r; s -> c; c -> e [style=dashed]; r -> e [style=dashed]; e -> s [style=dashed, constraint=false, label="review"];
 }

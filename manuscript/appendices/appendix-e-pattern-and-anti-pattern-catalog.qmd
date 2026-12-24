@@ -52,7 +52,7 @@ enterprise finds itself in several of them.
 | Pattern | Problem it solves | Solution in brief | Section |
 | :--- | :--- | :--- | :--- |
 | Described connections | Boxes are specified, arrows are not | Freshness, response time, availability and completeness for each line | 15.3.3 |
-| Separate reading and acting | Untrusted content triggers actions | Components that read foreign content cannot act alone | 15.4.2 |
+| Separate reading and acting | Untrusted content triggers actions | A use that reads foreign content acts only within limits enforced by the service; beyond them, a person confirms | 15.4.2 |
 | Thinnest useful platform | A suite of functions without users | Add a function when two uses need it | 16.1.2 |
 | Model gateway | Keys, contracts and invoices are scattered | One access with identity, limits, records and fallback | 16.2 |
 | Test cases as an asset | Every model change starts from zero | Owned cases that grow with each error | 16.3.2 |
@@ -119,7 +119,7 @@ enterprise finds itself in several of them.
 | Titles instead of duties | The organization chart shows an "AI champion" in each department, chosen because the person was enthusiastic. There are no hours, no tasks and no authority. | Give the role half a day a week and a clear task, or do not create it. | 8.1 |
 | Training on the tool alone | Employees learn where to click and how to phrase a request, and nobody mentions the situations in which they should not use it at all. | Give the limits as much time as the functions. | 8.2 |
 | Removing positions on the basis of the demonstration | The savings are booked in the budget before the system has shown its quality in daily work. When exceptions appear, the people who understood them have left. | Adjust staffing after the evidence, and use natural turnover wherever the time allows it. | 8.3 |
-| Promising that nothing will change | The sentence calms people for a few weeks and costs credibility for years. Say what will change, what is certain and what is open. | People can deal with a difficult truth better than with a friendly untruth that they have already recognized. | 8.4 |
+| Promising that nothing will change | The sentence calms people for a few weeks and costs credibility for years. | Say what will change, what is certain and what is open. People can deal with a difficult truth better than with a friendly untruth. | 8.4 |
 | Explaining low use with resistance | The report says that employees "are not ready for AI". In most cases they tried it, it did not help, and they returned to their work. | Ask five of them what happened the last time, and correct that. | 8.5 |
 
 : Anti-patterns in Part II

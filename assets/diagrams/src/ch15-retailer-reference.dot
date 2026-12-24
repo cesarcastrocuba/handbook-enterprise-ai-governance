@@ -1,6 +1,6 @@
 digraph G { rankdir=LR;
  u [label="Twelve uses\nfour patterns"];
  subgraph cluster_n { label="Fifth platform: six new blocks"; h [label="Hand-over to a person"]; t [label="Approved texts"]; g [class="focal", label="Model gateway"]; q [label="Prompt storage"]; e [label="Evaluation"]; r [label="Register of uses"]; }
- subgraph cluster_p { label="Four existing platforms"; dv [label="Developer platform\ntemplates, identity"]; da [label="Data platform\ndata products"]; in [label="Integration platform\nservices, events"]; se [label="Store edge\n180 stores"]; }
+ subgraph cluster_p { label="Four existing platforms"; dv [label="Developer platform\ntemplates, identity,\nmonitoring"]; da [label="Data platform\ndata products"]; in [label="Integration platform\nservices, events"]; se [label="Store edge\n180 stores"]; }
  u -> h; u -> t; u -> g; u -> q; u -> e; u -> r; h -> in; t -> da; g -> dv; q -> dv; e -> da; r -> in; g -> se;
 }

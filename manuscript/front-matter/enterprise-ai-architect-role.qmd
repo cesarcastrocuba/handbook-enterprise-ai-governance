@@ -71,22 +71,25 @@ other architects own the designs in which AI is used. The following table shows 
 | AI strategy and ambition | R | C | C | C |
 | AI portfolio and roadmap | R | C | C | C |
 | Value case and benefits of one use | C | I | C | A |
-| Inventory entry and risk tier | C | I | I | A |
+| Inventory entry | C | I | I | A |
+| Risk tier, confirmed by the domain AI lead | C | I | I | R |
 | Enterprise AI reference architecture | A | C | R | I |
 | AI platform and its service levels | C | C | A | I |
-| Design of one AI system | C | C | C | A |
+| Design of one AI system | C | C | C | C |
 | Architecture standards for AI | A | R | C | I |
 | Choice of strategic model providers | R | C | R | I |
-| Agent mandates and registry rules | A | C | R | R |
+| Registry rules for agents | A | C | R | I |
+| Mandate of one agent | C | I | C | A |
 | Quarterly report on AI to the board | R | C | C | C |
 
 : Typical allocation of enterprise AI activities
 
-Where no A appears in a row, an executive holds the accountability: the owner of the AI strategy, or
-the chair of the AI governance board. The solutions architect or AI architect of a system, described
-in the *AI Systems Architecture Handbook*, owns its design and brings evidence back from operation.
-The security architect designs the protection of AI systems ({SEC:20}). The data organization owns
-data governance and extends it to knowledge.
+Where no A appears in a row, another role holds the accountability. It is the owner of the AI
+strategy, the chair of the AI governance board or, for the risk tier, the domain AI lead. For the
+design of one system, it is its solutions or AI architect, described in the *AI Systems Architecture
+Handbook*. This architect also brings evidence back from operation. The security architect designs
+the protection of AI systems ({SEC:20}). The data organization owns data governance and extends it
+to knowledge.
 
 Suppliers deserve a deliberate relationship. The architect meets the strategic providers twice a
 year about announced changes, end dates and incidents, together with procurement. The architect
