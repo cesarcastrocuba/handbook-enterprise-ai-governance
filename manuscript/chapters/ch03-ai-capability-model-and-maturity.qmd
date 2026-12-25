@@ -313,6 +313,9 @@ start *now*? An enterprise of modest maturity may be ready for one use, and a ma
 unready for the next. This section gives a short test for data, platform and skills, and for the
 control that often gets forgotten.
 
+At system level, the *AI Systems Architecture Handbook* covers the feasibility test for data,
+constraints and assumptions in {AIS:2.5}.
+
 ![Figure 3.3 — The readiness test for one use, with the cheapest next step](../../assets/diagrams/rendered/ch03-readiness.png){#fig-3-3 width="100%"}
 
 ### 3.3.1 Data and Knowledge Readiness
@@ -552,6 +555,9 @@ Choose the way to close capability gaps.
 Every capability needs a home. AI abilities can live in a central team, in business domains, in
 existing functions such as data or risk, or with a supplier. The right answer differs per
 capability, which is why a single decision on "the AI organization" so often disappoints.
+
+For engineering teams, the *AI Software Engineering Handbook* covers team structures, cognitive load
+and enabling roles in {AIE:22.1}.
 
 ![Figure 3.5 — A home for each capability: hub, domains and existing functions](../../assets/diagrams/rendered/ch03-organization.png){#fig-3-5 width="100%"}
 

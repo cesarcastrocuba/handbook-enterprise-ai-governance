@@ -286,6 +286,10 @@ Decide how to react when an important assumption no longer holds.
 In the course of a year, almost every model that an enterprise uses is replaced or altered. This is
 not a disturbance but the normal state. This section turns it into planned work.
 
+At system level, the *AI Systems Architecture Handbook* covers knowing the end date of a model in
+{AIS:23.1.1}. For engineering teams, the *AI Software Engineering Handbook* covers pinning versions
+and changing tools in engineering in {AIE:23.4}.
+
 ![Figure 23.3 — Renewal as a repeatable procedure](../../assets/diagrams/rendered/ch23-renewal.png){#fig-23-3 width="100%"}
 
 ### 23.3.1 A Calendar of Change
@@ -530,6 +534,10 @@ Decide how openly the enterprise speaks about AI failures.
 Predictions about AI age badly, and this section contains none. It describes developments that were
 visible at the end of 2026 and asks in each case what an enterprise can sensibly do. The table at
 the end of the section can be adapted and extended.
+
+At system level, the *AI Systems Architecture Handbook* covers longer tasks, small models and agents
+meeting agents in {AIS:23.5}. For engineering teams, the *AI Software Engineering Handbook* covers
+emerging directions in software engineering with agents in {AIE:23.5}.
 
 ![Figure 23.5 — What changes quickly, and what remains valuable](../../assets/diagrams/rendered/ch23-durable.png){#fig-23-5 width="100%"}
 

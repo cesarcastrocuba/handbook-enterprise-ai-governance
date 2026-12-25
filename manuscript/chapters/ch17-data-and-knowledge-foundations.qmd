@@ -159,6 +159,9 @@ A data product offers data with an owner, a description and a promise on quality
 introduced in {EA:10.3}. This section explains which additional promises AI uses need from a data
 product, and what they give back.
 
+At system level, the *AI Systems Architecture Handbook* covers checks, lineage and versions of data
+in the pipelines in {AIS:5.4}.
+
 ![Figure 17.2 — A data product serves reports, models and answers with one contract](../../assets/diagrams/rendered/ch17-products.png){#fig-17-2 width="100%"}
 
 ### 17.2.1 Data Products for AI Uses
@@ -283,6 +286,9 @@ Choose how AI uses obtain operational data.
 Language models have given value to a neglected part of the enterprise: its documents. Rules,
 manuals, contracts and minutes become a source for answers. This section shows how a collection of
 documents becomes reliable knowledge.
+
+At system level, the *AI Systems Architecture Handbook* covers permissions, freshness and citations
+in retrieval in {AIS:6.5}.
 
 ![Figure 17.3 — From scattered documents to maintained knowledge](../../assets/diagrams/rendered/ch17-knowledge.png){#fig-17-3 width="100%"}
 

@@ -171,6 +171,10 @@ A review is a conversation between people who know a solution and people who kno
 its best, it improves both. This section describes how to make reviews effective for AI, and when to
 do without them. {EA:18.2} treats compliance reviews for all solutions.
 
+At system level, the *AI Systems Architecture Handbook* covers decision records with evidence in
+{AIS:1.5.2}. For engineering teams, the *AI Software Engineering Handbook* covers architecture
+reviews prepared and checked with AI in {AIE:16.4}.
+
 ![Figure 20.2 — Three depths of review, chosen by novelty and tier](../../assets/diagrams/rendered/ch20-reviews.png){#fig-20-2 width="100%"}
 
 ### 20.2.1 When a Review Is Needed
@@ -305,6 +309,9 @@ A golden path is a prepared, supported way from the idea to operation. Guardrail
 limits that apply on and beside the path. Together they replace a large part of the reviews. The
 general concept is described in {EA:6.4}, and this section applies it to AI.
 
+For engineering teams, the *AI Software Engineering Handbook* covers architecture checks in the
+pipeline in {AIE:17.4}.
+
 ![Figure 20.3 — The golden path contains the checks that others must prove](../../assets/diagrams/rendered/ch20-golden-path.png){#fig-20-3 width="100%"}
 
 ### 20.3.1 What a Golden Path Contains
@@ -423,6 +430,9 @@ No set of rules fits all cases, and AI produces unusual cases reliably. How an e
 exceptions says more about its governance than the rules do. {EA:6.5} describes exceptions in
 general.
 
+At system level, the *AI Systems Architecture Handbook* covers where technical debt accumulates in
+an AI system in {AIS:23.2}.
+
 ![Figure 20.4 — An exception is a loan with a date and an owner](../../assets/diagrams/rendered/ch20-exceptions.png){#fig-20-4 width="100%"}
 
 ### 20.4.1 What an Exception Is
@@ -540,6 +550,9 @@ Decide how to react when a use violates a standard and is already in operation.
 Architects govern AI, and they use it. Both roles should be consistent. {EA:22.5} describes the
 possibilities for the architecture practice. This section deals with rules, quality and effects on
 the profession.
+
+For engineering teams, the *AI Software Engineering Handbook* covers the architecture decisions that
+stay human in {AIE:16.5}.
 
 ![Figure 20.5 — AI prepares, architects decide and remain responsible](../../assets/diagrams/rendered/ch20-practice.png){#fig-20-5 width="100%"}
 

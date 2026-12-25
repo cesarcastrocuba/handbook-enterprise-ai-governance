@@ -34,6 +34,9 @@ through a yearly campaign.
 An inventory with 80 fields is empty in 60 of them. This section describes the few facts that
 support decisions, their structure and their connection with other registers.
 
+At system level, the *AI Systems Architecture Handbook* covers the model card, the system card and
+the list of parts in {AIS:22.2}.
+
 ![Figure 12.1 — One use connects a purpose with people, systems, models and data](../../assets/diagrams/rendered/ch12-use-record.png){#fig-12-1 width="100%"}
 
 ### 12.1.1 The Use as the Entry

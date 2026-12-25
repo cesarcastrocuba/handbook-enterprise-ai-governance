@@ -158,6 +158,9 @@ division of roles is not decided, it emerges from default settings and from the 
 This section offers a way to assign decision rights consciously, and to make the human part more
 than a formality.
 
+At system level, the *AI Systems Architecture Handbook* covers autonomy levels per action and limits
+outside the model in {AIS:10.4}.
+
 ![Figure 7.2 — Five levels of machine authority, chosen by consequence and reversibility](../../assets/diagrams/rendered/ch07-decision-levels.png){#fig-7-2 width="100%"}
 
 ### 7.2.1 Listing the Decisions in a Use
@@ -537,6 +540,9 @@ Choose how customers encounter an AI service.
 Dependence on AI grows quietly. A tool that was optional in spring decides about delivery routes in
 autumn. This section applies the usual thinking about continuity ({EA:15.6}) to a component with
 unusual properties. It can fail completely, but it can also continue to work and be wrong.
+
+At system level, the *AI Systems Architecture Handbook* covers provider failure, the second model
+and work without a model in {AIS:19.2}.
 
 ![Figure 7.5 — Four ways to fail and the fallback for each](../../assets/diagrams/rendered/ch07-continuity.png){#fig-7-5 width="100%"}
 

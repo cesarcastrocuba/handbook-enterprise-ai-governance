@@ -287,6 +287,8 @@ Chapter 4 showed how money is released in stages. This section describes the mom
 Gates have a poor reputation, because in many organizations they are ceremonies that everybody
 passes. A gate is useful only if one of its answers is no and if the answer arrives quickly.
 
+At system level, the *AI Systems Architecture Handbook* covers graded quality gates in {AIS:14.5}.
+
 ![Figure 6.3 — Two gates with their evidence and their three possible answers](../../assets/diagrams/rendered/ch06-gates.png){#fig-6-3 width="100%"}
 
 ### 6.3.1 A Gate Is a Decision
@@ -531,6 +533,9 @@ Choose the order between foundations and uses.
 Organizations have ceremonies for beginnings and none for endings. AI portfolios need endings more
 than most. Uncertainty is high, so many uses should stop, and systems age quickly, so many should be
 retired. This section describes how to notice the moment, decide on it and end a use properly.
+
+At system level, the *AI Systems Architecture Handbook* covers the orderly retirement of a system in
+{AIS:23.4}.
 
 ![Figure 6.5 — From a stop signal to an orderly end and released capacity](../../assets/diagrams/rendered/ch06-stopping.png){#fig-6-5 width="100%"}
 

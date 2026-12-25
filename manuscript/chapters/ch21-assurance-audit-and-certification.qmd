@@ -35,6 +35,9 @@ Collections of documents are not an argument. An assurance case says what is cla
 be believed and what would speak against it. The idea comes from safety engineering, and it suits
 systems whose correctness cannot be proved.
 
+At system level, the *AI Systems Architecture Handbook* covers the evidence file and its readers in
+{AIS:22.5}.
+
 ![Figure 21.1 — Claim, argument, evidence and doubt belong together](../../assets/diagrams/rendered/ch21-case.png){#fig-21-1 width="100%"}
 
 ### 21.1.1 Claim, Argument and Evidence
@@ -543,6 +546,9 @@ Decide on external confirmation of AI governance.
 An assurance case ends on the day of release only on paper. Actual proof begins there. This section
 covers observation after the start, the handling of incidents and the duties to report. Technical
 detection and response are described in {DIR:21.3}.
+
+At system level, the *AI Systems Architecture Handbook* covers limiting an incident, finding those
+affected and passing on the lesson in {AIS:21.5}.
 
 ![Figure 21.5 — From observation to report, correction and learning](../../assets/diagrams/rendered/ch21-incidents.png){#fig-21-5 width="100%"}
 

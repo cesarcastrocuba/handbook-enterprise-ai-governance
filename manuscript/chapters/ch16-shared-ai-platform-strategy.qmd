@@ -153,6 +153,10 @@ The gateway is the point through which all calls to models pass. This makes it t
 place for common control and the most dangerous place for common errors. This section describes its
 functions and its limits.
 
+At system level, the *AI Systems Architecture Handbook* covers the tool gateway and the tool
+register in {AIS:8.3}. For engineering teams, the *AI Software Engineering Handbook* covers ports
+and adapters behind the shared model access in {AIE:5.2}.
+
 ![Figure 16.2 — Functions of the gateway on the path between use and model](../../assets/diagrams/rendered/ch16-gateway.png){#fig-16-2 width="100%"}
 
 ### 16.2.1 What a Gateway Does
@@ -275,7 +279,12 @@ Decide how strictly the gateway is prescribed.
 
 The second core function of the platform is evidence. It should be so easy to show that a use works
 that nobody has a reason to skip it. This section describes the shared instruments. The methods for
-evaluating a system are the subject of the *AI Systems Architecture Handbook*.
+evaluating a system are the subject of the *AI Systems Architecture Handbook*, from {AIS:14.1}
+onwards.
+
+At system level, the *AI Systems Architecture Handbook* covers traces that explain what an AI system
+did in {AIS:21.1}. For engineering teams, the *AI Software Engineering Handbook* covers evaluations
+in continuous integration in {AIE:10.4}.
 
 ![Figure 16.3 — One loop connects evaluation before release with observation in operation](../../assets/diagrams/rendered/ch16-evidence.png){#fig-16-3 width="100%"}
 
@@ -392,6 +401,10 @@ Choose the method of assessing answers.
 Independence from providers is popular and expensive. This section separates sensible preparation
 from an illusion of complete freedom. The selection of providers and contracts follows in Chapter
 18.
+
+At system level, the *AI Systems Architecture Handbook* covers replacing the model of a running
+system in {AIS:23.1}. For engineering teams, the *AI Software Engineering Handbook* covers
+localizing what depends on the model and preparing for model change in {AIE:9.4}.
 
 ![Figure 16.4 — What makes a change of model easy or hard](../../assets/diagrams/rendered/ch16-portability.png){#fig-16-4 width="100%"}
 

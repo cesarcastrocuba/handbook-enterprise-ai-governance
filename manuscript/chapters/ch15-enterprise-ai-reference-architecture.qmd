@@ -36,6 +36,9 @@ A reference architecture is a selection. It names the parts that matter for many
 the rest. This section proposes five layers and one cross-cutting column, which are sufficient for
 most enterprises.
 
+At system level, the *AI Systems Architecture Handbook* covers the six views of an AI system in
+{AIS:1.5}.
+
 ![Figure 15.1 — Five layers with one cross-cutting column](../../assets/diagrams/rendered/ch15-layers.png){#fig-15-1 width="100%"}
 
 ### 15.1.1 What a Reference Architecture Is
@@ -104,7 +107,7 @@ here, governance receives five kinds of evidence that cannot be compared.
 
 **What it includes.** Four patterns cover most enterprise uses. For each: when it fits, required
 blocks, typical risks, an example that works. The *AI Systems Architecture Handbook* describes the
-design of these patterns in depth.
+design of these patterns in depth in {AIS:3.1} and {AIS:3.4}.
 
 | Pattern | Typical use | Particular attention |
 | :--- | :--- | :--- |
@@ -280,6 +283,9 @@ An AI system without connections can talk, and it can do nothing. Its benefit co
 stock, policies and customers that live in other systems. This section describes how AI connects
 with the existing landscape without damaging it.
 
+At system level, the *AI Systems Architecture Handbook* covers the way an AI system reaches systems
+of record in {AIS:8.4}.
+
 ![Figure 15.3 — AI uses reach core systems through governed interfaces](../../assets/diagrams/rendered/ch15-integration.png){#fig-15-3 width="100%"}
 
 ### 15.3.1 Reading and Writing Differently
@@ -401,6 +407,9 @@ Choose how AI obtains data from core systems.
 The reference architecture does not replace the security architecture. It names the points at which
 AI is connected with it. This section describes these anchors, and the *Security Architecture
 Handbook* explains the controls in {SEC:20}.
+
+At system level, the *AI Systems Architecture Handbook* covers delegated rights, short-lived secrets
+and traceability of who is acting in {AIS:16.3}.
 
 ![Figure 15.4 — Security anchors along the path of one request](../../assets/diagrams/rendered/ch15-anchors.png){#fig-15-4 width="100%"}
 

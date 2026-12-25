@@ -290,6 +290,9 @@ The management system becomes real in its controls. Annex A of ISO/IEC 42001 off
 list. This section explains how to choose from it, how to connect it with the lifecycle and how to
 verify that controls work.
 
+At system level, the *AI Systems Architecture Handbook* covers the records kept and their protection
+against change in {AIS:22.3}.
+
 ![Figure 10.3 — Controls follow from risks, are compared with Annex A and are proven by records](../../assets/diagrams/rendered/ch10-controls.png){#fig-10-3 width="100%"}
 
 ### 10.3.1 The Nine Control Groups

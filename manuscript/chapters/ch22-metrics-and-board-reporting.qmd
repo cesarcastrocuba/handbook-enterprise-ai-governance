@@ -159,6 +159,9 @@ Chapter 4 showed how the value of a use is estimated and proved. This section is
 indicators with which value and use are followed across the portfolio, from the first month to the
 end.
 
+For engineering teams, the *AI Software Engineering Handbook* covers delivery and quality metrics
+for teams that use agents in {AIE:21.2}.
+
 ![Figure 22.2 — From use to effect, with a measure at each step](../../assets/diagrams/rendered/ch22-value.png){#fig-22-2 width="100%"}
 
 ### 22.2.1 The Chain From Use to Value
@@ -282,6 +285,9 @@ Choose how the value of a use is proved during operation.
 Risks are not visible in results until it is too late. Indicators must therefore show exposure and
 the state of controls. This section describes which ones have proved useful. How risk indicators are
 formed in general is described in {SEC:23.1}.
+
+At system level, the *AI Systems Architecture Handbook* covers dashboards and alarms with a reaction
+in {AIS:21.4}.
 
 ![Figure 22.3 — Exposure, controls and events give a complete picture](../../assets/diagrams/rendered/ch22-risk.png){#fig-22-3 width="100%"}
 
@@ -525,6 +531,9 @@ Numbers mislead even when they are correct. With AI, this happens particularly o
 behaviour is difficult to describe and expectations are high. This section collects the most common
 patterns and countermeasures. {EA:21.5} describes how to use measures without inviting people to
 play with them.
+
+For engineering teams, the *AI Software Engineering Handbook* covers Goodhart's law and the misuse
+of metrics in engineering in {AIE:21.5}.
 
 ![Figure 22.5 — Every main measure has a counterpart](../../assets/diagrams/rendered/ch22-pairs.png){#fig-22-5 width="100%"}
 

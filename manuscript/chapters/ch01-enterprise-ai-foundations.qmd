@@ -485,7 +485,8 @@ one or more registered uses.
 **What it includes.** Requirements for a probabilistic system, the pattern and the model, retrieval
 and context, tools and agents, evaluation, safety, cost, latency and operation. The horizon runs
 from months to the life of the system. The *AI Systems Architecture Handbook*, the second book of
-this trilogy, covers this level. The *Solutions Architecture Handbook* gives a compact treatment in
+this trilogy, covers this level from {AIS:1.1} onwards. The *Solutions Architecture Handbook* gives
+a compact treatment in
 {SA:19}.
 
 **Why it is needed.** Enterprise rules are general by nature. "Provide meaningful human oversight"
@@ -501,8 +502,8 @@ and where AI tools take part in writing the software itself.
 
 **What it includes.** Prompts and context as versioned artefacts, contracts for model output, tests
 for probabilistic components, instructions for coding agents, review of generated code. The horizon
-is a sprint or a release. The *AI Software Engineering Handbook*, the third book, covers this level,
-and the *Software Architecture Handbook* introduces it in {SW:25}.
+is a sprint or a release. The *AI Software Engineering Handbook*, the third book, covers this level
+from {AIE:1.1} onwards, and the *Software Architecture Handbook* introduces it in {SW:25}.
 
 **Why it is needed.** Much of the evidence that assurance needs is created here, or never. If
 prompts change without a version, nobody can later say which instructions produced a disputed
@@ -578,6 +579,10 @@ Traditional projects end at go-live. An AI system keeps changing after that, bec
 model, its users and its rules change. This section describes a lifecycle that begins before a
 system exists and ends after it is switched off. It gives governance a small number of well-placed
 decision points.
+
+At system level, the *AI Systems Architecture Handbook* covers the stages from exploration to change
+in {AIS:1.4}. For engineering teams, the *AI Software Engineering Handbook* covers the lifecycle of
+AI software from intent to observation in {AIE:1.4}.
 
 ![Figure 1.5 — The enterprise AI lifecycle with its four decision points](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-5 width="100%"}
 

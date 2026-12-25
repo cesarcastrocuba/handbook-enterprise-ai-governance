@@ -35,6 +35,9 @@ Governance without a mandate is advice. This section describes where authority o
 and how it reaches the people who need it. It also explains why accountability cannot be delegated
 along with the work.
 
+For engineering teams, the *AI Software Engineering Handbook* covers the accountability of author,
+reviewer and owner for generated work in {AIE:4.3}.
+
 ![Figure 9.1 — Mandate flows down, and accountability flows back](../../assets/diagrams/rendered/ch09-mandate.png){#fig-9-1 width="100%"}
 
 ### 9.1.1 The Role of the Governing Body
@@ -533,6 +536,9 @@ Enterprises already govern investment, architecture, security, privacy, data, pr
 AI touches all of them. Adding an eighth structure beside the seven is the most visible solution and
 usually the worst. This section shows how to connect AI with what exists and what remains to be
 added.
+
+At system level, the *AI Systems Architecture Handbook* covers the evidence file that a system team
+hands over in {AIS:22.5}.
 
 ![Figure 9.5 — One route for a use through existing governance, with AI questions added](../../assets/diagrams/rendered/ch09-integration.png){#fig-9-5 width="100%"}
 
