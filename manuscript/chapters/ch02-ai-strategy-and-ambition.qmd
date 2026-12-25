@@ -420,6 +420,9 @@ sources: a bought model, a shared platform, the enterprise's own data and a proc
 designed. This section sets the sourcing posture at strategic level. Chapter 18 covers contracts,
 models and suppliers in detail.
 
+At system level, the *AI Systems Architecture Handbook* covers the choice between hosted,
+self-hosted and edge models in {AIS:4.4}.
+
 ![Figure 2.4 — One sourcing decision per layer](../../assets/diagrams/rendered/ch02-sourcing.png){#fig-2-4 width="100%"}
 
 ### 2.4.1 Sourcing by Layer
@@ -546,6 +549,9 @@ Most enterprises have published AI principles, and most sets look alike: fairnes
 accountability, privacy, safety, human control. The words are right. They start to matter only when
 they rule something out. This section turns principles into guardrails that are strategic in the
 full sense: they shape which uses the enterprise will pursue.
+
+For engineering teams, the *AI Software Engineering Handbook* covers principles that guide AI use in
+engineering in {AIE:4.1}.
 
 ![Figure 2.5 — From a value to a principle, a guardrail and a check](../../assets/diagrams/rendered/ch02-guardrails.png){#fig-2-5 width="100%"}
 

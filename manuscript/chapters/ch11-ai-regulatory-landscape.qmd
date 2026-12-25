@@ -37,6 +37,9 @@ Regulation (EU) 2024/1689, the AI Act, regulates AI systems according to their r
 2026/1744, known as the Digital Omnibus on AI, amended it in July 2026. This section explains the
 structure and the dates that now apply.
 
+At system level, the *AI Systems Architecture Handbook* covers turning the articles for high-risk
+systems into design in {AIS:22.4}.
+
 ![Figure 11.1 — Application dates of the AI Act after the 2026 amendments](../../assets/diagrams/rendered/ch11-timeline.png){#fig-11-1 width="100%"}
 
 ### 11.1.1 A Law Based on Risk
@@ -307,6 +310,9 @@ Act does. It applies as soon as personal data appear in training, prompts, logs 
 section concentrates on questions that AI raises. Privacy architecture as such is described in
 {SEC:16}.
 
+At system level, the *AI Systems Architecture Handbook* covers purpose, retention periods and the
+deletion of derived data in {AIS:16.5}.
+
 ![Figure 11.3 — Personal data can enter an AI use at five points](../../assets/diagrams/rendered/ch11-data-points.png){#fig-11-3 width="100%"}
 
 ### 11.3.1 Where Personal Data Appear
@@ -430,6 +436,9 @@ Choose the data for evaluating an AI use.
 
 A system can satisfy the AI Act and still cause damage for which the enterprise must pay. This
 section covers rules that are often discovered late, because they do not contain the word "AI".
+
+For engineering teams, the *AI Software Engineering Handbook* covers licences of generated output,
+protection of own knowledge and copyright in {AIE:4.4}.
 
 ![Figure 11.4 — One wrong answer, seen by four areas of law](../../assets/diagrams/rendered/ch11-one-answer.png){#fig-11-4 width="100%"}
 

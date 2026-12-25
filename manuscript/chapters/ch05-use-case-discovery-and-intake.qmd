@@ -155,6 +155,9 @@ precise description prevents this and makes proposals comparable. The page is wr
 language of the business. If it needs technical words to explain the benefit, the benefit is not yet
 clear.
 
+At system level, the *AI Systems Architecture Handbook* covers the goal statement and the chain of
+measures in {AIS:2.1}.
+
 ![Figure 5.2 — The parts of a use: from input to outcome, with judgement between output and action](../../assets/diagrams/rendered/ch05-anatomy.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 The One-Page Description
@@ -416,6 +419,9 @@ The strongest intake groups are proud of the systems that they prevented. Some p
 some tolerate no error and some cannot be solved by any prediction. This section gives the
 arguments, so that a refusal rests on reasons and not on taste.
 
+At system level, the *AI Systems Architecture Handbook* covers the staircase toward the simplest
+sufficient pattern in {AIS:3.5}.
+
 ![Figure 5.4 — Four questions that lead away from a model](../../assets/diagrams/rendered/ch05-not-ai.png){#fig-5-4 width="100%"}
 
 ### 5.4.1 Simpler Solutions First
@@ -544,6 +550,9 @@ Choose the kind of solution for a described problem.
 An experiment buys an answer. It differs from a small project, which builds the first part of a
 solution and hopes. The difference lies in what is written down before the start. This section
 describes the few elements that make a test worth its money, including a respectable way to end it.
+
+At system level, the *AI Systems Architecture Handbook* covers exploration before commitment in
+{AIS:1.4.2}.
 
 ![Figure 5.5 — An experiment that is designed to end](../../assets/diagrams/rendered/ch05-experiment.png){#fig-5-5 width="100%"}
 

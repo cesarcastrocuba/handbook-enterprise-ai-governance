@@ -35,6 +35,10 @@ end date.
 Risk identification begins with knowing where to look. This section arranges the sources of AI risk
 and shows how to turn general terms into statements that can be examined.
 
+At system level, the *AI Systems Architecture Handbook* covers the threats to an AI system and the
+catalogues that list them in {AIS:16.1}. For engineering teams, the *AI Software Engineering
+Handbook* covers the failure modes of generated code in {AIE:2.3}.
+
 ![Figure 13.1 — A risk is a chain from source to effect, with controls at each link](../../assets/diagrams/rendered/ch13-risk-chain.png){#fig-13-1 width="100%"}
 
 ### 13.1.1 Families of Risk
@@ -307,6 +311,9 @@ The impact assessment changes the point of view. It asks what the system means f
 groups and society, both good and bad, whether or not the enterprise is damaged. ISO/IEC 42005:2025
 gives guidance on how to perform and document it.
 
+At system level, the *AI Systems Architecture Handbook* covers the people who can be harmed and the
+safety requirements that follow in {AIS:15.1}.
+
 ![Figure 13.3 — Impact assessment from the perspective of the people concerned](../../assets/diagrams/rendered/ch13-impact.png){#fig-13-3 width="100%"}
 
 ### 13.3.1 Purpose and Timing
@@ -553,6 +560,9 @@ Choose the organization of several assessments.
 
 An assessment that does not change anything was an essay. This section describes how risks are
 reduced, how the remainder is decided and how the decision remains valid.
+
+At system level, the *AI Systems Architecture Handbook* covers input and output guardrails in
+{AIS:15.2}.
 
 ![Figure 13.5 — From treatment to a time-limited acceptance](../../assets/diagrams/rendered/ch13-acceptance.png){#fig-13-5 width="100%"}
 

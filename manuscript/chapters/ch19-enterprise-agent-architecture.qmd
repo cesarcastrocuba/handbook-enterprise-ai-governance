@@ -162,6 +162,9 @@ Choose the form of automation for a task.
 An enterprise knows its employees and, with some effort, its servers. Agents lie between the two.
 They act like employees and multiply like software. This section describes how they become known.
 
+At system level, the *AI Systems Architecture Handbook* covers the identity under which an agent
+acts in {AIS:16.3}.
+
 ![Figure 19.2 — No access without an entry in the registry](../../assets/diagrams/rendered/ch19-registry.png){#fig-19-2 width="100%"}
 
 ### 19.2.1 The Agent Registry
@@ -290,6 +293,10 @@ Employees who sign contracts for the enterprise have a written authorization wit
 need the same. This section transfers the idea of the mandate and explains how approval by people
 remains meaningful. The five levels of authority were introduced in Chapter 7.
 
+At system level, the *AI Systems Architecture Handbook* covers action guardrails that count limits
+outside the model in {AIS:15.3}. For engineering teams, the *AI Software Engineering Handbook*
+covers budgets, termination and the emergency stop in the runtime in {AIE:8.5}.
+
 ![Figure 19.3 — Limits are enforced between the agent and the system](../../assets/diagrams/rendered/ch19-mandate.png){#fig-19-3 width="100%"}
 
 ### 19.3.1 The Written Mandate
@@ -321,7 +328,7 @@ that the model cannot influence.
 identity, action, value and accumulated total. The total is important: a hundred actions of 20 euros
 are 2,000 euros. Refusal with an understandable reason. Recording of every attempt, including
 refused ones. No possibility for the agent to change its own limits. The architecture of the control
-point is part of the *AI Systems Architecture Handbook*.
+point is part of the *AI Systems Architecture Handbook*, in {AIS:15.3} and {AIS:10.4.2}.
 
 **Why it is needed.** An instruction such as "never grant more than 20 euros" is a request. It works
 almost always. An attacker, an unusual case or a new version of the model finds the exception. The
@@ -409,6 +416,10 @@ Choose the form of control for the actions of an agent.
 Agents need connections to tools and to other agents. Until 2024, every connection was built
 individually. Since then, open protocols have emerged, and they are developing quickly. This section
 explains their purpose and the attitude an enterprise should take towards them.
+
+At system level, the *AI Systems Architecture Handbook* covers messages between agents and the
+Agent2Agent protocol in {AIS:11.3}. For engineering teams, the *AI Software Engineering Handbook*
+covers building MCP servers in {AIE:7.4}.
 
 ![Figure 19.4 — Two kinds of connection, and the enterprise's own rules above them](../../assets/diagrams/rendered/ch19-protocols.png){#fig-19-4 width="100%"}
 
@@ -532,6 +543,9 @@ Choose the way of connecting agents with internal systems.
 
 One agent can be watched. For fifty, a different form of operation is needed. New effects arise that
 cannot be seen in any single agent. This section describes supervision of the whole.
+
+At system level, the *AI Systems Architecture Handbook* covers the failure modes of multi-agent
+systems in {AIS:11.5}.
 
 ![Figure 19.5 — Supervision of single agents and of their combined effect](../../assets/diagrams/rendered/ch19-population.png){#fig-19-5 width="100%"}
 

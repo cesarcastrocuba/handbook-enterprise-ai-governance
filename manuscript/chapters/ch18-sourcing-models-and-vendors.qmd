@@ -36,6 +36,9 @@ Between using a finished application and training a model of one's own lie sever
 differ in control, cost and necessary skills. This section arranges them and shows how the choice
 depends on the use.
 
+At system level, the *AI Systems Architecture Handbook* covers the criteria for selecting a model
+for one task in {AIS:4.2}.
+
 ![Figure 18.1 — Sourcing options between finished application and own model](../../assets/diagrams/rendered/ch18-options.png){#fig-18-1 width="100%"}
 
 ### 18.1.1 The Range of Options
@@ -166,6 +169,9 @@ Choose the basic approach for a new use.
 A supplier can be excellent and its model unsuitable, or the other way round. The examination
 therefore has two objects. This section describes both, together with the question of how much
 effort is appropriate. The general assessment of third parties is described in {SEC:19.1}.
+
+At system level, the *AI Systems Architecture Handbook* covers comparing models on your own data in
+{AIS:4.3}.
 
 ![Figure 18.2 — Two examinations lead to one decision with conditions](../../assets/diagrams/rendered/ch18-diligence.png){#fig-18-2 width="100%"}
 

@@ -162,6 +162,10 @@ The price of a model call is the most visible cost of an AI use and often one of
 section describes the complete cost over the life of a use and expresses it per successful outcome.
 It draws attention to two parts that proposals tend to omit: human work and maintenance.
 
+At system level, the *AI Systems Architecture Handbook* covers the cost of one task and its
+distribution in {AIS:18.2}. For engineering teams, the *AI Software Engineering Handbook* covers the
+complete cost of a software change made with agents in {AIE:21.4}.
+
 ![Figure 4.2 — The visible and the hidden costs behind one successful outcome](../../assets/diagrams/rendered/ch04-cost-structure.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 Cost Components
@@ -528,6 +532,9 @@ Choose who pays for shared AI services.
 FinOps brings finance, technology and business together to manage variable technology cost. AI
 extends the task. Consumption depends on the behaviour of users and agents, prices change often, and
 the cheapest option may damage quality. This section applies the discipline at enterprise level.
+
+At system level, the *AI Systems Architecture Handbook* covers cost attribution, forecasts, limits
+and alerts in {AIS:18.4}.
 
 ![Figure 4.5 — The FinOps cycle for AI, with quality as a condition](../../assets/diagrams/rendered/ch04-finops-cycle.png){#fig-4-5 width="100%"}
 

@@ -302,6 +302,9 @@ Transparency has several recipients, and each needs something different. This se
 notices to people, marking of content, explanation of decisions and documentation for specialists.
 It takes into account the European rules that have applied since August 2026.
 
+At system level, the *AI Systems Architecture Handbook* covers saying that it is an AI and showing
+the part AI played in {AIS:13.5}.
+
 ![Figure 14.3 — Four recipients need four kinds of transparency](../../assets/diagrams/rendered/ch14-transparency.png){#fig-14-3 width="100%"}
 
 ### 14.3.1 Telling People That It Is AI
@@ -425,6 +428,9 @@ Human oversight is the most frequent answer to the risks of AI, and among the le
 section describes the conditions under which people can really supervise a system, and how to verify
 that they do.
 
+At system level, the *AI Systems Architecture Handbook* covers the choice of approval points,
+approval requests and habituation in {AIS:13.3}.
+
 ![Figure 14.4 — Oversight needs five conditions, and tests show whether they hold](../../assets/diagrams/rendered/ch14-oversight.png){#fig-14-4 width="100%"}
 
 ### 14.4.1 What Research Shows
@@ -546,6 +552,9 @@ Decide what to do when oversight finds too few errors.
 Most AI in an enterprise is used by employees at their own desks. They decide a hundred times a day
 what to enter and what to believe. This section describes rules that they can remember, and an offer
 that makes the rules easy to follow.
+
+For engineering teams, the *AI Software Engineering Handbook* covers a clear engineering AI stance
+that allows as clearly as it forbids in {AIE:4.2}.
 
 ![Figure 14.5 — From unapproved use to an approved offer](../../assets/diagrams/rendered/ch14-shadow.png){#fig-14-5 width="100%"}
 
