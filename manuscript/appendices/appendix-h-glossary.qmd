@@ -43,6 +43,7 @@ that definition prevails in its own field.
 | Concentration | Dependence of many uses on the same supplier, model, platform, region or person. | 6.2.2, 18.4 |
 | Conformity assessment | The procedure that shows whether a high-risk system meets the requirements of the AI Act before it is placed on the market or put into service, also for the provider's own use. | 21.2 |
 | Control | A safeguard with a testable sentence, a performer and evidence. | 14.1.2 |
+| Control layer for agents | The common registry, rules and view for agents on products of different providers. | 19.5.6 |
 | Control profile | The set of controls that applies automatically to a risk tier. | 12.4.4, 14.6 |
 | Cost of delay | The value that is lost for each month in which a use is not available. | 6.1.2 |
 | Cost per successful outcome | Total cost divided by the number of results that achieved the purpose, with failed attempts included in the cost. | 4.2.2 |
@@ -60,6 +61,7 @@ that definition prevails in its own field.
 | Evaluation service | A shared platform service with tools, methods and storage for testing AI uses. | 16.3.1 |
 | Exception | A limited, documented permission to deviate from a standard, with a compensating measure and an end date. | 20.4.1 |
 | Exit plan | A description of how a use can leave its provider, in an orderly way or in an emergency. | 18.4.4 |
+| Extension catalogue | The list of examined skills, plugins, connectors and tool servers that may be installed. | 19.4.7 |
 | Fallback | The way in which work continues when an AI system is wrong, limited or absent. | 7.5.3 |
 | Fast path | An automatic route to approval for minimal uses, with a declaration, checks and later samples. | 14.5.4, 20.6 |
 | FinOps | The practice of making technology cost visible, assigning it and steering it together with those who cause it. | 4.5 |
@@ -103,6 +105,7 @@ that definition prevails in its own field.
 | Prohibited practice | A use of AI that Article 5 of the AI Act forbids. | 11.1.2 |
 | Prompt | The instruction and context given to a generative model. | 15.1.2 |
 | Provider | The role under the AI Act of an organization that develops an AI system, or has it developed, and places it on the market or puts it into service under its own name, also for its own use. | 11.2.1 |
+| Purchase mandate | A signed record of the limits within which an agent may buy for a person. | 19.4.6 |
 | Re-evaluation | A renewed decision on whether a use is still acceptable and worth its cost. | 1.5.4 |
 | Red line | A use that the enterprise will not pursue, whatever its value. | 2.5.2 |
 | Reference architecture | A reusable description of building blocks, responsibilities and connections for a class of solutions. | 15.1.1 |

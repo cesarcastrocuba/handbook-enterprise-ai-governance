@@ -145,6 +145,11 @@
       "title": "10.4 Evaluations in Continuous Integration",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch10-testing-and-evaluation-in-code.html#sec-evaluations-ci"
     },
+    "AIE:13.4": {
+      "number": "13.4",
+      "title": "13.4 Skills, Rules and Reusable Context",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch13-context-engineering-for-codebases.html#sec-skills-reusable-context"
+    },
     "AIE:16.4": {
       "number": "16.4",
       "title": "16.4 Architecture Reviews with AI",
@@ -164,6 +169,11 @@
       "number": "2.3",
       "title": "2.3 Failure Modes of Generated Code",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch02-how-models-and-coding-agents-behave.html#sec-failure-modes-generated-code"
+    },
+    "AIE:20.2": {
+      "number": "20.2",
+      "title": "20.2 Specialized Agent Roles",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch20-multi-agent-development-workflows.html#sec-specialized-roles"
     },
     "AIE:21.2": {
       "number": "21.2",
@@ -294,6 +304,11 @@
       "number": "10.4.2",
       "title": "10.4.2 Limits Outside the Model",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch10-agent-architecture-patterns.html#sec_10_4_2"
+    },
+    "AIS:11.2": {
+      "number": "11.2",
+      "title": "11.2 Orchestration Topologies",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch11-multi-agent-systems-and-protocols.html#sec-orchestration-topologies"
     },
     "AIS:11.3": {
       "number": "11.3",

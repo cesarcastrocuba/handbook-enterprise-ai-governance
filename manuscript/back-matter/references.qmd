@@ -230,6 +230,8 @@ in the version that was current in December
 
 - Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
+- Amazon Web Services. "AWS Agent Registry: Discover and manage agents, tools, and resources".
+  Developer guide, consulted December 2026.
 - Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.
 - Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
   Organizations*. NIST SP 800-161 Revision 1, 2022.
@@ -249,22 +251,28 @@ in the version that was current in December
 - European Commission. *Guidelines on the Scope of the Obligations for General-Purpose AI Models*.
   July 2025.
 - European Commission. *Proposal for a Cloud and AI Development Act*, COM(2026) 502. 3 June 2026.
+- FIDO Alliance. "FIDO Alliance to Develop Standards for Trusted AI Agent Interactions". 28 April
+  2026.
 - FinOps Foundation. *FinOps for AI*. FinOps Foundation working group material.
-- Fleck, A. "Empowering employees and protecting your organization through agent governance".
-  Microsoft Inside Track, 2026.
+- Fleck, A. "Governing AI agents at scale: Lessons from our journey at Microsoft". Microsoft Inside
+  Track, 2026.
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People
   Leaders*. O'Reilly Media, 2024.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
 - Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.
 - Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.
 - ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.
+- Jones, A. "How Does Agentic Commerce Work?". Agentic AI Foundation, 2026.
 - Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
   IETF RFC 8693, 2020.
 - Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*.
   Springer, 4th edition, 2017.
 - Lewis, P. et al. "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks". *Advances in
   Neural Information Processing Systems 33*, 2020.
+- Liu, Y. et al. "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at
+  Scale". arXiv 2601.10338, 2026.
 - Microsoft. "Implement a zoned governance strategy". Microsoft Learn, January 2026.
+- Microsoft. "Overview of Microsoft Agent 365". Microsoft Learn, consulted December 2026.
 - National Institute of Standards and Technology, NCCoE. *Accelerating the Adoption of Software and
   AI Agent Identity and Authorization*. Concept paper, February 2026.
 - Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd
@@ -272,7 +280,7 @@ in the version that was current in December
 - OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing
   Foundation, in development.
 - OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
-- OWASP Foundation. *Citizen Development Top 10*. 2026.
+- OWASP Foundation. *Citizen Development Top 10*. Consulted December 2026.
 - OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
 - OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
 - Public Buyers Community. *EU Model Contractual Clauses for the Procurement of AI*, updated

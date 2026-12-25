@@ -271,26 +271,32 @@ platforms, with which connections and for whom.
 **Purpose.** It lets the business automate its own work without creating a second, invisible
 application landscape.
 
-**What it includes.** Three zones have proved useful, since they connect freedom with reach. The
-provider of one large platform recommends a similar division.
+**What it includes.** Three zones are a useful starting point, since they connect freedom with
+reach. The provider of one large platform recommends a similar division.
 
 | Zone | Who builds | Connections | For whom | Entry condition |
 | :--- | :--- | :--- | :--- | :--- |
-| Personal | Everybody after a short training | Own data, reading only, nothing outside | The builder | Collective rule, automatic entry |
-| Team | Trained builders in the business | Approved connectors, limited writing | One team or department | Owner, second person, test cases |
-| Enterprise | Professional developers with the business | As the mandate allows | Several units, customers | Mandate, architecture review, operation |
+| Personal | Everybody after a short training | Own data; writing only in the builder's own mailbox and files; nothing outside | The builder | Collective rule, automatic entry |
+| Team | Trained builders in the business | Approved connectors, limited writing | One team or department | Owner, second person, test cases; standard mandate for agents |
+| Enterprise | Professional developers with the business | As the mandate allows | Several units, customers | Architecture review, operation; own mandate for agents |
 
-The frame is enforced by the platform and not by a guideline. Connectors are divided into approved,
-approved for one zone, and blocked. Combinations count too: a flow that reads customer data and may
-write to the outside belongs to the highest zone. The environment of each zone has its own data and
-its own rights. One supported platform is better than five tolerated ones, and it is chosen like any
-other platform (Chapter 16). The *Enterprise Architecture Handbook* treats applications built by the
-business in {EA:11.5.3}. The *AI Systems Architecture Handbook* describes the design of a single
-flow in {AIS:10.1}.
+A flow with fixed steps follows the rules for AI uses (Chapter 12) and needs no mandate. An agent
+that causes effects needs an entry, an identity of its own and a mandate, also in the team zone.
+There, a standard mandate for the zone is enough. In the personal zone, a flow uses at most the
+rights of its builder, marked as access by a flow, and it ends with them. In the decision table of
+this section, the personal zone is the fixed frame, and the team zone is the registration with
+support. The frame is enforced by the platform and not by a guideline. Connectors are divided into
+approved, approved for one zone, and blocked. Combinations count too: a flow that reads customer
+data and may write to the outside belongs to the highest zone. The environment of each zone has its
+own data and its own rights. One supported platform is better than five tolerated ones, and it is
+chosen like any other platform (Chapter 16). The *Enterprise Architecture Handbook* treats
+applications built by the business in {EA:11.5.3}. The *AI Systems Architecture Handbook* describes
+the design of a single flow in {AIS:10.1}.
 
 Training covers the typical errors. OWASP has extended its list for low-code to all development by
-citizens, agents included. It begins with blind trust, impersonation of accounts and misuse of
-authorization. All three arise when a flow runs with the rights of the person who built it.
+employees who are not developers, agents included. It begins with blind trust in what a platform, a
+template or a model delivers. Impersonation of accounts and misuse of authorization follow. The last
+two typically arise when a flow runs with the login of the person who built it.
 
 **Why it is needed.** The department that waits nine months for an integration builds it itself, on
 a Thursday, with a free account. The flow works. It copies the customer list to a provider whom
@@ -303,17 +309,22 @@ an owner, operation and proof.
 
 **Purpose.** It prevents the enterprise from depending on something that only one person can repair.
 
-**What it includes.** Five signs can be measured on the platform. More than one team uses it. It
-runs every day. It writes to a system of record. It handles personal data. A closing or a delivery
-waits for it. One sign leads to a conversation, and two lead to the next zone. The transition has a
-small path. An owner in the business is named. The rights move from the person to an identity of its
-own. Rules and test cases are written down. The team decides between keeping the flow, rebuilding it
-as software and ending it. The builder stays involved, since nobody knows the process better.
+**What it includes.** Five signs can be measured on the platform. People other than the builder
+depend on it. It writes to a system of record. It handles personal data beyond the builder's own
+mailbox and files. A closing or a delivery waits for it. It runs so often that nobody could replace
+it by hand for a week. One sign leads to a conversation. Two that exceed the conditions of the
+present zone lead to the next one. The transition has a small path. An owner in the business is
+named. The rights move from the person to an identity of its own. Rules and test cases are written
+down. The team decides between keeping the flow, rebuilding it as software and ending it. The
+builder stays involved, since nobody knows the process better.
 
-The way back exists as well. A flow without a run in 90 days is paused, and after another 90 it is
-deleted. If the builder leaves, personal flows end, and those of a team need a new owner within four
-weeks. At Microsoft, for example, agents of individuals are deleted when the owner leaves, and new
-agents must be registered.
+The way back exists as well. In addition to the confirmation every six months (Section 19.2.4), a
+flow without a run in 100 days is paused. The exception is a longer rhythm that its owner has
+entered, such as an annual closing. After another 90 days and a notice to the owner, it is deleted,
+and its records are kept. If the builder leaves, personal flows end. If the owner of a team flow
+leaves, a deputy takes over on the same day, or the flow is paused. Without a new owner within four
+weeks, it is retired. One large software provider reports that it deletes the agents of individual
+employees when they leave.
 
 **Why it is needed.** Every enterprise has the spreadsheet on which the monthly closing depends. The
 next generation of this spreadsheet sends e-mails, calls a model and makes decisions. It deserves
@@ -572,6 +583,64 @@ enterprise. The retailer compared its own rules with the four dimensions of the 
 framework in one day. Three were well covered. For the fourth, the abilities of end users, it had
 nothing. The employees who work with agents every day had been forgotten.
 
+### 19.4.6 Purchases by Agents
+
+**Definition.** Agent commerce standards describe how an agent finds an offer, proves its authority
+and completes a purchase for a person.
+
+**Purpose.** They let the enterprise accept such orders without guessing who has ordered what.
+
+**What it includes.** Four questions are regulated in different places. *Which offer?* Protocols for
+commerce describe products, baskets and the way to the checkout. *Who is calling?* Drafts for signed
+requests let an agent identify itself to a website. *What did the person permit?* A mandate is a
+signed record of the limits that the person has set, such as product, amount and period. *Who pays?*
+Payment protocols connect this mandate with the payment.
+
+The field is young and moves quickly. In April 2026, the FIDO Alliance announced standards work in
+two groups, one for authentication by agents and one for payments. Two proposals for mandates were
+contributed. Competing protocols for commerce existed at the end of 2026, and one had been reduced
+in scope after a few months. Observing, with a protective layer in front, is therefore the right
+state for most of them (Section 19.4.4).
+
+Some decisions belong to the enterprise and to no protocol. It remains the seller, with its prices,
+its conditions and its checks against fraud. It decides which goods an agent may buy. Goods with an
+age limit and expensive single items go to the person for confirmation. Consumer rights apply to the
+person, whoever pressed the button, and the legal department examines how the mandatory information
+reaches that person. The record contains order, agent, mandate and confirmation, because a dispute
+begins with the sentence "I never ordered that".
+
+**Why it is needed.** An agent is told to buy "the grey sofa". It buys two, because the first
+confirmation came late. Without a mandate and a unique order number, customer service has to find
+out who is right. With them, the second order is refused before the van is loaded.
+
+### 19.4.7 A Catalogue of Extensions
+
+**Definition.** The catalogue of extensions lists the skills, plugins, connectors and tool servers
+that employees and agents may install.
+
+**Purpose.** It treats small installations as what they are: software and suppliers with access.
+
+**What it includes.** Extensions arrive on many paths: in assistants, in coding tools, on visual
+platforms. For the enterprise, the same five questions apply to all of them. Who made it, and who
+maintains it? What does it read, and where does it send data? Does it contain programs? Which
+version was examined? Who inside the enterprise is responsible?
+
+| Class | Example | Examination |
+| :--- | :--- | :--- |
+| Text only, own source | House style for letters | Owner and second person |
+| With programs or access to data | Connection to the calendar | Security check, fixed version |
+| From outside | Package from a public marketplace | As above, plus supplier check; copy in the own catalogue |
+
+The tools are set centrally so that only the catalogue can be used. A request for a new entry
+receives an answer within five working days, otherwise people find other ways. Entries that nobody
+has used for six months are removed. If a weakness becomes known, one query shows who has the
+extension, and one action withdraws it. The *AI Software Engineering Handbook* describes the
+extensions of coding agents in {AIE:13.4}.
+
+**Why it is needed.** Liu and colleagues examined 31,132 public skills in 2026, and 26% showed at
+least one weakness. Most were probably written with good intentions. An extension is installed in
+ten seconds and reads along for years.
+
 **Example.** A supplier of kitchen appliances proposed that its agent should speak directly with the
 retailer's service copilot, to clarify guarantee cases. Technically, the connection took two days.
 The mandate took three weeks. Which cases may the agent accept? Who is bound by its promise? What
@@ -693,6 +762,39 @@ roles in general.
 enterprise will have no experts in five years who can handle the difficult ones. This effect does
 not appear in any business case, and it can hardly be corrected later.
 
+### 19.5.6 One View over Several Providers
+
+**Definition.** A control layer for agents is a common registry with common rules and one view,
+covering agents on products of different providers.
+
+**Purpose.** It prevents each provider from becoming the only one who knows its own agents.
+
+**What it includes.** Office suites, cloud platforms, service systems and coding tools all bring
+agents and a console of their own. Large providers now offer registries that also accept agents from
+elsewhere. Such a product is useful. It is still a product of one provider, and its knowledge of
+foreign agents depends on what is reported to it. Listing is easy, observing needs a connection, and
+stopping needs a right in the foreign system. The three are examined separately.
+
+| Ability | Minimum for every agent | Proof |
+| :--- | :--- | :--- |
+| Know | Entry with owner, purpose, provider and mandate | Comparison with invoices and access rights |
+| Limit | Access to the enterprise's own data only through its identity system and its gateways | Refused access in a test |
+| Observe | Actions with a common identifier, exported to the enterprise's own store | One task followed across two providers |
+| Stop | Withdrawal of the identity, independent of the provider's console | Exercise with a stopwatch |
+| Leave | Export of instructions, mandates and records | Test export once a year |
+
+The registry of Section 19.2.1 stays the leading one, whatever products supply it. Limiting and
+stopping happen where the enterprise has control: at its identities and at the entrances to its
+systems. Requirements for export, identifiers and withdrawal belong in the contract (Chapter 18).
+
+The number of platforms is a decision as well. One or two for general use, and further ones only
+with a reason and an end date. The *AI Systems Architecture Handbook* compares orchestration within
+one product and above several in {AIS:11.2}. For coding agents, the *AI Software Engineering
+Handbook* does so in {AIE:20.2}.
+
+**Why it is needed.** At the quarterly meeting, four providers show four consoles, all of them
+green. The agent that reordered the garden furniture twice was active between two of them.
+
 **Example.** By the end of the second year, the retailer operated 19 registered agents. The monthly
 view fits on one page. It shows actions, refusals, corrections and cost, and a small map of which
 agents influence the same data. In one month, corrections of the agent for delivery slots doubled.
@@ -790,6 +892,9 @@ manager with the pencil now takes part in the approval of new agents, for two ho
 - [ ] A business measure for the whole process has an owner.
 - [ ] Zones with connectors and rights are defined for flows and agents built without code.
 - [ ] Measurable signs lead from a personal flow to a managed system.
+- [ ] It is decided what agents of customers may buy, with which mandate and which confirmation.
+- [ ] Skills, plugins, connectors and tool servers come from one examined catalogue.
+- [ ] Agents of every provider can be listed, observed and stopped without the provider's console.
 :::
 
 ## 19.7 Chapter Review
@@ -827,7 +932,15 @@ manager with the pencil now takes part in the approval of new agents, for two ho
   IETF RFC 8693, 2020.
 - OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
 - OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
-- OWASP Foundation. *Citizen Development Top 10*. 2026.
+- OWASP Foundation. *Citizen Development Top 10*. Consulted December 2026.
 - Microsoft. "Implement a zoned governance strategy". Microsoft Learn, January 2026.
-- Fleck, A. "Empowering employees and protecting your organization through agent governance".
-  Microsoft Inside Track, 2026.
+- Fleck, A. "Governing AI agents at scale: Lessons from our journey at Microsoft". Microsoft Inside
+  Track, 2026.
+- FIDO Alliance. "FIDO Alliance to Develop Standards for Trusted AI Agent Interactions". 28 April
+  2026.
+- Jones, A. "How Does Agentic Commerce Work?". Agentic AI Foundation, 2026.
+- Liu, Y. et al. "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at
+  Scale". arXiv 2601.10338, 2026.
+- Amazon Web Services. "AWS Agent Registry: Discover and manage agents, tools, and resources".
+  Developer guide, consulted December 2026.
+- Microsoft. "Overview of Microsoft Agent 365". Microsoft Learn, consulted December 2026.
