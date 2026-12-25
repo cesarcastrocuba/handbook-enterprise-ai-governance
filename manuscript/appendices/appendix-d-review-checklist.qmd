@@ -135,7 +135,7 @@ The items apply to every system that chooses its steps and causes effects (Secti
 
 | Item | Evidence | Section |
 | :--- | :--- | :--- |
-| Agents of all providers can be stopped by withdrawing their identity | Last exercise, with time | 19.5.6 |
+| Agents of all providers can be cut off by withdrawing identity and tokens | Last exercise, with time | 19.5.6 |
 | Purchases by agents carry a mandate and a unique order number | Test order, refused duplicate | 19.4.6 |
 | Extensions come from one examined catalogue | Central settings, last withdrawal | 19.4.7 |
 | Building without code has zones with approved connectors | Settings of the platform, one refused connection | 19.2.6 |
