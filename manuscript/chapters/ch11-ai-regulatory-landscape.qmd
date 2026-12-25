@@ -151,6 +151,30 @@ enterprise's own assessment. Ask whether a supplier has signed the code, and use
 that it must provide. The deployer cannot repeat the supplier's tests. It can refuse to buy what the
 supplier cannot explain.
 
+### 11.1.6 Regulatory Sandboxes
+
+**Definition.** A regulatory sandbox is an environment in which an authority supervises the
+development and test of an AI system for a limited time.
+
+**Purpose.** It clarifies open legal questions before the system reaches the market.
+
+**What it includes.** Each member state must have at least one sandbox in operation by 2 August
+2027. Implementing Regulation (EU) 2026/2487 of November 2026 sets common rules. A provider applies
+with a plan and may choose the sandbox of another member state. A complete application is answered
+within three months. Guidance is free of charge for small and medium-sized enterprises, and others
+may have to pay.
+
+At the end, the enterprise receives a report. Authorities in all member states take it into account,
+but it is no declaration of conformity. Whoever follows the plan and the guidance in good faith pays
+no fine under the AI Act. Liability for damage remains.
+
+An application is worthwhile for a new system with an open question of classification or duty. It is
+not worthwhile if the question has been answered and only the work is missing.
+
+**Why it is needed.** Two law firms give two answers on whether a system is high-risk. The project
+waits for a third. In a sandbox, the authority that will later examine the system is part of the
+discussion.
+
 **Example.** In September 2026, the retailer compared its project plan with the amended law. Three
 dates were wrong. The plan for the candidate ranking assumed August 2026, and its preparation had
 been interrupted in July because "everything has been postponed". The legal department separated two
@@ -821,3 +845,5 @@ does the system produce?
 - Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
 - Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
   elements (Cyber Resilience Act).
+- Commission Implementing Regulation (EU) 2026/2487 of 10 November 2026 on AI regulatory sandboxes
+  under Regulation (EU) 2024/1689.

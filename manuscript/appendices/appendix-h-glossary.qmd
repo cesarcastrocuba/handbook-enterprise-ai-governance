@@ -109,6 +109,7 @@ that definition prevails in its own field.
 | Re-evaluation | A renewed decision on whether a use is still acceptable and worth its cost. | 1.5.4 |
 | Red line | A use that the enterprise will not pursue, whatever its value. | 2.5.2 |
 | Reference architecture | A reusable description of building blocks, responsibilities and connections for a class of solutions. | 15.1.1 |
+| Regulatory sandbox | An environment in which an authority supervises the test of an AI system before it reaches the market. | 11.1.6 |
 | Renewal calendar | A common view of model versions, product changes, contracts, laws and peak seasons. | 23.3.1 |
 | Residual risk | The risk that remains after all measures. | 13.5 |
 | Retrieval | The search for relevant passages in approved sources, which are given to a model as context. | 15.1.2 |

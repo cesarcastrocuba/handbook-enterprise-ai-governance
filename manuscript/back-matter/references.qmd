@@ -143,6 +143,8 @@ in the version that was current in December
 - Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025.
 - Blackman, R. *Ethical Machines*. Harvard Business Review Press, 2022.
 - Cloud Security Alliance. *AI Controls Matrix*, version 1.1. 2026.
+- Commission Implementing Regulation (EU) 2026/2487 of 10 November 2026 on AI regulatory sandboxes
+  under Regulation (EU) 2024/1689.
 - Council of Europe. *Framework Convention on Artificial Intelligence and Human Rights, Democracy
   and the Rule of Law* (CETS No. 225). 2024.
 - CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and
@@ -198,6 +200,8 @@ in the version that was current in December
   Bias in Classification and Regression Machine Learning Tasks*.
 - Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
   AI Systems*. Addison-Wesley, 2023.
+- Lyons, A. "Arising Out of AI? New AI Exclusions and the Coming Coverage Fights". *Insurance
+  Journal*, 7 December 2026.
 - Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on Fairness,
   Accountability, and Transparency (FAT\*)*, 2019.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management

@@ -375,6 +375,11 @@
       "title": "18.2 Unit Economics per Task",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch18-cost-architecture.html#sec-unit-economics-task"
     },
+    "AIS:18.3": {
+      "number": "18.3",
+      "title": "18.3 Design Levers for Cost",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch18-cost-architecture.html#sec-design-levers-cost"
+    },
     "AIS:18.4": {
       "number": "18.4",
       "title": "18.4 Budgets, Limits and Alerts",
