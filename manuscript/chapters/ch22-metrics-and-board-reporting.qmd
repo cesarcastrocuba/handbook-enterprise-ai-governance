@@ -231,6 +231,11 @@ as well. Comparison with the earlier procedure. Development when volume rises. S
 effects and design effects. For agents: cost per completed task, including failed attempts. An
 explanation for every change above 15%.
 
+Energy and emissions can be related to the same result. They are reported beside the euros, with the
+method, the boundary and a range. Suppliers of models are asked for their values in the contract,
+since published figures are often missing. The *AI Systems Architecture Handbook* describes the
+calculation in {AIS:18.3}.
+
 **Why it is needed.** The amount of the model invoice usually rises when AI is successful. If the
 board sees only the amount, success looks like a problem. In the retailer's order assistant, the
 model invoice rose by a third within a year. Lower costs for knowledge work and maintenance more

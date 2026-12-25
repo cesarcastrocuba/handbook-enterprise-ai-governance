@@ -584,6 +584,16 @@ risk to an insurer is not a treatment. It pays the enterprise and does not help 
 | Share | Warranty and support from the supplier, insurance |
 | Accept | Known minor errors in internal drafts |
 
+Insurance needs a second look, because the conditions are changing. Since January 2026, a widely
+used set of forms in the United States has contained optional clauses on generative AI. They exclude
+its damage from general liability. Some insurers exclude every claim connected with AI from
+liability cover for managers or professionals. Others offer separate cover. No court there had
+interpreted these clauses by December 2026. Contracts elsewhere follow other law, but the same
+question belongs in every renewal. Before each renewal, the risk owner therefore asks in writing:
+Which of our uses are excluded? Does the policy cover errors of agents, claims for discrimination
+and the costs of an investigation by an authority? Which proofs does the insurer demand? An answer
+of "probably covered" is entered as "not covered".
+
 **Why it is needed.** Technical teams reach for technical measures. A better model, another filter,
 one more check. Often the strongest measure is a smaller purpose. Removing one function can
 eliminate four risks and shorten the project by a month.
@@ -809,3 +819,5 @@ It should have been part of the dashboard.
 - ISO 31000:2018. *Risk Management: Guidelines*.
 - ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.
 - National Institute of Standards and Technology. *NIST Privacy Framework*, version 1.1. 2026.
+- Lyons, A. "Arising Out of AI? New AI Exclusions and the Coming Coverage Fights". *Insurance
+  Journal*, 7 December 2026.

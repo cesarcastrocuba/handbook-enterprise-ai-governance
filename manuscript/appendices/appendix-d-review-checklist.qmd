@@ -96,6 +96,7 @@ path.
 | Affected people were heard | Notes of the conversations | 13.3.4 |
 | The central assumption is measured from the first day | Indicator with threshold | 13.5.5 |
 | Residual risk is accepted by an authorized person, with an end date | Signed sentence | 13.5.3 |
+| Exclusions of AI in the insurance are known in writing | Answer of the insurer | 13.5.1 |
 
 : Classification, law and risk checklist
 

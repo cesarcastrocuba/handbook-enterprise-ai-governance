@@ -623,6 +623,9 @@ effect on customers or employees, or an effect only through a person who checks 
 date at which access and data are removed automatically. For uses with a provisional high-risk tier,
 agreement with legal and privacy specialists before the first real case.
 
+A protected environment of your own is not a *regulatory sandbox*. In the latter, an authority
+supervises the test. Section 11.1.6 explains when an application is worthwhile.
+
 **Why it is needed.** The most dangerous system in many enterprises is a successful pilot that was
 never released and never ended. It has 60 users, no owner and a test account. An end date that takes
 effect without anyone's action turns this silent transition into a conscious decision.
