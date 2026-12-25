@@ -599,9 +599,9 @@ and completes a purchase for a person.
 **What it includes.** Four questions are regulated in different places. *Which offer?* Protocols for
 commerce describe products, baskets and the way to the checkout. *Who is calling?* Drafts for signed
 requests let an agent identify itself to a website. *What did the person permit?* A *purchase
-mandate* is a signed record of the limits that the person has set, such as product, amount and
-period. It is not the mandate of Section 19.3.1, which the enterprise gives its own agents. *Who
-pays?* Payment protocols connect the purchase mandate with the payment.
+mandate* is a signed record of the limits set by the person, such as product, amount and period. It
+is not the mandate of Section 19.3.1, which the enterprise gives its own agents. *Who pays?* Payment
+protocols connect the purchase mandate with the payment.
 
 The field is young and moves quickly. In April 2026, the FIDO Alliance announced standards work in
 two groups, one for authentication by agents and one for payments. Two proposals for mandates were
