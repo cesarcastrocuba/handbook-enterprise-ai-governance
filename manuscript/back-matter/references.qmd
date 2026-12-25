@@ -250,6 +250,8 @@ in the version that was current in December
   July 2025.
 - European Commission. *Proposal for a Cloud and AI Development Act*, COM(2026) 502. 3 June 2026.
 - FinOps Foundation. *FinOps for AI*. FinOps Foundation working group material.
+- Fleck, A. "Empowering employees and protecting your organization through agent governance".
+  Microsoft Inside Track, 2026.
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People
   Leaders*. O'Reilly Media, 2024.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
@@ -262,6 +264,7 @@ in the version that was current in December
   Springer, 4th edition, 2017.
 - Lewis, P. et al. "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks". *Advances in
   Neural Information Processing Systems 33*, 2020.
+- Microsoft. "Implement a zoned governance strategy". Microsoft Learn, January 2026.
 - National Institute of Standards and Technology, NCCoE. *Accelerating the Adoption of Software and
   AI Agent Identity and Authorization*. Concept paper, February 2026.
 - Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd
@@ -269,6 +272,7 @@ in the version that was current in December
 - OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing
   Foundation, in development.
 - OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
+- OWASP Foundation. *Citizen Development Top 10*. 2026.
 - OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
 - OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
 - Public Buyers Community. *EU Model Contractual Clauses for the Procurement of AI*, updated

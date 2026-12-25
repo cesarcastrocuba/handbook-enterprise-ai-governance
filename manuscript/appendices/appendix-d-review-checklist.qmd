@@ -135,6 +135,7 @@ The items apply to every system that chooses its steps and causes effects (Secti
 
 | Item | Evidence | Section |
 | :--- | :--- | :--- |
+| Building without code has zones with approved connectors | Settings of the platform, one refused connection | 19.2.6 |
 | The agent has its own identity, a principal and an owner | Entry in the registry | 19.2 |
 | A mandate states actions, limits, totals and duration | One page, signed | 19.3.1 |
 | Limits are enforced outside the model | Rejected action in the record | 19.3.2 |

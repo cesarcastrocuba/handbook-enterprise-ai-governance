@@ -263,6 +263,62 @@ growing. An enterprise that blocks everything automatic also blocks customers. O
 everything receives orders that no one wanted. The first question is a business one: what do we want
 an agent to be able to do here?
 
+### 19.2.6 Flows and Agents Built Without Code
+
+**Definition.** This frame determines who in the enterprise may build flows and agents on visual
+platforms, with which connections and for whom.
+
+**Purpose.** It lets the business automate its own work without creating a second, invisible
+application landscape.
+
+**What it includes.** Three zones have proved useful, since they connect freedom with reach. The
+provider of one large platform recommends a similar division.
+
+| Zone | Who builds | Connections | For whom | Entry condition |
+| :--- | :--- | :--- | :--- | :--- |
+| Personal | Everybody after a short training | Own data, reading only, nothing outside | The builder | Collective rule, automatic entry |
+| Team | Trained builders in the business | Approved connectors, limited writing | One team or department | Owner, second person, test cases |
+| Enterprise | Professional developers with the business | As the mandate allows | Several units, customers | Mandate, architecture review, operation |
+
+The frame is enforced by the platform and not by a guideline. Connectors are divided into approved,
+approved for one zone, and blocked. Combinations count too: a flow that reads customer data and may
+write to the outside belongs to the highest zone. The environment of each zone has its own data and
+its own rights. One supported platform is better than five tolerated ones, and it is chosen like any
+other platform (Chapter 16). The *Enterprise Architecture Handbook* treats applications built by the
+business in {EA:11.5.3}. The *AI Systems Architecture Handbook* describes the design of a single
+flow in {AIS:10.1}.
+
+Training covers the typical errors. OWASP has extended its list for low-code to all development by
+citizens, agents included. It begins with blind trust, impersonation of accounts and misuse of
+authorization. All three arise when a flow runs with the rights of the person who built it.
+
+**Why it is needed.** The department that waits nine months for an integration builds it itself, on
+a Thursday, with a free account. The flow works. It copies the customer list to a provider whom
+nobody knows, every hour.
+
+### 19.2.7 From Personal Help to Managed System
+
+**Definition.** This transition turns a flow or agent that has become important into a system with
+an owner, operation and proof.
+
+**Purpose.** It prevents the enterprise from depending on something that only one person can repair.
+
+**What it includes.** Five signs can be measured on the platform. More than one team uses it. It
+runs every day. It writes to a system of record. It handles personal data. A closing or a delivery
+waits for it. One sign leads to a conversation, and two lead to the next zone. The transition has a
+small path. An owner in the business is named. The rights move from the person to an identity of its
+own. Rules and test cases are written down. The team decides between keeping the flow, rebuilding it
+as software and ending it. The builder stays involved, since nobody knows the process better.
+
+The way back exists as well. A flow without a run in 90 days is paused, and after another 90 it is
+deleted. If the builder leaves, personal flows end, and those of a team need a new owner within four
+weeks. At Microsoft, for example, agents of individuals are deleted when the owner leaves, and new
+agents must be registered.
+
+**Why it is needed.** Every enterprise has the spreadsheet on which the monthly closing depends. The
+next generation of this spreadsheet sends e-mails, calls a model and makes decisions. It deserves
+attention before its author goes on holiday.
+
 **Example.** The retailer linked the registry with the identity service. An agent without an entry
 receives no proof of identity and hence no access to interfaces of the platforms. In the first
 month, eleven requests were refused. Eight came from forgotten tests. Two came from teams that had
@@ -732,6 +788,8 @@ manager with the pencil now takes part in the approval of new agents, for two ho
 - [ ] Tools and servers come from an approved catalogue.
 - [ ] Direct and indirect effects on other agents were examined.
 - [ ] A business measure for the whole process has an owner.
+- [ ] Zones with connectors and rights are defined for flows and agents built without code.
+- [ ] Measurable signs lead from a personal flow to a managed system.
 :::
 
 ## 19.7 Chapter Review
@@ -745,6 +803,7 @@ manager with the pencil now takes part in the approval of new agents, for two ho
 - Many approvals weaken control, while few informed ones strengthen it.
 - Open protocols make connections easy, which makes mandates more important.
 - The behaviour of a population must be tested, measured and owned separately.
+- Freedom to build without code depends on reach, and the platform must enforce the limits.
 
 ### 19.7.2 Review Questions
 
@@ -768,3 +827,7 @@ manager with the pencil now takes part in the approval of new agents, for two ho
   IETF RFC 8693, 2020.
 - OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
 - OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
+- OWASP Foundation. *Citizen Development Top 10*. 2026.
+- Microsoft. "Implement a zoned governance strategy". Microsoft Learn, January 2026.
+- Fleck, A. "Empowering employees and protecting your organization through agent governance".
+  Microsoft Inside Track, 2026.

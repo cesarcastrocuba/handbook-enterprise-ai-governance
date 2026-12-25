@@ -127,6 +127,7 @@ that definition prevails in its own field.
 | Value hypothesis | A testable statement about the effect of a use: measure, group, amount and date. | 4.1.1 |
 | Value stream | The sequence of stages through which an organization creates a result for a customer or stakeholder. | 5.1.1, 7.1 |
 | Warm alternative | A second model that carries a small share of real traffic, so that a switch is possible at any time. | 16.4.3 |
+| Zone (for building without code) | A part of a platform with its own circle of builders, connectors, data and entry conditions. | 19.2.6 |
 
 : Terms used in this handbook
 
