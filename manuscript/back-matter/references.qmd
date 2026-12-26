@@ -232,6 +232,13 @@ in the version that was current in December
 
 ## Platforms, Data, Sourcing and Agents
 
+- Amazon Web Services. *AWS Well-Architected Framework: Machine Learning Lens*.
+- Department for Science, Innovation and Technology. *Frontier AI Safety Commitments, AI Seoul
+  Summit 2024*. May 2024.
+- METR. "Common Elements of Frontier AI Safety Policies (December 2025 Update)". 9 December 2025.
+- Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.
+- State of California. *Transparency in Frontier Artificial Intelligence Act* (SB 53). Signed 29
+  September 2025, in force 1 January 2026.
 - Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
 - Amazon Web Services. "AWS Agent Registry: Discover and manage agents, tools, and resources".
@@ -328,3 +335,19 @@ in the version that was current in December
 - US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making False and
   Misleading Statements about Their Use of Artificial Intelligence*. Press release 2024-36, March
   2024.
+
+## Documentation for the Market Examples
+
+The tables marked "Market examples (as of December 2026)" name products and published policies as
+examples, not as recommendations. Their documentation is updated continuously and is cited without a
+date.
+
+- Model services and platforms, from their documentation: Amazon Bedrock, Anthropic API, Cohere,
+  Gemini Enterprise Agent Platform and Google Gemini API, Hugging Face Hub, IBM watsonx.ai, Microsoft
+  Foundry Models, Mistral AI, OpenAI API, Oracle Cloud Infrastructure Generative AI.
+- Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss (OpenAI),
+  Llama (Meta), Mistral (Mistral AI), Qwen (Alibaba Cloud).
+- Frontier safety policies, from the developers' websites: Amazon Frontier Model Safety Framework,
+  Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta Frontier AI
+  Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness Framework, xAI Risk
+  Management Framework.
