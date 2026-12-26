@@ -179,6 +179,26 @@ not know whether an answer is correct for the business.
 | Protection of data | Fewer own checks | Uniform minimum |
 | Fallback | Higher availability | Less dependence |
 
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What differs |
+| :--- | :--- | :--- |
+| Gateways run by the enterprise | Kong AI Gateway, LiteLLM, Portkey Gateway | Run in the enterprise's own network or cloud; keys, records and prompts stay there; the enterprise operates and updates them |
+| Gateways as a service | Cloudflare AI Gateway, OpenRouter, Vercel AI Gateway | Run by the provider; nothing to operate; prompts and answers pass through a further company, which becomes a processor of the data |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The line between the two kinds is not sharp. Kong also sells a hosted version, and Portkey offers its
+gateway both as open source to run in house and as a cloud service. LiteLLM is open source and runs
+only where the enterprise installs it. Among the services, OpenRouter and Vercel AI Gateway can also
+supply the model access itself, so that the enterprise pays one bill instead of contracts with each
+model provider; Cloudflare AI Gateway sits in front of the enterprise's own provider accounts. All
+of them offer the functions of the table above in some form: one interface, keys per team, budgets,
+records, fallback between providers. The difference lies in who holds the data and the keys. For a
+use of the high tier or with personal data, a service gateway is a further supplier and is assessed
+as such (Section 18.2). Several clouds also offer a gateway of their own in front of their model
+catalogue; it fits when the models come from that cloud.
+
 **Why it is needed.** Without a gateway, keys are stored in code and invoices arrive on credit
 cards. Nobody can say which systems use which model. An enterprise can live with three uses like
 this. With thirty, the first change of a supplier's terms becomes a research project.

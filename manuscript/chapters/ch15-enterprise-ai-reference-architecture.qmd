@@ -55,6 +55,24 @@ most important decisions. A list of what is not included. The TOGAF Standard des
 architectures become specific to an organization step by step. The template of a cloud provider is
 general, and the enterprise's own one is specific.
 
+**Market examples (as of December 2026).** Provider guidance for reviewing AI workloads:
+
+| Provider | Guidance | Emphasis |
+| :--- | :--- | :--- |
+| Amazon Web Services | Well-Architected Generative AI Lens; Machine Learning Lens | Questions and best practices per pillar for generative and classic machine learning workloads |
+| Google Cloud | Well-Architected Framework: AI and ML Perspective | Recommendations per pillar for AI and machine learning systems |
+| Microsoft | Azure Well-Architected Framework: AI workloads | Design areas and principles for AI workloads, including responsible AI |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The three guides apply the familiar pillars of each provider's framework to AI: operations,
+security, reliability, performance, cost and sustainability. They are written for one workload at a
+time and use the provider's own services as examples. The enterprise reference architecture of this
+chapter works at a different level: it decides which building blocks are shared, who runs them and
+how the layers connect across all uses and providers. The two fit together. The reference
+architecture sets the frame, and a provider guide serves as a checklist when a single workload is
+reviewed on that provider. The *Solutions Architecture Handbook* ({SA:12.7}) compares the general frameworks of the providers.
+
 **Why it is needed.** Provider templates are good, and they show the provider's products. They do
 not know that the enterprise has an integration platform, a certified logging system and an
 agreement with the works council. A reference architecture that does not mention any existing system
@@ -752,3 +770,5 @@ arrows not at all.
   Springer, 4th edition, 2017.
 - Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd
   edition, 2018.
+- Amazon Web Services. *AWS Well-Architected Framework: Machine Learning Lens*.
+- Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.

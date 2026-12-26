@@ -68,6 +68,7 @@ that definition prevails in its own field.
 | Fitness for use | The quality of data in relation to one purpose, and not in general. | 17.5.1 |
 | Foundation increment | A limited improvement of a shared ability, delivered together with the first use that needs it. | 3.4.3, 6.4.2 |
 | Foundation model | A model trained on broad data that can be adapted to many tasks; the AI Act speaks of general-purpose AI models. | 1.2.2 |
+| Frontier safety policy | A developer's published rules for judging dangerous capabilities of its largest models and for stopping or limiting them. | 18.2.3 |
 | Fundamental rights impact assessment (FRIA) | An assessment that Article 27 of the AI Act requires from certain deployers of high-risk systems. | 13.4.2 |
 | Gateway | The shared service through which uses reach models, with identity, limits, protection, records and fallback. | 16.2.1 |
 | General-purpose technology | A technology that spreads widely, keeps improving and depends on complementary changes for its benefits. | 1.3.1 |

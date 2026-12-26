@@ -488,6 +488,14 @@ its pages like a person, misunderstand some of them and load its systems. A docu
 limits serves the customer better and gives the enterprise some influence over how its offers are
 represented.
 
+Agents are not the only new visitors. Assistants and AI search services answer customers' questions
+about products and shops, often without a visit to the enterprise's own site. The crawlers that feed
+them, the protocols for purchases by agents and the effect on sales channels are covered elsewhere:
+the *Enterprise Architecture Handbook* for the channel ({EA:7.3}), the *AI Systems Architecture
+Handbook* for the interfaces ({AIS:8.2}) and the *Security Architecture Handbook* for telling wanted
+crawlers from unwanted ones ({SEC:8.2}). For governance, the questions are the same as for agents: what the enterprise
+allows, who decides, and how it notices that answers about its offers are wrong.
+
 ### 7.4.5 Partners and Suppliers
 
 **Definition.** Partner impact is the effect of an AI use on the enterprises that supply, sell or

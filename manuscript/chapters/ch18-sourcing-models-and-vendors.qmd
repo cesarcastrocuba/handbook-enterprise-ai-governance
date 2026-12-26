@@ -115,6 +115,25 @@ later versions. Through an integrator or application: least effort, least insigh
 different conditions: storage, location and notice periods can differ by channel. The approval of a
 model in the catalogue therefore applies to a model in one channel.
 
+**Market examples (as of December 2026).** Channels and what to check in each:
+
+| Channel | Examples | What to check in the terms |
+| :--- | :--- | :--- |
+| The developer's own service | Anthropic API, Cohere, Google Gemini API, Mistral AI, OpenAI API | Retention of prompts, use for training, processing region, notice before a version is retired |
+| Catalogue of a cloud platform | Amazon Bedrock, Gemini Enterprise Agent Platform (formerly Vertex AI), IBM watsonx.ai, Microsoft Foundry Models, Oracle Cloud Infrastructure Generative AI | Which models run in which regions, who processes the data, indemnity for generated output |
+| Open-weight models run by the enterprise | Model families such as Gemma, gpt-oss, Llama, Mistral and Qwen, obtained from hubs such as Hugging Face | Licence and acceptable-use terms, who applies fixes, the enterprise's own role as operator |
+| Model inside an application | Assistants and agents built into office, customer service and business suites | Section 18.5: activation, settings and the supplier's terms |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The same model family can appear in several rows, under different terms. A cloud catalogue usually
+adds the enterprise's existing contract, identity and region choice, and sometimes receives new
+versions later. The developer's own service usually offers the newest versions first. Open weights
+give the most control and the most work: the enterprise hosts, secures and updates the model
+itself, and the licence may restrict some uses. The catalogue entry should therefore name model,
+version and channel together, as this unit recommends, and the comparison should start from the
+terms in the right column, not from the model's benchmark scores.
+
 **Why it is needed.** "We use the same model as the other department" is often true and does not
 help. One department uses it through a cloud platform with processing in the region. The other pays
 by credit card, under terms that permit storage for 30 days. For data protection, these are two
@@ -232,6 +251,34 @@ a model (Chapter 10).
 | Certificate | Medium | Says little about the individual product |
 | Documentation by the supplier | Medium | Not independent |
 | Completed questionnaire | Low | Written by the sales department |
+
+**Market examples (as of December 2026).** Frontier safety policies published by model developers:
+
+| Developer | Published policy |
+| :--- | :--- |
+| Amazon | Frontier Model Safety Framework |
+| Anthropic | Responsible Scaling Policy |
+| Google DeepMind | Frontier Safety Framework |
+| Meta | Frontier AI Framework |
+| Microsoft | Frontier Governance Framework |
+| OpenAI | Preparedness Framework |
+| xAI | Risk Management Framework |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+These policies grew out of the Frontier AI Safety Commitments of the Seoul summit in May 2024. METR
+counted twelve developers with a published policy by December 2025. Most share the same elements:
+thresholds for dangerous capabilities such as cyberattacks or help with biological weapons,
+evaluations against them, protection of the model weights, measures before release, conditions for
+stopping, and updates over time. Some are now also legal duties. The safety and security chapter of the General-Purpose AI Code of
+Practice of July 2025 asks signatories with the largest models for such
+a framework. California's SB 53, in force since 1 January 2026, requires large frontier developers to
+publish one and review it every year.
+
+For a buyer, the policies are evidence of a different kind than a certificate. They show how a
+developer judges catastrophic risks and when it would stop. They say little about everyday risks such
+as errors, bias or data handling, which the checks of Section 18.2.2 cover. A missing policy is worth
+noting for suppliers of the largest models. For smaller and specialized models, it is normal.
 
 **Why it is needed.** Questionnaires with 200 questions are popular, because they look thorough. The
 answers are "yes" 190 times. One demonstration and one own test say more than the entire form. The
@@ -773,3 +820,8 @@ failure and not after it.
 - Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative
   Questionnaire (CAIQ)*.
 - ISO/IEC 27036 series. *Cybersecurity: Supplier Relationships*.
+- METR. "Common Elements of Frontier AI Safety Policies (December 2025 Update)". 9 December 2025.
+- State of California. *Transparency in Frontier Artificial Intelligence Act* (SB 53). Signed 29
+  September 2025, in force 1 January 2026.
+- Department for Science, Innovation and Technology. *Frontier AI Safety Commitments, AI Seoul
+  Summit 2024*. May 2024.

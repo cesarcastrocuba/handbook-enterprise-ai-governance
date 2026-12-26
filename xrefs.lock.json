@@ -1,60 +1,60 @@
 {
   "books": {
     "AIE": {
-      "edition": "1.6.0",
+      "edition": "1.7.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
       "slug": "ai-software-engineering-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.6.0/book-source.zip",
-      "source_sha256": "eea569428bcc5c414fda56430d2ac02a684886041a487a9e37a4f08b8dae86c5",
-      "tag": "v1.6.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.7.0/book-source.zip",
+      "source_sha256": "928ea6cd9fd67a8ea20eb1b419bef6a97aa5c785464cdc4c4f6356a6d9b1d2a6",
+      "tag": "v1.7.0"
     },
     "AIS": {
-      "edition": "1.5.0",
+      "edition": "1.6.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
       "slug": "ai-systems-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.5.0/book-source.zip",
-      "source_sha256": "10546816f3eaa3cee9798c30ad32aac880638979ee37c4b4187e88f80adce39c",
-      "tag": "v1.5.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.6.0/book-source.zip",
+      "source_sha256": "94bbc66b202a8ce2fa6895d98018780283cea1f205949fe8211eb8cfa5e84590",
+      "tag": "v1.6.0"
     },
     "DIR": {
-      "edition": "1.11.0",
+      "edition": "1.12.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
       "slug": "detection-response-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.11.0/book-source.zip",
-      "source_sha256": "f1457875089c4cf478d945d8301de7768e85ccaae038540190b4ffafa6d3c6a8",
-      "tag": "v1.11.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.12.0/book-source.zip",
+      "source_sha256": "7b38197b701cdb6466b323eb1d5258f98ae0753dac1055b4998c2c33b5b7e3d6",
+      "tag": "v1.12.0"
     },
     "EA": {
-      "edition": "1.8.0",
+      "edition": "1.9.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.8.0/book-source.zip",
-      "source_sha256": "4540f428ba3531eefcd3dbc4d98ed6f0ca9e7047e4d2cc39923be30b595eba1e",
-      "tag": "v1.8.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.9.0/book-source.zip",
+      "source_sha256": "03c0e2c021f1ef074f072a782297b0b9c7ba310bf5aa663ecdb5417a0c444d05",
+      "tag": "v1.9.0"
     },
     "SA": {
-      "edition": "6.11.0",
+      "edition": "6.12.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.11.0/book-source.zip",
-      "source_sha256": "f785ab9dd2e082584e0555645fe77c02fcfd4b52ae9f203c31de19596c948106",
-      "tag": "v6.11.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.12.0/book-source.zip",
+      "source_sha256": "e3b7a9e41f724b88299e0762e27c4a1d3f7f1d5089e18067d705b9346ee0258b",
+      "tag": "v6.12.0"
     },
     "SEC": {
-      "edition": "1.11.0",
+      "edition": "1.12.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.11.0/book-source.zip",
-      "source_sha256": "5b3384e4dd413a2faaaa2d64a53b5954745894ea1f11b4e0c0ed6ed979c39a5a",
-      "tag": "v1.11.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.12.1/book-source.zip",
+      "source_sha256": "1f768eadd2b3108be31df3e188ef943f0b0738e66f12fb6748e753f1358773ab",
+      "tag": "v1.12.1"
     },
     "SW": {
-      "edition": "1.8.0",
+      "edition": "1.9.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
       "slug": "software-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.8.0/book-source.zip",
-      "source_sha256": "0661652848d5f8340172c612e743d6f308560d6aaffa402d277aee80dfe94674",
-      "tag": "v1.8.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.9.0/book-source.zip",
+      "source_sha256": "a4dfbac092e3987d794b02320fe81a0bc21ff436c2d41927e38b31d68d93988e",
+      "tag": "v1.9.0"
     }
   },
   "companions": [
@@ -134,8 +134,8 @@
         }
       ],
       "index": "https://github.com/cesarcastrocuba/docforge-enterprise-ai-governance/releases/latest/download/cases-index.json",
-      "index_sha256": "5d06760570cb3785948aca004da6c319f7b065fc23e1f71df23acce4764a452b",
-      "release_url": "https://github.com/cesarcastrocuba/docforge-enterprise-ai-governance/releases/download/v1.2.0/",
+      "index_sha256": "3406878b41f9543bce99e55180552aa37abb5eecf3c4990eb82de8f23b5dd514",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-enterprise-ai-governance/releases/download/v1.2.1/",
       "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-ai-governance",
       "site": "https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/",
       "title": "Enterprise AI governance cases"
@@ -513,6 +513,11 @@
       "title": "6.5 Permissions, Freshness and Citations",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch06-retrieval-and-knowledge-architecture.html#sec-permissions-freshness-citations"
     },
+    "AIS:8.2": {
+      "number": "8.2",
+      "title": "8.2 The Model Context Protocol",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch08-integration-and-tool-architecture.html#sec-mcp"
+    },
     "AIS:8.3": {
       "number": "8.3",
       "title": "8.3 Gateways and Tool Registries",
@@ -728,6 +733,11 @@
       "title": "7.1 From Strategy to Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch07-strategy-and-business-motivation.html#sec-strategy-to-architecture"
     },
+    "EA:7.3": {
+      "number": "7.3",
+      "title": "7.3 Business Model and Ecosystem Analysis",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch07-strategy-and-business-motivation.html#sec-business-model-ecosystem"
+    },
     "EA:7.4": {
       "number": "7.4",
       "title": "7.4 Strategic Analysis Techniques, including Wardley Maps",
@@ -757,6 +767,11 @@
       "number": "9.1",
       "title": "9.1 Value Streams",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch09-value-streams-processes-and-organization.html#sec-value-streams"
+    },
+    "SA:12.7": {
+      "number": "12.7",
+      "title": "12.7 Cloud Well-Architected Frameworks",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_7"
     },
     "SA:19": {
       "number": "19",
@@ -822,6 +837,11 @@
       "number": "23.1",
       "title": "23.1 Metrics, KPIs and Risk Indicators",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch23-measuring-and-evolving-security-architecture.html#sec-security-metrics"
+    },
+    "SEC:8.2": {
+      "number": "8.2",
+      "title": "8.2 Account Takeover and Bot Defence",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch08-customer-and-partner-identity.html#sec-account-takeover"
     },
     "SEC:9.5": {
       "number": "9.5",
