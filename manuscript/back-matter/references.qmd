@@ -342,6 +342,8 @@ The tables marked "Market examples (as of December 2026)" name products and publ
 examples, not as recommendations. Their documentation is updated continuously and is cited without a
 date.
 
+- Model gateways, from their documentation: Cloudflare AI Gateway, Kong AI Gateway, LiteLLM,
+  OpenRouter, Portkey Gateway, Vercel AI Gateway.
 - Model services and platforms, from their documentation: Amazon Bedrock, Anthropic API, Cohere,
   Gemini Enterprise Agent Platform and Google Gemini API, Hugging Face Hub, IBM watsonx.ai, Microsoft
   Foundry Models, Mistral AI, OpenAI API, Oracle Cloud Infrastructure Generative AI.
