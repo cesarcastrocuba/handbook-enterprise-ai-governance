@@ -71,7 +71,7 @@ time and use the provider's own services as examples. The enterprise reference a
 chapter works at a different level: it decides which building blocks are shared, who runs them and
 how the layers connect across all uses and providers. The two fit together. The reference
 architecture sets the frame, and a provider guide serves as a checklist when a single workload is
-reviewed on that provider. {SA:12.7} compares the general frameworks of the providers.
+reviewed on that provider. The *Solutions Architecture Handbook* ({SA:12.7}) compares the general frameworks of the providers.
 
 **Why it is needed.** Provider templates are good, and they show the provider's products. They do
 not know that the enterprise has an integration platform, a certified logging system and an
