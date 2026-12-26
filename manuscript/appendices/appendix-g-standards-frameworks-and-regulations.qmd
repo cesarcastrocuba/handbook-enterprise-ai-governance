@@ -79,6 +79,7 @@ relies (Section 11.1).
 | :--- | :--- | :--- | :--- |
 | General Data Protection Regulation | Regulation (EU) 2016/679 | Legal basis, information, automated decisions, impact assessment | 11, 13, 17 |
 | EDPB Opinion 28/2024 | December 2024 | Personal data in AI models | 11, 17 |
+| Transparency in Frontier Artificial Intelligence Act (SB 53) | California, in force 1 January 2026 | Large frontier developers publish a safety framework and report critical incidents | 18 |
 | Informing and consulting employees | Directive 2002/14/EC | A framework for decisions that change the organization of work | 8 |
 | Product liability | Directive (EU) 2024/2853; for products placed on the market after 9 December 2026 | Software and AI are products | 11, 18 |
 | Data Act | Regulation (EU) 2023/2854; applicable since 12 September 2025 | Switching between data processing services | 18 |
@@ -107,6 +108,7 @@ of British Columbia held in *Moffatt v. Air Canada* that a company answers for w
 | Recommendation on the Ethics of AI | UNESCO, 2021 | Global reference for ethical impact | 14 |
 | AI Controls Matrix | Cloud Security Alliance, version 1.1, 2026 | Control catalogue for comparison | 14 |
 | EN 304 223 | ETSI, 2025 | Baseline security of AI models and systems | 14, 18 |
+| Frontier AI Safety Commitments | AI Seoul Summit, May 2024 | Origin of the frontier safety policies that developers publish | 18 |
 | Code of Practice for the Cyber Security of AI | UK government, 2025 | Security principles for the AI supply chain | 18 |
 | Cyber AI Profile | NIST IR 8596, preliminary draft, 2025 | Connection of CSF 2.0 and AI | 14 |
 | Adversarial machine learning taxonomy | NIST AI 100-2 E2025; SP 2400-102 as a draft, November 2026 | Vocabulary for attacks | 13 |

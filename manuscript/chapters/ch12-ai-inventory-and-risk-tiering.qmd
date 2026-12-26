@@ -90,7 +90,9 @@ reliable facts is better than one with 80 uncertain ones.
 **What it includes.** Models with version, provider, location and end of support. Prompts and
 knowledge sources with their owners. Agents with their identity, tools, limits and the person who
 approves consequential actions. Links between uses and components, supplied automatically by the
-platform if possible. Uses that depend on the results of other uses.
+platform if possible. Uses that depend on the results of other uses. Physical systems, such as robots and vision-guided machines in
+warehouses and shops, with the safety function that stops them and the machinery rules that apply
+({AIS:3.1}).
 
 **Why it is needed.** A model supplier announces that a version will be switched off in 90 days.
 With dependency records, the list of affected uses takes a minute. Without them, an e-mail goes to

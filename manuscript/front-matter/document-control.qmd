@@ -6,7 +6,7 @@
 | Subtitle | Strategy, Platforms and Assurance |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.6.1 |
+| Version | 1.7.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.7.0 | December 2026 | Market examples with explanations: Chapter 18 adds the channels for obtaining models, with what to check in the terms of each, and the frontier safety policies that model developers publish, with the Seoul commitments, the General-Purpose AI Code of Practice and California's SB 53. Chapter 15 adds the providers' guidance for reviewing AI workloads and how it relates to the enterprise reference architecture. Chapter 7 links assistants and AI search as a sales channel, and Chapter 12 adds physical systems to the inventory. Products are named only in dated tables, as examples and not recommendations. Appendices D, G and H and the references follow. |
 | 1.6.1 | December 2026 | Links to a new case: Sections 13.1 and 19.1 to 19.5 link to the companion case on flows and agents built by employees, and the link lock is refreshed. No other text changes. |
 | 1.6.0 | December 2026 | On the web, the Reference Cards page opens with an index of the cards and has a full-screen button under each card (toolkit 0.51.0) |
 | 1.5.0 | December 2026 | Outside help and outside limits: Chapter 11 adds regulatory sandboxes, Chapter 13 exclusions of AI in insurance, and Chapter 22 energy and emissions per result. The checklist, the glossary and the references follow. |
