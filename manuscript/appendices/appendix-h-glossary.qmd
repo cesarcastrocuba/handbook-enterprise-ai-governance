@@ -11,7 +11,8 @@ that definition prevails in its own field.
 
 ## H.1 Terms
 
-| Term | Meaning | See |
+<!-- library:glossary terms -->
+| Term | Meaning | Defined in |
 | :--- | :--- | :--- |
 | Acceptance (of risk) | A recorded decision by an authorized person to carry a residual risk, with conditions and an end date. | 13.5.3 |
 | Adoption | Regular use of an AI function in the work for which it was intended, with a better result than before. | 8.5.4, 22.2.2 |
@@ -136,8 +137,11 @@ that definition prevails in its own field.
 
 : Terms used in this handbook
 
+<!-- /library -->
+
 ## H.2 Acronyms
 
+<!-- library:glossary acronyms -->
 | Acronym | Meaning | See |
 | :--- | :--- | :--- |
 | A2A | Agent2Agent Protocol | 19.4.3 |
@@ -161,3 +165,5 @@ that definition prevails in its own field.
 | TOGAF | The Open Group Architecture Framework | 15.1.1 |
 
 : Acronyms used in this handbook
+
+<!-- /library -->

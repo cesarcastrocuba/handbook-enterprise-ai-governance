@@ -1,0 +1,1976 @@
+{
+  "commit": "33b8eaa5af6f056836b5e9a14171e901f3ba009e",
+  "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
+  "products": {},
+  "schema_version": "1.0",
+  "sources": {
+    "agentic-ai-foundation-2026-agent2agent-a2a-protocol": {
+      "citation": "Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.",
+      "kind": "web",
+      "title": "Agent2Agent (A2A) Protocol",
+      "year": 2026
+    },
+    "agentic-ai-foundation-2026-model-context-protocol": {
+      "citation": "Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.",
+      "kind": "framework",
+      "title": "Model Context Protocol Specification",
+      "year": 2026
+    },
+    "agrawal-2018-prediction-machines-simple": {
+      "aliases": [
+        "Ajay Agrawal, Joshua Gans and Avi Goldfarb"
+      ],
+      "citation": "Agrawal, A., Gans, J. and Goldfarb, A. *Prediction Machines: The Simple Economics of Artificial Intelligence*. Harvard Business Review Press, 2018.",
+      "kind": "book",
+      "title": "Prediction Machines: The Simple Economics of Artificial Intelligence",
+      "year": 2018
+    },
+    "agrawal-2018-simple-tool-start": {
+      "citation": "Agrawal, A., Gans, J. and Goldfarb, A. \"A Simple Tool to Start Making Decisions with the Help of AI\". *Harvard Business Review*, April 2018.",
+      "kind": "article",
+      "title": "A Simple Tool to Start Making Decisions with the Help of AI",
+      "year": 2018
+    },
+    "agrawal-2022-power-prediction-disruptive": {
+      "aliases": [
+        "*Power and Prediction*"
+      ],
+      "citation": "Agrawal, A., Gans, J. and Goldfarb, A. *Power and Prediction: The Disruptive Economics of Artificial Intelligence*. Harvard Business Review Press, 2022.",
+      "kind": "book",
+      "title": "Power and Prediction: The Disruptive Economics of Artificial Intelligence",
+      "year": 2022
+    },
+    "ahlemann-2012-strategic-enterprise-architecture": {
+      "citation": "Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise Architecture Management*. Springer, 2012.",
+      "kind": "book",
+      "title": "Strategic Enterprise Architecture Management",
+      "year": 2012
+    },
+    "aicpa-2022-trust-services-criteria": {
+      "citation": "AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy*. 2017, revised points of focus 2022.",
+      "kind": "web",
+      "title": "Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy",
+      "year": 2022
+    },
+    "amazon-web-services-2025-aws-well-architected": {
+      "citation": "Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.",
+      "kind": "framework",
+      "title": "AWS Well-Architected Framework: Generative AI Lens",
+      "year": 2025
+    },
+    "amazon-web-services-2026-aws-agent-registry": {
+      "citation": "Amazon Web Services. \"AWS Agent Registry: Discover and manage agents, tools, and resources\". Developer guide, consulted December 2026.",
+      "kind": "article",
+      "title": "AWS Agent Registry: Discover and manage agents, tools, and resources",
+      "year": 2026
+    },
+    "amazon-web-services-aws-well-architected": {
+      "citation": "Amazon Web Services. *AWS Well-Architected Framework: Machine Learning Lens*.",
+      "kind": "framework",
+      "title": "AWS Well-Architected Framework: Machine Learning Lens"
+    },
+    "bainbridge-1983-ironies-automation": {
+      "citation": "Bainbridge, L. \"Ironies of Automation\". *Automatica*, 19(6), 1983.",
+      "kind": "article",
+      "title": "Ironies of Automation",
+      "year": 1983
+    },
+    "barocas-2023-fairness-machine-learning": {
+      "citation": "Barocas, S., Hardt, M. and Narayanan, A. *Fairness and Machine Learning: Limitations and Opportunities*. MIT Press, 2023.",
+      "kind": "book",
+      "title": "Fairness and Machine Learning: Limitations and Opportunities",
+      "year": 2023
+    },
+    "barrett-2025-responsible-software-engineering": {
+      "citation": "Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "Responsible Software Engineering",
+      "year": 2025
+    },
+    "bengio-2026-international-ai-safety": {
+      "citation": "Bengio, Y. et al. *International AI Safety Report 2026*. February 2026.",
+      "kind": "web",
+      "title": "International AI Safety Report 2026",
+      "year": 2026
+    },
+    "blackman-2022-ethical-machines": {
+      "citation": "Blackman, R. *Ethical Machines*. Harvard Business Review Press, 2022.",
+      "kind": "book",
+      "title": "Ethical Machines",
+      "year": 2022
+    },
+    "boyens-2022-cybersecurity-supply-chain": {
+      "citation": "Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations*. NIST SP 800-161 Revision 1, 2022.",
+      "kind": "report",
+      "title": "Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations",
+      "year": 2022
+    },
+    "bozdag-ai-governance-engineering": {
+      "citation": "Bozdag, E. and Bennati, S. *AI Governance Engineering*. Manning, early access.",
+      "kind": "book",
+      "title": "AI Governance Engineering"
+    },
+    "bresnahan-1995-general-purpose-technologies": {
+      "aliases": [
+        "Timothy Bresnahan and Manuel Trajtenberg"
+      ],
+      "citation": "Bresnahan, T. F. and Trajtenberg, M. \"General purpose technologies: 'Engines of growth'?\" *Journal of Econometrics*, 65(1), 1995.",
+      "kind": "article",
+      "title": "General purpose technologies: 'Engines of growth'?",
+      "year": 1995
+    },
+    "brown-c4-model-visualising": {
+      "citation": "Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.",
+      "kind": "framework",
+      "title": "The C4 Model for Visualising Software Architecture"
+    },
+    "brynjolfsson-2021-productivity-j-curve": {
+      "aliases": [
+        "Erik Brynjolfsson, Daniel Rock and Chad Syverson"
+      ],
+      "citation": "Brynjolfsson, E., Rock, D. and Syverson, C. \"The Productivity J-Curve: How Intangibles Complement General Purpose Technologies\". *American Economic Journal: Macroeconomics*, 13(1), 2021.",
+      "kind": "article",
+      "title": "The Productivity J-Curve: How Intangibles Complement General Purpose Technologies",
+      "year": 2021
+    },
+    "brynjolfsson-2025-generative-ai-work": {
+      "citation": "Brynjolfsson, E., Li, D. and Raymond, L. R. \"Generative AI at Work\". *The Quarterly Journal of Economics*, 140(2), 2025.",
+      "kind": "article",
+      "title": "Generative AI at Work",
+      "year": 2025
+    },
+    "budzyn-2025-endoscopist-deskilling-risk": {
+      "citation": "Budzyń, K. et al. \"Endoscopist Deskilling Risk after Exposure to Artificial Intelligence in Colonoscopy: A Multicentre, Observational Study\". *The Lancet Gastroenterology & Hepatology*, 2025.",
+      "kind": "article",
+      "title": "Endoscopist Deskilling Risk after Exposure to Artificial Intelligence in Colonoscopy: A Multicentre, Observational Study",
+      "year": 2025
+    },
+    "business-architecture-guild-business-architecture-body": {
+      "citation": "Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)*.",
+      "kind": "web",
+      "title": "A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)"
+    },
+    "cirnar-2024": {
+      "citation": "Commission Implementing Regulation (EU) 2026/2487 of 10 November 2026 on AI regulatory sandboxes under Regulation (EU) 2024/1689.",
+      "kind": "web",
+      "year": 2024
+    },
+    "cjeu-2023-case-c-634": {
+      "citation": "Court of Justice of the European Union. *Case C-634/21, SCHUFA Holding (Scoring)*. Judgment of 7 December 2023.",
+      "kind": "web",
+      "title": "Case C-634/21, SCHUFA Holding (Scoring)",
+      "year": 2023
+    },
+    "cjeu-2025-case-c-203": {
+      "citation": "Court of Justice of the European Union. *Case C-203/22, Dun & Bradstreet Austria*. Judgment of 27 February 2025.",
+      "kind": "web",
+      "title": "Case C-203/22, Dun & Bradstreet Austria",
+      "year": 2025
+    },
+    "cjeu-2026-case-c-250": {
+      "citation": "Court of Justice of the European Union. *Case C-250/25, Like Company v Google Ireland*. Opinion of the Advocate General, 3 November 2026.",
+      "kind": "web",
+      "title": "Case C-250/25, Like Company v Google Ireland",
+      "year": 2026
+    },
+    "cloud-security-alliance-2026-ai-controls-matrix": {
+      "citation": "Cloud Security Alliance. *AI Controls Matrix*, version 1.1. 2026.",
+      "kind": "web",
+      "title": "AI Controls Matrix",
+      "year": 2026
+    },
+    "cloud-security-alliance-cloud-controls-matrix": {
+      "citation": "Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative Questionnaire (CAIQ)*.",
+      "kind": "web",
+      "title": "Cloud Controls Matrix (CCM)"
+    },
+    "cooper-2017-winning-new-products": {
+      "citation": "Cooper, R. G. *Winning at New Products: Creating Value Through Innovation*. Basic Books, 5th edition, 2017.",
+      "kind": "book",
+      "title": "Winning at New Products: Creating Value Through Innovation",
+      "year": 2017
+    },
+    "council-of-europe-2024-framework-convention-artificial": {
+      "citation": "Council of Europe. *Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law* (CETS No. 225). 2024.",
+      "kind": "framework",
+      "title": "Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+      "year": 2024
+    },
+    "crtbc-2024-moffatt-v-air": {
+      "citation": "Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.",
+      "kind": "web",
+      "title": "Moffatt v. Air Canada",
+      "year": 2024
+    },
+    "ctad-2023-cncf-platforms-white": {
+      "citation": "CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation, 2023.",
+      "kind": "web",
+      "title": "CNCF Platforms White Paper",
+      "year": 2023
+    },
+    "ctad-2023-platform-engineering-maturity": {
+      "citation": "CNCF TAG App Delivery. *Platform Engineering Maturity Model*. Cloud Native Computing Foundation, 2023.",
+      "kind": "framework",
+      "title": "Platform Engineering Maturity Model",
+      "year": 2023
+    },
+    "cunningham-1992-wycash-portfolio-management": {
+      "citation": "Cunningham, W. \"The WyCash Portfolio Management System\". *OOPSLA '92 Experience Report*, 1992.",
+      "kind": "article",
+      "title": "The WyCash Portfolio Management System",
+      "year": 1992
+    },
+    "cyclonedx-machine-learning-bill": {
+      "citation": "CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and later.",
+      "kind": "web",
+      "title": "Machine Learning Bill of Materials (ML-BOM)"
+    },
+    "dahlquist-2022-principles-finance": {
+      "citation": "Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.",
+      "kind": "web",
+      "title": "Principles of Finance",
+      "year": 2022
+    },
+    "dama-international-2017-dama-dmbok-data": {
+      "citation": "DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd edition, 2017.",
+      "kind": "web",
+      "title": "DAMA-DMBOK: Data Management Body of Knowledge",
+      "year": 2017
+    },
+    "davenport-2023-all-ai-how": {
+      "citation": "Davenport, T. H. and Mittal, N. *All-in on AI: How Smart Companies Win Big with Artificial Intelligence*. Harvard Business Review Press, 2023.",
+      "kind": "book",
+      "title": "All-in on AI: How Smart Companies Win Big with Artificial Intelligence",
+      "year": 2023
+    },
+    "dehghani-2022-data-mesh-delivering": {
+      "citation": "Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.",
+      "kind": "book",
+      "title": "Data Mesh: Delivering Data-Driven Value at Scale",
+      "year": 2022
+    },
+    "dell-acqua-2023-navigating-jagged-technological": {
+      "citation": "Dell'Acqua, F. et al. \"Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality\". *Organization Science*, 37(2), 2026; first published as a Harvard Business School working paper, 2023.",
+      "kind": "article",
+      "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+      "year": 2023
+    },
+    "department-for-science-2024-frontier-ai-safety": {
+      "citation": "Department for Science, Innovation and Technology. *Frontier AI Safety Commitments, AI Seoul Summit 2024*. May 2024.",
+      "kind": "web",
+      "title": "Frontier AI Safety Commitments, AI Seoul Summit 2024",
+      "year": 2024
+    },
+    "dora-2025-dora-ai-capabilities": {
+      "aliases": [
+        "*AI Capabilities Model*"
+      ],
+      "citation": "DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.",
+      "kind": "report",
+      "title": "DORA AI Capabilities Model",
+      "year": 2025
+    },
+    "dora-2025-state-ai-assisted": {
+      "citation": "DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.",
+      "kind": "web",
+      "title": "State of AI-assisted Software Development",
+      "year": 2025
+    },
+    "edpb-2020-guidelines-05-2020": {
+      "citation": "European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*. 2020.",
+      "kind": "guideline",
+      "title": "Guidelines 05/2020 on Consent under Regulation 2016/679",
+      "year": 2020
+    },
+    "edpb-2024-opinion-28-2024": {
+      "citation": "European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models*. December 2024.",
+      "kind": "guideline",
+      "title": "Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models",
+      "year": 2024
+    },
+    "eitel-porter-2025-governing-machine-how": {
+      "citation": "Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the Risks of AI and Unlock Its True Potential*. Bloomsbury, 2025.",
+      "kind": "web",
+      "title": "Governing the Machine: How to Navigate the Risks of AI and Unlock Its True Potential",
+      "year": 2025
+    },
+    "eloundou-2023-gpts-are-gpts": {
+      "aliases": [
+        "\"GPTs are GPTs\""
+      ],
+      "citation": "Eloundou, T., Manning, S., Mishkin, P. and Rock, D. \"GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models\". arXiv:2303.10130, 2023.",
+      "kind": "article",
+      "title": "GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models",
+      "year": 2023
+    },
+    "en-18286": {
+      "citation": "EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory Purposes*. CEN and CENELEC.",
+      "edition": "2026",
+      "kind": "standard",
+      "label": "EN 18286:2026",
+      "title": "Artificial Intelligence — Quality Management System for EU AI Act Regulatory Purposes",
+      "year": 2026
+    },
+    "etsi-en-304-223": {
+      "citation": "ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. 2025.",
+      "kind": "standard",
+      "label": "ETSI EN 304 223",
+      "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems",
+      "year": 2025
+    },
+    "eu-directive-2019-790": {
+      "citation": "Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*. 2019.",
+      "kind": "law",
+      "label": "Directive (EU) 2019/790",
+      "title": "Directive on Copyright and Related Rights in the Digital Single Market",
+      "year": 2019
+    },
+    "eu-directive-2019-882": {
+      "citation": "Directive (EU) 2019/882 on the accessibility requirements for products and services (European Accessibility Act).",
+      "kind": "law",
+      "label": "Directive (EU) 2019/882",
+      "year": 2019
+    },
+    "eu-directive-2022-2555": {
+      "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
+      "kind": "law",
+      "label": "Directive (EU) 2022/2555",
+      "year": 2022
+    },
+    "eu-directive-2024-2853": {
+      "citation": "Directive (EU) 2024/2853 on liability for defective products. 2024.",
+      "kind": "law",
+      "label": "Directive (EU) 2024/2853",
+      "year": 2024
+    },
+    "eu-regulation-2016-679": {
+      "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
+      "kind": "law",
+      "label": "Regulation (EU) 2016/679",
+      "year": 2016
+    },
+    "eu-regulation-2022-2554": {
+      "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
+      "kind": "law",
+      "label": "Regulation (EU) 2022/2554",
+      "year": 2022
+    },
+    "eu-regulation-2023-2854": {
+      "citation": "Regulation (EU) 2023/2854. *Data Act*. 2023.",
+      "kind": "law",
+      "label": "Regulation (EU) 2023/2854",
+      "title": "Data Act",
+      "year": 2023
+    },
+    "eu-regulation-2024-1689": {
+      "aliases": [
+        "EU AI Act",
+        "Artificial Intelligence Act",
+        "Regulation (EU) 2024/1689"
+      ],
+      "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
+      "kind": "law",
+      "label": "AI Act",
+      "status": "current",
+      "year": 2026
+    },
+    "eu-regulation-2024-2847": {
+      "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
+      "kind": "law",
+      "label": "Regulation (EU) 2024/2847",
+      "year": 2024
+    },
+    "european-commission-2025-general-purpose-ai": {
+      "citation": "European Commission. *The General-Purpose AI Code of Practice*. July 2025.",
+      "kind": "guideline",
+      "title": "The General-Purpose AI Code of Practice",
+      "year": 2025
+    },
+    "european-commission-2025-guidelines-definition-artificial": {
+      "aliases": [
+        "guidelines on the definition"
+      ],
+      "citation": "European Commission. *Guidelines on the Definition of an Artificial Intelligence System Established by Regulation (EU) 2024/1689 (AI Act)*. February 2025.",
+      "kind": "guideline",
+      "title": "Guidelines on the Definition of an Artificial Intelligence System Established by Regulation (EU) 2024/1689 (AI Act)",
+      "year": 2025
+    },
+    "european-commission-2025-guidelines-scope-obligations": {
+      "citation": "European Commission. *Guidelines on the Scope of the Obligations for General-Purpose AI Models*. July 2025.",
+      "kind": "guideline",
+      "title": "Guidelines on the Scope of the Obligations for General-Purpose AI Models",
+      "year": 2025
+    },
+    "european-commission-2026-ai-literacy-questions": {
+      "citation": "European Commission. *AI Literacy: Questions and Answers*. Consulted December 2026.",
+      "kind": "web",
+      "title": "AI Literacy: Questions and Answers",
+      "year": 2026
+    },
+    "european-commission-2026-code-practice-transparency": {
+      "citation": "European Commission. *Code of Practice on Transparency of AI-Generated Content*. June 2026.",
+      "kind": "guideline",
+      "title": "Code of Practice on Transparency of AI-Generated Content",
+      "year": 2026
+    },
+    "european-commission-2026-draft-guidelines-classification": {
+      "citation": "European Commission. *Draft Guidelines on the Classification of High-Risk AI Systems*. May 2026.",
+      "kind": "guideline",
+      "title": "Draft Guidelines on the Classification of High-Risk AI Systems",
+      "year": 2026
+    },
+    "european-commission-2026-guidelines-transparency-obligations": {
+      "citation": "European Commission. *Guidelines on the Transparency Obligations under Article 50 of the AI Act*. C(2026) 5054 final, July 2026.",
+      "kind": "guideline",
+      "title": "Guidelines on the Transparency Obligations under Article 50 of the AI Act",
+      "year": 2026
+    },
+    "european-commission-2026-implementing-decision-eu": {
+      "citation": "European Commission. *Implementing Decision (EU) 2026/2274* on the harmonised standard for quality management systems under the AI Act, 2026.",
+      "kind": "web",
+      "title": "Implementing Decision (EU) 2026/2274",
+      "year": 2026
+    },
+    "european-commission-2026-proposal-cloud-ai": {
+      "citation": "European Commission. *Proposal for a Cloud and AI Development Act*, COM(2026) 502. 3 June 2026.",
+      "kind": "law",
+      "title": "Proposal for a Cloud and AI Development Act",
+      "year": 2026
+    },
+    "european-union-2002-directive-2002-14": {
+      "citation": "European Union. *Directive 2002/14/EC Establishing a General Framework for Informing and Consulting Employees in the European Community*. 2002.",
+      "kind": "framework",
+      "title": "Directive 2002/14/EC Establishing a General Framework for Informing and Consulting Employees in the European Community",
+      "year": 2002
+    },
+    "federal-reserve-2026-revised-guidance-model": {
+      "citation": "Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April 2026.",
+      "kind": "framework",
+      "title": "Revised Guidance on Model Risk Management",
+      "year": 2026
+    },
+    "fido-alliance-2026-fido-alliance-develop": {
+      "citation": "FIDO Alliance. \"FIDO Alliance to Develop Standards for Trusted AI Agent Interactions\". 28 April 2026.",
+      "kind": "article",
+      "title": "FIDO Alliance to Develop Standards for Trusted AI Agent Interactions",
+      "year": 2026
+    },
+    "finops-foundation-2026-ai-finops-overview": {
+      "citation": "FinOps Foundation. *AI FinOps Overview: Managing AI Cost and Usage*. Updated December 2026.",
+      "kind": "web",
+      "title": "AI FinOps Overview: Managing AI Cost and Usage",
+      "year": 2026
+    },
+    "finops-foundation-2026-managing-ai-token": {
+      "citation": "FinOps Foundation. *Managing AI Token Costs from Direct Model Provider APIs*. Updated October 2026.",
+      "kind": "framework",
+      "title": "Managing AI Token Costs from Direct Model Provider APIs",
+      "year": 2026
+    },
+    "finops-foundation-finops-ai": {
+      "citation": "FinOps Foundation. *FinOps for AI*. FinOps Foundation working group material.",
+      "kind": "web",
+      "title": "FinOps for AI"
+    },
+    "fleck-2026-governing-ai-agents": {
+      "citation": "Fleck, A. \"Governing AI agents at scale: Lessons from our journey at Microsoft\". Microsoft Inside Track, 2026.",
+      "kind": "article",
+      "title": "Governing AI agents at scale: Lessons from our journey at Microsoft",
+      "year": 2026
+    },
+    "ford-2022-building-evolutionary-architectures": {
+      "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
+      "kind": "book",
+      "title": "Building Evolutionary Architectures",
+      "year": 2022
+    },
+    "forsgren-2018-accelerate-science-lean": {
+      "citation": "Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.",
+      "kind": "book",
+      "title": "Accelerate: The Science of Lean Software and DevOps",
+      "year": 2018
+    },
+    "forsgren-2021-space-developer-productivity": {
+      "citation": "Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. \"The SPACE of Developer Productivity\". *ACM Queue*, 19(1), 2021.",
+      "kind": "article",
+      "title": "The SPACE of Developer Productivity",
+      "year": 2021
+    },
+    "fournier-2024-platform-engineering-technical": {
+      "citation": "Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly Media, 2024.",
+      "kind": "book",
+      "title": "Platform Engineering: A Guide for Technical, Product, and People Leaders",
+      "year": 2024
+    },
+    "freund-2014-measuring-managing-information": {
+      "citation": "Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*. Butterworth-Heinemann, 2014.",
+      "kind": "web",
+      "title": "Measuring and Managing Information Risk: A FAIR Approach",
+      "year": 2014
+    },
+    "frontier-safety-policies": {
+      "citation": "Frontier safety policies, from the developers' websites: Amazon Frontier Model Safety Framework, Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta Frontier AI Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness Framework, xAI Risk Management Framework.",
+      "kind": "documentation"
+    },
+    "gebru-2021-datasheets-datasets": {
+      "citation": "Gebru, T. et al. \"Datasheets for Datasets\". *Communications of the ACM*, 64(12), 2021.",
+      "kind": "article",
+      "title": "Datasheets for Datasets",
+      "year": 2021
+    },
+    "google-cloud-well-architected-framework": {
+      "citation": "Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.",
+      "kind": "framework",
+      "title": "Well-Architected Framework: AI and ML Perspective"
+    },
+    "green-2022-flaws-policies-requiring": {
+      "citation": "Green, B. \"The Flaws of Policies Requiring Human Oversight of Government Algorithms\". *Computer Law & Security Review*, 2022.",
+      "kind": "article",
+      "title": "The Flaws of Policies Requiring Human Oversight of Government Algorithms",
+      "year": 2022
+    },
+    "hammer-1990-reengineering-work-don": {
+      "citation": "Hammer, M. \"Reengineering Work: Don't Automate, Obliterate\". *Harvard Business Review*, July–August 1990.",
+      "kind": "article",
+      "title": "Reengineering Work: Don't Automate, Obliterate",
+      "year": 1990
+    },
+    "hiatt-2006-adkar-model-change": {
+      "citation": "Hiatt, J. *ADKAR: A Model for Change in Business, Government and Our Community*. Prosci, 2006.",
+      "kind": "framework",
+      "title": "ADKAR: A Model for Change in Business, Government and Our Community",
+      "year": 2006
+    },
+    "hohpe-2020-software-architect-elevator": {
+      "citation": "Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.",
+      "kind": "book",
+      "title": "The Software Architect Elevator",
+      "year": 2020
+    },
+    "hohpe-2024-platform-strategy-innovation": {
+      "citation": "Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.",
+      "kind": "web",
+      "title": "Platform Strategy: Innovation Through Harmonization",
+      "year": 2024
+    },
+    "humlum-2025-still-waters-rapid": {
+      "citation": "Humlum, A. and Vestergaard, E. *Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI*. NBER Working Paper 33777, 2025.",
+      "kind": "web",
+      "title": "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI",
+      "year": 2025
+    },
+    "huyen-2025-ai-engineering-building": {
+      "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "AI Engineering: Building Applications with Foundation Models",
+      "year": 2025
+    },
+    "iansiti-2020-competing-age-ai": {
+      "aliases": [
+        "*Competing in the Age of AI*"
+      ],
+      "citation": "Iansiti, M. and Lakhani, K. R. *Competing in the Age of AI*. Harvard Business Review Press, 2020.",
+      "kind": "book",
+      "title": "Competing in the Age of AI",
+      "year": 2020
+    },
+    "iavf-2024-model-ai-governance": {
+      "citation": "IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.",
+      "kind": "framework",
+      "title": "Model AI Governance Framework for Generative AI",
+      "year": 2024
+    },
+    "iia-2020-iia-s-three": {
+      "citation": "Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of Defense*. 2020.",
+      "kind": "framework",
+      "title": "The IIA's Three Lines Model: An Update of the Three Lines of Defense",
+      "year": 2020
+    },
+    "iiba-2015-business-analysis-body": {
+      "citation": "International Institute of Business Analysis. *A Guide to the Business Analysis Body of Knowledge (BABOK Guide)*, version 3. 2015.",
+      "kind": "web",
+      "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide)",
+      "year": 2015
+    },
+    "imda-2026-model-ai-governance": {
+      "aliases": [
+        "*Model AI Governance Framework for Agentic AI*"
+      ],
+      "citation": "Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic AI*. January 2026, version 1.5 of May 2026.",
+      "kind": "framework",
+      "label": "Model AI Governance Framework for Agentic AI",
+      "title": "Model AI Governance Framework for Agentic AI",
+      "year": 2026
+    },
+    "isaca-2018-cobit-2019-framework": {
+      "citation": "ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.",
+      "kind": "framework",
+      "title": "COBIT 2019 Framework: Governance and Management Objectives",
+      "year": 2018
+    },
+    "isaca-2024-artificial-intelligence-audit": {
+      "citation": "ISACA. *Artificial Intelligence Audit Toolkit*. 2024.",
+      "kind": "web",
+      "title": "Artificial Intelligence Audit Toolkit",
+      "year": 2024
+    },
+    "iso-22301": {
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "edition": "2019",
+      "kind": "standard",
+      "label": "ISO 22301:2019",
+      "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
+      "year": 2019
+    },
+    "iso-22361": {
+      "citation": "ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO 22361:2022",
+      "title": "Security and Resilience — Crisis Management — Guidelines",
+      "year": 2022
+    },
+    "iso-31000": {
+      "citation": "ISO 31000:2018. *Risk Management — Guidelines*.",
+      "edition": "2018",
+      "kind": "standard",
+      "label": "ISO 31000:2018",
+      "title": "Risk Management — Guidelines",
+      "year": 2018
+    },
+    "iso-iec-22989": {
+      "citation": "ISO/IEC 22989:2022. *Information technology — Artificial intelligence — Artificial intelligence concepts and terminology*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 22989:2022",
+      "title": "Information technology — Artificial intelligence — Artificial intelligence concepts and terminology",
+      "year": 2022
+    },
+    "iso-iec-23894": {
+      "citation": "ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk Management*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 23894:2023",
+      "title": "Information Technology — Artificial Intelligence — Guidance on Risk Management",
+      "year": 2023
+    },
+    "iso-iec-27001": {
+      "aliases": [
+        "ISO/IEC 27001"
+      ],
+      "citation": "ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 27001:2022",
+      "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
+      "year": 2022
+    },
+    "iso-iec-27002": {
+      "citation": "ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 27002:2022",
+      "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Controls",
+      "year": 2022
+    },
+    "iso-iec-27005": {
+      "citation": "ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 27005:2022",
+      "title": "Guidance on Managing Information Security Risks",
+      "year": 2022
+    },
+    "iso-iec-27036-series": {
+      "citation": "ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.",
+      "kind": "standard",
+      "label": "ISO/IEC 27036 series",
+      "title": "Cybersecurity — Supplier Relationships"
+    },
+    "iso-iec-27701": {
+      "citation": "ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC 27701:2025",
+      "title": "Privacy Information Management Systems — Requirements and Guidance",
+      "year": 2025
+    },
+    "iso-iec-38500": {
+      "citation": "ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.",
+      "edition": "2024",
+      "kind": "standard",
+      "label": "ISO/IEC 38500:2024",
+      "title": "Information Technology — Governance of IT for the Organization",
+      "year": 2024
+    },
+    "iso-iec-38507": {
+      "citation": "ISO/IEC 38507:2022. *Information technology — Governance of IT — Governance implications of the use of artificial intelligence by organizations*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 38507:2022",
+      "title": "Information technology — Governance of IT — Governance implications of the use of artificial intelligence by organizations",
+      "year": 2022
+    },
+    "iso-iec-42001": {
+      "citation": "ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 42001:2023",
+      "title": "Information Technology — Artificial Intelligence — Management System",
+      "year": 2023
+    },
+    "iso-iec-42005": {
+      "citation": "ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact Assessment*.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC 42005:2025",
+      "title": "Information Technology — Artificial Intelligence — AI System Impact Assessment",
+      "year": 2025
+    },
+    "iso-iec-42006": {
+      "citation": "ISO/IEC 42006:2025. *Requirements for Bodies Providing Audit and Certification of Artificial Intelligence Management Systems*. 2025.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC 42006:2025",
+      "title": "Requirements for Bodies Providing Audit and Certification of Artificial Intelligence Management Systems",
+      "year": 2025
+    },
+    "iso-iec-5259-series": {
+      "citation": "ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning (ML)*, Parts 1 to 5. 2024 and 2025.",
+      "kind": "standard",
+      "label": "ISO/IEC 5259 series",
+      "title": "Artificial intelligence — Data quality for analytics and machine learning (ML)",
+      "year": 2025
+    },
+    "iso-iec-5338": {
+      "citation": "ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle processes*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 5338:2023",
+      "title": "Information technology — Artificial intelligence — AI system life cycle processes",
+      "year": 2023
+    },
+    "iso-iec-tr-24028": {
+      "citation": "ISO/IEC TR 24028:2020. *Information technology — Artificial intelligence — Overview of trustworthiness in artificial intelligence*.",
+      "edition": "2020",
+      "kind": "standard",
+      "label": "ISO/IEC TR 24028:2020",
+      "title": "Information technology — Artificial intelligence — Overview of trustworthiness in artificial intelligence",
+      "year": 2020
+    },
+    "iso-iec-ts-12791": {
+      "citation": "ISO/IEC TS 12791:2024. *Information Technology — Artificial Intelligence — Treatment of Unwanted Bias in Classification and Regression Machine Learning Tasks*.",
+      "edition": "2024",
+      "kind": "standard",
+      "label": "ISO/IEC TS 12791:2024",
+      "title": "Information Technology — Artificial Intelligence — Treatment of Unwanted Bias in Classification and Regression Machine Learning Tasks",
+      "year": 2024
+    },
+    "jones-2020-oauth-2-0": {
+      "citation": "Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*. IETF RFC 8693, 2020.",
+      "kind": "web",
+      "title": "OAuth 2.0 Token Exchange",
+      "year": 2020
+    },
+    "jones-2026-how-does-agentic": {
+      "citation": "Jones, A. \"How Does Agentic Commerce Work?\". Agentic AI Foundation, 2026.",
+      "kind": "article",
+      "title": "How Does Agentic Commerce Work?",
+      "year": 2026
+    },
+    "kaplan-1996-balanced-scorecard-translating": {
+      "citation": "Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*. Harvard Business School Press, 1996.",
+      "kind": "book",
+      "title": "The Balanced Scorecard: Translating Strategy into Action",
+      "year": 1996
+    },
+    "kersten-2018-project-product": {
+      "citation": "Kersten, M. *Project to Product*. IT Revolution, 2018.",
+      "kind": "book",
+      "title": "Project to Product",
+      "year": 2018
+    },
+    "kotter-1996-leading-change": {
+      "citation": "Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.",
+      "kind": "book",
+      "title": "Leading Change",
+      "year": 1996
+    },
+    "kotusev-2021-practice-enterprise-architecture": {
+      "citation": "Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment*. SK Publishing, 2nd edition, 2021.",
+      "kind": "book",
+      "title": "The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment",
+      "year": 2021
+    },
+    "lankhorst-2017-enterprise-architecture-work": {
+      "citation": "Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*. Springer, 4th edition, 2017.",
+      "kind": "book",
+      "title": "Enterprise Architecture at Work: Modelling, Communication and Analysis",
+      "year": 2017
+    },
+    "lewis-2020-retrieval-augmented-generation": {
+      "citation": "Lewis, P. et al. \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\". *Advances in Neural Information Processing Systems 33*, 2020.",
+      "kind": "article",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "year": 2020
+    },
+    "liu-2026-agent-skills-wild": {
+      "citation": "Liu, Y. et al. \"Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale\". arXiv 2601.10338, 2026.",
+      "kind": "article",
+      "title": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale",
+      "year": 2026
+    },
+    "lu-2023-responsible-ai-best": {
+      "citation": "Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy AI Systems*. Addison-Wesley, 2023.",
+      "kind": "book",
+      "title": "Responsible AI: Best Practices for Creating Trustworthy AI Systems",
+      "year": 2023
+    },
+    "lyons-2026-arising-out-ai": {
+      "citation": "Lyons, A. \"Arising Out of AI? New AI Exclusions and the Coming Coverage Fights\". *Insurance Journal*, 7 December 2026.",
+      "kind": "article",
+      "title": "Arising Out of AI? New AI Exclusions and the Coming Coverage Fights",
+      "year": 2026
+    },
+    "m": {
+      "citation": "Model services and platforms, from their documentation: Amazon Bedrock, Anthropic API, Cohere, Gemini Enterprise Agent Platform and Google Gemini API, Hugging Face Hub, IBM watsonx.ai, Microsoft Foundry Models, Mistral AI, OpenAI API, Oracle Cloud Infrastructure Generative AI.",
+      "kind": "documentation"
+    },
+    "madr-contributors-markdown-architectural-decision": {
+      "citation": "MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.",
+      "kind": "web",
+      "title": "Markdown Architectural Decision Records (MADR)"
+    },
+    "martin-2013-value-stream-mapping": {
+      "citation": "Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.",
+      "kind": "web",
+      "title": "Value Stream Mapping",
+      "year": 2013
+    },
+    "metr-2025-common-elements-frontier": {
+      "citation": "METR. \"Common Elements of Frontier AI Safety Policies (December 2025 Update)\". 9 December 2025.",
+      "kind": "article",
+      "title": "Common Elements of Frontier AI Safety Policies (December 2025 Update)",
+      "year": 2025
+    },
+    "microsoft-2026-cloud-adoption-framework": {
+      "aliases": [
+        "*Cloud Adoption Framework*"
+      ],
+      "citation": "Microsoft. *Cloud Adoption Framework*: AI strategy guidance. Microsoft Learn, consulted December 2026.",
+      "kind": "documentation",
+      "title": "Cloud Adoption Framework",
+      "year": 2026
+    },
+    "microsoft-2026-implement-zoned-governance": {
+      "citation": "Microsoft. \"Implement a zoned governance strategy\". Microsoft Learn, January 2026.",
+      "kind": "article",
+      "title": "Implement a zoned governance strategy",
+      "year": 2026
+    },
+    "microsoft-2026-overview-microsoft-agent": {
+      "citation": "Microsoft. \"Overview of Microsoft Agent 365\". Microsoft Learn, consulted December 2026.",
+      "kind": "article",
+      "title": "Overview of Microsoft Agent 365",
+      "year": 2026
+    },
+    "microsoft-azure-well-architected": {
+      "citation": "Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.",
+      "kind": "framework",
+      "title": "Azure Well-Architected Framework: AI Workloads on Azure"
+    },
+    "mitchell-2019-model-cards-model": {
+      "citation": "Mitchell, M. et al. \"Model Cards for Model Reporting\". *Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT\\*)*, 2019.",
+      "kind": "article",
+      "title": "Model Cards for Model Reporting",
+      "year": 2019
+    },
+    "model-gateways": {
+      "citation": "Model gateways, from their documentation: Cloudflare AI Gateway, Kong AI Gateway, LiteLLM, OpenRouter, Portkey Gateway, Vercel AI Gateway.",
+      "kind": "documentation"
+    },
+    "mokander-2023-auditing-large-language": {
+      "citation": "Mökander, J., Schuett, J., Kirk, H. R. and Floridi, L. \"Auditing Large Language Models: A Three-Layered Approach\". *AI and Ethics*, 2023.",
+      "kind": "article",
+      "title": "Auditing Large Language Models: A Three-Layered Approach",
+      "year": 2023
+    },
+    "mollick-2024-co-intelligence-living": {
+      "citation": "Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.",
+      "kind": "web",
+      "title": "Co-Intelligence: Living and Working with AI",
+      "year": 2024
+    },
+    "nagji-2012-managing-your-innovation": {
+      "citation": "Nagji, B. and Tuff, G. \"Managing Your Innovation Portfolio\". *Harvard Business Review*, May 2012.",
+      "kind": "article",
+      "title": "Managing Your Innovation Portfolio",
+      "year": 2012
+    },
+    "narayanan-2024-ai-snake-oil": {
+      "citation": "Narayanan, A. and Kapoor, S. *AI Snake Oil: What Artificial Intelligence Can Do, What It Can't, and How to Tell the Difference*. Princeton University Press, 2024.",
+      "kind": "book",
+      "title": "AI Snake Oil: What Artificial Intelligence Can Do, What It Can't, and How to Tell the Difference",
+      "year": 2024
+    },
+    "nist-2023-artificial-intelligence-risk": {
+      "aliases": [
+        "NIST's AI Risk Management Framework",
+        "AI RMF 1.0"
+      ],
+      "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023.",
+      "kind": "framework",
+      "label": "NIST AI RMF",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "year": 2023
+    },
+    "nist-2024-artificial-intelligence-risk": {
+      "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
+      "kind": "report",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+      "year": 2024
+    },
+    "nist-2024-measurement-information-security": {
+      "citation": "National Institute of Standards and Technology. *Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures*. NIST SP 800-55 Volume 1, 2024.",
+      "kind": "report",
+      "title": "Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures",
+      "year": 2024
+    },
+    "nist-2025-cybersecurity-framework-profile": {
+      "citation": "National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.",
+      "kind": "report",
+      "title": "Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)",
+      "year": 2025
+    },
+    "nist-2026-accelerating-adoption-software": {
+      "citation": "National Institute of Standards and Technology, NCCoE. *Accelerating the Adoption of Software and AI Agent Identity and Authorization*. Concept paper, February 2026.",
+      "kind": "web",
+      "title": "Accelerating the Adoption of Software and AI Agent Identity and Authorization",
+      "year": 2026
+    },
+    "nist-2026-nist-privacy-framework": {
+      "citation": "National Institute of Standards and Technology. *NIST Privacy Framework*, version 1.1. 2026.",
+      "kind": "framework",
+      "title": "NIST Privacy Framework",
+      "year": 2026
+    },
+    "nist-2026-si-rmf-2": {
+      "citation": "National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public draft, December 2026.",
+      "kind": "report",
+      "title": "SI RMF 2.0",
+      "year": 2026
+    },
+    "nygard-2011-documenting-architecture-decisions": {
+      "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
+      "kind": "article",
+      "title": "Documenting Architecture Decisions",
+      "year": 2011
+    },
+    "nygard-2018-release-it-design": {
+      "citation": "Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd edition, 2018.",
+      "kind": "book",
+      "title": "Release It! Design and Deploy Production-Ready Software",
+      "year": 2018
+    },
+    "object-management-group-business-motivation-model": {
+      "citation": "Object Management Group. *Business Motivation Model (BMM)*.",
+      "kind": "framework",
+      "title": "Business Motivation Model (BMM)"
+    },
+    "object-management-group-business-process-model": {
+      "citation": "Object Management Group. *Business Process Model and Notation (BPMN)*.",
+      "kind": "framework",
+      "title": "Business Process Model and Notation (BPMN)"
+    },
+    "object-management-group-decision-model-notation": {
+      "citation": "Object Management Group. *Decision Model and Notation (DMN)*.",
+      "kind": "framework",
+      "title": "Decision Model and Notation (DMN)"
+    },
+    "oecd-2022-oecd-framework-classification": {
+      "citation": "OECD. *OECD Framework for the Classification of AI Systems*. OECD Digital Economy Papers, No. 323, 2022.",
+      "kind": "framework",
+      "title": "OECD Framework for the Classification of AI Systems",
+      "year": 2022
+    },
+    "oecd-2024-recommendation-council-artificial": {
+      "aliases": [
+        "OECD"
+      ],
+      "citation": "OECD. *Recommendation of the Council on Artificial Intelligence* (OECD AI Principles). 2019, updated 2024.",
+      "kind": "guideline",
+      "label": "OECD AI Principles",
+      "title": "Recommendation of the Council on Artificial Intelligence",
+      "year": 2024
+    },
+    "ogsp-2025-owasp-top-10": {
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
+      "kind": "web",
+      "title": "OWASP Top 10 for Agentic Applications for 2026",
+      "year": 2025
+    },
+    "ogsp-2026-owasp-top-10": {
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
+      "kind": "web",
+      "title": "OWASP Top 10 for LLM Applications 2026",
+      "year": 2026
+    },
+    "open-weight-model-families": {
+      "citation": "Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss (OpenAI), Llama (Meta), Mistral (Mistral AI), Qwen (Alibaba Cloud).",
+      "kind": "documentation"
+    },
+    "opentelemetry-semantic-conventions-generative": {
+      "citation": "OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing Foundation, in development.",
+      "kind": "web",
+      "title": "Semantic Conventions for Generative AI Systems"
+    },
+    "osterwalder-2010-business-model-generation": {
+      "citation": "Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.",
+      "kind": "book",
+      "title": "Business Model Generation",
+      "year": 2010
+    },
+    "owasp-foundation-2025-agentic-ai-threats": {
+      "citation": "OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.",
+      "kind": "web",
+      "title": "Agentic AI: Threats and Mitigations",
+      "year": 2025
+    },
+    "owasp-foundation-2026-citizen-development-top": {
+      "citation": "OWASP Foundation. *Citizen Development Top 10*. Consulted December 2026.",
+      "kind": "web",
+      "title": "Citizen Development Top 10",
+      "year": 2026
+    },
+    "owasp-foundation-owasp-ai-exchange": {
+      "citation": "OWASP Foundation. *OWASP AI Exchange*. Current edition.",
+      "kind": "web",
+      "title": "OWASP AI Exchange"
+    },
+    "parasuraman-2000-model-types-levels": {
+      "citation": "Parasuraman, R., Sheridan, T. B. and Wickens, C. D. \"A Model for Types and Levels of Human Interaction with Automation\". *IEEE Transactions on Systems, Man, and Cybernetics, Part A*, 30(3), 2000.",
+      "kind": "article",
+      "title": "A Model for Types and Levels of Human Interaction with Automation",
+      "year": 2000
+    },
+    "public-buyers-community-2025-eu-model-contractual": {
+      "citation": "Public Buyers Community. *EU Model Contractual Clauses for the Procurement of AI*, updated version. 2025.",
+      "kind": "framework",
+      "title": "EU Model Contractual Clauses for the Procurement of AI",
+      "year": 2025
+    },
+    "raji-2020-closing-ai-accountability": {
+      "citation": "Raji, I. D. et al. \"Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing\". *FAT\\* '20*, 2020.",
+      "kind": "article",
+      "title": "Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing",
+      "year": 2020
+    },
+    "raji-2022-fallacy-ai-functionality": {
+      "citation": "Raji, I. D., Kumar, I. E., Horowitz, A. and Selbst, A. D. \"The Fallacy of AI Functionality\". *ACM Conference on Fairness, Accountability, and Transparency (FAccT)*, 2022.",
+      "kind": "article",
+      "title": "The Fallacy of AI Functionality",
+      "year": 2022
+    },
+    "reinertsen-2009-principles-product-development": {
+      "citation": "Reinertsen, D. G. *The Principles of Product Development Flow: Second Generation Lean Product Development*. Celeritas Publishing, 2009.",
+      "kind": "book",
+      "title": "The Principles of Product Development Flow: Second Generation Lean Product Development",
+      "year": 2009
+    },
+    "reis-2022-fundamentals-data-engineering": {
+      "citation": "Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.",
+      "kind": "book",
+      "title": "Fundamentals of Data Engineering",
+      "year": 2022
+    },
+    "republic-of-korea-2026-framework-act-development": {
+      "citation": "Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment of Trust* (AI Basic Act), in force since January 2026.",
+      "kind": "framework",
+      "title": "Framework Act on the Development of Artificial Intelligence and Establishment of Trust",
+      "year": 2026
+    },
+    "rosenthal-2020-chaos-engineering-system": {
+      "citation": "Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O'Reilly Media, 2020.",
+      "kind": "book",
+      "title": "Chaos Engineering: System Resiliency in Practice",
+      "year": 2020
+    },
+    "ross-2006-enterprise-architecture-as": {
+      "citation": "Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard Business School Press, 2006.",
+      "kind": "book",
+      "title": "Enterprise Architecture as Strategy",
+      "year": 2006
+    },
+    "rumelt-2011-good-strategy-bad": {
+      "aliases": [
+        "Richard Rumelt's"
+      ],
+      "citation": "Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business, 2011.",
+      "kind": "web",
+      "title": "Good Strategy/Bad Strategy: The Difference and Why It Matters",
+      "year": 2011
+    },
+    "sculley-2015-hidden-technical-debt": {
+      "citation": "Sculley, D. et al. \"Hidden Technical Debt in Machine Learning Systems\". *Advances in Neural Information Processing Systems* 28, 2015.",
+      "kind": "article",
+      "title": "Hidden Technical Debt in Machine Learning Systems",
+      "year": 2015
+    },
+    "sihca-2026-artificial-intelligence-index": {
+      "aliases": [
+        "*AI Index Report 2026*"
+      ],
+      "citation": "Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.",
+      "kind": "report",
+      "label": "AI Index Report 2026",
+      "title": "Artificial Intelligence Index Report 2026",
+      "year": 2026
+    },
+    "skelton-2025-team-topologies-organizing": {
+      "citation": "Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*, 2nd ed. IT Revolution, 2025.",
+      "kind": "book",
+      "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
+      "year": 2025
+    },
+    "slattery-2024-ai-risk-repository": {
+      "citation": "Slattery, P. et al. *The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy of Risks from Artificial Intelligence*. MIT, 2024.",
+      "kind": "web",
+      "title": "The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy of Risks from Artificial Intelligence",
+      "year": 2024
+    },
+    "state-of-california-2026-transparency-frontier-artificial": {
+      "citation": "State of California. *Transparency in Frontier Artificial Intelligence Act* (SB 53). Signed 29 September 2025, in force 1 January 2026.",
+      "kind": "law",
+      "title": "Transparency in Frontier Artificial Intelligence Act",
+      "year": 2026
+    },
+    "state-of-colorado-2026-senate-bill-26": {
+      "citation": "State of Colorado. *Senate Bill 26-189*, 2026, replacing *Senate Bill 24-205*.",
+      "kind": "web",
+      "title": "Senate Bill 26-189",
+      "year": 2026
+    },
+    "staw-1976-knee-deep-big": {
+      "citation": "Staw, B. M. \"Knee-Deep in the Big Muddy: A Study of Escalating Commitment to a Chosen Course of Action\". *Organizational Behavior and Human Performance*, 16(1), 1976.",
+      "kind": "article",
+      "title": "Knee-Deep in the Big Muddy: A Study of Escalating Commitment to a Chosen Course of Action",
+      "year": 1976
+    },
+    "storment-2023-cloud-finops": {
+      "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
+      "kind": "book",
+      "title": "Cloud FinOps",
+      "year": 2023
+    },
+    "strathern-1997-improving-ratings-audit": {
+      "citation": "Strathern, M. \"'Improving Ratings': Audit in the British University System\". *European Review*, 5(3), 1997.",
+      "kind": "article",
+      "title": "'Improving Ratings': Audit in the British University System",
+      "year": 1997
+    },
+    "strengholt-2023-data-management-scale": {
+      "citation": "Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.",
+      "kind": "book",
+      "title": "Data Management at Scale",
+      "year": 2023
+    },
+    "the-mitre-corporation-2023-mitre-ai-maturity": {
+      "aliases": [
+        "MITRE AI Maturity Model"
+      ],
+      "citation": "The MITRE Corporation. *The MITRE AI Maturity Model and Organizational Assessment Tool Guide*. 2023.",
+      "kind": "framework",
+      "title": "The MITRE AI Maturity Model and Organizational Assessment Tool Guide",
+      "year": 2023
+    },
+    "the-open-group-2022-togaf-standard-10th": {
+      "citation": "The Open Group. *The TOGAF Standard, 10th Edition*. 2022.",
+      "kind": "framework",
+      "title": "The TOGAF Standard, 10th Edition",
+      "year": 2022
+    },
+    "the-open-group-togaf-business-capabilities": {
+      "citation": "The Open Group. *TOGAF Series Guide: Business Capabilities*. The TOGAF Standard, 10th Edition.",
+      "kind": "web",
+      "title": "TOGAF Series Guide: Business Capabilities"
+    },
+    "the-open-group-togaf-business-capability": {
+      "citation": "The Open Group. *TOGAF Series Guide to Business Capability Planning*. The TOGAF Standard, 10th Edition.",
+      "kind": "web",
+      "title": "TOGAF Series Guide to Business Capability Planning"
+    },
+    "tiia-2024-artificial-intelligence-auditing": {
+      "citation": "The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated September 2024.",
+      "kind": "framework",
+      "title": "Artificial Intelligence Auditing Framework",
+      "year": 2024
+    },
+    "tranquillin-2023-architecting-data-machine": {
+      "citation": "Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly Media, 2023.",
+      "kind": "book",
+      "title": "Architecting Data and Machine Learning Platforms",
+      "year": 2023
+    },
+    "uds-2025-code-practice-cyber": {
+      "citation": "UK Department for Science, Innovation and Technology. *Code of Practice for the Cyber Security of AI*. 2025.",
+      "kind": "guideline",
+      "title": "Code of Practice for the Cyber Security of AI",
+      "year": 2025
+    },
+    "unesco-2021-recommendation-ethics-artificial": {
+      "citation": "UNESCO. *Recommendation on the Ethics of Artificial Intelligence*. 2021.",
+      "kind": "web",
+      "title": "Recommendation on the Ethics of Artificial Intelligence",
+      "year": 2021
+    },
+    "usec-2024-sec-charges-two": {
+      "citation": "US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making False and Misleading Statements about Their Use of Artificial Intelligence*. Press release 2024-36, March 2024.",
+      "kind": "book",
+      "title": "SEC Charges Two Investment Advisers with Making False and Misleading Statements about Their Use of Artificial Intelligence",
+      "year": 2024
+    },
+    "vassilev-2025-adversarial-machine-learning": {
+      "citation": "Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations*. NIST AI 100-2 E2025, 2025.",
+      "kind": "report",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
+      "year": 2025
+    },
+    "vassilev-2026-adversarial-machine-learning": {
+      "citation": "Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations*. NIST SP 2400-102, initial public draft, November 2026.",
+      "kind": "report",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
+      "year": 2026
+    },
+    "w3c-2023-web-content-accessibility": {
+      "citation": "W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.",
+      "kind": "guideline",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "year": 2023
+    },
+    "wardley-wardley-maps": {
+      "citation": "Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.",
+      "kind": "web",
+      "title": "Wardley Maps"
+    },
+    "weill-2024-building-enterprise-ai": {
+      "aliases": [
+        "MIT CISR briefing of 2024"
+      ],
+      "citation": "Weill, P., Woerner, S. L. and Sebastian, I. M. \"Building Enterprise AI Maturity\". MIT CISR Research Briefing, Vol. XXIV, No. 12, December 2024.",
+      "kind": "report",
+      "title": "Building Enterprise AI Maturity",
+      "year": 2024
+    },
+    "woerner-2025-grow-enterprise-ai": {
+      "aliases": [
+        "update in 2025"
+      ],
+      "citation": "Woerner, S. L., Sebastian, I. M., Weill, P. and Káganer, E. \"Grow Enterprise AI Maturity for Bottom-Line Impact\". MIT CISR Research Briefing, 2025.",
+      "kind": "report",
+      "title": "Grow Enterprise AI Maturity for Bottom-Line Impact",
+      "year": 2025
+    },
+    "zinkevich-rules-machine-learning": {
+      "citation": "Zinkevich, M. *Rules of Machine Learning: Best Practices for ML Engineering*. Google for Developers.",
+      "kind": "web",
+      "title": "Rules of Machine Learning: Best Practices for ML Engineering"
+    }
+  },
+  "terms": {
+    "a2a-acronym": {
+      "definition": "Agent2Agent Protocol",
+      "source": "book:AIG:19.4.3",
+      "term": "A2A"
+    },
+    "acceptance-of-risk": {
+      "definition": "A recorded decision by an authorized person to carry a residual risk, with conditions and an end date.",
+      "source": "book:AIG:13.5.3",
+      "term": "Acceptance (of risk)"
+    },
+    "adoption": {
+      "definition": "Regular use of an AI function in the work for which it was intended, with a better result than before.",
+      "source": "book:AIG:8.5.4",
+      "term": "Adoption"
+    },
+    "affected-person": {
+      "definition": "Anybody on whom an AI system has an effect, whether that person uses it, knows about it or not.",
+      "source": "book:AIG:13.3.2",
+      "term": "Affected person"
+    },
+    "agent": {
+      "definition": "An AI system that chooses its own steps towards a goal and causes effects through tools.",
+      "source": "book:AIG:1.2.4",
+      "term": "Agent"
+    },
+    "agent-registry": {
+      "definition": "The list of all agents with their owner, identity, mandate, tools and effects, connected with access rights.",
+      "source": "book:AIG:19.2.1",
+      "term": "Agent registry"
+    },
+    "ai-act": {
+      "definition": "Regulation (EU) 2024/1689, the European law on artificial intelligence, as amended in 2026.",
+      "source": "book:AIG:11.1",
+      "term": "AI Act"
+    },
+    "ai-debt": {
+      "definition": "Future effort caused by shortcuts in AI solutions, such as missing test cases or prompts adapted to an old model.",
+      "source": "book:AIG:20.4.2",
+      "term": "AI debt"
+    },
+    "ai-governance-board": {
+      "definition": "The body that takes the few AI decisions which must be made jointly for the whole enterprise.",
+      "source": "book:AIG:9.2.2",
+      "term": "AI governance board"
+    },
+    "ai-hub": {
+      "definition": "A small central team that provides scarce abilities to the domains and does not own their uses.",
+      "source": "book:AIG:3.5.2",
+      "term": "AI hub"
+    },
+    "ai-literacy": {
+      "definition": "The ability of people to use, question and limit AI in their own tasks.",
+      "source": "book:AIG:8.2",
+      "term": "AI literacy"
+    },
+    "ai-management-system": {
+      "definition": "The policies, objectives, processes and reviews with which an organization directs its AI, for example according to ISO/IEC 42001.",
+      "source": "book:AIG:10.1",
+      "term": "AI management system"
+    },
+    "ai-portfolio": {
+      "definition": "The set of all AI uses, managed together according to value, risk, cost and dependencies.",
+      "source": "book:AIG:6.2",
+      "term": "AI portfolio"
+    },
+    "ai-rmf-acronym": {
+      "definition": "Artificial Intelligence Risk Management Framework (NIST)",
+      "source": "book:AIG:13.2.1",
+      "term": "AI RMF"
+    },
+    "ai-system": {
+      "definition": "A machine-based system that infers from its input how to generate outputs such as predictions, content, recommendations or decisions.",
+      "source": "book:AIG:1.2.1",
+      "term": "AI system"
+    },
+    "ambition": {
+      "definition": "How far AI should change a capability: assist, redesign or reinvent.",
+      "source": "book:AIG:2.2.1",
+      "term": "Ambition"
+    },
+    "annex-a": {
+      "definition": "The list of 38 reference controls in ISO/IEC 42001, arranged in nine groups.",
+      "source": "book:AIG:10.3.1",
+      "term": "Annex A"
+    },
+    "annex-iii": {
+      "definition": "The list of areas in the AI Act in which a use can be high-risk, such as employment or credit.",
+      "source": "book:AIG:11.1.3",
+      "term": "Annex III"
+    },
+    "applicability-matrix": {
+      "definition": "A table of rules that leads from facts about a use to duties, dates and controls.",
+      "source": "book:AIG:11.6",
+      "term": "Applicability matrix"
+    },
+    "approval": {
+      "definition": "The consent of a person before a system acts; useful only if refusal is possible and time is available.",
+      "source": "book:AIG:19.3.3",
+      "term": "Approval"
+    },
+    "assurance-case": {
+      "definition": "A structured argument, supported by evidence, that a use is acceptable for a defined purpose and environment.",
+      "source": "book:AIG:21.1",
+      "term": "Assurance case"
+    },
+    "authority-level": {
+      "definition": "One of five levels, from *informs* to *acts alone*, that state how far a system may go in a type of decision.",
+      "source": "book:AIG:7.2.2",
+      "term": "Authority level"
+    },
+    "automated-decision": {
+      "definition": "A decision without meaningful human involvement that has legal or similarly significant effects on a person.",
+      "source": "book:AIG:11.3.3",
+      "term": "Automated decision"
+    },
+    "baseline": {
+      "definition": "The measured state before an AI use is introduced, against which its effect is judged.",
+      "source": "book:AIG:4.1.3",
+      "term": "Baseline"
+    },
+    "benefits-owner": {
+      "definition": "The person who answers for turning a calculated benefit into a real one.",
+      "source": "book:AIG:4.4.5",
+      "term": "Benefits owner"
+    },
+    "bizbok-acronym": {
+      "definition": "Business Architecture Body of Knowledge",
+      "source": "book:AIG:7.8",
+      "term": "BIZBOK"
+    },
+    "break-even-point": {
+      "definition": "The rate of successful outcomes at which a use covers its cost.",
+      "source": "book:AIG:4.3.2",
+      "term": "Break-even point"
+    },
+    "central-assumption": {
+      "definition": "The sentence on which an approval rests, and which must therefore be measured from the first day.",
+      "source": "book:AIG:13.5.5",
+      "term": "Central assumption"
+    },
+    "certification": {
+      "definition": "Confirmation by an accredited body that a management system meets a standard within a stated scope.",
+      "source": "book:AIG:10.1.4",
+      "term": "Certification"
+    },
+    "cets-acronym": {
+      "definition": "Council of Europe Treaty Series",
+      "source": "book:AIG:11.5.4",
+      "term": "CETS"
+    },
+    "closing-question": {
+      "definition": "A yes-or-no question that can end the assessment of a proposal at once.",
+      "source": "book:AIG:5.3.2",
+      "term": "Closing question"
+    },
+    "cobit-acronym": {
+      "definition": "Governance framework of ISACA for information and technology",
+      "source": "book:AIG:9.8",
+      "term": "COBIT"
+    },
+    "concentration": {
+      "definition": "Dependence of many uses on the same supplier, model, platform, region or person.",
+      "source": "book:AIG:6.2.2",
+      "term": "Concentration"
+    },
+    "conformity-assessment": {
+      "definition": "The procedure that shows whether a high-risk system meets the requirements of the AI Act before it is placed on the market or put into service, also for the provider's own use.",
+      "source": "book:AIG:21.2",
+      "term": "Conformity assessment"
+    },
+    "control": {
+      "definition": "A safeguard with a testable sentence, a performer and evidence.",
+      "source": "book:AIG:14.1.2",
+      "term": "Control"
+    },
+    "control-layer-for-agents": {
+      "definition": "The common registry, rules and view for agents on products of different providers.",
+      "source": "book:AIG:19.5.6",
+      "term": "Control layer for agents"
+    },
+    "control-profile": {
+      "definition": "The set of controls that applies automatically to a risk tier.",
+      "source": "book:AIG:12.4.4",
+      "term": "Control profile"
+    },
+    "cost-of-delay": {
+      "definition": "The value that is lost for each month in which a use is not available.",
+      "source": "book:AIG:6.1.2",
+      "term": "Cost of delay"
+    },
+    "cost-per-successful-outcome": {
+      "definition": "Total cost divided by the number of results that achieved the purpose, with failed attempts included in the cost.",
+      "source": "book:AIG:4.2.2",
+      "term": "Cost per successful outcome"
+    },
+    "counterpart-measure": {
+      "definition": "A second measure that would become worse if somebody only optimized the first one.",
+      "source": "book:AIG:22.5.1",
+      "term": "Counterpart measure"
+    },
+    "data-contract": {
+      "definition": "An agreement between a data producer and its consumers on meaning, quality, freshness and changes.",
+      "source": "book:AIG:17.2.2",
+      "term": "Data contract"
+    },
+    "data-product": {
+      "definition": "A maintained set of data with an owner, a description and a promise to its users.",
+      "source": "book:AIG:17.2.1",
+      "term": "Data product"
+    },
+    "decision-list": {
+      "definition": "A list of recurring decisions with one decider, the roles to be heard, a maximum time and the evidence.",
+      "source": "book:AIG:9.2.1",
+      "term": "Decision list"
+    },
+    "decision-point": {
+      "definition": "One of four moments in the life of a use: fund, release, re-evaluate and retire.",
+      "source": "book:AIG:1.5.2",
+      "term": "Decision point"
+    },
+    "deployer": {
+      "definition": "The role under the AI Act of an organization that uses an AI system under its authority.",
+      "source": "book:AIG:11.2.1",
+      "term": "Deployer"
+    },
+    "digital-sovereignty": {
+      "definition": "The ability to decide independently on data, systems and suppliers, even under legal or political pressure.",
+      "source": "book:AIG:18.4.3",
+      "term": "Digital sovereignty"
+    },
+    "dmn-acronym": {
+      "definition": "Decision Model and Notation",
+      "source": "book:AIG:5.8",
+      "term": "DMN"
+    },
+    "dora-acronym": {
+      "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
+      "source": "book:AIG:3.1.5",
+      "term": "DORA"
+    },
+    "dpia-acronym": {
+      "definition": "Data protection impact assessment",
+      "source": "book:AIG:13.4.1",
+      "term": "DPIA"
+    },
+    "drift": {
+      "definition": "A gradual change in data, behaviour or context that makes an earlier evaluation less valid.",
+      "source": "book:AIG:13.1.4",
+      "term": "Drift"
+    },
+    "edpb-acronym": {
+      "definition": "European Data Protection Board",
+      "source": "book:AIG:11.3",
+      "term": "EDPB"
+    },
+    "effective-challenge": {
+      "definition": "Critical examination by people with the competence, independence and standing to change a result.",
+      "source": "book:AIG:9.3.2",
+      "term": "Effective challenge"
+    },
+    "embedded-ai": {
+      "definition": "AI functions inside a purchased product, often activated by an update.",
+      "source": "book:AIG:1.3.3",
+      "term": "Embedded AI"
+    },
+    "evaluation": {
+      "definition": "Systematic testing of outputs against defined expectations, before release and in operation.",
+      "source": "book:AIG:16.3.1",
+      "term": "Evaluation"
+    },
+    "evaluation-service": {
+      "definition": "A shared platform service with tools, methods and storage for testing AI uses.",
+      "source": "book:AIG:16.3.1",
+      "term": "Evaluation service"
+    },
+    "exception": {
+      "definition": "A limited, documented permission to deviate from a standard, with a compensating measure and an end date.",
+      "source": "book:AIG:20.4.1",
+      "term": "Exception"
+    },
+    "exit-plan": {
+      "definition": "A description of how a use can leave its provider, in an orderly way or in an emergency.",
+      "source": "book:AIG:18.4.4",
+      "term": "Exit plan"
+    },
+    "extension-catalogue": {
+      "definition": "The list of examined skills, plugins, connectors and tool servers that may be installed.",
+      "source": "book:AIG:19.4.7",
+      "term": "Extension catalogue"
+    },
+    "fallback": {
+      "definition": "The way in which work continues when an AI system is wrong, limited or absent.",
+      "source": "book:AIG:7.5.3",
+      "term": "Fallback"
+    },
+    "fast-path": {
+      "definition": "An automatic route to approval for minimal uses, with a declaration, checks and later samples.",
+      "source": "book:AIG:14.5.4",
+      "term": "Fast path"
+    },
+    "finops": {
+      "definition": "The practice of making technology cost visible, assigning it and steering it together with those who cause it.",
+      "source": "book:AIG:4.5",
+      "term": "FinOps"
+    },
+    "fitness-for-use": {
+      "definition": "The quality of data in relation to one purpose, and not in general.",
+      "source": "book:AIG:17.5.1",
+      "term": "Fitness for use"
+    },
+    "foundation-increment": {
+      "definition": "A limited improvement of a shared ability, delivered together with the first use that needs it.",
+      "source": "book:AIG:3.4.3",
+      "term": "Foundation increment"
+    },
+    "foundation-model": {
+      "definition": "A model trained on broad data that can be adapted to many tasks; the AI Act speaks of general-purpose AI models.",
+      "source": "book:AIG:1.2.2",
+      "term": "Foundation model"
+    },
+    "frontier-safety-policy": {
+      "definition": "A developer's published rules for judging dangerous capabilities of its largest models and for stopping or limiting them.",
+      "source": "book:AIG:18.2.3",
+      "term": "Frontier safety policy"
+    },
+    "fundamental-rights-impact-assessment-fria": {
+      "definition": "An assessment that Article 27 of the AI Act requires from certain deployers of high-risk systems.",
+      "source": "book:AIG:13.4.2",
+      "term": "Fundamental rights impact assessment (FRIA)"
+    },
+    "gateway": {
+      "definition": "The shared service through which uses reach models, with identity, limits, protection, records and fallback.",
+      "source": "book:AIG:16.2.1",
+      "term": "Gateway"
+    },
+    "gdpr-acronym": {
+      "definition": "General Data Protection Regulation",
+      "source": "book:AIG:11.3",
+      "term": "GDPR"
+    },
+    "general-purpose-technology": {
+      "definition": "A technology that spreads widely, keeps improving and depends on complementary changes for its benefits.",
+      "source": "book:AIG:1.3.1",
+      "term": "General-purpose technology"
+    },
+    "generative-ai": {
+      "definition": "AI that produces new content such as text, images, code or speech.",
+      "source": "book:AIG:1.2.3",
+      "term": "Generative AI"
+    },
+    "golden-path": {
+      "definition": "A supported, complete route from idea to operation in which the standards are already fulfilled.",
+      "source": "book:AIG:20.3.1",
+      "term": "Golden path"
+    },
+    "gpai-acronym": {
+      "definition": "General-purpose artificial intelligence",
+      "source": "book:AIG:11.1.5",
+      "term": "GPAI"
+    },
+    "grounded-assistant": {
+      "definition": "An assistant whose answers are based on approved sources and show them.",
+      "source": "book:AIG:15.1.4",
+      "term": "Grounded assistant"
+    },
+    "guardrail": {
+      "definition": "A limit within which teams may decide freely; technically, a check that enforces such a limit.",
+      "source": "book:AIG:2.5.2",
+      "term": "Guardrail"
+    },
+    "hand-over": {
+      "definition": "The transfer of a case from AI to a person, with the facts and the open question.",
+      "source": "book:AIG:7.3.3",
+      "term": "Hand-over"
+    },
+    "high-risk": {
+      "definition": "The legal class of AI systems with extensive duties under the AI Act; in this book also the highest permitted enterprise tier.",
+      "source": "book:AIG:11.1.3",
+      "term": "High-risk"
+    },
+    "horizon-scanning": {
+      "definition": "Regular observation of technology, regulation and research, with a filter and a link to decisions.",
+      "source": "book:AIG:23.1",
+      "term": "Horizon scanning"
+    },
+    "human-oversight": {
+      "definition": "Supervision by a person who can recognize an error and act, under five conditions.",
+      "source": "book:AIG:14.4",
+      "term": "Human oversight"
+    },
+    "iia-acronym": {
+      "definition": "Institute of Internal Auditors",
+      "source": "book:AIG:9.3.1",
+      "term": "IIA"
+    },
+    "imda-acronym": {
+      "definition": "Infocomm Media Development Authority, Singapore",
+      "source": "book:AIG:19.4.5",
+      "term": "IMDA"
+    },
+    "impact-assessment": {
+      "definition": "An examination of the effects of an AI system on individuals, groups and society.",
+      "source": "book:AIG:13.3",
+      "term": "Impact assessment"
+    },
+    "incident-ai": {
+      "definition": "An event in which an AI system caused or nearly caused harm, or acted outside its limits.",
+      "source": "book:AIG:21.5.2",
+      "term": "Incident (AI)"
+    },
+    "intended-purpose": {
+      "definition": "The use for which a system is meant according to its provider; it determines the legal class.",
+      "source": "book:AIG:1.2.5",
+      "term": "Intended purpose"
+    },
+    "inventory": {
+      "definition": "The register of all AI uses with the facts needed for decisions.",
+      "source": "book:AIG:12.1",
+      "term": "Inventory"
+    },
+    "knowledge-owner": {
+      "definition": "The person in the business who answers for the content and validity of a knowledge source.",
+      "source": "book:AIG:17.3.2",
+      "term": "Knowledge owner"
+    },
+    "mandate-of-an-agent": {
+      "definition": "A one-page decision on what an agent may do, for whom, within which limits and until when.",
+      "source": "book:AIG:19.3.1",
+      "term": "Mandate (of an agent)"
+    },
+    "marking": {
+      "definition": "Machine-readable or visible information that content was generated or changed by AI.",
+      "source": "book:AIG:14.3.2",
+      "term": "Marking"
+    },
+    "maturity-level": {
+      "definition": "A state of a capability that an assessor can confirm or reject by looking at evidence.",
+      "source": "book:AIG:3.2.1",
+      "term": "Maturity level"
+    },
+    "model": {
+      "definition": "The trained component that turns inputs into outputs; one part of an AI system.",
+      "source": "book:AIG:1.2.2",
+      "term": "Model"
+    },
+    "model-card": {
+      "definition": "A short document on the purpose, results and limits of a model.",
+      "source": "book:AIG:14.3.4",
+      "term": "Model card"
+    },
+    "model-catalogue": {
+      "definition": "The list of approved models with versions, data classes, conditions and recommendations.",
+      "source": "book:AIG:16.2.2",
+      "term": "Model catalogue"
+    },
+    "model-context-protocol-mcp": {
+      "definition": "An open protocol that connects AI applications with tools and data sources.",
+      "source": "book:AIG:19.4.2",
+      "term": "Model Context Protocol (MCP)"
+    },
+    "near-miss": {
+      "definition": "An event that could have caused harm and did not, reported for the sake of learning.",
+      "source": "book:AIG:22.3.3",
+      "term": "Near miss"
+    },
+    "nist-acronym": {
+      "definition": "National Institute of Standards and Technology, United States",
+      "source": "book:AIG:13.2.1",
+      "term": "NIST"
+    },
+    "notified-body": {
+      "definition": "An independent organization designated by a Member State to assess the conformity of certain systems.",
+      "source": "book:AIG:21.2.2",
+      "term": "Notified body"
+    },
+    "oecd-acronym": {
+      "definition": "Organisation for Economic Co-operation and Development",
+      "source": "book:AIG:14.1.1",
+      "term": "OECD"
+    },
+    "off-switch": {
+      "definition": "The tested ability of named roles to stop a system or an agent immediately.",
+      "source": "book:AIG:9.1.5",
+      "term": "Off switch"
+    },
+    "owasp-acronym": {
+      "definition": "Open Worldwide Application Security Project",
+      "source": "book:AIG:19.4.5",
+      "term": "OWASP"
+    },
+    "pattern": {
+      "definition": "A combination of building blocks for a recurring kind of use.",
+      "source": "book:AIG:15.1.4",
+      "term": "Pattern"
+    },
+    "permitted-act": {
+      "definition": "What may be done with a source: read, search, summarize or quote.",
+      "source": "book:AIG:17.6",
+      "term": "Permitted act"
+    },
+    "planted-error": {
+      "definition": "A known mistake that is inserted into supervised work in order to measure whether it is found.",
+      "source": "book:AIG:14.4.5",
+      "term": "Planted error"
+    },
+    "portability": {
+      "definition": "The ability to move a use to another model with reasonable effort and known quality.",
+      "source": "book:AIG:16.4.2",
+      "term": "Portability"
+    },
+    "post-market-monitoring": {
+      "definition": "The duty of providers of high-risk systems to collect and analyse experience from operation.",
+      "source": "book:AIG:21.5.1",
+      "term": "Post-market monitoring"
+    },
+    "predictive-ai": {
+      "definition": "AI that estimates a value or a class, such as a demand forecast.",
+      "source": "book:AIG:1.2.3",
+      "term": "Predictive AI"
+    },
+    "principal": {
+      "definition": "The person or unit on whose behalf an agent acts.",
+      "source": "book:AIG:19.1.3",
+      "term": "Principal"
+    },
+    "productivity-j-curve": {
+      "definition": "The observation that a new general-purpose technology first costs productivity, because complements must be built.",
+      "source": "book:AIG:1.3.2",
+      "term": "Productivity J-curve"
+    },
+    "prohibited-practice": {
+      "definition": "A use of AI that Article 5 of the AI Act forbids.",
+      "source": "book:AIG:11.1.2",
+      "term": "Prohibited practice"
+    },
+    "prompt": {
+      "definition": "The instruction and context given to a generative model.",
+      "source": "book:AIG:15.1.2",
+      "term": "Prompt"
+    },
+    "provider": {
+      "definition": "The role under the AI Act of an organization that develops an AI system, or has it developed, and places it on the market or puts it into service under its own name, also for its own use.",
+      "source": "book:AIG:11.2.1",
+      "term": "Provider"
+    },
+    "purchase-mandate": {
+      "definition": "A signed record of the limits within which an agent may buy for a person.",
+      "source": "book:AIG:19.4.6",
+      "term": "Purchase mandate"
+    },
+    "qms-acronym": {
+      "definition": "Quality management system",
+      "source": "book:AIG:10.4",
+      "term": "QMS"
+    },
+    "rag-acronym": {
+      "definition": "Retrieval-augmented generation: a model answers with passages that a search has supplied",
+      "source": "book:AIG:15.1.2",
+      "term": "RAG"
+    },
+    "re-evaluation": {
+      "definition": "A renewed decision on whether a use is still acceptable and worth its cost.",
+      "source": "book:AIG:1.5.4",
+      "term": "Re-evaluation"
+    },
+    "red-line": {
+      "definition": "A use that the enterprise will not pursue, whatever its value.",
+      "source": "book:AIG:2.5.2",
+      "term": "Red line"
+    },
+    "reference-architecture": {
+      "definition": "A reusable description of building blocks, responsibilities and connections for a class of solutions.",
+      "source": "book:AIG:15.1.1",
+      "term": "Reference architecture"
+    },
+    "regulatory-sandbox": {
+      "definition": "An environment in which an authority supervises the test of an AI system before it reaches the market.",
+      "source": "book:AIG:11.1.6",
+      "term": "Regulatory sandbox"
+    },
+    "renewal-calendar": {
+      "definition": "A common view of model versions, product changes, contracts, laws and peak seasons.",
+      "source": "book:AIG:23.3.1",
+      "term": "Renewal calendar"
+    },
+    "residual-risk": {
+      "definition": "The risk that remains after all measures.",
+      "source": "book:AIG:13.5",
+      "term": "Residual risk"
+    },
+    "retrieval": {
+      "definition": "The search for relevant passages in approved sources, which are given to a model as context.",
+      "source": "book:AIG:15.1.2",
+      "term": "Retrieval"
+    },
+    "risk-appetite": {
+      "definition": "The amount and type of risk that the governing body will accept in pursuit of its goals.",
+      "source": "book:AIG:2.2.3",
+      "term": "Risk appetite"
+    },
+    "risk-statement": {
+      "definition": "A description of a risk as a chain of cause, behaviour, effect and affected person.",
+      "source": "book:AIG:13.1.5",
+      "term": "Risk statement"
+    },
+    "risk-tier": {
+      "definition": "The enterprise's own class for a use, which determines controls, release and re-evaluation.",
+      "source": "book:AIG:12.4",
+      "term": "Risk tier"
+    },
+    "seam": {
+      "definition": "A hand-off where a decision of one level must be applied at another, or a fact must be reported back.",
+      "source": "book:AIG:1.4.4",
+      "term": "Seam"
+    },
+    "shadow-ai": {
+      "definition": "AI tools that employees use for work without approval.",
+      "source": "book:AIG:12.2",
+      "term": "Shadow AI"
+    },
+    "stage-gate": {
+      "definition": "A moment at which a use continues, changes or stops, based on agreed evidence.",
+      "source": "book:AIG:6.3.1",
+      "term": "Stage gate"
+    },
+    "statement-of-applicability": {
+      "definition": "The document that lists the chosen controls of a management system and justifies each inclusion and exclusion.",
+      "source": "book:AIG:10.3.2",
+      "term": "Statement of applicability"
+    },
+    "stop-criterion": {
+      "definition": "A result, agreed before a test, at which the work ends.",
+      "source": "book:AIG:5.5.3",
+      "term": "Stop criterion"
+    },
+    "three-lines-model": {
+      "definition": "The distinction between managing risk, supporting and challenging it, and assuring independently.",
+      "source": "book:AIG:9.3.1",
+      "term": "Three lines model"
+    },
+    "togaf-acronym": {
+      "definition": "The Open Group Architecture Framework",
+      "source": "book:AIG:15.1.1",
+      "term": "TOGAF"
+    },
+    "token": {
+      "definition": "The unit in which language models process and bill text.",
+      "source": "book:AIG:4.5",
+      "term": "Token"
+    },
+    "transition-architecture": {
+      "definition": "A stable state on the way to a target that brings benefit by itself.",
+      "source": "book:AIG:23.2.3",
+      "term": "Transition architecture"
+    },
+    "triage": {
+      "definition": "The quick decision on what happens next with a proposal or a use.",
+      "source": "book:AIG:5.3",
+      "term": "Triage"
+    },
+    "trigger": {
+      "definition": "An observable event that reopens a decision and belongs to a role.",
+      "source": "book:AIG:2.4.4",
+      "term": "Trigger"
+    },
+    "trust-zone": {
+      "definition": "A class of content or components according to how far their origin can be trusted.",
+      "source": "book:AIG:15.4.2",
+      "term": "Trust zone"
+    },
+    "use": {
+      "definition": "An AI system with a purpose, a context and a business owner; the unit of governance in this book.",
+      "source": "book:AIG:1.2.5",
+      "term": "Use"
+    },
+    "value-hypothesis": {
+      "definition": "A testable statement about the effect of a use: measure, group, amount and date.",
+      "source": "book:AIG:4.1.1",
+      "term": "Value hypothesis"
+    },
+    "value-stream": {
+      "definition": "The sequence of stages through which an organization creates a result for a customer or stakeholder.",
+      "source": "book:AIG:5.1.1",
+      "term": "Value stream"
+    },
+    "warm-alternative": {
+      "definition": "A second model that carries a small share of real traffic, so that a switch is possible at any time.",
+      "source": "book:AIG:16.4.3",
+      "term": "Warm alternative"
+    },
+    "zone-for-building-without-code": {
+      "definition": "A part of a platform with its own circle of builders, connectors, data and entry conditions.",
+      "source": "book:AIG:19.2.6",
+      "term": "Zone (for building without code)"
+    }
+  }
+}
