@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 85
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # Enterprise AI Governance Handbook: chapter 7, 7. AI in the Business Architecture

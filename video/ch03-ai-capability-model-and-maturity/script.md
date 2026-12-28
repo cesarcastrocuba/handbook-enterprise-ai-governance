@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 85
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # Enterprise AI Governance Handbook: chapter 3, 3. AI Capability Model and Maturity

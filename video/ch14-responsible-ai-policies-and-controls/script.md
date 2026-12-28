@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 90
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # Enterprise AI Governance Handbook: chapter 14, 14. Responsible AI Policies and Controls

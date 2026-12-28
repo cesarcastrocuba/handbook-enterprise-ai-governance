@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 85
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # Enterprise AI Governance Handbook: chapter 8, 8. Workforce, Skills and Change
