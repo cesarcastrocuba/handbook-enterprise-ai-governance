@@ -47,7 +47,7 @@ enterprise.
 
 **What it includes.** Three links in the use record: capability, stage and process owner. A view of
 the value streams with the uses marked at their stages. Marks for uses planned, in pilot and in
-operation. Observation of clusters and gaps. The capability and value stream methods come from
+operation. Spotting clusters and gaps. The capability and value stream methods come from
 {EA:8.2} and {EA:9.1}; AI adds a layer and needs no new map.
 
 **Why it is needed.** The view answers questions that lists cannot. Three tools may support the same
@@ -296,7 +296,7 @@ Handbook*.
 **Definition.** Outcome-based redesign defines the result that the customer needs and builds the
 process backwards from it, ignoring the present steps.
 
-**Purpose.** It uses the new abilities of agents instead of imitating the old division of labour.
+**Purpose.** It uses the new capabilities of agents instead of imitating the old division of labour.
 
 **What it includes.** One sentence that states the outcome, such as "the customer has a working
 product or the money within two days". The facts, decisions and actions that are unavoidable. An
@@ -422,7 +422,7 @@ do and how to reach a person.
 wrong.
 
 **What it includes.** A clear notice at the beginning, in the language of the conversation. No human
-name or invented biography that suggests a person. An honest description of abilities and limits. A
+name or invented biography that suggests a person. An honest description of capabilities and limits. A
 visible route to a human being. Notices in documents and images where law or fairness requires them.
 Article 50 of the [EU AI Act]{source=eu-regulation-2024-1689} makes the notice a legal duty for systems that interact directly with
 people. An exception applies where it is obvious (Chapter 11).

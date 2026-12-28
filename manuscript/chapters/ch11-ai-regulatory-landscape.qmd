@@ -280,7 +280,7 @@ another in order to fulfil its duties.
 supervision measures, logs and changes. From deployer to provider: incidents, unexpected behaviour
 and misuse. From component suppliers to the provider: technical access and documentation. Contract
 clauses for all of these, with deadlines. A place in the register where the documents are kept.
-Sourcing decisions are the subject of Chapter 18.
+Sourcing decisions are the topic of Chapter 18.
 
 **Why it is needed.** The best moment to request information is before signing. Afterwards, every
 request is a favour. A deployer that cannot obtain the instructions for use of a high-risk system
@@ -543,7 +543,7 @@ know it before others do.
 ### 11.4.5 Sector and Cross-Cutting Rules
 
 **Definition.** Sector and cross-cutting rules are requirements for particular industries or for
-subjects such as security and copyright that also apply to AI.
+topics such as security and copyright that also apply to AI.
 
 **Purpose.** Their inclusion makes the picture complete.
 
@@ -644,7 +644,7 @@ laws to voluntary frameworks.
 
 **What it includes.** South Korea's AI Basic Act has been in force since 22 January 2026, with
 duties for transparency and for high-impact AI. Japan's AI Promotion Act of 2025 relies on
-cooperation and contains no penalties. China regulates by subject, including generative services
+cooperation and contains no penalties. China regulates by topic, including generative services
 and, since September 2025, the labelling of generated content. Singapore publishes voluntary
 frameworks, including one for agentic AI of January 2026. The United Kingdom has no AI act. Its
 regulators apply existing law, and rules on automated decisions were reformed by the Data (Use and

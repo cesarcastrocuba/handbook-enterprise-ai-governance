@@ -64,7 +64,7 @@ collection is a source of questions and not a form to be completed.
 
 **Why it is needed.** A workshop without structure finds eight variants of "the model makes
 mistakes". It overlooks that the staff can no longer perform the task by hand. Families direct
-attention to quiet subjects, and dependence and lost skills are usually the quietest.
+attention to quiet topics, and dependence and lost skills are usually the quietest.
 
 ### 13.1.2 Risks of Generative AI
 
@@ -574,7 +574,7 @@ of a risk.
 **Purpose.** It brings the risk within the limits that the enterprise has set.
 
 **What it includes.** Four classic options, translated for AI in the table. The order matters: first
-ask whether the system needs the dangerous ability at all. For impacts on people, transferring the
+ask whether the system needs the dangerous capability at all. For impacts on people, transferring the
 risk to an insurer is not a treatment. It pays the enterprise and does not help the person.
 
 | Option | Example for AI |

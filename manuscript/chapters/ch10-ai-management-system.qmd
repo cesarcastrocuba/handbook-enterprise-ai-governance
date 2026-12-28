@@ -40,7 +40,7 @@ explains what it requires, what is special about AI and what a certificate says.
 ### 10.1.1 What a Management System Is
 
 **Definition.** A management system is the set of connected policies, objectives, processes and
-responsibilities by which an organization directs a subject and improves it.
+responsibilities by which an organization directs a topic and improves it.
 
 **Purpose.** It turns good intentions into regular activity that does not depend on individuals.
 
@@ -184,7 +184,7 @@ valuable than a harmless one. It should contain at least one use from the upper 
 
 **Why it is needed.** The scope tempts people to be clever. A narrow scope makes the audit easy, and
 the certificate still carries the name of the entire enterprise. Those who are misled first are the
-enterprise's own managers. They believe that a subject has been dealt with, although it was
+enterprise's own managers. They believe that a topic has been dealt with, although it was
 explicitly left out.
 
 ### 10.2.2 Interested Parties
@@ -298,7 +298,7 @@ against change in {AIS:22.3}.
 ### 10.3.1 The Nine Control Groups
 
 **Definition.** The control groups of Annex A arrange the 38 reference controls of the standard by
-subject.
+topic.
 
 **Purpose.** They provide a complete view against which an organization can compare its own
 controls.
@@ -321,7 +321,7 @@ add controls of their own and take others from different sources.
 
 **Why it is needed.** Every organization has blind spots. Technology companies often forget group
 A.8, and companies that buy AI forget A.7, because "the supplier has the data". The comparison takes
-a day and regularly finds one or two subjects that were never considered.
+a day and regularly finds one or two topics that were never considered.
 
 ### 10.3.2 The Statement of Applicability
 
@@ -335,7 +335,7 @@ state of implementation, the owner and a link to the evidence. A review when ris
 change. For a company that only buys AI, some controls for development may be limited to what is
 demanded from suppliers. This is an adaptation and seldom an exclusion. Three lines show the form.
 
-| Control subject | Decision | Reason | Evidence |
+| Control topic | Decision | Reason | Evidence |
 | :--- | :--- | :--- | :--- |
 | Origin of data (A.7) | Included, adapted | Models are bought; own sources and test data remain | Source list, supplier statement |
 | Communication of incidents (A.8) | Included | Customers act on wrong answers | Template, incident record |
@@ -486,7 +486,7 @@ providers under the AI Act. It is the first harmonised standard for this law.
 Implementing Decision (EU) 2026/2274. Providers who apply the standard benefit from a presumption of
 conformity for the requirements that it covers. Its use remains voluntary. The presumption concerns
 the quality management system and does not extend to risk management, data, accuracy or
-cybersecurity of the product. Further standards for these subjects are in preparation. Informative
+cybersecurity of the product. Further standards for these topics are in preparation. Informative
 annexes relate the standard to ISO 9001 and ISO/IEC 42001.
 
 **Why it is needed.** The word "harmonised" is easily overestimated. A sales presentation will claim
@@ -562,10 +562,10 @@ Choose the approach if the enterprise is a provider of high-risk systems.
 ## 10.5 Integrating Management Systems {#sec-integrating-management-systems}
 
 Most enterprises that consider [ISO/IEC 42001]{source=iso-iec-42001} already operate one or more management systems. The
-common structure of ISO standards permits one system for several subjects. This section shows what
+common structure of ISO standards permits one system for several disciplines. This section shows what
 can be shared, what must remain separate and how to avoid an integration that only joins documents.
 
-![Figure 10.5 — One common core with specific parts for each subject](../../assets/diagrams/rendered/ch10-integrated.png){#fig-10-5 width="100%"}
+![Figure 10.5 — One common core with specific parts for each discipline](../../assets/diagrams/rendered/ch10-integrated.png){#fig-10-5 width="100%"}
 
 ### 10.5.1 What Can Be Shared
 
@@ -590,7 +590,7 @@ basis, because both standards use risk treatment and a statement of applicabilit
 
 **Why it is needed.** An enterprise with four separate systems holds four management reviews with
 the same participants. In the fourth, the audience has stopped listening. A joint review of two
-hours receives more attention, and it reveals connections between the subjects that separate
+hours receives more attention, and it reveals connections between the disciplines that separate
 meetings hide.
 
 ### 10.5.2 What Must Stay Specific
@@ -598,7 +598,7 @@ meetings hide.
 **Definition.** Specific elements are those in which AI needs its own knowledge, methods or
 evidence.
 
-**Purpose.** It protects the subject from disappearing in a general system.
+**Purpose.** It protects the topic from disappearing in a general system.
 
 **What it includes.** The assessment of impacts on individuals, groups and society. Evaluation of
 behaviour. Data for training and testing. Supervision by people. Transparency towards affected
@@ -607,7 +607,7 @@ others. In many information security registers, a person's loss appears only as 
 enterprise's reputation.
 
 **Why it is needed.** Integration can be so elegant that AI becomes one more column in the
-spreadsheet. The first incident then concerns a subject that no security control covers, such as
+spreadsheet. The first incident then concerns an issue that no security control covers, such as
 unfair treatment. Common processes and specific content are the right combination.
 
 ### 10.5.3 One Control, Several Proofs
@@ -629,13 +629,13 @@ it once, and differences between the lists cannot arise.
 
 ### 10.5.4 Audits and Reviews Together
 
-**Definition.** Combined audits and reviews examine several subjects of the management system on one
+**Definition.** Combined audits and reviews examine several disciplines of the management system on one
 occasion.
 
 **Purpose.** They reduce interruptions and follow real processes instead of standards.
 
 **What it includes.** An audit programme by business process, such as "from order to refund", with
-questions from all subjects. A team with different expertise. One report with one list of measures.
+questions from all disciplines. A team with different expertise. One report with one list of measures.
 A management review with value, risk, incidents, objectives and resources, ending in decisions. If
 certification bodies permit it, external audits at the same time. The certification body needs
 accreditation for each standard.
@@ -651,7 +651,7 @@ better idea.
 
 **Purpose.** It lets the management system become better, or at least smaller.
 
-**What it includes.** Cause and not only correction. One list of measures for all subjects, with
+**What it includes.** Cause and not only correction. One list of measures for all disciplines, with
 owners and dates. A limit on open measures, so that priorities are necessary. A check of
 effectiveness after some months. Suggestions from teams. A yearly removal of controls and documents
 without use. Lessons that are passed on to other domains.
@@ -662,7 +662,7 @@ manage a hundred. A management system that has never abolished anything is not b
 
 **Example.** The retailer had three management reviews a year for security, privacy and quality.
 With AI, there would have been four. It introduced a joint half-yearly review with one page per
-subject. In the first one, two subjects reported the same cause. Customer photographs were kept too
+discipline. In the first one, two disciplines reported the same cause. Customer photographs were kept too
 long in the service system, which was a privacy finding. They had also appeared in an evaluation set
 for the copilot. Separate reviews had recorded two findings with two measures. One change in the
 retention rule solved both.
@@ -710,7 +710,7 @@ affected people. Finally, both statements of applicability were connected to one
 | Controls in the common list | 118 | 141 |
 | Controls that serve both standards | 0 | 64 |
 | Documents for employees | 23 | 19 |
-| Management reviews a year | 3 | 2, for all subjects |
+| Management reviews a year | 3 | 2, for all disciplines |
 | Internal audits a year | 6 by standard | 5 by business process |
 
 The scope for AI contained the customer services of online trade and marketplace, with 14 uses, nine

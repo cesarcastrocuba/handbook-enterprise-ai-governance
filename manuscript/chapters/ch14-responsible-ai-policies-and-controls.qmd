@@ -8,7 +8,7 @@ profile: standard
 Nearly every large enterprise has published principles for AI. They speak of fairness, transparency
 and human control, and hardly anyone disagrees with them. The difficulty begins on the next working
 day, when a team asks how fair is fair enough. This chapter crosses the distance between a principle
-and a control that somebody can perform and somebody else can check. It treats the three subjects on
+and a control that somebody can perform and somebody else can check. It treats the three topics on
 which most promises are made: fairness, transparency and human oversight. It adds the daily rules
 for employees, including those who use unapproved tools. The security of AI systems is not repeated
 here, since {SEC:20.3} covers its controls. The final example builds the retailer's control set by
@@ -102,7 +102,7 @@ source and for comparison.
 **Purpose.** They save the work of inventing what others have already described.
 
 **What it includes.** The table names useful catalogues and their emphasis. Choose one as the main
-source and use the others for special subjects. *Responsible AI* by Qinghua Lu and co-authors offers
+source and use the others for special topics. *Responsible AI* by Qinghua Lu and co-authors offers
 a different kind of help: patterns for governance, process and product that teams can combine.
 
 | Source | Emphasis |
@@ -125,7 +125,7 @@ instructions.
 **Purpose.** It allows details to change quickly while the foundation remains stable.
 
 **What it includes.** Policy: one to three pages, approved by the management, reviewed yearly.
-Standards: requirements by subject, for example evaluation or marking, maintained by specialists.
+Standards: requirements by topic, for example evaluation or marking, maintained by specialists.
 Instructions and templates: for teams, changed whenever necessary. Platform settings that enforce
 rules automatically. A clear statement at each level on what is mandatory. Exceptions with a time
 limit, recorded in the register.
@@ -480,7 +480,7 @@ recognize an error and act.
 
 **Purpose.** They make it possible to check oversight before the release.
 
-**What it includes.** Competence: the person understands the subject and the limits of the system.
+**What it includes.** Competence: the person understands the subject matter and the limits of the system.
 Information: the person sees sources, reasons and uncertainty, and not only the result. Time: the
 volume permits an examination. Authority: disagreement is possible with one click and without
 justification to superiors. Motivation: the person is not measured by the number of confirmations.
@@ -674,7 +674,7 @@ Choose the basic attitude towards public AI services.
 **Context and constraints.** After classification, the retailer had 24 minimal, 21 elevated and two
 high-risk uses. It also had 74 AI requirements from four sources: principles, legal matrix, Annex A
 and security standards. Teams had received them as a spreadsheet. One owner had counted that 22 of
-them concerned subjects that did not exist in the owner's use. The board asked for a control set
+them concerned topics that did not exist in the owner's use. The board asked for a control set
 that a team could read in ten minutes. It should bind the minimal uses with no more than four
 controls.
 
@@ -702,7 +702,7 @@ the infrastructure and general security. The four controls for minimal uses read
 | Its users have confirmed the internal rules of use | Domain AI lead | Confirmation in the training record |
 | The owner examines samples once a year | Owner | Result in the register |
 
-The next table shows by subject what each profile adds.
+The next table shows by topic what each profile adds.
 
 | Subject | Minimal | Elevated adds | High-risk adds |
 | :--- | :--- | :--- | :--- |

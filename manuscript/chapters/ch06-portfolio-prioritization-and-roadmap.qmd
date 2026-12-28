@@ -375,7 +375,7 @@ the right to commit or withdraw resources without another committee.
 **What it includes.** One accountable person for each gate, advised by others. A maximum of five
 working days for the decision. Decisions between meetings when evidence is complete, because a model
 does not wait for the calendar. Authority up to a defined amount. A recorded reason for each answer.
-Observation of the time spent waiting at gates, reported beside the time spent working.
+Tracking of the time spent waiting at gates, reported beside the time spent working.
 
 **Why it is needed.** A gate that needs three committees has no decision-maker, only witnesses.
 While they coordinate, the pilot continues, its users multiply, and stopping becomes harder every
