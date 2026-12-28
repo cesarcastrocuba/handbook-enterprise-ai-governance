@@ -49,7 +49,7 @@ society. For each field, one responsible person and two or three good sources. S
 technology: own tests, documentation of providers, the yearly *AI Index* of Stanford University. For
 risks: the *International AI Safety Report*, whose second edition appeared in February 2026. For
 regulation: official journals, authorities and professional associations. Observations from one's
-own operation are the sixth source and often the best.
+own operations are the sixth source and often the best.
 
 **Why it is needed.** If everybody observes everything, a stream of links arises without an
 evaluation. Without it, the enterprise learns about important changes from its customers. A total of

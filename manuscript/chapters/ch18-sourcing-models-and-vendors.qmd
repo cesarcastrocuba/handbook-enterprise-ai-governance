@@ -58,7 +58,7 @@ options can be combined within one portfolio, and they usually are.
 | AI in a purchased application | Low | Configuration, supervision | Personnel, office, accounting |
 | Model as a service | Medium | Prompts, tests, integration | Assistants, text, documents |
 | Adapted model at the provider | Medium to high | Data, tests, renewal | Special language, high volume |
-| Open-weight model in own operation | High | Infrastructure, security, staff | Sensitive data, stable version |
+| Self-hosted open-weight model | High | Infrastructure, security, staff | Sensitive data, stable version |
 | Own model from own data | Full | Complete life cycle | Forecasts, recommendations |
 
 **Why it is needed.** The debate is often "buy or build", as if there were two options. Teams then
@@ -590,7 +590,7 @@ Choose the answer to a recognized concentration.
 | :--- | :--- | :--- |
 | Accept, with a manual fallback mode | Interruption of days is tolerable | Low cost; the manual mode must be practised |
 | Tested alternative on separate infrastructure | Critical use, change must take hours | Good protection; permanent additional cost |
-| Own operation of a smaller model | Long independence is needed | Highest control; lower quality, own staff |
+| Self-hosting a smaller model | Long independence is needed | Highest control; lower quality, own staff |
 :::
 
 ## 18.5 Embedded AI in Purchased Products {#sec-embedded-ai}
@@ -730,7 +730,7 @@ called A in this book.
 | B, large provider, through a cloud platform | -2 points | 12 months | 71,000 euros |
 | C, European provider | -4 points | 12 months | 66,000 euros |
 | D, large provider, direct | -1 point | 6 months | 84,000 euros |
-| E, open-weight model in own operation | -7 points | Unlimited | 210,000 euros |
+| E, self-hosted open-weight model | -7 points | Unlimited | 210,000 euros |
 
 **Outcome.** Provider B was chosen. It fulfilled all conditions, had a notice period twice as long
 as D and could be added to an existing contract. The difference of one point between B and D lay

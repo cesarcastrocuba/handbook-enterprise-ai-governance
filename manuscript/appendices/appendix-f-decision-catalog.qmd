@@ -241,7 +241,7 @@ decision.
 | Choose the basic approach for a new use. | Buy a finished application; Build on a model as a service; Operate or train a model | 18.1 |
 | Decide how to deal with a supplier who does not disclose important information. | Refuse; Permit with limits; Accept the gap, documented | 18.2 |
 | Choose the contract period for AI services. | Pay per use, no commitment; One to two years with minimum volume; Three years or more | 18.3 |
-| Choose the answer to a recognized concentration. | Accept, with a manual fallback mode; Tested alternative on separate infrastructure; Own operation of a smaller model | 18.4 |
+| Choose the answer to a recognized concentration. | Accept, with a manual fallback mode; Tested alternative on separate infrastructure; Self-hosting a smaller model | 18.4 |
 | Choose between embedded and own AI for an ability that several products offer. | Function embedded in the main product; Own solution on the platform; One strategic supplier for the workplace | 18.5 |
 
 : Decisions from Chapter 18

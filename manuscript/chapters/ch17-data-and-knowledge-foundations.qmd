@@ -237,7 +237,7 @@ intentionally frozen for reproducibility, and access to it is restricted. An ann
 forgotten extracts.
 
 **Why it is needed.** AI experiments create copies like no other work. Six months after the end of a
-pilot, a file with customer conversations is still lying in a storage area. A request for deletion
+pilot, a file with customer conversations is still sitting in a storage area. A request for deletion
 by a customer cannot be fulfilled for an unknown copy. The register of uses helps here too: when a
 use ends, its copies end.
 
@@ -257,7 +257,7 @@ Recognition for solved cases. Reports to the data board on sources with many ope
 answer it every day. They show which of the thousand gaps annoys customers. An owner who sees "340
 questions failed because the dimensions are missing" needs no further argument.
 
-**Example.** The fresh-food forecast worsened in one week in March by a third. No system reported an
+**Example.** In one week in March, the fresh-food forecast lost a third of its accuracy. No system reported an
 error. The data team found the cause after five days: the merchandise system now recorded promotions
 with the day of planning and no longer with the day of start. All fields were filled correctly. The
 contract had only promised structure and time of update. Since then, it also contains the meaning of

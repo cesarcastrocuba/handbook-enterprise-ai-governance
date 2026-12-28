@@ -88,7 +88,7 @@ enterprises at the beginning. Three kinds of work in balance: operation, further
 help. A limit on individual projects for single teams. Rotation: members spend some weeks with a use
 team and see their own product from outside.
 
-**Why it is needed.** Many platforms are created by two enthusiasts besides their normal work. This
+**Why it is needed.** Many platforms are created by two enthusiasts alongside their normal work. This
 is a good beginning and a dangerous permanent state. When ten uses depend on the gateway, somebody
 must answer at night. The transition from a favour to a service needs a decision and a budget.
 
@@ -104,7 +104,7 @@ from the data platform. Interfaces and events from the integration platform. The
 only what is specific to AI. A joint catalogue for teams. A regular meeting of the product managers.
 The portfolio of platforms is described in {EA:14.4}.
 
-**Why it is needed.** Every new subject tends to create its own portal. A team that builds an
+**Why it is needed.** Every new topic tends to create its own portal. A team that builds an
 assistant then opens accounts in four places and learns four ways of requesting access. For the
 team, there is only one enterprise. Its platforms should look as if they knew each other.
 
@@ -355,7 +355,7 @@ Traces across all steps of a request. A dashboard per use and one for the enterp
 address. Limits on the storage of content for reasons of data protection. The format follows open
 conventions where possible (Chapter 15).
 
-**Why it is needed.** The classic monitoring shows green when the system answers. Whether it answers
+**Why it is needed.** Classic monitoring shows green when the system answers. Whether it answers
 nonsense, it cannot see. If the share of hand-overs rises from 20% to 35% overnight, something has
 happened. No technical alarm has been triggered, and customers have noticed it already.
 
@@ -365,7 +365,7 @@ happened. No technical alarm has been triggered, and customers have noticed it a
 
 **Purpose.** It makes a use better through operation and not only older.
 
-**What it includes.** Conspicuous cases are collected automatically. A person from the business
+**What it includes.** Unusual cases are collected automatically. A person from the business
 assesses a selection every week. Confirmed errors become test cases. The change is tested with all
 cases, old and new. The release documents which errors it corrects. Two measures: time from the
 first occurrence of an error to its correction, and the share of errors that return.
@@ -486,9 +486,9 @@ additional effort per use in the retailer's experience.
 requests move to a provider that has never seen this volume and rejects them. A small, constant
 share of traffic keeps the way open, and it reveals differences on quiet days.
 
-### 16.4.4 Own Operation of Models
+### 16.4.4 Self-Hosting Models
 
-**Definition.** Own operation means running models with available weights in the enterprise's own
+**Definition.** Self-hosting means running models with available weights in the enterprise's own
 environment or in a rented one.
 
 **Purpose.** It offers control over data, version and location when external services do not fit.
@@ -497,9 +497,9 @@ environment or in a rented one.
 constant high volume, need for an unchanged version. Costs that are often forgotten: hardware or
 reserved capacity, staff, security updates, tests, changes of model. Licences of open models, which
 differ considerably. A comparison over three years at realistic utilization. A hybrid solution:
-small models in own operation, large ones as a service.
+small models self-hosted, large ones as a service.
 
-**Why it is needed.** The calculation per call often shows own operation as cheaper, at 80%
+**Why it is needed.** The calculation per call often shows self-hosting as cheaper, at 80%
 utilization. The real figure is 15%, as offices sleep at night. On the other hand, a model that the
 enterprise cannot switch off or change has a value that does not appear in the calculation. Both
 sides belong in the decision.
