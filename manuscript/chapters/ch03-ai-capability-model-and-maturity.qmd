@@ -129,7 +129,7 @@ organization gets from the same AI tools.
 
 **Purpose.** External findings help to defend investments whose value is indirect.
 
-**What it includes.** DORA's *AI Capabilities Model* of 2025 names seven conditions in software
+**What it includes.** DORA's [*AI Capabilities Model*]{source=dora-2025-dora-ai-capabilities} of 2025 names seven conditions in software
 organizations. Three concern direction and data: a clear and communicated position on AI, healthy
 data ecosystems, and internal data accessible to AI. Four concern ways of working: strong version
 control, small batches, a focus on users, and quality internal platforms. The research reports that
@@ -207,12 +207,12 @@ consultancies publish many others. Read those with the question of what the auth
 
 | Model | Structure | Useful for |
 | :--- | :--- | :--- |
-| MITRE AI Maturity Model | Six pillars, twenty dimensions, five assessment levels from initial to optimized | A thorough organizational assessment, including responsible use |
+| [MITRE AI Maturity Model]{source=the-mitre-corporation-2023-mitre-ai-maturity} | Six pillars, twenty dimensions, five assessment levels from initial to optimized | A thorough organizational assessment, including responsible use |
 | MIT CISR Enterprise AI Maturity Model | Four stages, from experiment and prepare to AI future ready | A conversation with executives about the next stage |
 
-**Why it is needed.** The MIT CISR briefing of 2024 rests on a survey of 721 companies carried out
+**Why it is needed.** The [MIT CISR briefing of 2024]{source=weill-2024-building-enterprise-ai} rests on a survey of 721 companies carried out
 in October 2022. It reports that 62% were in the first two stages, and that these performed below
-their industry average, while later stages performed above it. An update in 2025, with a smaller
+their industry average, while later stages performed above it. An [update in 2025]{source=woerner-2025-grow-enterprise-ai}, with a smaller
 sample of 152 enterprises, found 36% in the first two stages. It saw the largest financial effect in
 the move from pilots to scaled ways of working. Both results are correlations. They support the idea
 that scaling matters, and they do not prove that a higher stage causes better results.
@@ -328,7 +328,7 @@ good enough, current and lawful.
 **What it includes.** Five questions with a yes or no answer, each tested on a real sample. Does the
 content exist, and is there one authoritative version? Is its quality known for this purpose? Who
 owns it and keeps it current? May it be used for this purpose and by this supplier? Can access
-rights follow it into the AI system? The ISO/IEC 5259 series on data quality for analytics and
+rights follow it into the AI system? The [ISO/IEC 5259 series]{source=iso-iec-5259-series} on data quality for analytics and
 machine learning gives a vocabulary for measures. Chapter 17 covers the foundations.
 
 **Why it is needed.** Teams tend to answer such questions from memory. A sample of fifty records or
@@ -776,6 +776,7 @@ the committee in the same meeting as the progress, which made the next reports m
 
 ## 3.8 Further Reading
 
+<!-- library:further-reading ch03 -->
 - The Open Group. *TOGAF Series Guide: Business Capabilities*. The TOGAF Standard, 10th Edition.
 - The Open Group. *TOGAF Series Guide to Business Capability Planning*. The TOGAF Standard, 10th
   Edition.
@@ -787,8 +788,8 @@ the committee in the same meeting as the progress, which made the next reports m
   Bottom-Line Impact". MIT CISR Research Briefing, 2025.
 - DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.
 - DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.
-- ISO/IEC 5259-1:2024. *Artificial intelligence — Data quality for analytics and machine learning
-  (ML) — Part 1: Overview, terminology, and examples*.
+- ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning
+  (ML)*, Parts 1 to 5. 2024 and 2025. Part 1: Overview, terminology, and examples.
 - Davenport, T. H. and Mittal, N. *All-in on AI: How Smart Companies Win Big with Artificial
   Intelligence*. Harvard Business Review Press, 2023.
 - Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard
@@ -797,3 +798,4 @@ the committee in the same meeting as the progress, which made the next reports m
   Revolution, 2018.
 - Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
   Alignment*. SK Publishing, 2nd edition, 2021.
+<!-- /library -->

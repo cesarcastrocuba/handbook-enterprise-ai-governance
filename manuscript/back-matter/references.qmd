@@ -9,6 +9,7 @@ in the version that was current in December
 
 ## Strategy, Value and Direction
 
+<!-- library:references strategy-value-and-direction -->
 - Agrawal, A., Gans, J. and Goldfarb, A. *Power and Prediction: The Disruptive Economics of
   Artificial Intelligence*. Harvard Business Review Press, 2022.
 - Agrawal, A., Gans, J. and Goldfarb, A. *Prediction Machines: The Simple Economics of Artificial
@@ -75,9 +76,11 @@ in the version that was current in December
   Research Briefing, Vol. XXIV, No. 12, December 2024.
 - Woerner, S. L., Sebastian, I. M., Weill, P. and Káganer, E. "Grow Enterprise AI Maturity for
   Bottom-Line Impact". MIT CISR Research Briefing, 2025.
+<!-- /library -->
 
 ## Portfolio, Business Architecture and People
 
+<!-- library:references portfolio-business-architecture-and-people -->
 - Agrawal, A., Gans, J. and Goldfarb, A. "A Simple Tool to Start Making Decisions with the Help of
   AI". *Harvard Business Review*, April 2018.
 - Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise
@@ -135,9 +138,11 @@ in the version that was current in December
 - Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.
 - Zinkevich, M. *Rules of Machine Learning: Best Practices for ML Engineering*. Google for
   Developers.
+<!-- /library -->
 
 ## Governance, Risk and Regulation
 
+<!-- library:references governance-risk-and-regulation -->
 - Barocas, S., Hardt, M. and Narayanan, A. *Fairness and Machine Learning: Limitations and
   Opportunities*. MIT Press, 2023.
 - Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025.
@@ -229,9 +234,11 @@ in the version that was current in December
 - Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and
   Mitigations*. NIST SP 2400-102, initial public draft, November 2026.
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
+<!-- /library -->
 
 ## Platforms, Data, Sourcing and Agents
 
+<!-- library:references platforms-data-sourcing-and-agents -->
 - Amazon Web Services. *AWS Well-Architected Framework: Machine Learning Lens*.
 - Department for Science, Innovation and Technology. *Frontier AI Safety Commitments, AI Seoul
   Summit 2024*. May 2024.
@@ -304,9 +311,11 @@ in the version that was current in December
   Platforms*. O'Reilly Media, 2023.
 - UK Department for Science, Innovation and Technology. *Code of Practice for the Cyber Security of
   AI*. 2025.
+<!-- /library -->
 
 ## Assurance, Measurement and Evolution
 
+<!-- library:references assurance-measurement-and-evolution -->
 - AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality,
   and Privacy*. 2017, revised points of focus 2022.
 - Bengio, Y. et al. *International AI Safety Report 2026*. February 2026.
@@ -335,6 +344,7 @@ in the version that was current in December
 - US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making False and
   Misleading Statements about Their Use of Artificial Intelligence*. Press release 2024-36, March
   2024.
+<!-- /library -->
 
 ## Documentation for the Market Examples
 
@@ -342,14 +352,16 @@ The tables marked "Market examples (as of December 2026)" name products and publ
 examples, not as recommendations. Their documentation is updated continuously and is cited without a
 date.
 
+<!-- library:references documentation-for-the-market-examples -->
 - Model gateways, from their documentation: Cloudflare AI Gateway, Kong AI Gateway, LiteLLM,
   OpenRouter, Portkey Gateway, Vercel AI Gateway.
 - Model services and platforms, from their documentation: Amazon Bedrock, Anthropic API, Cohere,
-  Gemini Enterprise Agent Platform and Google Gemini API, Hugging Face Hub, IBM watsonx.ai, Microsoft
-  Foundry Models, Mistral AI, OpenAI API, Oracle Cloud Infrastructure Generative AI.
+  Gemini Enterprise Agent Platform and Google Gemini API, Hugging Face Hub, IBM watsonx.ai,
+  Microsoft Foundry Models, Mistral AI, OpenAI API, Oracle Cloud Infrastructure Generative AI.
 - Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss (OpenAI),
   Llama (Meta), Mistral (Mistral AI), Qwen (Alibaba Cloud).
 - Frontier safety policies, from the developers' websites: Amazon Frontier Model Safety Framework,
   Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta Frontier AI
   Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness Framework, xAI Risk
   Management Framework.
+<!-- /library -->

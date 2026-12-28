@@ -53,7 +53,7 @@ exposure within limits that its leaders have chosen.
 **What it includes.** An explicit ambition for AI and a risk appetite. A portfolio of uses with
 owners, funding and expected results. Decision rights and an operating model. Policies, risk tiers
 and controls. Shared platforms, data foundations and sourcing rules. Assurance, audit and measures.
-ISO/IEC 38507:2022 addresses the same subject from the board's side: it advises governing bodies on
+[ISO/IEC 38507:2022]{source=iso-iec-38507} addresses the same subject from the board's side: it advises governing bodies on
 the implications of AI use in their organization.
 
 **Why it is needed.** Each AI project makes sensible choices for itself. Nobody inside a project can
@@ -191,19 +191,20 @@ that standards and regulation use.
 
 **Definition.** An AI system is a machine-based system that infers, from the input it receives, how
 to generate predictions, content, recommendations or decisions. This book follows the definition
-that the OECD revised in November 2023. The EU AI Act uses a closely related one in Article 3.
+that the [OECD]{source=oecd-2024-recommendation-council-artificial} revised in November 2023. The [EU AI Act]{source=eu-regulation-2024-1689} uses a closely related one in Article 3.
 
 **Purpose.** A shared definition decides what enters the inventory, and therefore what every later
 rule applies to.
 
 **What it includes.** The key word is *infers*. A rule that people wrote by hand, such as free
 delivery above a fixed amount, is not inference. A model that estimates demand from past sales is.
-The OECD text adds that systems vary in autonomy and in how far they adapt after deployment. ISO/IEC
-22989:2022 supplies the wider vocabulary, and an amendment extends it to generative AI. An AI system
+The OECD text adds that systems vary in autonomy and in how far they adapt after deployment.
+[ISO/IEC 22989:2022]{source=iso-iec-22989} supplies the wider vocabulary, and an amendment extends it to generative AI. An AI system
 contains more than its model: data pipelines, prompts, tools, user interface, human steps and
 monitoring all belong to it.
 
-In February 2025, the European Commission published guidelines on the definition in the AI Act. They
+In February 2025, the European Commission published
+[guidelines on the definition]{source=european-commission-2025-guidelines-definition-artificial} in the AI Act. They
 place four groups outside it: systems for mathematical optimization, basic data processing,
 classical heuristics and simple prediction systems. The guidelines settle the legal question only.
 An enterprise may still register such a system when it affects people.
@@ -258,7 +259,8 @@ overlooking them.
 ### 1.2.4 Agents
 
 **Definition.** An agent is an AI system, or part of one, that chooses the steps toward a goal and
-takes them through tools. Singapore's *Model AI Governance Framework for Agentic AI* describes
+takes them through tools. Singapore's
+[*Model AI Governance Framework for Agentic AI*]{source=imda-2026-model-ai-governance} describes
 agents by some degree of independent planning and action over multiple steps.
 
 **Purpose.** A precise term stops two confusions: calling every chat assistant an agent, and
@@ -288,7 +290,7 @@ to the technology.
 **What it includes.** For each use: the purpose in one sentence, the accountable owner, the users,
 the people affected and the decision influenced. It also needs the degree of autonomy and the
 systems and models involved. The register also states when a change makes a new use, such as another
-audience, another decision or a larger degree of autonomy. NIST's AI Risk Management Framework
+audience, another decision or a larger degree of autonomy. [NIST's AI Risk Management Framework]{source=nist-2023-artificial-intelligence-risk}
 starts from the same idea: its *map* function establishes context before any measurement.
 
 **Why it is needed.** Risk hides in changes of use. A text classifier bought to route customer mail
@@ -331,16 +333,16 @@ look like management failures, and it changes what governance should plan for.
 ### 1.3.1 What Makes a Technology General-Purpose
 
 **Definition.** A general-purpose technology is one that is pervasive, improves over a long period
-and stimulates further innovation in the sectors that apply it. Timothy Bresnahan and Manuel
-Trajtenberg set out these characteristics in 1995.
+and stimulates further innovation in the sectors that apply it. [Timothy Bresnahan and Manuel Trajtenberg]{source=bresnahan-1995-general-purpose-technologies}
+set out these characteristics in 1995.
 
 **Purpose.** The concept tells leaders which management model to use: a lasting capability with many
 uses, rather than a project with an end date.
 
 **What it includes.** Pervasiveness: the same family of models serves customer service, planning,
 software development and finance. Improvement: capability and price change within a budget year.
-Complementary innovation: each use needs its own redesign of work, data and controls. In "GPTs are
-GPTs", Tyna Eloundou and co-authors conclude that large language models show the traits of such a
+Complementary innovation: each use needs its own redesign of work, data and controls. In
+["GPTs are GPTs"]{source=eloundou-2023-gpts-are-gpts}, Tyna Eloundou and co-authors conclude that large language models show the traits of such a
 technology.
 
 **Why it is needed.** An enterprise that treats AI as a product buys licences and waits for results.
@@ -352,8 +354,8 @@ redesign is worthwhile.
 
 **Definition.** Complements are the investments that make a technology productive: redesigned
 processes, data, skills, new products and changed organization. The productivity J-curve is the
-pattern in which measured productivity looks weak while complements are built, and rises later. Erik
-Brynjolfsson, Daniel Rock and Chad Syverson described it.
+pattern in which measured productivity looks weak while complements are built, and rises later. 
+[Erik Brynjolfsson, Daniel Rock and Chad Syverson]{source=brynjolfsson-2021-productivity-j-curve} described it.
 
 **Purpose.** It sets realistic expectations about when benefits appear and what they depend on.
 
@@ -376,7 +378,7 @@ adopt themselves.
 **Purpose.** Knowing the routes shows where discovery must look and which control can reach each
 one.
 
-**What it includes.** Stanford's *AI Index Report 2026* reports that organizational use of AI rose
+**What it includes.** Stanford's [*AI Index Report 2026*]{source=sihca-2026-artificial-intelligence-index} reports that organizational use of AI rose
 from 55% in 2023 to 88% in 2025. Such surveys measure whether any use exists, not its depth. The
 table links each route to the control that can influence it.
 
@@ -486,8 +488,7 @@ one or more registered uses.
 and context, tools and agents, evaluation, safety, cost, latency and operation. The horizon runs
 from months to the life of the system. The *AI Systems Architecture Handbook*, the second book of
 this trilogy, covers this level from {AIS:1.1} onwards. The *Solutions Architecture Handbook* gives
-a compact treatment in
-{SA:19}.
+a compact treatment in {SA:19}.
 
 **Why it is needed.** Enterprise rules are general by nature. "Provide meaningful human oversight"
 becomes real only when a system architect decides which cases reach a person, with what information
@@ -594,7 +595,7 @@ with that of the systems and models behind it.
 **Purpose.** It keeps the reasons for a system connected to the system for as long as it runs.
 
 **What it includes.** The use has stages of its own: proposed, assessed, tested, scaled, reviewed,
-retired. The system has engineering stages, for which ISO/IEC 5338:2023 defines life cycle
+retired. The system has engineering stages, for which [ISO/IEC 5338:2023]{source=iso-iec-5338} defines life cycle
 processes. That standard builds on ISO/IEC/IEEE 15288 and 12207 and adds processes specific to AI.
 The two lives run at different speeds. A use may survive three models, and one model may serve
 twenty uses.
@@ -708,7 +709,7 @@ order questions. A supplier announced AI features in the human resources suite, 
 internal audit asked for a list of AI systems, and IT produced one with 12 entries that nobody
 trusted. The committee asked the chief risk officer and the chief architect to propose a scope for
 AI governance within six weeks. The retailer had about 150 applications, 180 stores and customers in
-the European Union. It ran an information security management system on ISO/IEC 27001. It had no AI
+the European Union. It ran an information security management system on [ISO/IEC 27001]{source=iso-iec-27001}. It had no AI
 policy, no AI budget line and nobody whose job was AI governance.
 
 **Alternatives considered.** Four scopes were compared.
@@ -810,6 +811,7 @@ required notice before AI features are activated.
 
 ## 1.8 Further Reading
 
+<!-- library:further-reading ch01 -->
 - ISO/IEC 22989:2022. *Information technology — Artificial intelligence — Artificial intelligence
   concepts and terminology*.
 - ISO/IEC 38507:2022. *Information technology — Governance of IT — Governance implications of the
@@ -818,16 +820,17 @@ required notice before AI features are activated.
   processes*.
 - ISO/IEC TR 24028:2020. *Information technology — Artificial intelligence — Overview of
   trustworthiness in artificial intelligence*.
-- Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 3, as amended by Regulation (EU)
-  2026/1744.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Article 3.
 - European Commission. *Guidelines on the Definition of an Artificial Intelligence System
   Established by Regulation (EU) 2024/1689 (AI Act)*. February 2025.
-- OECD. *Recommendation of the Council on Artificial Intelligence*. 2019, updated 2024.
+- OECD. *Recommendation of the Council on Artificial Intelligence* (OECD AI Principles). 2019,
+  updated 2024.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework
   (AI RMF 1.0)*. NIST AI 100-1, 2023.
-- Infocomm Media Development Authority. *Model AI Governance Framework for Agentic AI*. Version 1.5,
-  2026.
-- Stanford Institute for Human-Centered AI. *The 2026 AI Index Report*. 2026.
+- Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic AI*.
+  January 2026, version 1.5 of May 2026.
+- Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.
 - Bresnahan, T. F. and Trajtenberg, M. "General purpose technologies: 'Engines of growth'?" *Journal
   of Econometrics*, 65(1), 1995.
 - Brynjolfsson, E., Rock, D. and Syverson, C. "The Productivity J-Curve: How Intangibles Complement
@@ -836,3 +839,4 @@ required notice before AI features are activated.
   Market Impact Potential of Large Language Models". arXiv:2303.10130, 2023.
 - Iansiti, M. and Lakhani, K. R. *Competing in the Age of AI*. Harvard Business Review Press, 2020.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
+<!-- /library -->

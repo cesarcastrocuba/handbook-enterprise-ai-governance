@@ -45,7 +45,7 @@ business strategy. It covers ambition, sourcing, foundations and limits.
 **Purpose.** It directs money, people and attention to a few places, and it lets everybody else know
 that their idea must wait or fit.
 
-**What it includes.** Richard Rumelt's description of good strategy applies directly: a diagnosis, a
+**What it includes.** [Richard Rumelt's]{source=rumelt-2011-good-strategy-bad} description of good strategy applies directly: a diagnosis, a
 guiding policy and coherent actions. The table translates the three parts into AI terms.
 
 | Part | Question for AI | Weak answer | Usable answer |
@@ -313,7 +313,7 @@ oversized ambitions: an invoice reader that saves two hours a day needs no visio
 
 ### 2.3.2 Cheaper Prediction and the Value of Judgement
 
-**Definition.** Ajay Agrawal, Joshua Gans and Avi Goldfarb describe AI as a fall in the cost of
+**Definition.** [Ajay Agrawal, Joshua Gans and Avi Goldfarb]{source=agrawal-2018-prediction-machines-simple} describe AI as a fall in the cost of
 prediction. When prediction becomes cheap, the value of its complements rises, above all data,
 judgement and the ability to act.
 
@@ -332,7 +332,7 @@ constraint that no model can remove.
 
 ### 2.3.3 Point, Application and System Solutions
 
-**Definition.** In *Power and Prediction*, the same authors distinguish three kinds of solution. A
+**Definition.** In [*Power and Prediction*]{source=agrawal-2022-power-prediction-disruptive}, the same authors distinguish three kinds of solution. A
 point solution improves an existing decision. An application solution makes a new decision possible.
 Both can be adopted without changing the system around them. A system solution creates value only
 when related decisions change too.
@@ -363,7 +363,7 @@ system, or the enterprise, better at the task.
 **What it includes.** Data that arises only in the enterprise's own operations, such as
 substitutions, returns and delivery failures. Feedback captured in the flow of work, such as an
 agent's correction of a draft. Rights to use both for improvement. Someone who turns the feedback
-into better data, prompts, tests or processes. In *Competing in the Age of AI*, Marco Iansiti and
+into better data, prompts, tests or processes. In [*Competing in the Age of AI*]{source=iansiti-2020-competing-age-ai}, Marco Iansiti and
 Karim Lakhani describe firms built around such loops. They argue that these firms can scale, widen
 their scope and learn beyond the limits of traditional operating models.
 
@@ -476,8 +476,8 @@ designs and operates.
 **What it includes.** Parity and efficiency uses with standard processes. A check of what the
 enterprise must still do itself: classification, configuration, data quality, human oversight,
 evaluation on its own cases. A review of the price model at full use, because prices per call or per
-resolved case grow with success. Exit conditions and the return of data. The Microsoft *Cloud
-Adoption Framework* states a similar preference in its own ecosystem: choose the option that meets
+resolved case grow with success. Exit conditions and the return of data. The Microsoft
+[*Cloud Adoption Framework*]{source=microsoft-2026-cloud-adoption-framework} states a similar preference in its own ecosystem: choose the option that meets
 the requirement with the least operational responsibility.
 
 **Why it is needed.** Buying transfers work, not accountability. If a purchased screening tool
@@ -563,9 +563,10 @@ reason, and implications for design and for the choice of uses.
 **Purpose.** It gives a consistent answer to many cases that nobody foresaw.
 
 **What it includes.** Five to eight principles in the format used for architecture principles in
-{EA:6}: name, statement, rationale, implications. The OECD AI Principles, revised in 2024, are a
-sound reference for content: inclusive growth and well-being, human rights and democratic values
-including fairness and privacy, transparency, robustness and safety, accountability. The enterprise
+{EA:6}: name, statement, rationale, implications. The [OECD AI Principles]{source=oecd-2024-recommendation-council-artificial}, revised in 2024, are a
+sound reference for content: inclusive growth, sustainable development and well-being; human rights
+and democratic values, including fairness and privacy; transparency and explainability; robustness,
+security and safety; and accountability. The enterprise
 adds what is specific to its business and drops what it cannot act on.
 
 **Why it is needed.** A principle can be tested with one question: could a sensible competitor
@@ -581,7 +582,7 @@ that the enterprise will not pursue, whatever its value.
 **Purpose.** Guardrails create speed, because work inside them needs no debate. Red lines save the
 effort of evaluating what will never be accepted.
 
-**What it includes.** Red lines from law, such as the prohibited practices of the EU AI Act, and red
+**What it includes.** Red lines from law, such as the prohibited practices of the [EU AI Act]{source=eu-regulation-2024-1689}, and red
 lines by choice. Guardrails on data, autonomy, spending, transparency and suppliers. For each one:
 the reason, the owner, the way to check it and the route to an exception. Red lines by choice are
 approved by the board, because they renounce value on purpose.
@@ -776,6 +777,7 @@ person, and the quarterly review opens with the state of all triggers.
 
 ## 2.8 Further Reading
 
+<!-- library:further-reading ch02 -->
 - Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business, 2011.
 - Agrawal, A., Gans, J. and Goldfarb, A. *Prediction Machines: The Simple Economics of Artificial
   Intelligence*. Harvard Business Review Press, 2018.
@@ -786,9 +788,13 @@ person, and the quarterly review opens with the state of all triggers.
   Intelligence*. Harvard Business Review Press, 2023.
 - Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard
   Business School Press, 2006.
-- OECD. *Recommendation of the Council on Artificial Intelligence*. 2019, updated 2024.
-- Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 5, on prohibited practices.
+- OECD. *Recommendation of the Council on Artificial Intelligence* (OECD AI Principles). 2019,
+  updated 2024.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Article 5, on
+  prohibited practices.
 - Microsoft. *Cloud Adoption Framework*: AI strategy guidance. Microsoft Learn, consulted December
   2026.
 - Object Management Group. *Business Motivation Model (BMM)*.
 - Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.
+<!-- /library -->
