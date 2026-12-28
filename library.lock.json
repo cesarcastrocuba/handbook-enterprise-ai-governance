@@ -1,7 +1,184 @@
 {
-  "commit": "d1b35d7eacf446f7074fdfc67823f7836ba175ca",
+  "commit": "02ace4ffc2447274f4a88e8a5bd2c6af9e7af8a2",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
-  "products": {},
+  "products": {
+    "amazon-bedrock": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Amazon Bedrock",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://aws.amazon.com/bedrock/"
+    },
+    "anthropic-api": {
+      "category": "model-service",
+      "licence": "commercial service",
+      "name": "Anthropic API",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://platform.claude.com/docs/en/api/overview"
+    },
+    "cloudflare-ai-gateway": {
+      "category": "model-gateway",
+      "licence": "commercial service",
+      "name": "Cloudflare AI Gateway",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://developers.cloudflare.com/ai-gateway/"
+    },
+    "cohere": {
+      "category": "model-service",
+      "licence": "commercial service",
+      "name": "Cohere",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://docs.cohere.com/"
+    },
+    "gemini-enterprise-agent-platform": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Gemini Enterprise Agent Platform",
+      "notes": "Formerly Vertex AI.",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform"
+    },
+    "gemma": {
+      "category": "open-weight-models",
+      "licence": "Gemma terms of use",
+      "name": "Gemma",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://huggingface.co/google"
+    },
+    "google-gemini-api": {
+      "category": "model-service",
+      "licence": "commercial service",
+      "name": "Google Gemini API",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://ai.google.dev/gemini-api/docs"
+    },
+    "gpt-oss": {
+      "category": "open-weight-models",
+      "licence": "Apache-2.0",
+      "name": "gpt-oss",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://huggingface.co/openai"
+    },
+    "hugging-face-hub": {
+      "category": "model-hub",
+      "name": "Hugging Face",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://huggingface.co/docs/hub/index"
+    },
+    "ibm-watsonx-ai": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "IBM watsonx.ai",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://www.ibm.com/products/watsonx-ai"
+    },
+    "kong-ai-gateway": {
+      "category": "model-gateway",
+      "licence": "Apache-2.0 core (Kong Gateway); hosted and enterprise editions are commercial",
+      "name": "Kong AI Gateway",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://konghq.com/products/kong-ai-gateway"
+    },
+    "litellm": {
+      "category": "model-gateway",
+      "licence": "MIT, except the enterprise directory",
+      "name": "LiteLLM",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://docs.litellm.ai/"
+    },
+    "llama": {
+      "category": "open-weight-models",
+      "licence": "Llama community licence of each version",
+      "name": "Llama",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://huggingface.co/meta-llama"
+    },
+    "microsoft-foundry-models": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Microsoft Foundry Models",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/ai-foundry/concepts/foundry-models-overview"
+    },
+    "mistral-ai": {
+      "category": "model-service",
+      "licence": "commercial service",
+      "name": "Mistral AI",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://docs.mistral.ai/"
+    },
+    "mistral-open-weights": {
+      "category": "open-weight-models",
+      "licence": "differs per model (several Apache-2.0)",
+      "name": "Mistral",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://huggingface.co/mistralai"
+    },
+    "oci-generative-ai": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Oracle Cloud Infrastructure Generative AI",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://docs.oracle.com/iaas/Content/generative-ai/overview.htm"
+    },
+    "openai-api": {
+      "category": "model-service",
+      "licence": "commercial service",
+      "name": "OpenAI API",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://platform.openai.com/docs"
+    },
+    "openrouter": {
+      "category": "model-gateway",
+      "licence": "commercial service",
+      "name": "OpenRouter",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://openrouter.ai/docs"
+    },
+    "portkey-gateway": {
+      "category": "model-gateway",
+      "licence": "MIT (open-source gateway); hosted service is commercial",
+      "name": "Portkey Gateway",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://portkey.ai/docs"
+    },
+    "qwen": {
+      "category": "open-weight-models",
+      "licence": "differs per model (many Apache-2.0)",
+      "name": "Qwen",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://huggingface.co/Qwen"
+    },
+    "vercel-ai-gateway": {
+      "category": "model-gateway",
+      "licence": "commercial service",
+      "name": "Vercel AI Gateway",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://vercel.com/docs/ai-gateway"
+    }
+  },
   "schema_version": "1.0",
   "sources": {
     "agentic-ai-foundation-2026-agent2agent-a2a-protocol": {

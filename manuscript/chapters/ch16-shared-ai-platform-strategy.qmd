@@ -183,8 +183,8 @@ not know whether an answer is correct for the business.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Gateways run by the enterprise | Kong AI Gateway, LiteLLM, Portkey Gateway | Run in the enterprise's own network or cloud; keys, records and prompts stay there; the enterprise operates and updates them |
-| Gateways as a service | Cloudflare AI Gateway, OpenRouter, Vercel AI Gateway | Run by the provider; nothing to operate; prompts and answers pass through a further company, which becomes a processor of the data |
+| Gateways run by the enterprise | [Kong AI Gateway]{product=kong-ai-gateway}, [LiteLLM]{product=litellm}, [Portkey Gateway]{product=portkey-gateway} | Run in the enterprise's own network or cloud; keys, records and prompts stay there; the enterprise operates and updates them |
+| Gateways as a service | [Cloudflare AI Gateway]{product=cloudflare-ai-gateway}, [OpenRouter]{product=openrouter}, [Vercel AI Gateway]{product=vercel-ai-gateway} | Run by the provider; nothing to operate; prompts and answers pass through a further company, which becomes a processor of the data |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 

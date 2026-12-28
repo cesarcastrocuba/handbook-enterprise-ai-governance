@@ -119,9 +119,9 @@ model in the catalogue therefore applies to a model in one channel.
 
 | Channel | Examples | What to check in the terms |
 | :--- | :--- | :--- |
-| The developer's own service | Anthropic API, Cohere, Google Gemini API, Mistral AI, OpenAI API | Retention of prompts, use for training, processing region, notice before a version is retired |
-| Catalogue of a cloud platform | Amazon Bedrock, Gemini Enterprise Agent Platform (formerly Vertex AI), IBM watsonx.ai, Microsoft Foundry Models, Oracle Cloud Infrastructure Generative AI | Which models run in which regions, who processes the data, indemnity for generated output |
-| Open-weight models run by the enterprise | Model families such as Gemma, gpt-oss, Llama, Mistral and Qwen, obtained from hubs such as Hugging Face | Licence and acceptable-use terms, who applies fixes, the enterprise's own role as operator |
+| The developer's own service | [Anthropic API]{product=anthropic-api}, [Cohere]{product=cohere}, [Google Gemini API]{product=google-gemini-api}, [Mistral AI]{product=mistral-ai}, [OpenAI API]{product=openai-api} | Retention of prompts, use for training, processing region, notice before a version is retired |
+| Catalogue of a cloud platform | [Amazon Bedrock]{product=amazon-bedrock}, [Gemini Enterprise Agent Platform]{product=gemini-enterprise-agent-platform} (formerly Vertex AI), [IBM watsonx.ai]{product=ibm-watsonx-ai}, [Microsoft Foundry Models]{product=microsoft-foundry-models}, [Oracle Cloud Infrastructure Generative AI]{product=oci-generative-ai} | Which models run in which regions, who processes the data, indemnity for generated output |
+| Open-weight models run by the enterprise | Model families such as [Gemma]{product=gemma}, [gpt-oss]{product=gpt-oss}, [Llama]{product=llama}, [Mistral]{product=mistral-open-weights} and [Qwen]{product=qwen}, obtained from hubs such as [Hugging Face]{product=hugging-face-hub} | Licence and acceptable-use terms, who applies fixes, the enterprise's own role as operator |
 | Model inside an application | Assistants and agents built into office, customer service and business suites | Section 18.5: activation, settings and the supplier's terms |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
