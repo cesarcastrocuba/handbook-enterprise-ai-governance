@@ -55,7 +55,7 @@ were calculated every month by two people. The question had taken ten minutes.
 
 ### 22.1.2 Four Perspectives
 
-**Definition.** The four perspectives of AI measurement are value, adoption, risk and ability.
+**Definition.** The four perspectives of AI measurement are value, adoption, risk and capability.
 
 **Purpose.** They prevent a one-sided picture.
 
@@ -63,7 +63,7 @@ were calculated every month by two people. The question had taken ten minutes.
 Norton, which places other perspectives beside the financial one. The table translates it for AI.
 Two to four measures per perspective are enough. They are considered together: high value with low
 adoption means that a small group benefits. High adoption with little value means expensive
-activity. The perspective "ability" shows whether the enterprise will still be able to do this next
+activity. The perspective "capability" shows whether the enterprise will still be able to do this next
 year.
 
 | Perspective | Question | Example |
@@ -71,9 +71,9 @@ year.
 | Value | What has improved for customers and the business? | Order contacts solved without staff |
 | Adoption | Do people use it as intended? | Share of suggestions examined and used |
 | Risk | Are effects and exposure within limits? | Uses beyond their review date |
-| Ability | Are we becoming better at it? | Weeks from funding to first operation |
+| Capability | Are we becoming better at it? | Weeks from funding to first operation |
 
-**Why it is needed.** If only value is reported, risks grow in the shade. If only risks are
+**Why it is needed.** If only value is reported, risks grow out of sight. If only risks are
 reported, AI appears as a danger that is best avoided. In both cases, the board decides with one eye
 closed. Four perspectives fit on one page and lead to better questions.
 
@@ -120,7 +120,7 @@ somebody must act.
 
 **Purpose.** They give meaning to a number.
 
-**What it includes.** Targets for value and ability, with a date. Thresholds for risk, with a
+**What it includes.** Targets for value and capability, with a date. Thresholds for risk, with a
 consequence. A range instead of a point where values fluctuate naturally. Origin of the value:
 experience, comparison, law or strategy (Chapter 2). No target for measures that could be
 manipulated easily or whose best value is unknown. For new measures, two quarters of observation
@@ -414,7 +414,7 @@ Decide how AI risk is reported.
 ## 22.4 Reporting to Executives and the Board {#sec-reporting-executives}
 
 A report is successful if it leads to a better decision. This section describes content, form and
-rhythm. It takes into account that the members of a board have little time and different previous
+rhythm. It takes into account that the members of a board have little time and different background
 knowledge. {SEC:22.5} treats the corresponding questions for security.
 
 ![Figure 22.4 — One source, three levels of detail](../../assets/diagrams/rendered/ch22-reporting.png){#fig-22-4 width="100%"}
@@ -428,7 +428,7 @@ its responsibility for direction and supervision.
 
 **What it includes.** [ISO/IEC 38507]{source=iso-iec-38507} describes the responsibility of the governing body for the use
 of AI. This leads to five questions. Does AI serve our goals? Do we remain within our limits? Do we
-fulfil our duties? Do we have the necessary abilities? What must we decide today? In contrast, the
+fulfil our duties? Do we have the necessary capabilities? What must we decide today? In contrast, the
 board does not need the names of models, the architecture or the number of prompts. Technical terms
 are avoided or explained in half a sentence.
 
@@ -465,6 +465,9 @@ Executive management: quarterly, one page. Supervisory body: twice a year, plus 
 Special occasions: serious incident on the same day, substantial change of law, proposed use with
 high risk. Alignment with budget planning, so that the autumn report comes before the budget
 decision. No additional reports for individual members without distribution to all.
+[ISO/IEC 42001]{source=iso-iec-42001} asks in clause 9 for monitoring, measurement and a management review of
+the AI management system (Chapter 10). The quarterly page can serve as input to that review, so that
+the enterprise does not keep two sets of numbers.
 
 **Why it is needed.** An excellent report in January is of little use if the budget was decided in
 November. The retailer moved its largest report by seven weeks. In the following year, the board
@@ -497,7 +500,7 @@ the use of AI.
 **What it includes.** Statements in the annual report on strategy, risk and governance. Information
 for customers on where AI is used. Answers to questionnaires from partners. Voluntary transparency
 reports. The same numbers as internally, with the same definitions. Examination by legal and
-compliance functions. No claims that cannot be proved. Exaggerated statements on AI abilities have
+compliance functions. No claims that cannot be proved. Exaggerated statements on AI capabilities have
 led to proceedings. In March 2024, the US Securities and Exchange Commission announced settled
 charges against two investment advisers for this reason. One approved text, maintained by one
 person.
@@ -641,7 +644,7 @@ assistant. Internal audit examined the calculation. It was based on the assumpti
 question answered saved four minutes, taken from an interview with nine employees. A measurement in
 six stores resulted in 1.5 minutes. The next report contained the correction in the second sentence:
 "We have overstated the benefit by more than half." The board thanked them and asked what the time
-was being used for. This led to a better question than the original number had ever done.
+was being used for. This led to a better question than the original number had ever prompted.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Bonuses on AI numbers. To speed up introduction, managers receive a bonus for the number of active
@@ -701,7 +704,7 @@ team was invited to the board meeting. In the same week, the head of store opera
 something that did not fit. Employees at the service desks were busier than ever. Customers were
 coming to the stores with questions about their online orders, and many of them were in a bad mood.
 
-The counter-measure from the business case counted repeat contacts in the assistant's own channels
+The counterpart measure in the business case counted repeat contacts in the assistant's own channels
 only. The analyst now connected all channels for the first time. Of the customers whose contact
 counted as solved, 20% contacted the retailer again within seven days, often in a different channel.
 A year earlier, it had been 9%. The cause was found in the change log of the assistant. In June, the
@@ -734,7 +737,7 @@ The corrected page shows how the other parts are written.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Metrics and Board Reporting"}
 - [ ] Every measure in the report belongs to a decision and has an owner.
-- [ ] Value, adoption, risk and ability are represented.
+- [ ] Value, adoption, risk and capability are represented.
 - [ ] Definitions, sources and known weaknesses are written down.
 - [ ] Benefits are separated into confirmed, measured and estimated.
 - [ ] Risk indicators show exposure, effectiveness of controls and events.
@@ -750,7 +753,7 @@ The corrected page shows how the other parts are written.
 ### 22.7.1 Key Takeaways
 
 - A measure is worth reporting if a different value would change a decision.
-- Value, adoption, risk and ability together prevent a one-sided picture.
+- Value, adoption, risk and capability together prevent a one-sided picture.
 - The chain from availability to result shows where a benefit is lost.
 - Controls must be measured by their effect and not by their existence.
 - A page that is read and discussed achieves more than a complete report.

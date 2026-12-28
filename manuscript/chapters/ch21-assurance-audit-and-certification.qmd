@@ -94,7 +94,7 @@ mind", with two or three observable events. Doubts are reviewed at every re-eval
 are welcome.
 
 **Why it is needed.** A case without doubts is advertising. Experienced examiners go directly to the
-section on doubts and measure the credibility of the whole by it. The retailer's owners first feared
+section on doubts and measure the credibility of the whole by it. The retailer's use owners first feared
 this section. After the first review, they noticed that questions which are already answered in the
 text are not asked.
 
@@ -111,7 +111,7 @@ State of each sub-claim: supported, weakened, open. Automatic message to the own
 continues to be valid only if no important sub-claim is open for longer than an agreed period.
 Archive of earlier states for later questions.
 
-**Why it is needed.** The classic file is correct on the day of release and becomes less so every
+**Why it is needed.** A traditional file is correct on the day of release and becomes less so every
 day. After one year, model, prompts and half of the sources are different. If the case depends on
 links with a date, its age is visible. A yellow field in May saves the inspection in November.
 

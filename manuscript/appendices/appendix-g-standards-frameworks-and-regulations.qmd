@@ -18,7 +18,7 @@ are marked. Check the current edition before you rely on a clause or a date.
 
 | Reference | Issuer and edition | Use for enterprise AI | See |
 | :--- | :--- | :--- | :--- |
-| [ISO/IEC 42001]{source=iso-iec-42001} | ISO/IEC, 2023 | Certifiable management system for AI | 10, 21 |
+| [ISO/IEC 42001]{source=iso-iec-42001} | ISO/IEC, 2023 | Certifiable management system for AI | 10, 11, 14, 18, 19, 21, 22 |
 | [ISO/IEC 42006]{source=iso-iec-42006} | ISO/IEC, 2025 | Requirements for bodies that certify it | 10, 21 |
 | [ISO/IEC 38507]{source=iso-iec-38507} | ISO/IEC, 2022 | Questions of the governing body about AI | 1, 9, 20, 22 |
 | [ISO/IEC 38500]{source=iso-iec-38500} | ISO/IEC, 2024 | Governance of IT as the general frame | 9 |
