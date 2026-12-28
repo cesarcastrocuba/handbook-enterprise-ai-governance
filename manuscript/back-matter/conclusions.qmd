@@ -131,7 +131,7 @@ will meet the agents of customers and suppliers. The question of who may commit 
 move from a legal footnote to a daily matter. Models will become more different and not more alike:
 large ones as a service, small ones in stores and devices, special ones for single tasks. That will
 reward enterprises which can compare them with their own cases. Rules will become clearer as the
-high-risk duties of the AI Act approach in December 2027 and the first standards mature. Other
+high-risk duties of the [AI Act]{source=eu-regulation-2024-1689} approach in December 2027 and the first standards mature. Other
 countries will follow with laws of their own.
 
 Forecasts in this field age badly, and this one will as well. The assets named in this book are

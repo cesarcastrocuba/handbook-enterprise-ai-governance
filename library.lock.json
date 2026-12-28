@@ -1,5 +1,5 @@
 {
-  "commit": "02ace4ffc2447274f4a88e8a5bd2c6af9e7af8a2",
+  "commit": "87f0383d08ae34038ec73df66bb34b1905875132",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -822,6 +822,9 @@
       "year": 2018
     },
     "iso-iec-22989": {
+      "aliases": [
+        "ISO/IEC 22989"
+      ],
       "citation": "ISO/IEC 22989:2022. *Information technology — Artificial intelligence — Artificial intelligence concepts and terminology*.",
       "edition": "2022",
       "kind": "standard",
@@ -882,6 +885,9 @@
       "year": 2025
     },
     "iso-iec-38500": {
+      "aliases": [
+        "ISO/IEC 38500"
+      ],
       "citation": "ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.",
       "edition": "2024",
       "kind": "standard",
@@ -923,6 +929,9 @@
       "year": 2025
     },
     "iso-iec-42006": {
+      "aliases": [
+        "ISO/IEC 42006"
+      ],
       "citation": "ISO/IEC 42006:2025. *Requirements for Bodies Providing Audit and Certification of Artificial Intelligence Management Systems*. 2025.",
       "edition": "2025",
       "kind": "standard",
@@ -949,6 +958,9 @@
       "year": 2023
     },
     "iso-iec-tr-24028": {
+      "aliases": [
+        "ISO/IEC TR 24028"
+      ],
       "citation": "ISO/IEC TR 24028:2020. *Information technology — Artificial intelligence — Overview of trustworthiness in artificial intelligence*.",
       "edition": "2020",
       "kind": "standard",
@@ -957,6 +969,9 @@
       "year": 2020
     },
     "iso-iec-ts-12791": {
+      "aliases": [
+        "ISO/IEC TS 12791"
+      ],
       "citation": "ISO/IEC TS 12791:2024. *Information Technology — Artificial Intelligence — Treatment of Unwanted Bias in Classification and Regression Machine Learning Tasks*.",
       "edition": "2024",
       "kind": "standard",
@@ -1113,6 +1128,7 @@
     },
     "nist-2023-artificial-intelligence-risk": {
       "aliases": [
+        "NIST AI RMF 1.0",
         "NIST's AI Risk Management Framework",
         "AI RMF 1.0"
       ],

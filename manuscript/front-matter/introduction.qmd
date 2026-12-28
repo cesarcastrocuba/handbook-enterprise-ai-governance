@@ -209,7 +209,7 @@ mid-size omnichannel retailer of the *Enterprise Architecture Handbook*. Its ass
 
 - The retailer sells through about 180 own stores, a web shop, a mobile app and a marketplace. It
   has a contact centre with 230 agents, four distribution centres and about 150 applications.
-- It operates in the European Union, so the AI Act, data protection law and the rights of employee
+- It operates in the European Union, so the [AI Act]{source=eu-regulation-2024-1689}, data protection law and the rights of employee
   representatives apply. It acquired a regional competitor with 40 stores and supplies 62 franchise
   stores.
 - It has a working architecture practice, a security architecture and a data organization, which the

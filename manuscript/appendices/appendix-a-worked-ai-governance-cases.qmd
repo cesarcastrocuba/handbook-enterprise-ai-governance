@@ -96,7 +96,7 @@ should. The first register listed products, so the ranking disappeared behind "t
 job adverts". A recruiter mentioned the score by chance (Section 1.6). The function was switched
 off, and the unit of registration became the use.
 
-**The classification.** Selection of candidates belongs to the areas that Annex III of the AI Act
+**The classification.** Selection of candidates belongs to the areas that Annex III of the [AI Act]{source=eu-regulation-2024-1689}
 lists as high-risk. The retailer is the deployer. The duties for such systems apply from 2 December
 2027 after the amendment of 2026. Data protection and equal treatment law applied from the first day
 (Sections 11.1 and 11.6). Training the function with the retailer's own data was ruled out, since it
