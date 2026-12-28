@@ -828,3 +828,4 @@ failure and not after it.
   Summit 2024*. May 2024.
 
 <!-- /library -->
+- Section 18.4 in the data trilogy: *Data Governance Handbook*, [Section 13.1, Residency and Sovereignty]({DG:13.1}).

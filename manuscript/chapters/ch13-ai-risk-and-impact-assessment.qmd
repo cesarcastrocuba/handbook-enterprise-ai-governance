@@ -826,3 +826,4 @@ It should have been part of the dashboard.
   Journal*, 7 December 2026.
 
 <!-- /library -->
+- Section 13.4 in the data trilogy: *Data Governance Handbook*, [Section 10.3, Privacy Impact Assessments]({DG:10.3}).

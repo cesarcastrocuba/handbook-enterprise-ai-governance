@@ -15,6 +15,11 @@ quality as fitness for a purpose. The final example prepares the product knowled
 for AI. It ends with a letter from a publisher whose test reports an assistant had been quoting to
 customers.
 
+The data trilogy develops the subject of this chapter in three books. The *Data Governance Handbook*
+covers policy, privacy and the data lifecycle from {DG:1.1}. The *Data Architecture Handbook* covers
+stores, platforms and resilience from {DA:1.1}. The *Data Engineering Handbook* covers pipelines,
+data products and their operation from {DE:1.1}.
+
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Pilots work with prepared data and fail with the real data of the enterprise.
 - An assistant gives answers from documents that are outdated or contradict each other.
@@ -770,3 +775,9 @@ collection. Both were clarified before anyone wrote a letter.
 - Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.
 
 <!-- /library -->
+
+- Section 17.1 in the data trilogy: *Data Governance Handbook*, [Section 19.1, Rights to Use Data for Training and Grounding]({DG:19.1}) and [Section 19.4, Provenance and Data Documentation for Models]({DG:19.4}).
+- Section 17.2 in the data trilogy: *Data Architecture Handbook*, [Section 15.3, Data Product Architecture]({DA:15.3}); *Data Engineering Handbook*, [Section 12.1, What a Contract Holds]({DE:12.1}).
+- Section 17.3 in the data trilogy: *Data Governance Handbook*, [Section 19.2, Documents Exposed to Assistants]({DG:19.2}); *Data Architecture Handbook*, [Section 21.1, Indexers over Object and File Storage]({DA:21.1}).
+- Section 17.4 in the data trilogy: *Data Governance Handbook*, [Section 14.3, Consent, Transparency and Dark Patterns]({DG:14.3}).
+- Section 17.5 in the data trilogy: *Data Governance Handbook*, [Section 7.1, Quality Dimensions]({DG:7.1}) and [Section 14.2, Fairness and Bias in Data]({DG:14.2}).
