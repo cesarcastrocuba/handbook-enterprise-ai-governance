@@ -426,7 +426,7 @@ its responsibility for direction and supervision.
 
 **Purpose.** It enables responsible decisions without technical knowledge.
 
-**What it includes.** ISO/IEC 38507 describes the responsibility of the governing body for the use
+**What it includes.** [ISO/IEC 38507]{source=iso-iec-38507} describes the responsibility of the governing body for the use
 of AI. This leads to five questions. Does AI serve our goals? Do we remain within our limits? Do we
 fulfil our duties? Do we have the necessary abilities? What must we decide today? In contrast, the
 board does not need the names of models, the architecture or the number of prompts. Technical terms
@@ -768,16 +768,18 @@ The corrected page shows how the other parts are written.
 
 ## 22.8 Further Reading
 
-- ISO/IEC 38507:2022. *Governance Implications of the Use of Artificial Intelligence by
-  Organizations*. 2022.
+<!-- library:further-reading ch22 -->
+- ISO/IEC 38507:2022. *Information technology — Governance of IT — Governance implications of the
+  use of artificial intelligence by organizations*.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework
-  (AI RMF 1.0)*. NIST AI 100-1. 2023.
+  (AI RMF 1.0)*. NIST AI 100-1, 2023.
 - FinOps Foundation. *FinOps for AI*. FinOps Foundation working group material.
 - Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*.
   Harvard Business School Press, 1996.
 - Strathern, M. "'Improving Ratings': Audit in the British University System". *European Review*,
   5(3), 1997.
-- Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine*. 2025.
+- Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the Risks of AI
+  and Unlock Its True Potential*. Bloomsbury, 2025.
 - Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.
 - Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of
   Developer Productivity". *ACM Queue*, 19(1), 2021.
@@ -786,3 +788,5 @@ The corrected page shows how the other parts are written.
   2024.
 - National Institute of Standards and Technology. *Measurement Guide for Information Security,
   Volume 1: Identifying and Selecting Measures*. NIST SP 800-55 Volume 1, 2024.
+
+<!-- /library -->

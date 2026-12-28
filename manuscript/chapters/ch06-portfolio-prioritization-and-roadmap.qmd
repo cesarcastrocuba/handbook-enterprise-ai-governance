@@ -777,6 +777,7 @@ again.
 
 ## 6.8 Further Reading
 
+<!-- library:further-reading ch06 -->
 - Reinertsen, D. G. *The Principles of Product Development Flow: Second Generation Lean Product
   Development*. Celeritas Publishing, 2009.
 - Cooper, R. G. *Winning at New Products: Creating Value Through Innovation*. Basic Books, 5th
@@ -787,7 +788,10 @@ again.
 - Davenport, T. H. and Mittal, N. *All-in on AI: How Smart Companies Win Big with Artificial
   Intelligence*. Harvard Business Review Press, 2023.
 - Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.
-- Narayanan, A. and Kapoor, S. *AI Snake Oil*. Princeton University Press, 2024.
+- Narayanan, A. and Kapoor, S. *AI Snake Oil: What Artificial Intelligence Can Do, What It Can't,
+  and How to Tell the Difference*. Princeton University Press, 2024.
 - Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise
   Architecture Management*. Springer, 2012.
 - Kersten, M. *Project to Product*. IT Revolution, 2018.
+
+<!-- /library -->

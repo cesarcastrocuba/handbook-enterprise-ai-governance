@@ -1,5 +1,5 @@
 {
-  "commit": "33b8eaa5af6f056836b5e9a14171e901f3ba009e",
+  "commit": "d1b35d7eacf446f7074fdfc67823f7836ba175ca",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {},
   "schema_version": "1.0",
@@ -304,6 +304,9 @@
       "year": 2023
     },
     "en-18286": {
+      "aliases": [
+        "EN 18286"
+      ],
       "citation": "EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory Purposes*. CEN and CENELEC.",
       "edition": "2026",
       "kind": "standard",
@@ -344,6 +347,9 @@
       "year": 2024
     },
     "eu-regulation-2016-679": {
+      "aliases": [
+        "GDPR"
+      ],
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
@@ -647,6 +653,9 @@
       "year": 2022
     },
     "iso-iec-23894": {
+      "aliases": [
+        "ISO/IEC 23894"
+      ],
       "citation": "ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk Management*.",
       "edition": "2023",
       "kind": "standard",
@@ -704,6 +713,9 @@
       "year": 2024
     },
     "iso-iec-38507": {
+      "aliases": [
+        "ISO/IEC 38507"
+      ],
       "citation": "ISO/IEC 38507:2022. *Information technology — Governance of IT — Governance implications of the use of artificial intelligence by organizations*.",
       "edition": "2022",
       "kind": "standard",
@@ -712,6 +724,9 @@
       "year": 2022
     },
     "iso-iec-42001": {
+      "aliases": [
+        "ISO/IEC 42001"
+      ],
       "citation": "ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.",
       "edition": "2023",
       "kind": "standard",
@@ -720,6 +735,9 @@
       "year": 2023
     },
     "iso-iec-42005": {
+      "aliases": [
+        "ISO/IEC 42005"
+      ],
       "citation": "ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact Assessment*.",
       "edition": "2025",
       "kind": "standard",
@@ -743,6 +761,9 @@
       "year": 2025
     },
     "iso-iec-5338": {
+      "aliases": [
+        "ISO/IEC 5338"
+      ],
       "citation": "ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle processes*.",
       "edition": "2023",
       "kind": "standard",
@@ -927,6 +948,7 @@
     "nist-2024-artificial-intelligence-risk": {
       "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
       "kind": "report",
+      "label": "NIST AI 600-1",
       "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
       "year": 2024
     },
@@ -1199,6 +1221,11 @@
       "kind": "web",
       "title": "TOGAF Series Guide to Business Capability Planning"
     },
+    "the-open-group-togaf-value-streams": {
+      "citation": "The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.",
+      "kind": "web",
+      "title": "TOGAF Series Guide: Value Streams"
+    },
     "tiia-2024-artificial-intelligence-auditing": {
       "citation": "The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated September 2024.",
       "kind": "framework",
@@ -1232,6 +1259,7 @@
     "vassilev-2025-adversarial-machine-learning": {
       "citation": "Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations*. NIST AI 100-2 E2025, 2025.",
       "kind": "report",
+      "label": "NIST AI 100-2",
       "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
       "year": 2025
     },

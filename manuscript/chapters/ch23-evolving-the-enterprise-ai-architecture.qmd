@@ -603,7 +603,7 @@ court decisions and supervisory practice.
 
 **Purpose.** Expecting it allows investment in durable evidence.
 
-**What it includes.** More harmonised standards for the AI Act. First decisions by authorities and
+**What it includes.** More harmonised standards for the [AI Act]{source=eu-regulation-2024-1689}. First decisions by authorities and
 courts. Revisions of frameworks: NIST published a first public draft of version 2.0 of its risk
 management framework in December 2026. Its title is *Super Intelligence Risk Management Framework*
 (SI RMF 2.0). US agencies now use this term for artificial intelligence. More requirements by
@@ -763,13 +763,16 @@ one sentence: "Nothing happened, and it was planned."
 
 ## 23.8 Further Reading
 
+<!-- library:further-reading ch23 -->
 - Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.
 - Bengio, Y. et al. *International AI Safety Report 2026*. February 2026.
 - National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public
   draft, December 2026.
-- Republic of Korea. *Framework Act on the Development of Artificial Intelligence* (AI Basic Act),
-  in force since January 2026.
-- State of Colorado. *SB 26-189*, 2026, replacing SB 24-205.
+- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
+  of Trust* (AI Basic Act), in force since January 2026.
+- State of Colorado. *Senate Bill 26-189*, 2026, replacing *Senate Bill 24-205*.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
-  Information Processing Systems 28*, 2015.
+  Information Processing Systems* 28, 2015.
 - Cunningham, W. "The WyCash Portfolio Management System". *OOPSLA '92 Experience Report*, 1992.
+
+<!-- /library -->

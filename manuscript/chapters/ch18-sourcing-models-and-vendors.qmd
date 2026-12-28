@@ -149,7 +149,7 @@ examples.
 **What it includes.** Order of attempts: better instructions, better sources, another model and only
 then adaptation. Good reasons: fixed style, special terms, smaller and faster model for a frequent
 task. Consequences: own test and renewal with each new base version, binding to the provider, data
-in the model. Two legal questions must be kept apart. Article 25 of the AI Act names cases in which
+in the model. Two legal questions must be kept apart. Article 25 of the [AI Act]{source=eu-regulation-2024-1689} names cases in which
 a deployer becomes the provider of a high-risk system. For general-purpose models, the Commission's
 guidelines of July 2025 use an indicative threshold. An adaptation makes the enterprise a model
 provider only if it uses more than a third of the original training compute. Ordinary adaptation
@@ -239,9 +239,9 @@ first one was selected.
 **Purpose.** It makes an assessment reliable and shortens discussions.
 
 **What it includes.** The table arranges evidence according to strength. Standards help to ask the
-right questions. ETSI EN 304 223, for example, defines baseline security requirements for AI models
+right questions. [ETSI EN 304 223]{source=etsi-en-304-223}, for example, defines baseline security requirements for AI models
 and systems over their life cycle. It grew out of the United Kingdom's *Code of Practice for the
-Cyber Security of AI*. An ISO/IEC 42001 certificate shows a management system and not the quality of
+Cyber Security of AI*. An [ISO/IEC 42001]{source=iso-iec-42001} certificate shows a management system and not the quality of
 a model (Chapter 10).
 
 | Evidence | Strength | Typical weakness |
@@ -413,7 +413,7 @@ consequences between the parties.
 
 **Purpose.** They ensure that each party can fulfil its duties and bears its own errors.
 
-**What it includes.** The role of each party under the AI Act and the information it supplies.
+**What it includes.** The role of each party under the [AI Act]{source=eu-regulation-2024-1689} and the information it supplies.
 Article 25 requires a written agreement between the provider of a high-risk system and suppliers of
 its components. Cooperation in assessments, audits and incidents. Indemnity for copyright claims,
 with its conditions. Limits of liability in a reasonable proportion to the damage possible. Model
@@ -802,6 +802,7 @@ failure and not after it.
 
 ## 18.8 Further Reading
 
+<!-- library:further-reading ch18 -->
 - ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
   Requirements for AI Models and Systems*. 2025.
 - UK Department for Science, Innovation and Technology. *Code of Practice for the Cyber Security of
@@ -810,18 +811,20 @@ failure and not after it.
 - European Commission. *Guidelines on the Scope of the Obligations for General-Purpose AI Models*.
   July 2025.
 - Regulation (EU) 2023/2854. *Data Act*. 2023.
-- Directive (EU) 2024/2853. *Directive on Liability for Defective Products*. 2024.
+- Directive (EU) 2024/2853 on liability for defective products. 2024.
 - European Commission. *Proposal for a Cloud and AI Development Act*, COM(2026) 502. 3 June 2026.
 - Public Buyers Community. *EU Model Contractual Clauses for the Procurement of AI*, updated
   version. 2025.
-- Wardley, S. *Wardley Maps*. Online book, Creative Commons licence.
+- Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.
 - Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
   Organizations*. NIST SP 800-161 Revision 1, 2022.
 - Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative
   Questionnaire (CAIQ)*.
-- ISO/IEC 27036 series. *Cybersecurity: Supplier Relationships*.
+- ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.
 - METR. "Common Elements of Frontier AI Safety Policies (December 2025 Update)". 9 December 2025.
 - State of California. *Transparency in Frontier Artificial Intelligence Act* (SB 53). Signed 29
   September 2025, in force 1 January 2026.
 - Department for Science, Innovation and Technology. *Frontier AI Safety Commitments, AI Seoul
   Summit 2024*. May 2024.
+
+<!-- /library -->

@@ -751,9 +751,11 @@ high-risk use, one member reads the evidence itself and not only the summary.
 
 ## 9.8 Further Reading
 
-- ISO/IEC 38507:2022. *Governance of IT: Governance Implications of the Use of Artificial
-  Intelligence by Organizations*.
-- NIST. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023.
+<!-- library:further-reading ch09 -->
+- ISO/IEC 38507:2022. *Information technology — Governance of IT — Governance implications of the
+  use of artificial intelligence by organizations*.
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework
+  (AI RMF 1.0)*. NIST AI 100-1, 2023.
 - Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of
   Defense*. 2020.
 - Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April 2026.
@@ -764,4 +766,6 @@ high-risk use, one member reads the evidence itself and not only the summary.
   and Unlock Its True Potential*. Bloomsbury, 2025.
 - Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
   AI Systems*. Addison-Wesley, 2023.
-- ISO/IEC 38500:2024. *Information Technology: Governance of IT for the Organization*.
+- ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.
+
+<!-- /library -->

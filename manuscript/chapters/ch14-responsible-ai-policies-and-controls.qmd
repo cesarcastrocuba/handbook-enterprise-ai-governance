@@ -45,7 +45,7 @@ development and use of AI.
 **What it includes.** Two international sources are best known: the OECD AI Principles of 2019,
 updated in 2024, and the UNESCO Recommendation on the Ethics of Artificial Intelligence. They agree
 to a large extent: benefit for people, fairness, transparency, robustness and safety,
-accountability, respect for human rights. ISO/IEC TR 24028:2020 gives a technical overview of
+accountability, respect for human rights. [ISO/IEC TR 24028:2020]{source=iso-iec-tr-24028} gives a technical overview of
 trustworthiness. An enterprise adds what follows from its own business. It needs no more than eight
 principles, and none that could be adopted by its competitor without change.
 
@@ -172,7 +172,7 @@ cannot be justified.
 
 **Purpose.** Knowledge of the sources shows where a control can work.
 
-**What it includes.** The table lists frequent sources. ISO/IEC TS 12791:2024 describes how to treat
+**What it includes.** The table lists frequent sources. [ISO/IEC TS 12791:2024]{source=iso-iec-ts-12791} describes how to treat
 unwanted bias along the life cycle for classification and regression. For generative systems,
 additional work is necessary, because outputs are text and not categories. Bias can also arise after
 the system, in the way people use its results.
@@ -358,7 +358,7 @@ a result and what they can do.
 **What it includes.** The main reasons in the individual case, not a description of the algorithm.
 The data that were used. What would have led to a different result. The role of the human being. The
 way to object, with a time for the answer. A test with real people: can they repeat the reason in
-their own words? Under Article 86 of the AI Act, persons affected by decisions based on certain
+their own words? Under Article 86 of the [AI Act]{source=eu-regulation-2024-1689}, persons affected by decisions based on certain
 high-risk systems have a right to an explanation. Data protection law contains related rights.
 
 **Why it is needed.** "Your application was assessed using a variety of factors" is grammatical and
@@ -460,7 +460,7 @@ operation or in the design of the limits.
 
 **What it includes.** The three forms are shown in the table. They can be combined: limits for all
 cases, supervision of the process and approval of the serious ones. The form follows from the level
-of authority (Chapter 7). High-risk systems in the sense of the AI Act must be designed so that
+of authority (Chapter 7). High-risk systems in the sense of the [AI Act]{source=eu-regulation-2024-1689} must be designed so that
 people can supervise them effectively (Article 14).
 
 | Form | Suitable for | Weakness |
@@ -778,12 +778,13 @@ their effect in addition to the proof of their existence.
 
 ## 14.8 Further Reading
 
+<!-- library:further-reading ch14 -->
 - OECD. *Recommendation of the Council on Artificial Intelligence* (OECD AI Principles). 2019,
   updated 2024.
 - UNESCO. *Recommendation on the Ethics of Artificial Intelligence*. 2021.
-- ISO/IEC TR 24028:2020. *Information Technology: Artificial Intelligence: Overview of
-  Trustworthiness in Artificial Intelligence*.
-- ISO/IEC TS 12791:2024. *Information Technology: Artificial Intelligence: Treatment of Unwanted
+- ISO/IEC TR 24028:2020. *Information technology — Artificial intelligence — Overview of
+  trustworthiness in artificial intelligence*.
+- ISO/IEC TS 12791:2024. *Information Technology — Artificial Intelligence — Treatment of Unwanted
   Bias in Classification and Regression Machine Learning Tasks*.
 - Barocas, S., Hardt, M. and Narayanan, A. *Fairness and Machine Learning: Limitations and
   Opportunities*. MIT Press, 2023.
@@ -799,10 +800,12 @@ their effect in addition to the proof of their existence.
   AI Systems*. Addison-Wesley, 2023.
 - Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025.
 - Cloud Security Alliance. *AI Controls Matrix*, version 1.1. 2026.
-- ETSI EN 304 223. *Securing Artificial Intelligence (SAI): Baseline Cyber Security Requirements for
-  AI Models and Systems*. 2025.
+- ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
+  Requirements for AI Models and Systems*. 2025.
 - IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
 - National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial
   Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
 - OWASP Foundation. *OWASP AI Exchange*. Current edition.
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
+
+<!-- /library -->

@@ -760,15 +760,17 @@ live with a no. We cannot live with a surprise."
 
 ## 16.8 Further Reading
 
+<!-- library:further-reading ch16 -->
 - Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
   Flow*, 2nd ed. IT Revolution, 2025.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
-  Information Processing Systems 28*, 2015.
+  Information Processing Systems* 28, 2015.
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
   Platforms*. O'Reilly Media, 2023.
 - Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.
 - Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.
-- Microsoft. *Cloud Adoption Framework: AI Adoption*. Microsoft Learn.
+- Microsoft. *Cloud Adoption Framework*: AI strategy guidance. Microsoft Learn, consulted December
+  2026.
 - FinOps Foundation. *FinOps for AI*. FinOps Foundation working group material.
 - CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation, 2023.
 - CNCF TAG App Delivery. *Platform Engineering Maturity Model*. Cloud Native Computing Foundation,
@@ -776,3 +778,5 @@ live with a no. We cannot live with a surprise."
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People
   Leaders*. O'Reilly Media, 2024.
 - Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.
+
+<!-- /library -->

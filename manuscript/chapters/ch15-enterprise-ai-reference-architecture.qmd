@@ -756,6 +756,7 @@ arrows not at all.
 
 ## 15.8 Further Reading
 
+<!-- library:further-reading ch15 -->
 - The Open Group. *The TOGAF Standard, 10th Edition*. 2022.
 - Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard
   Business School Press, 2006.
@@ -772,3 +773,5 @@ arrows not at all.
   edition, 2018.
 - Amazon Web Services. *AWS Well-Architected Framework: Machine Learning Lens*.
 - Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.
+
+<!-- /library -->

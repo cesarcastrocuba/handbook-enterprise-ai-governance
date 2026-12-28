@@ -7,7 +7,7 @@ profile: standard
 
 Governance that depends on a few committed people ends when they change jobs. A management system
 makes it survive. It is an ordinary idea: decide what you want, assign the work, do it, look at the
-result and correct it. ISO/IEC 42001 applies this idea to AI and offers a certificate at the end.
+result and correct it. [ISO/IEC 42001]{source=iso-iec-42001} applies this idea to AI and offers a certificate at the end.
 The certificate attracts the attention, while the value lies in the routine behind it. This chapter
 shows how to build a system that people use, and not a folder for auditors. It separates two things
 that are often confused: a management system for an organization that uses AI, and the quality
@@ -18,7 +18,7 @@ certificate almost became a false statement.
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Customers or partners ask whether the enterprise is certified for AI.
 - AI rules exist, but nobody checks whether they are followed or still useful.
-- An ISO/IEC 27001 system exists, and AI is about to receive a second one beside it.
+- An [ISO/IEC 27001]{source=iso-iec-27001} system exists, and AI is about to receive a second one beside it.
 - A supplier presents an AI certificate as proof of legal compliance.
 - The enterprise places high-risk AI systems on the market and needs a quality management system.
 :::
@@ -31,8 +31,8 @@ its scope and nothing else, and it does not replace legal duties.
 
 ## 10.1 ISO/IEC 42001 in Practice {#sec-iso-42001-practice}
 
-ISO/IEC 42001:2023 was the first international standard for an AI management system that can be
-certified. Its structure is familiar to everyone who knows ISO/IEC 27001 or ISO 9001. This section
+[ISO/IEC 42001:2023]{source=iso-iec-42001} was the first international standard for an AI management system that can be
+certified. Its structure is familiar to everyone who knows [ISO/IEC 27001]{source=iso-iec-27001} or ISO 9001. This section
 explains what it requires, what is special about AI and what a certificate says.
 
 ![Figure 10.1 — The management system as a cycle, with AI risk and impact at its centre](../../assets/diagrams/rendered/ch10-cycle.png){#fig-10-1 width="100%"}
@@ -107,7 +107,7 @@ within a stated scope and found it to conform to the standard.
 **What it includes.** The scope, which is the most important line and the one that people read
 least. The initial audit in two stages, surveillance audits in the following years and
 recertification after three years. The statement of applicability with the selected controls.
-ISO/IEC 42006:2025 sets requirements for the bodies that audit and certify AI management systems,
+[ISO/IEC 42006:2025]{source=iso-iec-42006} sets requirements for the bodies that audit and certify AI management systems,
 including their competence. A certificate does not state that a specific system is accurate, fair or
 lawful.
 
@@ -123,7 +123,7 @@ without repeating them.
 **Purpose.** They help an organization to fill the requirements with proven content.
 
 **What it includes.** The table lists the most useful ones. None of them is necessary for
-certification. ISO/IEC 5338:2023 deserves attention, because it sorts life cycle processes into
+certification. [ISO/IEC 5338:2023]{source=iso-iec-5338} deserves attention, because it sorts life cycle processes into
 three kinds. Some remain the same for AI, some must be adapted and some are new.
 
 | Standard | Contribution | Chapter |
@@ -286,7 +286,7 @@ Choose the scope for the first cycle.
 
 ## 10.3 Operational Controls and Annex A {#sec-operational-controls}
 
-The management system becomes real in its controls. Annex A of ISO/IEC 42001 offers a reference
+The management system becomes real in its controls. Annex A of [ISO/IEC 42001]{source=iso-iec-42001} offers a reference
 list. This section explains how to choose from it, how to connect it with the lifecycle and how to
 verify that controls work.
 
@@ -380,7 +380,7 @@ without fear of disadvantages.
 office. Protection and, where possible, anonymity. A response within a stated time. A connection to
 the incident process. Yearly publication of numbers and consequences. Suppliers and customers need
 an accessible way too. ISO/IEC 42001 includes the reporting of concerns among its controls, and
-ISO/IEC 38507 addresses it for governing bodies.
+[ISO/IEC 38507]{source=iso-iec-38507} addresses it for governing bodies.
 
 **Why it is needed.** The people who prepare the training data know their weaknesses. The clerk who
 has corrected the same suggestion forty times knows something as well. They speak if someone asks
@@ -430,8 +430,8 @@ Choose the source of the control list.
 ## 10.4 The Quality Management System for Providers {#sec-quality-management-providers}
 
 European law adds a second system to the discussion. Providers of high-risk AI systems need a
-quality management system according to Article 17 of the AI Act. This section explains who is
-affected, how it differs from ISO/IEC 42001 and what the first harmonised standard contributes. It
+quality management system according to Article 17 of the [AI Act]{source=eu-regulation-2024-1689}. This section explains who is
+affected, how it differs from [ISO/IEC 42001]{source=iso-iec-42001} and what the first harmonised standard contributes. It
 gives orientation and does not replace legal advice.
 
 ![Figure 10.4 — Two systems with different questions and a common base](../../assets/diagrams/rendered/ch10-two-systems.png){#fig-10-4 width="100%"}
@@ -477,7 +477,7 @@ conformity with each delivery. This cannot be added in the last quarter before t
 
 ### 10.4.3 EN 18286 and the Presumption of Conformity
 
-**Definition.** EN 18286:2026 is the European standard for the quality management system of
+**Definition.** [EN 18286:2026]{source=en-18286} is the European standard for the quality management system of
 providers under the AI Act. It is the first harmonised standard for this law.
 
 **Purpose.** It offers providers a recognized way to show that their system fulfils Article 17.
@@ -561,7 +561,7 @@ Choose the approach if the enterprise is a provider of high-risk systems.
 
 ## 10.5 Integrating Management Systems {#sec-integrating-management-systems}
 
-Most enterprises that consider ISO/IEC 42001 already operate one or more management systems. The
+Most enterprises that consider [ISO/IEC 42001]{source=iso-iec-42001} already operate one or more management systems. The
 common structure of ISO standards permits one system for several subjects. This section shows what
 can be shared, what must remain separate and how to avoid an integration that only joins documents.
 
@@ -618,7 +618,7 @@ standards and laws that it serves.
 **Purpose.** It allows one piece of evidence to answer several auditors.
 
 **What it includes.** A control with a clear description, an owner, a frequency and a source of
-evidence. Links to requirements in ISO/IEC 27001, ISO/IEC 42001, privacy law and the AI Act. A
+evidence. Links to requirements in [ISO/IEC 27001]{source=iso-iec-27001}, ISO/IEC 42001, privacy law and the [AI Act]{source=eu-regulation-2024-1689}. A
 judgement on how completely each requirement is fulfilled, since similar words do not guarantee
 similar meaning. A process for changes in the standards. The *Enterprise Architecture Handbook*
 describes frameworks of this kind in {EA:15.5}.
@@ -686,7 +686,7 @@ Choose the degree of integration.
 ## 10.6 Worked Example — One Management System for Two Standards {#sec-one-system-two-standards}
 
 **Context and constraints.** The retailer's information security system had been certified according
-to ISO/IEC 27001 for five years. The certificate covered online trade, marketplace and payment
+to [ISO/IEC 27001]{source=iso-iec-27001} for five years. The certificate covered online trade, marketplace and payment
 services. In the second year of the AI programme, a large marketplace partner asked for evidence of
 AI governance. The governance board wanted an answer within twelve months. The team consisted of the
 compliance lead, the enterprise AI architect and one AI risk specialist, each with part of their
@@ -758,7 +758,7 @@ the one that is shown to the public.
 ### 10.7.1 Key Takeaways
 
 - A management system turns AI governance into a routine that survives changes of personnel.
-- ISO/IEC 42001 adds the perspective of affected people to the familiar structure of ISO standards.
+- [ISO/IEC 42001]{source=iso-iec-42001} adds the perspective of affected people to the familiar structure of ISO standards.
 - A certificate describes a scope and a system of management, and never the quality or legality of a
   product.
 - Controls are chosen from risks; Annex A serves as a check for gaps.
@@ -774,28 +774,32 @@ the one that is shown to the public.
 2. Why can a narrow scope mislead the enterprise's own managers (Section 10.2)?
 3. How should an organization use Annex A, and what is wrong with working through it from top to
    bottom (Section 10.3)?
-4. What does the presumption of conformity through EN 18286 cover, and what does it leave open
+4. What does the presumption of conformity through [EN 18286]{source=en-18286} cover, and what does it leave open
    (Section 10.4)?
 5. Why was the retailer's true certificate misleading on the career page, and which decision changed
    as a result (Section 10.6)?
 
 ## 10.8 Further Reading
 
-- ISO/IEC 42001:2023. *Information Technology: Artificial Intelligence: Management System*.
+<!-- library:further-reading ch10 -->
+- ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.
 - ISO/IEC 42006:2025. *Requirements for Bodies Providing Audit and Certification of Artificial
-  Intelligence Management Systems*.
-- ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection: Information
-  Security Management Systems: Requirements*.
-- ISO/IEC 5338:2023. *Information Technology: Artificial Intelligence: AI System Life Cycle
-  Processes*.
-- EN 18286:2026. *Artificial Intelligence: Quality Management System for EU AI Act Regulatory
+  Intelligence Management Systems*. 2025.
+- ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Management Systems — Requirements*.
+- ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle
+  processes*.
+- EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory
   Purposes*. CEN and CENELEC.
 - European Commission. *Implementing Decision (EU) 2026/2274* on the harmonised standard for quality
   management systems under the AI Act, 2026.
-- Regulation (EU) 2024/1689 (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744.
-  Articles 17, 25, 26 and 40.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Articles 17,
+  25, 26 and 40.
 - Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the Risks of AI
   and Unlock Its True Potential*. Bloomsbury, 2025.
-- ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection: Information
+- ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
   Security Controls*.
-- ISO/IEC 27701:2025. *Privacy Information Management Systems: Requirements and Guidance*.
+- ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.
+
+<!-- /library -->
