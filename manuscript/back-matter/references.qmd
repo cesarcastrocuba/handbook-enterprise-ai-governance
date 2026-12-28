@@ -76,6 +76,7 @@ in the version that was current in December
   Research Briefing, Vol. XXIV, No. 12, December 2024.
 - Woerner, S. L., Sebastian, I. M., Weill, P. and Káganer, E. "Grow Enterprise AI Maturity for
   Bottom-Line Impact". MIT CISR Research Briefing, 2025.
+
 <!-- /library -->
 
 ## Portfolio, Business Architecture and People
@@ -138,6 +139,7 @@ in the version that was current in December
 - Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.
 - Zinkevich, M. *Rules of Machine Learning: Best Practices for ML Engineering*. Google for
   Developers.
+
 <!-- /library -->
 
 ## Governance, Risk and Regulation
@@ -234,6 +236,7 @@ in the version that was current in December
 - Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and
   Mitigations*. NIST SP 2400-102, initial public draft, November 2026.
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
+
 <!-- /library -->
 
 ## Platforms, Data, Sourcing and Agents
@@ -311,6 +314,7 @@ in the version that was current in December
   Platforms*. O'Reilly Media, 2023.
 - UK Department for Science, Innovation and Technology. *Code of Practice for the Cyber Security of
   AI*. 2025.
+
 <!-- /library -->
 
 ## Assurance, Measurement and Evolution
@@ -344,6 +348,7 @@ in the version that was current in December
 - US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making False and
   Misleading Statements about Their Use of Artificial Intelligence*. Press release 2024-36, March
   2024.
+
 <!-- /library -->
 
 ## Documentation for the Market Examples
@@ -364,4 +369,5 @@ date.
   Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta Frontier AI
   Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness Framework, xAI Risk
   Management Framework.
+
 <!-- /library -->

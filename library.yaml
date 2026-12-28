@@ -336,6 +336,7 @@ glossary:
         value-stream: 5.1.1, 7.1
         warm-alternative: 16.4.3
         zone-for-building-without-code: 19.2.6
+      caption: Terms used in this handbook
     acronyms:
       columns:
       - Acronym
@@ -361,6 +362,7 @@ glossary:
         qms-acronym: '10.4'
         rag-acronym: 15.1.2
         togaf-acronym: 15.1.1
+      caption: Acronyms used in this handbook
 further_reading:
   groups:
     ch01:

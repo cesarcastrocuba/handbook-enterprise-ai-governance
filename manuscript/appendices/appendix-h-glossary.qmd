@@ -134,9 +134,10 @@ that definition prevails in its own field.
 | Value stream | The sequence of stages through which an organization creates a result for a customer or stakeholder. | 5.1.1, 7.1 |
 | Warm alternative | A second model that carries a small share of real traffic, so that a switch is possible at any time. | 16.4.3 |
 | Zone (for building without code) | A part of a platform with its own circle of builders, connectors, data and entry conditions. | 19.2.6 |
-<!-- /library -->
 
 : Terms used in this handbook
+
+<!-- /library -->
 
 ## H.2 Acronyms
 
@@ -162,6 +163,7 @@ that definition prevails in its own field.
 | QMS | Quality management system | 10.4 |
 | RAG | Retrieval-augmented generation: a model answers with passages that a search has supplied | 15.1.2 |
 | TOGAF | The Open Group Architecture Framework | 15.1.1 |
-<!-- /library -->
 
 : Acronyms used in this handbook
+
+<!-- /library -->

@@ -798,4 +798,5 @@ the committee in the same meeting as the progress, which made the next reports m
   Revolution, 2018.
 - Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT
   Alignment*. SK Publishing, 2nd edition, 2021.
+
 <!-- /library -->

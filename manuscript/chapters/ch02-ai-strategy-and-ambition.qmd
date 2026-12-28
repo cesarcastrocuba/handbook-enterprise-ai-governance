@@ -797,4 +797,5 @@ person, and the quarterly review opens with the state of all triggers.
   2026.
 - Object Management Group. *Business Motivation Model (BMM)*.
 - Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.
+
 <!-- /library -->
