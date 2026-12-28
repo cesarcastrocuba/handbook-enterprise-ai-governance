@@ -109,7 +109,9 @@ processing, suppliers, risks and services.
 processing activities under data protection law. The supplier register. The risk register for risks
 above the threshold. The configuration database for technical components. A rule for each fact:
 which register is the source, and which ones only display it. The application portfolio is described
-in {EA:11.1}.
+in {EA:11.1}. Under [ISO/IEC 42001]{source=iso-iec-42001}, the same entries show the scope of the management
+system (clause 4.3) and document the resources of each AI system (Annex A.4), so the certification
+audit reads the register and needs no separate list (Chapter 10).
 
 **Why it is needed.** Five registers with five names for the same system produce five truths. The
 owner updates one of them. In an incident, somebody then calls a person who left the company in
@@ -285,7 +287,7 @@ law as explained in Chapter 11.
 ### 12.3.1 Is It an AI System?
 
 **Definition.** The first question examines whether the system falls under the definition in Article
-3 of the AI Act.
+3 of the [AI Act]{source=eu-regulation-2024-1689}.
 
 **Purpose.** It separates AI from ordinary software without long debates.
 
@@ -743,15 +745,19 @@ from what people do with it.
 
 ## 12.8 Further Reading
 
-- Regulation (EU) 2024/1689 (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744.
-  Articles 3, 5, 6 and 50, and Annex III.
+<!-- library:further-reading ch12 -->
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Articles 3, 5,
+  6 and 50, and Annex III.
 - European Commission. *Draft Guidelines on the Classification of High-Risk AI Systems*. May 2026.
 - OECD. *OECD Framework for the Classification of AI Systems*. OECD Digital Economy Papers, No. 323,
   2022.
 - Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April 2026.
 - Slattery, P. et al. *The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy
   of Risks from Artificial Intelligence*. MIT, 2024.
-- NIST. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023. The
-  MAP function.
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework
+  (AI RMF 1.0)*. NIST AI 100-1, 2023. The MAP function.
 - CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and
   later.
+
+<!-- /library -->

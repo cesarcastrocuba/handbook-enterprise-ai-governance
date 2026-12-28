@@ -117,6 +117,7 @@ in the version that was current in December
 - Kersten, M. *Project to Product*. IT Revolution, 2018.
 - Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.
 - Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
+- The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.
 - Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.
 - Nagji, B. and Tuff, G. "Managing Your Innovation Portfolio". *Harvard Business Review*, May 2012.
 - Narayanan, A. and Kapoor, S. *AI Snake Oil: What Artificial Intelligence Can Do, What It Can't,

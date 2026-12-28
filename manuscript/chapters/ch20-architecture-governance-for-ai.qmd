@@ -115,8 +115,8 @@ standards and controls.
 **Purpose.** It avoids double work and makes evidence reusable.
 
 **What it includes.** Existing frameworks for architecture and IT governance, such as TOGAF and
-COBIT 2019, supply processes and terms and remain valid. ISO/IEC 38507 describes the consequences of
-AI for the governing body. ISO/IEC 5338 describes life cycle processes for AI systems, based on
+COBIT 2019, supply processes and terms and remain valid. [ISO/IEC 38507]{source=iso-iec-38507} describes the consequences of
+AI for the governing body. [ISO/IEC 5338]{source=iso-iec-5338} describes life cycle processes for AI systems, based on
 known standards for systems and software. The mapping is a table and not a new framework. It belongs
 to the control catalogue (Chapter 14).
 
@@ -715,7 +715,7 @@ suggested a payment limit from the table. Each had taken the fast path. Each dec
 internal, no actions, no personal data beyond the permitted class, support for employees. Employees
 accepted the suggestion in 96% of cases. Together, the five had assessed the creditworthiness of
 1,300 business customers, and 210 of these were sole traders, thus individuals. For individuals,
-this is a high-risk use under the AI Act. It had no assessment, no information for those affected
+this is a high-risk use under the [AI Act]{source=eu-regulation-2024-1689}. It had no assessment, no information for those affected
 and no effective supervision.
 
 The team had not tried to avoid the rules. It was proud of its simple parts, and the path had
@@ -764,11 +764,13 @@ usually a sign of enthusiasm, and enthusiasm deserves company.
 
 ## 20.8 Further Reading
 
-- ISO/IEC 38507:2022. *Governance Implications of the Use of Artificial Intelligence by
-  Organizations*. 2022.
-- ISO/IEC 5338:2023. *AI System Life Cycle Processes*. 2023.
+<!-- library:further-reading ch20 -->
+- ISO/IEC 38507:2022. *Information technology — Governance of IT — Governance implications of the
+  use of artificial intelligence by organizations*.
+- ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle
+  processes*.
 - ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.
-- The Open Group. *TOGAF Standard, 10th Edition*. 2022.
+- The Open Group. *The TOGAF Standard, 10th Edition*. 2022.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
 - Bozdag, E. and Bennati, S. *AI Governance Engineering*. Manning, early access.
 - Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
@@ -778,3 +780,5 @@ usually a sign of enthusiasm, and enthusiasm deserves company.
   Media, 2nd edition, 2022.
 - MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.
 - Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
+
+<!-- /library -->

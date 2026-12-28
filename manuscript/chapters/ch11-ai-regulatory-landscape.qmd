@@ -10,7 +10,7 @@ applied to algorithms long before anyone wrote an AI act. The new rules add a la
 moves: in 2026 alone, the European Union changed dates and duties in a law that was two years old.
 No enterprise can follow this by reading headlines. It needs a method that translates laws into
 roles, duties, dates and controls for each use. This chapter describes that method with the European
-Union as the main case. It explains the AI Act and its amended timetable, and the roles along the
+Union as the main case. It explains the [AI Act]{source=eu-regulation-2024-1689} and its amended timetable, and the roles along the
 value chain. It connects them with data protection and with the rules on liability and consumers. It
 then looks beyond Europe. The final example builds the retailer's applicability matrix. The chapter
 reflects the law as of December 2026. It is an orientation for architects and managers, and it does
@@ -33,7 +33,7 @@ what changes.
 
 ## 11.1 The EU AI Act and Its Timeline {#sec-eu-ai-act-timeline}
 
-Regulation (EU) 2024/1689, the AI Act, regulates AI systems according to their risk. Regulation (EU)
+Regulation (EU) 2024/1689, the [AI Act]{source=eu-regulation-2024-1689}, regulates AI systems according to their risk. Regulation (EU)
 2026/1744, known as the Digital Omnibus on AI, amended it in July 2026. This section explains the
 structure and the dates that now apply.
 
@@ -208,7 +208,7 @@ flow between them.
 
 ### 11.2.1 The Roles
 
-**Definition.** Roles are the legal positions that the AI Act assigns to participants in the value
+**Definition.** Roles are the legal positions that the [AI Act]{source=eu-regulation-2024-1689} assigns to participants in the value
 chain.
 
 **Purpose.** They distribute duties to those who are able to fulfil them.
@@ -280,7 +280,7 @@ another in order to fulfil its duties.
 supervision measures, logs and changes. From deployer to provider: incidents, unexpected behaviour
 and misuse. From component suppliers to the provider: technical access and documentation. Contract
 clauses for all of these, with deadlines. A place in the register where the documents are kept.
-Sourcing decisions are the subject of Chapter 18.
+Sourcing decisions are the topic of Chapter 18.
 
 **Why it is needed.** The best moment to request information is before signing. Afterwards, every
 request is a favour. A deployer that cannot obtain the instructions for use of a high-risk system
@@ -329,7 +329,7 @@ Decide what to do when a desired change would make the enterprise a provider.
 
 ## 11.3 Data Protection and AI {#sec-data-protection-ai}
 
-For most enterprises, the General Data Protection Regulation (GDPR) affects more AI uses than the AI
+For most enterprises, the General Data Protection Regulation ([GDPR]{source=eu-regulation-2016-679}) affects more AI uses than the AI
 Act does. It applies as soon as personal data appear in training, prompts, logs or results. This
 section concentrates on questions that AI raises. Privacy architecture as such is described in
 {SEC:16}.
@@ -367,7 +367,7 @@ important ones for enterprises. For legitimate interests, the European Data Prot
 described a three-step test for AI models in its Opinion 28/2024. The interest must be legitimate,
 the processing necessary, and the rights of the persons must not prevail. Reasonable expectations
 and mitigating measures count in the balance. Special categories of data need an additional
-justification. Since July 2026, Article 4a of the AI Act permits processing of such data to detect
+justification. Since July 2026, Article 4a of the [AI Act]{source=eu-regulation-2024-1689} permits processing of such data to detect
 and correct bias under strict conditions.
 
 **Why it is needed.** "Improvement of our services" is not a legal basis. A customer who asks about
@@ -458,7 +458,7 @@ Choose the data for evaluating an AI use.
 
 ## 11.4 Liability, Consumer and Sector Rules {#sec-liability-consumer-sector}
 
-A system can satisfy the AI Act and still cause damage for which the enterprise must pay. This
+A system can satisfy the [AI Act]{source=eu-regulation-2024-1689} and still cause damage for which the enterprise must pay. This
 section covers rules that are often discovered late, because they do not contain the word "AI".
 
 For engineering teams, the *AI Software Engineering Handbook* covers licences of generated output,
@@ -491,7 +491,7 @@ damage caused by defective products, regardless of fault.
 
 **Purpose.** It compensates injured persons and creates an incentive for safety.
 
-**What it includes.** Directive (EU) 2024/2853 applies to products placed on the market or put into
+**What it includes.** [Directive (EU) 2024/2853]{source=eu-directive-2024-2853} applies to products placed on the market or put into
 service after 9 December 2026. It names software, including AI, as a product. Defects may arise from
 missing security updates or from learning after sale. Injured persons can obtain evidence, and
 courts may presume defects in complex cases. Covered damage includes injury, medically recognized
@@ -543,7 +543,7 @@ know it before others do.
 ### 11.4.5 Sector and Cross-Cutting Rules
 
 **Definition.** Sector and cross-cutting rules are requirements for particular industries or for
-subjects such as security and copyright that also apply to AI.
+topics such as security and copyright that also apply to AI.
 
 **Purpose.** Their inclusion makes the picture complete.
 
@@ -631,7 +631,7 @@ on it.
 | New York City Local Law 144 | Enforced since July 2023 | Yearly bias audit for hiring tools, notice |
 
 **Why it is needed.** Colorado shows how unstable the field is. The law of 2024 was regarded as the
-American counterpart to the AI Act, was postponed and then replaced before it applied. Those who had
+American counterpart to the [AI Act]{source=eu-regulation-2024-1689}, was postponed and then replaced before it applied. Those who had
 implemented its text in detail had to start again. Those who had built notice, explanation and human
 review could keep most of it.
 
@@ -644,7 +644,7 @@ laws to voluntary frameworks.
 
 **What it includes.** South Korea's AI Basic Act has been in force since 22 January 2026, with
 duties for transparency and for high-impact AI. Japan's AI Promotion Act of 2025 relies on
-cooperation and contains no penalties. China regulates by subject, including generative services
+cooperation and contains no penalties. China regulates by topic, including generative services
 and, since September 2025, the labelling of generated content. Singapore publishes voluntary
 frameworks, including one for agentic AI of January 2026. The United Kingdom has no AI act. Its
 regulators apply existing law, and rules on automated decisions were reformed by the Data (Use and
@@ -665,8 +665,8 @@ legal systems.
 The Framework Convention on Artificial Intelligence of the Council of Europe (CETS No. 225), opened
 for signature in September 2024. It addresses states and not companies. The European Union consented
 to be bound by it in May 2026. In autumn 2026, the convention still lacked the ratifications
-necessary for entry into force. International standards such as ISO/IEC 42001 and frameworks such as
-the NIST AI RMF.
+necessary for entry into force. International standards such as [ISO/IEC 42001]{source=iso-iec-42001} and frameworks such as
+the [NIST AI RMF]{source=nist-2023-artificial-intelligence-risk}.
 
 **Why it is needed.** The terms of these documents reappear in laws, contracts and audits. Whoever
 builds internal rules on them has fewer translations to make. Principles alone are not enough for a
@@ -780,7 +780,7 @@ does the system produce?
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — The AI Regulatory Landscape"}
 - [ ] Country, role, tier and affected groups are recorded for every use.
-- [ ] All dates reflect the AI Act as amended in 2026.
+- [ ] All dates reflect the [AI Act]{source=eu-regulation-2024-1689} as amended in 2026.
 - [ ] Prohibited practices are part of procurement and of the review of supplier updates.
 - [ ] Changes that could turn the enterprise into a provider are examined in advance.
 - [ ] Logs, supervision and information for affected people have a technical or organizational
@@ -796,7 +796,7 @@ does the system produce?
 
 ### 11.7.1 Key Takeaways
 
-- The AI Act regulates purposes, so a register of uses is the basis of every legal analysis.
+- The [AI Act]{source=eu-regulation-2024-1689} regulates purposes, so a register of uses is the basis of every legal analysis.
 - The 2026 amendments postponed high-risk duties to December 2027 and August 2028; prohibitions and
   transparency duties already apply.
 - Duties depend on the role, and new branding, substantial modification or a new purpose can change
@@ -819,18 +819,19 @@ does the system produce?
 
 ## 11.8 Further Reading
 
-- Regulation (EU) 2024/1689 (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744
-  (Digital Omnibus on AI).
+<!-- library:further-reading ch11 -->
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
 - European Commission. *Draft Guidelines on the Classification of High-Risk AI Systems*. May 2026.
-- European Commission. *General-Purpose AI Code of Practice*. July 2025.
-- Regulation (EU) 2016/679 (General Data Protection Regulation).
+- European Commission. *The General-Purpose AI Code of Practice*. July 2025.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the
   Processing of Personal Data in the Context of AI Models*. December 2024.
-- Court of Justice of the European Union. *SCHUFA Holding (Scoring)*, Case C-634/21, judgment of 7
+- Court of Justice of the European Union. *Case C-634/21, SCHUFA Holding (Scoring)*. Judgment of 7
   December 2023.
-- Court of Justice of the European Union. *Dun & Bradstreet Austria*, Case C-203/22, judgment of 27
+- Court of Justice of the European Union. *Case C-203/22, Dun & Bradstreet Austria*. Judgment of 27
   February 2025.
-- Directive (EU) 2024/2853 on liability for defective products.
+- Directive (EU) 2024/2853 on liability for defective products. 2024.
 - Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.
 - Council of Europe. *Framework Convention on Artificial Intelligence and Human Rights, Democracy
   and the Rule of Law* (CETS No. 225). 2024.
@@ -847,3 +848,5 @@ does the system produce?
   elements (Cyber Resilience Act).
 - Commission Implementing Regulation (EU) 2026/2487 of 10 November 2026 on AI regulatory sandboxes
   under Regulation (EU) 2024/1689.
+
+<!-- /library -->

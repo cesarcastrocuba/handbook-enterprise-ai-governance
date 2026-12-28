@@ -64,7 +64,7 @@ represent the enterprise.
 **Definition.** The accountable executive is the member of the management who answers to the
 governing body for the governance of AI.
 
-**Purpose.** It gives the subject one address in the management and ends the search for
+**Purpose.** It gives AI one address in the management and ends the search for
 responsibility.
 
 **What it includes.** A named person with a written mandate, resources and access to the governing
@@ -377,7 +377,7 @@ small enterprises combine roles without giving up the principle.
 **What it includes.** Minimal uses: self-assessment by the owner, with samples by the second line.
 Elevated uses: review of evidence by one specialist. High-risk uses: own tests by the second line
 and a decision by the board. In small enterprises, one person may cover several second-line
-subjects, and an external auditor may take the third line. What must remain is the distance between
+topics, and an external auditor may take the third line. What must remain is the distance between
 the person who benefits and the person who judges.
 
 **Why it is needed.** A model designed for banks can paralyse a company with 200 employees. The
@@ -579,7 +579,7 @@ should be designed by someone who has followed one team from the idea to the rel
 
 **Definition.** AI questions are the few additions that make an existing process suitable for AI.
 
-**Purpose.** They use familiar processes and their authority for a new subject.
+**Purpose.** They use familiar processes and their authority for a new topic.
 
 **What it includes.** The table lists proven additions. Each has an owner in the existing function,
 who receives training for it. The AI hub supplies examples and helps with the first cases.
@@ -612,7 +612,7 @@ agents (Chapter 19). An agreed answer when a supplier changes a model. Each new 
 and is assigned to an existing function as soon as possible.
 
 **Why it is needed.** The list is short, and this is good news. An enterprise that knows it can
-invest its limited attention in seven subjects instead of a complete new system. It also becomes
+invest its limited attention in seven topics instead of a complete new system. It also becomes
 easier to explain to a sceptical executive why AI needs anything new at all.
 
 ### 9.5.5 Measuring Governance Itself
@@ -651,7 +651,7 @@ Choose how to connect AI with existing governance.
 | :--- | :--- | :--- |
 | Add questions to existing processes | Processes work and have authority | Quick and widely accepted; needs one coordinator |
 | Separate AI process with links | Existing processes are weak or very slow | Complete control of quality; duplication and avoidance |
-| Integrated management system | Several certified standards | One system for all subjects; larger effort at the start (Chapter 10) |
+| Integrated management system | Several certified standards | One system for all disciplines; larger effort at the start (Chapter 10) |
 :::
 
 ## 9.6 Worked Example — Setting Up the AI Governance Board {#sec-setting-up-board}
@@ -751,9 +751,11 @@ high-risk use, one member reads the evidence itself and not only the summary.
 
 ## 9.8 Further Reading
 
-- ISO/IEC 38507:2022. *Governance of IT: Governance Implications of the Use of Artificial
-  Intelligence by Organizations*.
-- NIST. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023.
+<!-- library:further-reading ch09 -->
+- ISO/IEC 38507:2022. *Information technology — Governance of IT — Governance implications of the
+  use of artificial intelligence by organizations*.
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework
+  (AI RMF 1.0)*. NIST AI 100-1, 2023.
 - Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of
   Defense*. 2020.
 - Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April 2026.
@@ -764,4 +766,6 @@ high-risk use, one member reads the evidence itself and not only the summary.
   and Unlock Its True Potential*. Bloomsbury, 2025.
 - Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
   AI Systems*. Addison-Wesley, 2023.
-- ISO/IEC 38500:2024. *Information Technology: Governance of IT for the Organization*.
+- ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.
+
+<!-- /library -->

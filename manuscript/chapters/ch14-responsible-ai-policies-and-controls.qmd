@@ -8,7 +8,7 @@ profile: standard
 Nearly every large enterprise has published principles for AI. They speak of fairness, transparency
 and human control, and hardly anyone disagrees with them. The difficulty begins on the next working
 day, when a team asks how fair is fair enough. This chapter crosses the distance between a principle
-and a control that somebody can perform and somebody else can check. It treats the three subjects on
+and a control that somebody can perform and somebody else can check. It treats the three topics on
 which most promises are made: fairness, transparency and human oversight. It adds the daily rules
 for employees, including those who use unapproved tools. The security of AI systems is not repeated
 here, since {SEC:20.3} covers its controls. The final example builds the retailer's control set by
@@ -45,7 +45,7 @@ development and use of AI.
 **What it includes.** Two international sources are best known: the OECD AI Principles of 2019,
 updated in 2024, and the UNESCO Recommendation on the Ethics of Artificial Intelligence. They agree
 to a large extent: benefit for people, fairness, transparency, robustness and safety,
-accountability, respect for human rights. ISO/IEC TR 24028:2020 gives a technical overview of
+accountability, respect for human rights. [ISO/IEC TR 24028:2020]{source=iso-iec-tr-24028} gives a technical overview of
 trustworthiness. An enterprise adds what follows from its own business. It needs no more than eight
 principles, and none that could be adopted by its competitor without change.
 
@@ -102,7 +102,7 @@ source and for comparison.
 **Purpose.** They save the work of inventing what others have already described.
 
 **What it includes.** The table names useful catalogues and their emphasis. Choose one as the main
-source and use the others for special subjects. *Responsible AI* by Qinghua Lu and co-authors offers
+source and use the others for special topics. *Responsible AI* by Qinghua Lu and co-authors offers
 a different kind of help: patterns for governance, process and product that teams can combine.
 
 | Source | Emphasis |
@@ -125,7 +125,7 @@ instructions.
 **Purpose.** It allows details to change quickly while the foundation remains stable.
 
 **What it includes.** Policy: one to three pages, approved by the management, reviewed yearly.
-Standards: requirements by subject, for example evaluation or marking, maintained by specialists.
+Standards: requirements by topic, for example evaluation or marking, maintained by specialists.
 Instructions and templates: for teams, changed whenever necessary. Platform settings that enforce
 rules automatically. A clear statement at each level on what is mandatory. Exceptions with a time
 limit, recorded in the register.
@@ -172,7 +172,7 @@ cannot be justified.
 
 **Purpose.** Knowledge of the sources shows where a control can work.
 
-**What it includes.** The table lists frequent sources. ISO/IEC TS 12791:2024 describes how to treat
+**What it includes.** The table lists frequent sources. [ISO/IEC TS 12791:2024]{source=iso-iec-ts-12791} describes how to treat
 unwanted bias along the life cycle for classification and regression. For generative systems,
 additional work is necessary, because outputs are text and not categories. Bias can also arise after
 the system, in the way people use its results.
@@ -358,7 +358,7 @@ a result and what they can do.
 **What it includes.** The main reasons in the individual case, not a description of the algorithm.
 The data that were used. What would have led to a different result. The role of the human being. The
 way to object, with a time for the answer. A test with real people: can they repeat the reason in
-their own words? Under Article 86 of the AI Act, persons affected by decisions based on certain
+their own words? Under Article 86 of the [AI Act]{source=eu-regulation-2024-1689}, persons affected by decisions based on certain
 high-risk systems have a right to an explanation. Data protection law contains related rights.
 
 **Why it is needed.** "Your application was assessed using a variety of factors" is grammatical and
@@ -460,7 +460,7 @@ operation or in the design of the limits.
 
 **What it includes.** The three forms are shown in the table. They can be combined: limits for all
 cases, supervision of the process and approval of the serious ones. The form follows from the level
-of authority (Chapter 7). High-risk systems in the sense of the AI Act must be designed so that
+of authority (Chapter 7). High-risk systems in the sense of the [AI Act]{source=eu-regulation-2024-1689} must be designed so that
 people can supervise them effectively (Article 14).
 
 | Form | Suitable for | Weakness |
@@ -480,7 +480,7 @@ recognize an error and act.
 
 **Purpose.** They make it possible to check oversight before the release.
 
-**What it includes.** Competence: the person understands the subject and the limits of the system.
+**What it includes.** Competence: the person understands the subject matter and the limits of the system.
 Information: the person sees sources, reasons and uncertainty, and not only the result. Time: the
 volume permits an examination. Authority: disagreement is possible with one click and without
 justification to superiors. Motivation: the person is not measured by the number of confirmations.
@@ -674,7 +674,7 @@ Choose the basic attitude towards public AI services.
 **Context and constraints.** After classification, the retailer had 24 minimal, 21 elevated and two
 high-risk uses. It also had 74 AI requirements from four sources: principles, legal matrix, Annex A
 and security standards. Teams had received them as a spreadsheet. One owner had counted that 22 of
-them concerned subjects that did not exist in the owner's use. The board asked for a control set
+them concerned topics that did not exist in the owner's use. The board asked for a control set
 that a team could read in ten minutes. It should bind the minimal uses with no more than four
 controls.
 
@@ -702,7 +702,7 @@ the infrastructure and general security. The four controls for minimal uses read
 | Its users have confirmed the internal rules of use | Domain AI lead | Confirmation in the training record |
 | The owner examines samples once a year | Owner | Result in the register |
 
-The next table shows by subject what each profile adds.
+The next table shows by topic what each profile adds.
 
 | Subject | Minimal | Elevated adds | High-risk adds |
 | :--- | :--- | :--- | :--- |
@@ -778,12 +778,13 @@ their effect in addition to the proof of their existence.
 
 ## 14.8 Further Reading
 
+<!-- library:further-reading ch14 -->
 - OECD. *Recommendation of the Council on Artificial Intelligence* (OECD AI Principles). 2019,
   updated 2024.
 - UNESCO. *Recommendation on the Ethics of Artificial Intelligence*. 2021.
-- ISO/IEC TR 24028:2020. *Information Technology: Artificial Intelligence: Overview of
-  Trustworthiness in Artificial Intelligence*.
-- ISO/IEC TS 12791:2024. *Information Technology: Artificial Intelligence: Treatment of Unwanted
+- ISO/IEC TR 24028:2020. *Information technology — Artificial intelligence — Overview of
+  trustworthiness in artificial intelligence*.
+- ISO/IEC TS 12791:2024. *Information Technology — Artificial Intelligence — Treatment of Unwanted
   Bias in Classification and Regression Machine Learning Tasks*.
 - Barocas, S., Hardt, M. and Narayanan, A. *Fairness and Machine Learning: Limitations and
   Opportunities*. MIT Press, 2023.
@@ -799,10 +800,12 @@ their effect in addition to the proof of their existence.
   AI Systems*. Addison-Wesley, 2023.
 - Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025.
 - Cloud Security Alliance. *AI Controls Matrix*, version 1.1. 2026.
-- ETSI EN 304 223. *Securing Artificial Intelligence (SAI): Baseline Cyber Security Requirements for
-  AI Models and Systems*. 2025.
+- ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
+  Requirements for AI Models and Systems*. 2025.
 - IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
 - National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial
   Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
 - OWASP Foundation. *OWASP AI Exchange*. Current edition.
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
+
+<!-- /library -->

@@ -177,7 +177,7 @@ how they learn in {AIE:22.3}.
 
 ### 8.2.1 What the Law Expects
 
-**Definition.** Article 4 of the EU AI Act requires providers and deployers to take measures that
+**Definition.** Article 4 of the [EU AI Act]{source=eu-regulation-2024-1689} requires providers and deployers to take measures that
 support AI literacy. It covers their staff and others who operate AI systems for them.
 
 **Purpose.** It makes basic competence part of the responsible use of AI.
@@ -453,7 +453,7 @@ representatives to be informed, heard or asked for consent.
 **What it includes.** National rules differ widely, so local advice is necessary. In the European
 Union, Directive 2002/14/EC sets a general framework, which national law fills in. It includes
 information and consultation on decisions that may substantially change the organization of work.
-Many AI uses can meet that description, whatever their risk tier. Article 26 of the AI Act adds a
+Many AI uses can meet that description, whatever their risk tier. Article 26 of the [AI Act]{source=eu-regulation-2024-1689} adds a
 common minimum for high-risk systems. From 2 December 2027, employers who deploy one at the
 workplace must inform the affected workers and their representatives before use. Data protection law
 applies whenever performance or behaviour can be observed. Many enterprises conclude a framework
@@ -760,7 +760,7 @@ not only to the data of the AI system.
 
 1. Which duties justify a new AI role, and which belong in the description of an existing one
    (Section 8.1)?
-2. How did Regulation (EU) 2026/1744 change the literacy requirement of the EU AI Act, and what
+2. How did Regulation (EU) 2026/1744 change the literacy requirement of the [EU AI Act]{source=eu-regulation-2024-1689}, and what
    stayed in place for high-risk systems (Section 8.2)?
 3. Why can automating entry-level tasks harm an enterprise years later (Section 8.3)?
 4. Why should limits on monitoring be enforced technically and not only promised (Section 8.4)?
@@ -769,9 +769,11 @@ not only to the data of the AI system.
 
 ## 8.8 Further Reading
 
+<!-- library:further-reading ch08 -->
 - European Commission. *AI Literacy: Questions and Answers*. Consulted December 2026.
-- European Union. *Regulation (EU) 2024/1689 (AI Act)*, Articles 4 and 26, as amended by Regulation
-  (EU) 2026/1744.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Articles 4 and
+  26.
 - European Union. *Directive 2002/14/EC Establishing a General Framework for Informing and
   Consulting Employees in the European Community*. 2002.
 - Brynjolfsson, E., Li, D. and Raymond, L. R. "Generative AI at Work". *The Quarterly Journal of
@@ -781,11 +783,16 @@ not only to the data of the AI system.
 - Budzyń, K. et al. "Endoscopist Deskilling Risk after Exposure to Artificial Intelligence in
   Colonoscopy: A Multicentre, Observational Study". *The Lancet Gastroenterology & Hepatology*,
   2025.
-- Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier". *Organization Science*,
-  37(2), 2026.
-- DORA. *State of AI-assisted Software Development* and *DORA AI Capabilities Model*. Google Cloud,
-  2025.
+- Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier: Field Experimental Evidence
+  of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality".
+  *Organization Science*, 37(2), 2026; first published as a Harvard Business School working paper,
+  2023.
+- DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.
+- DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.
 - Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.
 - Hiatt, J. *ADKAR: A Model for Change in Business, Government and Our Community*. Prosci, 2006.
 - Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.
-- Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2nd edition, 2025.
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
+  Flow*, 2nd ed. IT Revolution, 2025.
+
+<!-- /library -->

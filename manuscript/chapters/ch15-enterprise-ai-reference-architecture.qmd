@@ -52,8 +52,8 @@ case.
 **What it includes.** A picture on one page. A description of each block with purpose, owner and
 available products. Rules for connections. Two to four patterns for typical uses. Reasons for the
 most important decisions. A list of what is not included. The TOGAF Standard describes how general
-architectures become specific to an organization step by step. The template of a cloud provider is
-general, and the enterprise's own one is specific.
+architectures become specific to an organization step by step. A cloud provider's template is
+generic, and the enterprise's own is specific.
 
 **Market examples (as of December 2026).** Provider guidance for reviewing AI workloads:
 
@@ -87,7 +87,7 @@ has been copied and not designed.
 **What it includes.** The table describes the layers. Experience changes with products, and models
 change with the market. Data and knowledge change slowly and have the highest long-term value. The
 layers are a thinking aid. A simple use may need only three of them. Orchestration calls the model
-and the sources. The model proposes, and it calls nothing itself.
+and the sources. The model proposes; it calls nothing itself.
 
 | Layer | Building blocks | Changes |
 | :--- | :--- | :--- |
@@ -109,7 +109,7 @@ controlled and verified.
 **Purpose.** They provide the technical foundation of governance.
 
 **What it includes.** Identity and access for people, services and agents. Evaluation before release
-and in operation. Observation of behaviour, cost and performance. Protection of inputs and outputs.
+and in operation. Monitoring of behaviour, cost and performance. Protection of inputs and outputs.
 The register of uses. Records for audits. The connection with incident management. These blocks are
 used by every pattern, with a depth that follows from the tier (Chapter 14).
 
@@ -155,7 +155,7 @@ that says "we do not decide this yet" gains trust, because its other statements 
 
 **Example.** The first draft of the retailer's reference architecture contained 34 blocks. The
 architect placed the twelve funded uses beside it and marked which blocks each one needed.
-Twenty-one blocks were needed by no use or by one only. They were removed or moved to the pattern
+Twenty-one blocks were needed by one use or by none. They were removed or moved to the pattern
 concerned. Two blocks were missing in the original draft, and seven uses needed them: a place for
 approved texts and a way to hand over to a person. The resulting 15 fitted on one page.
 
@@ -476,7 +476,7 @@ has an effect.
 **What it includes.** On input: personal data and secrets that are not intended for this model,
 known attack patterns, unsuitable formats. On output: personal data, forbidden content, missing
 sources, format, links. Central basic protection in the gateway and specific checks in the use.
-Measurement of false alarms. The knowledge that filters recognize much and never everything. For
+Measured false-alarm rates. The awareness that filters catch much and never everything. For
 actions, limits in the executing service are more reliable.
 
 **Why it is needed.** A common filter protects 40 uses at the same time and can be improved within a
@@ -491,7 +491,7 @@ processed by which model in which environment.
 **Purpose.** It implements data protection and contracts technically.
 
 **What it includes.** The data classes of the enterprise. Categories of models: public service,
-service with enterprise contract, own operation in the cloud, own operation in the data centre or
+service with enterprise contract, self-hosted in the cloud, self-hosted in the data centre or
 store. A matrix with permitted combinations. Enforcement in the gateway through the classification
 of the use. Location, retention and use for training as properties in the model catalogue. A plan
 for changes in contracts.
@@ -631,7 +631,7 @@ and a shrug in a development team. An architect who explains it to both in the s
 neither. Three views from one source take a day of work and avoid many misunderstandings.
 
 **Example.** After one year, the retailer examined 14 uses in the elevated tier. Nine followed the
-reference in all blocks. The others had together eleven deviations. Seven were justified, and five
+reference in all blocks. The other five had eleven deviations between them. Seven were justified, and five
 of these seven concerned the same block: prompts. The common storage did not support tests of two
 versions side by side, so teams used their own. The platform team added this function in five weeks.
 Four of the five teams returned without being asked. The fifth kept its solution until the next
@@ -659,7 +659,7 @@ Choose how binding the reference architecture is.
 platform, integration platform and store edge. AI was to become the fifth. Twelve funded uses were
 waiting in three waves. Two of them, the order assistant and the product descriptions, had already
 begun, and they had chosen different ways of accessing models. The architect had eight weeks and one
-colleague from the platform team. A department for new subjects was out of the question. Existing
+colleague from the platform team. A new department was out of the question. Existing
 platforms had to be used wherever possible.
 
 **Alternatives considered.** Three starting points were examined.
@@ -756,6 +756,7 @@ arrows not at all.
 
 ## 15.8 Further Reading
 
+<!-- library:further-reading ch15 -->
 - The Open Group. *The TOGAF Standard, 10th Edition*. 2022.
 - Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard
   Business School Press, 2006.
@@ -772,3 +773,5 @@ arrows not at all.
   edition, 2018.
 - Amazon Web Services. *AWS Well-Architected Framework: Machine Learning Lens*.
 - Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.
+
+<!-- /library -->

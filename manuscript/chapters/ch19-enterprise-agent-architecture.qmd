@@ -581,7 +581,7 @@ responsible development and use of agents.
 Governance Framework for Agentic AI* in January 2026 and updated it in May. It has four dimensions:
 assess and bound the risks, make humans meaningfully accountable, implement technical controls, and
 enable end-user responsibility. The OWASP list for 2026 names ten security risks. NIST started an
-initiative on standards for agents in February 2026. ISO/IEC 42001 and the AI Act apply to agents as
+initiative on standards for agents in February 2026. [ISO/IEC 42001]{source=iso-iec-42001} and the [AI Act]{source=eu-regulation-2024-1689} apply to agents as
 well, without naming them specially.
 
 **Why it is needed.** There is no lack of recommendations, and none was written for a certain
@@ -933,14 +933,15 @@ manager with the pencil now takes part in the approval of new agents, for two ho
 
 ## 19.8 Further Reading
 
+<!-- library:further-reading ch19 -->
 - Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic AI*.
-  January 2026, updated May 2026.
+  January 2026, version 1.5 of May 2026.
 - OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
 - Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.
 - National Institute of Standards and Technology, NCCoE. *Accelerating the Adoption of Software and
   AI Agent Identity and Authorization*. Concept paper, February 2026.
-- ISO/IEC 42001:2023. *Artificial Intelligence: Management System*. 2023.
+- ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.
 - Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
   IETF RFC 8693, 2020.
 - OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
@@ -957,3 +958,5 @@ manager with the pencil now takes part in the approval of new agents, for two ho
 - Amazon Web Services. "AWS Agent Registry: Discover and manage agents, tools, and resources".
   Developer guide, consulted December 2026.
 - Microsoft. "Overview of Microsoft Agent 365". Microsoft Learn, consulted December 2026.
+
+<!-- /library -->

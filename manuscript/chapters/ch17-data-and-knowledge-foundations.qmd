@@ -237,7 +237,7 @@ intentionally frozen for reproducibility, and access to it is restricted. An ann
 forgotten extracts.
 
 **Why it is needed.** AI experiments create copies like no other work. Six months after the end of a
-pilot, a file with customer conversations is still lying in a storage area. A request for deletion
+pilot, a file with customer conversations is still sitting in a storage area. A request for deletion
 by a customer cannot be fulfilled for an unknown copy. The register of uses helps here too: when a
 use ends, its copies end.
 
@@ -257,7 +257,7 @@ Recognition for solved cases. Reports to the data board on sources with many ope
 answer it every day. They show which of the thousand gaps annoys customers. An owner who sees "340
 questions failed because the dimensions are missing" needs no further argument.
 
-**Example.** The fresh-food forecast worsened in one week in March by a third. No system reported an
+**Example.** In one week in March, the fresh-food forecast lost a third of its accuracy. No system reported an
 error. The data team found the cause after five days: the merchandise system now recorded promotions
 with the day of planning and no longer with the day of start. All fields were filled correctly. The
 contract had only promised structure and time of update. Since then, it also contains the meaning of
@@ -418,7 +418,7 @@ training data, prompts, sources, tests and records.
 
 **Purpose.** Recognizing it is the condition for lawful use.
 
-**What it includes.** Under the GDPR: a legal basis, a defined purpose, minimization, informing the
+**What it includes.** Under the [GDPR]{source=eu-regulation-2016-679}: a legal basis, a defined purpose, minimization, informing the
 persons concerned, storage limits, and the rights of access, correction and deletion. In its Opinion
 28/2024, the European Data Protection Board dealt with models trained with personal data. Whether
 such a model is anonymous must be examined case by case. The legitimate interest can be a legal
@@ -436,7 +436,7 @@ used in training, as a source or in output.
 
 **Purpose.** Clarifying them prevents claims and respects the work of others.
 
-**What it includes.** In the European Union, Directive (EU) 2019/790 permits text and data mining of
+**What it includes.** In the European Union, [Directive (EU) 2019/790]{source=eu-directive-2019-790} permits text and data mining of
 lawfully accessible works. The rights holder can reserve this use, for online content in a
 machine-readable way. A crawler must therefore read and record such reservations. Quoting to
 customers is another act and needs its own basis. A Munich court held in November 2025 that song
@@ -549,7 +549,7 @@ AI use.
 complete sales, marked promotions, days on which goods were missing. For an assistant: valid rules,
 complete exceptions. The ISO/IEC 5259 series offers terms, measures, management requirements and a
 process for data quality in analytics and machine learning. Its fifth part, from 2025, deals with
-governance. For high-risk systems, Article 10 of the AI Act requires suitable governance of
+governance. For high-risk systems, Article 10 of the [AI Act]{source=eu-regulation-2024-1689} requires suitable governance of
 training, validation and test data.
 
 **Why it is needed.** A sales table can be perfect for the balance sheet and mislead a forecast. If
@@ -748,14 +748,15 @@ collection. Both were clarified before anyone wrote a letter.
 
 ## 17.8 Further Reading
 
-- ISO/IEC 5259 series. *Artificial Intelligence: Data Quality for Analytics and Machine Learning
+<!-- library:further-reading ch17 -->
+- ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning
   (ML)*, Parts 1 to 5. 2024 and 2025.
-- Regulation (EU) 2016/679. *General Data Protection Regulation*. 2016.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the
-  Processing of Personal Data in the Context of AI Models*. 2024.
+  Processing of Personal Data in the Context of AI Models*. December 2024.
 - Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*.
   2019.
-- Court of Justice of the European Union. *Like Company v Google Ireland*, Case C-250/25. Opinion of
+- Court of Justice of the European Union. *Case C-250/25, Like Company v Google Ireland*. Opinion of
   the Advocate General, 3 November 2026.
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
   Platforms*. O'Reilly Media, 2023.
@@ -767,3 +768,5 @@ collection. Both were clarified before anyone wrote a letter.
 - Lewis, P. et al. "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks". *Advances in
   Neural Information Processing Systems 33*, 2020.
 - Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.
+
+<!-- /library -->

@@ -106,7 +106,7 @@ different questions.
 
 : Three scales that must not be mixed
 
-A use can be elevated without any duty from the AI Act. An agent with high authority can still be
+A use can be elevated without any duty from the [AI Act]{source=eu-regulation-2024-1689}. An agent with high authority can still be
 minimal if its effects are trivial. As a rule, the highest individual answer decides the tier, and
 points are never added up. The control profiles then follow.
 

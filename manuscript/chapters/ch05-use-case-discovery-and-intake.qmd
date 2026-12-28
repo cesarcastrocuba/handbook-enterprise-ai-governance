@@ -771,6 +771,7 @@ about the author's practice in writing. It says nothing about the value of the i
 
 ## 5.8 Further Reading
 
+<!-- library:further-reading ch05 -->
 - Agrawal, A., Gans, J. and Goldfarb, A. *Prediction Machines: The Simple Economics of Artificial
   Intelligence*. Harvard Business Review Press, 2018.
 - Agrawal, A., Gans, J. and Goldfarb, A. "A Simple Tool to Start Making Decisions with the Help of
@@ -789,3 +790,5 @@ about the author's practice in writing. It says nothing about the value of the i
   (BABOK Guide)*, version 3. 2015.
 - Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
 - Object Management Group. *Decision Model and Notation (DMN)*.
+
+<!-- /library -->

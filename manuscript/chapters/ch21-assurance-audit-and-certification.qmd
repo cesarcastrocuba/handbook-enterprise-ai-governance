@@ -10,7 +10,7 @@ have done little. Assurance is the work of closing this gap, so that a justified
 examined by someone who was not present. For AI this is demanding, because behaviour varies,
 evidence ages quickly, and a green dashboard proves only that somebody has defined green. This
 chapter begins with the assurance case, a structured argument for why a system is acceptable. It
-then follows the argument outwards: to conformity assessment under the AI Act, to internal audit, to
+then follows the argument outwards: to conformity assessment under the [AI Act]{source=eu-regulation-2024-1689}, to internal audit, to
 certification by an external body and to observation in operation. In the final example, the
 retailer prepares for its first certification audit. Three weeks before the date, it finds that
 somebody has been very helpful and has completed 31 records about things that had never happened.
@@ -19,7 +19,7 @@ somebody has been very helpful and has completed 31 records about things that ha
 - The board, a customer or an authority asks for proof that an AI system is under control.
 - A high-risk system needs a conformity assessment, as a provider or as a buyer of one.
 - Internal audit wants to include AI in its programme and does not know where to begin.
-- A certification audit according to ISO/IEC 42001 is planned.
+- A certification audit according to [ISO/IEC 42001]{source=iso-iec-42001} is planned.
 - Evidence is collected shortly before each audit, with great effort.
 :::
 
@@ -94,7 +94,7 @@ mind", with two or three observable events. Doubts are reviewed at every re-eval
 are welcome.
 
 **Why it is needed.** A case without doubts is advertising. Experienced examiners go directly to the
-section on doubts and measure the credibility of the whole by it. The retailer's owners first feared
+section on doubts and measure the credibility of the whole by it. The retailer's use owners first feared
 this section. After the first review, they noticed that questions which are already answered in the
 text are not asked.
 
@@ -111,7 +111,7 @@ State of each sub-claim: supported, weakened, open. Automatic message to the own
 continues to be valid only if no important sub-claim is open for longer than an agreed period.
 Archive of earlier states for later questions.
 
-**Why it is needed.** The classic file is correct on the day of release and becomes less so every
+**Why it is needed.** A traditional file is correct on the day of release and becomes less so every
 day. After one year, model, prompts and half of the sources are different. If the case depends on
 links with a date, its age is visible. A yellow field in May saves the inspection in November.
 
@@ -177,7 +177,7 @@ must understand it too, since they rely on its result. The duties by role are ex
 
 ### 21.2.1 What Is Assessed
 
-**Definition.** Conformity assessment under the AI Act is the procedure for showing that a high-risk
+**Definition.** Conformity assessment under the [AI Act]{source=eu-regulation-2024-1689} is the procedure for showing that a high-risk
 system fulfils the requirements of the regulation.
 
 **Purpose.** It moves the examination to a time before the system can cause harm.
@@ -203,7 +203,7 @@ with the participation of an independent notified body.
 **What it includes.** For most uses in Annex III, internal control is provided, including those in
 employment and access to services. For certain biometric systems, a notified body is involved unless
 harmonised standards have been applied in full. For AI in regulated products, the procedure of the
-product law applies. EN 18286:2026 on the quality management system is the first harmonised standard
+product law applies. [EN 18286:2026]{source=en-18286} on the quality management system is the first harmonised standard
 for the AI Act. It supports the presumption of conformity for that part. Others were still in
 development at the end of 2026.
 
@@ -256,7 +256,7 @@ standards.
 **Purpose.** It avoids repeated examinations of the same facts.
 
 **What it includes.** Overlaps: data protection impact assessment, security of products with digital
-elements, sector rules, ISO/IEC 42001. A matrix in which each piece of evidence is assigned to
+elements, sector rules, [ISO/IEC 42001]{source=iso-iec-42001}. A matrix in which each piece of evidence is assigned to
 several requirements. The control catalogue from Chapter 14 is its basis. Separate conclusions,
 because the laws ask different questions. One responsible person per system who knows all
 examinations. {SEC:22.3} describes how evidence for several frameworks is collected automatically.
@@ -429,7 +429,7 @@ with the result.
 
 ### 21.4.1 The Procedure
 
-**Definition.** Certification according to ISO/IEC 42001 is the confirmation by a certification body
+**Definition.** Certification according to [ISO/IEC 42001]{source=iso-iec-42001} is the confirmation by a certification body
 that a management system fulfils the standard in a stated scope.
 
 **Purpose.** Knowing the procedure makes preparation realistic.
@@ -455,7 +455,7 @@ how much the result will be trusted.
 **What it includes.** Accreditation for ISO/IEC 42001 by a recognized national body. ISO/IEC
 42006:2025 contains requirements for bodies that audit AI management systems, for example on the
 competence of auditors and the calculation of audit time. Experience in the industry. A conversation
-with the lead auditor before the contract. A combined audit with ISO/IEC 27001 if both exist.
+with the lead auditor before the contract. A combined audit with [ISO/IEC 27001]{source=iso-iec-27001} if both exist.
 Separation: whoever has advised may not certify. Several offers, since prices and planned days
 differ considerably.
 
@@ -559,7 +559,7 @@ with an AI system after its release.
 
 **Purpose.** It verifies whether the assumptions of the assessment hold in reality.
 
-**What it includes.** For providers of high-risk systems, Article 72 of the AI Act requires a system
+**What it includes.** For providers of high-risk systems, Article 72 of the [AI Act]{source=eu-regulation-2024-1689} requires a system
 and a plan for it. The amended regulation provides for guidance with a template from the Commission
 by September 2027. For deployers, monitoring according to the instructions is required, with
 information to the provider. For all other uses, it is sensible anyway: results, corrections,
@@ -780,12 +780,14 @@ better than any guideline why an empty field is worth more than a wrong one.
 
 ## 21.8 Further Reading
 
-- ISO/IEC 42001:2023. *Artificial Intelligence: Management System*. 2023.
+<!-- library:further-reading ch21 -->
+- ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.
 - ISO/IEC 42006:2025. *Requirements for Bodies Providing Audit and Certification of Artificial
   Intelligence Management Systems*. 2025.
-- EN 18286:2026. *Artificial Intelligence: Quality Management System for EU AI Act Regulatory
-  Purposes*. 2026.
-- Regulation (EU) 2024/1689. *Artificial Intelligence Act*, as amended by Regulation (EU) 2026/1744.
+- EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory
+  Purposes*. CEN and CENELEC.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
 - The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
   September 2024.
 - ISACA. *Artificial Intelligence Audit Toolkit*. 2024.
@@ -793,8 +795,11 @@ better than any guideline why an empty field is worth more than a wrong one.
   Internal Algorithmic Auditing". *FAT\* '20*, 2020.
 - Mökander, J., Schuett, J., Kirk, H. R. and Floridi, L. "Auditing Large Language Models: A
   Three-Layered Approach". *AI and Ethics*, 2023.
-- Mitchell, M. et al. "Model Cards for Model Reporting". *FAT\* '19*, 2019.
+- Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on Fairness,
+  Accountability, and Transparency (FAT\*)*, 2019.
 - Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.
 - AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality,
   and Privacy*. 2017, revised points of focus 2022.
-- ISO 22361:2022. *Security and Resilience: Crisis Management: Guidelines*.
+- ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
+
+<!-- /library -->

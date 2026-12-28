@@ -47,7 +47,7 @@ enterprise.
 
 **What it includes.** Three links in the use record: capability, stage and process owner. A view of
 the value streams with the uses marked at their stages. Marks for uses planned, in pilot and in
-operation. Observation of clusters and gaps. The capability and value stream methods come from
+operation. Spotting clusters and gaps. The capability and value stream methods come from
 {EA:8.2} and {EA:9.1}; AI adds a layer and needs no new map.
 
 **Why it is needed.** The view answers questions that lists cannot. Three tools may support the same
@@ -296,7 +296,7 @@ Handbook*.
 **Definition.** Outcome-based redesign defines the result that the customer needs and builds the
 process backwards from it, ignoring the present steps.
 
-**Purpose.** It uses the new abilities of agents instead of imitating the old division of labour.
+**Purpose.** It uses the new capabilities of agents instead of imitating the old division of labour.
 
 **What it includes.** One sentence that states the outcome, such as "the customer has a working
 product or the money within two days". The facts, decisions and actions that are unavoidable. An
@@ -422,9 +422,9 @@ do and how to reach a person.
 wrong.
 
 **What it includes.** A clear notice at the beginning, in the language of the conversation. No human
-name or invented biography that suggests a person. An honest description of abilities and limits. A
+name or invented biography that suggests a person. An honest description of capabilities and limits. A
 visible route to a human being. Notices in documents and images where law or fairness requires them.
-Article 50 of the EU AI Act makes the notice a legal duty for systems that interact directly with
+Article 50 of the [EU AI Act]{source=eu-regulation-2024-1689} makes the notice a legal duty for systems that interact directly with
 people. An exception applies where it is obvious (Chapter 11).
 
 **Why it is needed.** Most customers accept a machine that helps them. They resent having been
@@ -765,25 +765,30 @@ second it took four.
 
 ## 7.8 Further Reading
 
+<!-- library:further-reading ch07 -->
 - Parasuraman, R., Sheridan, T. B. and Wickens, C. D. "A Model for Types and Levels of Human
   Interaction with Automation". *IEEE Transactions on Systems, Man, and Cybernetics, Part A*, 30(3),
   2000.
 - Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
 - Hammer, M. "Reengineering Work: Don't Automate, Obliterate". *Harvard Business Review*,
   July–August 1990.
-- Agrawal, A., Gans, J. and Goldfarb, A. *Power and Prediction*. Harvard Business Review Press,
-  2022.
+- Agrawal, A., Gans, J. and Goldfarb, A. *Power and Prediction: The Disruptive Economics of
+  Artificial Intelligence*. Harvard Business Review Press, 2022.
 - Iansiti, M. and Lakhani, K. R. *Competing in the Age of AI*. Harvard Business Review Press, 2020.
 - Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.
-- Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier". *Organization Science*,
-  37(2), 2026.
+- Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier: Field Experimental Evidence
+  of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality".
+  *Organization Science*, 37(2), 2026; first published as a Harvard Business School working paper,
+  2023.
 - Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK
   Guide)*.
-- The Open Group. *TOGAF Series Guide: Value Streams*.
+- The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.
 - Court of Justice of the European Union. *Case C-634/21, SCHUFA Holding (Scoring)*. Judgment of 7
   December 2023.
 - Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.
-- ISO 22301:2019. *Security and Resilience: Business Continuity Management Systems: Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
 - Object Management Group. *Business Process Model and Notation (BPMN)*.
 - Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O'Reilly Media,
   2020.
+
+<!-- /library -->

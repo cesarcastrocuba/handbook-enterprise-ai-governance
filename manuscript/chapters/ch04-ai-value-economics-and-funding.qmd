@@ -691,7 +691,7 @@ Model consumption, the only cost in the first proposal, was 11% of the total. Br
 directly. Resolving one contact was worth 3.10 euros, so the assistant had to resolve 25% of the
 600,000 contacts to cover its yearly cost. The volume was kept at 600,000, because growth in online
 sales was expected to replace what the messages would remove. Without that growth, break-even would
-be at 27%. Only 360,000 contacts start with the assistant, so it must resolve 42% of its own
+be at about 27.5%. Only 360,000 contacts start with the assistant, so it must resolve 42% of its own
 conversations. The pilot is judged on this second rate, because a test sees only conversations. The
 committee saw three scenarios.
 
@@ -778,6 +778,7 @@ without a benefits owner and a sentence on what will happen with released time.
 
 ## 4.8 Further Reading
 
+<!-- library:further-reading ch04 -->
 - FinOps Foundation. *AI FinOps Overview: Managing AI Cost and Usage*. Updated December 2026.
 - FinOps Foundation. *Managing AI Token Costs from Direct Model Provider APIs*. Updated October
   2026.
@@ -791,3 +792,5 @@ without a benefits owner and a sentence on what will happen with released time.
 - Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*.
   Harvard Business School Press, 1996.
 - Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
+
+<!-- /library -->

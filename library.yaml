@@ -63,6 +63,7 @@ references:
     - kersten-2018-project-product
     - kotter-1996-leading-change
     - martin-2013-value-stream-mapping
+    - the-open-group-togaf-value-streams
     - mollick-2024-co-intelligence-living
     - nagji-2012-managing-your-innovation
     - narayanan-2024-ai-snake-oil
@@ -406,3 +407,260 @@ further_reading:
     - ross-2006-enterprise-architecture-as
     - forsgren-2018-accelerate-science-lean
     - kotusev-2021-practice-enterprise-architecture
+    ch04:
+    - finops-foundation-2026-ai-finops-overview
+    - finops-foundation-2026-managing-ai-token
+    - storment-2023-cloud-finops
+    - brynjolfsson-2025-generative-ai-work
+    - sculley-2015-hidden-technical-debt
+    - agrawal-2022-power-prediction-disruptive
+    - kaplan-1996-balanced-scorecard-translating
+    - dahlquist-2022-principles-finance
+    ch05:
+    - agrawal-2018-prediction-machines-simple
+    - agrawal-2018-simple-tool-start
+    - narayanan-2024-ai-snake-oil
+    - raji-2022-fallacy-ai-functionality
+    - dell-acqua-2023-navigating-jagged-technological
+    - zinkevich-rules-machine-learning
+    - iiba-2015-business-analysis-body
+    - martin-2013-value-stream-mapping
+    - object-management-group-decision-model-notation
+    ch06:
+    - reinertsen-2009-principles-product-development
+    - cooper-2017-winning-new-products
+    - nagji-2012-managing-your-innovation
+    - staw-1976-knee-deep-big
+    - davenport-2023-all-ai-how
+    - wardley-wardley-maps
+    - narayanan-2024-ai-snake-oil
+    - ahlemann-2012-strategic-enterprise-architecture
+    - kersten-2018-project-product
+    ch07:
+    - parasuraman-2000-model-types-levels
+    - bainbridge-1983-ironies-automation
+    - hammer-1990-reengineering-work-don
+    - agrawal-2022-power-prediction-disruptive
+    - iansiti-2020-competing-age-ai
+    - mollick-2024-co-intelligence-living
+    - dell-acqua-2023-navigating-jagged-technological
+    - business-architecture-guild-business-architecture-body
+    - the-open-group-togaf-value-streams
+    - cjeu-2023-case-c-634
+    - crtbc-2024-moffatt-v-air
+    - iso-22301
+    - object-management-group-business-process-model
+    - rosenthal-2020-chaos-engineering-system
+    ch08:
+    - european-commission-2026-ai-literacy-questions
+    - eu-regulation-2024-1689: Articles 4 and 26.
+    - european-union-2002-directive-2002-14
+    - brynjolfsson-2025-generative-ai-work
+    - humlum-2025-still-waters-rapid
+    - budzyn-2025-endoscopist-deskilling-risk
+    - dell-acqua-2023-navigating-jagged-technological
+    - dora-2025-state-ai-assisted
+    - dora-2025-dora-ai-capabilities
+    - mollick-2024-co-intelligence-living
+    - hiatt-2006-adkar-model-change
+    - kotter-1996-leading-change
+    - skelton-2025-team-topologies-organizing
+    ch09:
+    - iso-iec-38507
+    - nist-2023-artificial-intelligence-risk
+    - iia-2020-iia-s-three
+    - federal-reserve-2026-revised-guidance-model
+    - isaca-2018-cobit-2019-framework
+    - iavf-2024-model-ai-governance
+    - blackman-2022-ethical-machines
+    - eitel-porter-2025-governing-machine-how
+    - lu-2023-responsible-ai-best
+    - iso-iec-38500
+    ch10:
+    - iso-iec-42001
+    - iso-iec-42006
+    - iso-iec-27001
+    - iso-iec-5338
+    - en-18286
+    - european-commission-2026-implementing-decision-eu
+    - eu-regulation-2024-1689: Articles 17, 25, 26 and 40.
+    - eitel-porter-2025-governing-machine-how
+    - iso-iec-27002
+    - iso-iec-27701
+    ch11:
+    - eu-regulation-2024-1689
+    - european-commission-2026-draft-guidelines-classification
+    - european-commission-2025-general-purpose-ai
+    - eu-regulation-2016-679
+    - edpb-2024-opinion-28-2024
+    - cjeu-2023-case-c-634
+    - cjeu-2025-case-c-203
+    - eu-directive-2024-2853
+    - crtbc-2024-moffatt-v-air
+    - council-of-europe-2024-framework-convention-artificial
+    - state-of-colorado-2026-senate-bill-26
+    - republic-of-korea-2026-framework-act-development
+    - eu-directive-2019-882
+    - eu-directive-2022-2555
+    - edpb-2020-guidelines-05-2020
+    - eu-regulation-2022-2554
+    - eu-regulation-2024-2847
+    - cirnar-2024
+    ch12:
+    - eu-regulation-2024-1689: Articles 3, 5, 6 and 50, and Annex III.
+    - european-commission-2026-draft-guidelines-classification
+    - oecd-2022-oecd-framework-classification
+    - federal-reserve-2026-revised-guidance-model
+    - slattery-2024-ai-risk-repository
+    - nist-2023-artificial-intelligence-risk: The MAP function.
+    - cyclonedx-machine-learning-bill
+    ch13:
+    - iso-iec-23894
+    - iso-iec-42005
+    - nist-2023-artificial-intelligence-risk
+    - nist-2024-artificial-intelligence-risk
+    - nist-2026-si-rmf-2
+    - vassilev-2025-adversarial-machine-learning
+    - vassilev-2026-adversarial-machine-learning
+    - slattery-2024-ai-risk-repository
+    - eu-regulation-2016-679: Article 35.
+    - eu-regulation-2024-1689: Article 27.
+    - freund-2014-measuring-managing-information
+    - iso-31000
+    - iso-iec-27005
+    - nist-2026-nist-privacy-framework
+    - lyons-2026-arising-out-ai
+    ch14:
+    - oecd-2024-recommendation-council-artificial
+    - unesco-2021-recommendation-ethics-artificial
+    - iso-iec-tr-24028
+    - iso-iec-ts-12791
+    - barocas-2023-fairness-machine-learning
+    - european-commission-2026-guidelines-transparency-obligations
+    - european-commission-2026-code-practice-transparency
+    - mitchell-2019-model-cards-model
+    - green-2022-flaws-policies-requiring
+    - blackman-2022-ethical-machines
+    - lu-2023-responsible-ai-best
+    - barrett-2025-responsible-software-engineering
+    - cloud-security-alliance-2026-ai-controls-matrix
+    - etsi-en-304-223
+    - iavf-2024-model-ai-governance
+    - nist-2025-cybersecurity-framework-profile
+    - owasp-foundation-owasp-ai-exchange
+    - w3c-2023-web-content-accessibility
+    ch15:
+    - the-open-group-2022-togaf-standard-10th
+    - ross-2006-enterprise-architecture-as
+    - tranquillin-2023-architecting-data-machine
+    - amazon-web-services-2025-aws-well-architected
+    - google-cloud-well-architected-framework
+    - opentelemetry-semantic-conventions-generative
+    - brown-c4-model-visualising
+    - lankhorst-2017-enterprise-architecture-work
+    - nygard-2018-release-it-design
+    - amazon-web-services-aws-well-architected
+    - microsoft-azure-well-architected
+    ch16:
+    - skelton-2025-team-topologies-organizing
+    - sculley-2015-hidden-technical-debt
+    - tranquillin-2023-architecting-data-machine
+    - amazon-web-services-2025-aws-well-architected
+    - google-cloud-well-architected-framework
+    - microsoft-2026-cloud-adoption-framework
+    - finops-foundation-finops-ai
+    - ctad-2023-cncf-platforms-white
+    - ctad-2023-platform-engineering-maturity
+    - fournier-2024-platform-engineering-technical
+    - hohpe-2024-platform-strategy-innovation
+    ch17:
+    - iso-iec-5259-series
+    - eu-regulation-2016-679
+    - edpb-2024-opinion-28-2024
+    - eu-directive-2019-790
+    - cjeu-2026-case-c-250
+    - tranquillin-2023-architecting-data-machine
+    - strengholt-2023-data-management-scale
+    - gebru-2021-datasheets-datasets
+    - dama-international-2017-dama-dmbok-data
+    - dehghani-2022-data-mesh-delivering
+    - lewis-2020-retrieval-augmented-generation
+    - reis-2022-fundamentals-data-engineering
+    ch18:
+    - etsi-en-304-223
+    - uds-2025-code-practice-cyber
+    - european-commission-2025-general-purpose-ai
+    - european-commission-2025-guidelines-scope-obligations
+    - eu-regulation-2023-2854
+    - eu-directive-2024-2853
+    - european-commission-2026-proposal-cloud-ai
+    - public-buyers-community-2025-eu-model-contractual
+    - wardley-wardley-maps
+    - boyens-2022-cybersecurity-supply-chain
+    - cloud-security-alliance-cloud-controls-matrix
+    - iso-iec-27036-series
+    - metr-2025-common-elements-frontier
+    - state-of-california-2026-transparency-frontier-artificial
+    - department-for-science-2024-frontier-ai-safety
+    ch19:
+    - imda-2026-model-ai-governance
+    - ogsp-2025-owasp-top-10
+    - agentic-ai-foundation-2026-model-context-protocol
+    - agentic-ai-foundation-2026-agent2agent-a2a-protocol
+    - nist-2026-accelerating-adoption-software
+    - iso-iec-42001
+    - jones-2020-oauth-2-0
+    - owasp-foundation-2025-agentic-ai-threats
+    - ogsp-2026-owasp-top-10
+    - owasp-foundation-2026-citizen-development-top
+    - microsoft-2026-implement-zoned-governance
+    - fleck-2026-governing-ai-agents
+    - fido-alliance-2026-fido-alliance-develop
+    - jones-2026-how-does-agentic
+    - liu-2026-agent-skills-wild
+    - amazon-web-services-2026-aws-agent-registry
+    - microsoft-2026-overview-microsoft-agent
+    ch20:
+    - iso-iec-38507
+    - iso-iec-5338
+    - isaca-2018-cobit-2019-framework
+    - the-open-group-2022-togaf-standard-10th
+    - agentic-ai-foundation-2026-model-context-protocol
+    - bozdag-ai-governance-engineering
+    - lu-2023-responsible-ai-best
+    - hohpe-2020-software-architect-elevator
+    - ford-2022-building-evolutionary-architectures
+    - madr-contributors-markdown-architectural-decision
+    - nygard-2011-documenting-architecture-decisions
+    ch21:
+    - iso-iec-42001
+    - iso-iec-42006
+    - en-18286
+    - eu-regulation-2024-1689
+    - tiia-2024-artificial-intelligence-auditing
+    - isaca-2024-artificial-intelligence-audit
+    - raji-2020-closing-ai-accountability
+    - mokander-2023-auditing-large-language
+    - mitchell-2019-model-cards-model
+    - sihca-2026-artificial-intelligence-index
+    - aicpa-2022-trust-services-criteria
+    - iso-22361
+    ch22:
+    - iso-iec-38507
+    - nist-2023-artificial-intelligence-risk
+    - finops-foundation-finops-ai
+    - kaplan-1996-balanced-scorecard-translating
+    - strathern-1997-improving-ratings-audit
+    - eitel-porter-2025-governing-machine-how
+    - sihca-2026-artificial-intelligence-index
+    - forsgren-2021-space-developer-productivity
+    - usec-2024-sec-charges-two
+    - nist-2024-measurement-information-security
+    ch23:
+    - sihca-2026-artificial-intelligence-index
+    - bengio-2026-international-ai-safety
+    - nist-2026-si-rmf-2
+    - republic-of-korea-2026-framework-act-development
+    - state-of-colorado-2026-senate-bill-26
+    - sculley-2015-hidden-technical-debt
+    - cunningham-1992-wycash-portfolio-management

@@ -49,7 +49,7 @@ society. For each field, one responsible person and two or three good sources. S
 technology: own tests, documentation of providers, the yearly *AI Index* of Stanford University. For
 risks: the *International AI Safety Report*, whose second edition appeared in February 2026. For
 regulation: official journals, authorities and professional associations. Observations from one's
-own operation are the sixth source and often the best.
+own operations are the sixth source and often the best.
 
 **Why it is needed.** If everybody observes everything, a stream of links arises without an
 evaluation. Without it, the enterprise learns about important changes from its customers. A total of
@@ -214,7 +214,7 @@ architecture that already brings benefit.
 it, which building blocks exist and which old ones have been removed. Each can remain in place for
 longer if money or priorities change. Removal is part of the step. Dependencies on other programmes,
 such as the data platform or a new merchandise system. The concept is described in {EA:16.4}. For
-AI, the states should not name models but abilities.
+AI, the states should not name models but capabilities.
 
 **Why it is needed.** A target picture for the third year is a sketch at best. A next stable state
 in nine months can be planned. If the enterprise stops there because the economic situation
@@ -262,7 +262,7 @@ strategy to AI for purchasing negotiations. Two suppliers had presented impressi
 The page with the assumptions helped. One stated: "Our advantage arises where we know the customer
 better than others do." Negotiations did not belong there. The board bought an option instead, a
 test with one product group for 30,000 euros. The strategy remained unchanged for a second year. In
-the hall, one member said: "It is surprisingly pleasant not to have to change everything."
+the corridor afterwards, one member said: "It is surprisingly pleasant not to have to change everything."
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 A roadmap as a promise. The plan for the third year is presented with months and amounts. In the
@@ -546,7 +546,7 @@ emerging directions in software engineering with agents in {AIE:23.5}.
 **Definition.** Increasing autonomy means that AI systems perform longer and more complex tasks with
 fewer intermediate steps by people.
 
-**Purpose.** Considering it early helps to develop control together with ability.
+**Purpose.** Considering it early helps to develop control together with capability.
 
 **What it includes.** Observable signs: agents work for hours instead of minutes, use many tools and
 hand tasks to each other. Open questions: reliability over many steps, responsibility, cost,
@@ -567,7 +567,7 @@ enterprise's own environment or on devices.
 **Purpose.** Observing them keeps options open on cost, data protection and independence.
 
 **What it includes.** Advantages: low cost per request, speed, function without a connection, data
-stays local. Limits: less general ability, distribution to many devices, maintenance of many
+stays local. Limits: less general capability, distribution to many devices, maintenance of many
 versions. Possible places at the retailer: handheld devices in stores, cameras for shelves, cash
 desks. Preparation: test cases per task, a gateway that also knows local models, and a process for
 distributing updates to 180 stores. The decision follows the use and not the trend.
@@ -603,7 +603,7 @@ court decisions and supervisory practice.
 
 **Purpose.** Expecting it allows investment in durable evidence.
 
-**What it includes.** More harmonised standards for the AI Act. First decisions by authorities and
+**What it includes.** More harmonised standards for the [AI Act]{source=eu-regulation-2024-1689}. First decisions by authorities and
 courts. Revisions of frameworks: NIST published a first public draft of version 2.0 of its risk
 management framework in December 2026. Its title is *Super Intelligence Risk Management Framework*
 (SI RMF 2.0). US agencies now use this term for artificial intelligence. More requirements by
@@ -683,9 +683,9 @@ pages that would survive a change of technology.
 | Vision and quarterly planning only | Maximum flexibility | Rejected: data and platform work need longer preparation |
 | Three stable states with conditions | Direction and room for learning | Chosen |
 
-**Outcome.** Each state describes abilities, a business result and the condition for the next one.
+**Outcome.** Each state describes capabilities, a business result and the condition for the next one.
 
-| State | Abilities | Business result | Condition for the next state |
+| State | Capabilities | Business result | Condition for the next state |
 | :--- | :--- | :--- | :--- |
 | 1 Reliable, month 9 | Second model exercised by region, evidence by default, shopping assistant for two categories | 50% of order contacts solved | Repeated contact below 10% |
 | 2 Connected, month 21 | Agents in stores and logistics with mandates, one source of product knowledge for all categories | Food waste a fifth lower | Interactions tested, supervision above 85% |
@@ -763,13 +763,16 @@ one sentence: "Nothing happened, and it was planned."
 
 ## 23.8 Further Reading
 
+<!-- library:further-reading ch23 -->
 - Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.
 - Bengio, Y. et al. *International AI Safety Report 2026*. February 2026.
 - National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public
   draft, December 2026.
-- Republic of Korea. *Framework Act on the Development of Artificial Intelligence* (AI Basic Act),
-  in force since January 2026.
-- State of Colorado. *SB 26-189*, 2026, replacing SB 24-205.
+- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
+  of Trust* (AI Basic Act), in force since January 2026.
+- State of Colorado. *Senate Bill 26-189*, 2026, replacing *Senate Bill 24-205*.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
-  Information Processing Systems 28*, 2015.
+  Information Processing Systems* 28, 2015.
 - Cunningham, W. "The WyCash Portfolio Management System". *OOPSLA '92 Experience Report*, 1992.
+
+<!-- /library -->
