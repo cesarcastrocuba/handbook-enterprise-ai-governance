@@ -691,7 +691,7 @@ Model consumption, the only cost in the first proposal, was 11% of the total. Br
 directly. Resolving one contact was worth 3.10 euros, so the assistant had to resolve 25% of the
 600,000 contacts to cover its yearly cost. The volume was kept at 600,000, because growth in online
 sales was expected to replace what the messages would remove. Without that growth, break-even would
-be at 27%. Only 360,000 contacts start with the assistant, so it must resolve 42% of its own
+be at about 27.5%. Only 360,000 contacts start with the assistant, so it must resolve 42% of its own
 conversations. The pilot is judged on this second rate, because a test sees only conversations. The
 committee saw three scenarios.
 
