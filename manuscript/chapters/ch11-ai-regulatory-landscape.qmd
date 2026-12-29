@@ -850,3 +850,4 @@ does the system produce?
   under Regulation (EU) 2024/1689.
 
 <!-- /library -->
+- Section 11.3 in the data trilogy: *Data Governance Handbook*, [Section 19.5, AI Regulation and Data Requirements]({DG:19.5}) and [Section 20.1, Data Protection Law]({DG:20.1}).
