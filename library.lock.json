@@ -1,5 +1,5 @@
 {
-  "commit": "87f0383d08ae34038ec73df66bb34b1905875132",
+  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -11,6 +11,10 @@
       "url": "https://aws.amazon.com/bedrock/"
     },
     "anthropic-api": {
+      "aliases": [
+        "Anthropic Claude API",
+        "Claude API"
+      ],
       "category": "model-service",
       "licence": "commercial service",
       "name": "Anthropic API",
@@ -35,6 +39,9 @@
       "url": "https://docs.cohere.com/"
     },
     "gemini-enterprise-agent-platform": {
+      "aliases": [
+        "Vertex AI"
+      ],
       "category": "model-catalogue",
       "licence": "commercial service",
       "name": "Gemini Enterprise Agent Platform",
@@ -182,14 +189,24 @@
   "schema_version": "1.0",
   "sources": {
     "agentic-ai-foundation-2026-agent2agent-a2a-protocol": {
+      "aliases": [
+        "Agent2Agent",
+        "A2A protocol",
+        "Agent2Agent Protocol"
+      ],
       "citation": "Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.",
-      "kind": "web",
+      "kind": "specification",
+      "label": "Agent2Agent (A2A) Protocol",
       "title": "Agent2Agent (A2A) Protocol",
       "year": 2026
     },
     "agentic-ai-foundation-2026-model-context-protocol": {
+      "aliases": [
+        "MCP specification"
+      ],
       "citation": "Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.",
-      "kind": "framework",
+      "kind": "specification",
+      "label": "Model Context Protocol",
       "title": "Model Context Protocol Specification",
       "year": 2026
     },
@@ -230,8 +247,12 @@
       "year": 2022
     },
     "amazon-web-services-2025-aws-well-architected": {
+      "aliases": [
+        "Generative AI Lens"
+      ],
       "citation": "Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.",
       "kind": "framework",
+      "label": "AWS Well-Architected Generative AI Lens",
       "title": "AWS Well-Architected Framework: Generative AI Lens",
       "year": 2025
     },
@@ -357,6 +378,10 @@
       "year": 2026
     },
     "cloud-security-alliance-cloud-controls-matrix": {
+      "aliases": [
+        "Cloud Controls Matrix",
+        "CCM"
+      ],
       "citation": "Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative Questionnaire (CAIQ)*.",
       "kind": "web",
       "title": "Cloud Controls Matrix (CCM)"
@@ -399,7 +424,8 @@
     },
     "cyclonedx-machine-learning-bill": {
       "citation": "CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and later.",
-      "kind": "web",
+      "kind": "specification",
+      "label": "CycloneDX ML-BOM",
       "title": "Machine Learning Bill of Materials (ML-BOM)"
     },
     "dahlquist-2022-principles-finance": {
@@ -460,9 +486,14 @@
       "year": 2020
     },
     "edpb-2024-opinion-28-2024": {
+      "aliases": [
+        "Opinion 28/2024"
+      ],
       "citation": "European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models*. December 2024.",
       "kind": "guideline",
+      "label": "EDPB Opinion 28/2024",
       "title": "Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models",
+      "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en",
       "year": 2024
     },
     "eitel-porter-2025-governing-machine-how": {
@@ -496,6 +527,7 @@
       "kind": "standard",
       "label": "ETSI EN 304 223",
       "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems",
+      "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
       "year": 2025
     },
     "eu-directive-2019-790": {
@@ -503,24 +535,35 @@
       "kind": "law",
       "label": "Directive (EU) 2019/790",
       "title": "Directive on Copyright and Related Rights in the Digital Single Market",
+      "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
       "year": 2019
     },
     "eu-directive-2019-882": {
+      "aliases": [
+        "European Accessibility Act"
+      ],
       "citation": "Directive (EU) 2019/882 on the accessibility requirements for products and services (European Accessibility Act).",
       "kind": "law",
       "label": "Directive (EU) 2019/882",
+      "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj",
       "year": 2019
     },
     "eu-directive-2022-2555": {
+      "aliases": [
+        "NIS2",
+        "NIS2 Directive"
+      ],
       "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
       "kind": "law",
       "label": "Directive (EU) 2022/2555",
+      "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
     },
     "eu-directive-2024-2853": {
       "citation": "Directive (EU) 2024/2853 on liability for defective products. 2024.",
       "kind": "law",
       "label": "Directive (EU) 2024/2853",
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj",
       "year": 2024
     },
     "eu-regulation-2016-679": {
@@ -530,19 +573,29 @@
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
     "eu-regulation-2022-2554": {
+      "aliases": [
+        "Digital Operational Resilience Act",
+        "DORA"
+      ],
       "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
       "kind": "law",
       "label": "Regulation (EU) 2022/2554",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
       "year": 2022
     },
     "eu-regulation-2023-2854": {
+      "aliases": [
+        "Data Act"
+      ],
       "citation": "Regulation (EU) 2023/2854. *Data Act*. 2023.",
       "kind": "law",
       "label": "Regulation (EU) 2023/2854",
       "title": "Data Act",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
       "year": 2023
     },
     "eu-regulation-2024-1689": {
@@ -555,12 +608,17 @@
       "kind": "law",
       "label": "AI Act",
       "status": "current",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
     },
     "eu-regulation-2024-2847": {
+      "aliases": [
+        "Cyber Resilience Act"
+      ],
       "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
       "kind": "law",
       "label": "Regulation (EU) 2024/2847",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
       "year": 2024
     },
     "european-commission-2025-general-purpose-ai": {
@@ -576,12 +634,14 @@
       "citation": "European Commission. *Guidelines on the Definition of an Artificial Intelligence System Established by Regulation (EU) 2024/1689 (AI Act)*. February 2025.",
       "kind": "guideline",
       "title": "Guidelines on the Definition of an Artificial Intelligence System Established by Regulation (EU) 2024/1689 (AI Act)",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application",
       "year": 2025
     },
     "european-commission-2025-guidelines-scope-obligations": {
       "citation": "European Commission. *Guidelines on the Scope of the Obligations for General-Purpose AI Models*. July 2025.",
       "kind": "guideline",
       "title": "Guidelines on the Scope of the Obligations for General-Purpose AI Models",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
       "year": 2025
     },
     "european-commission-2026-ai-literacy-questions": {
@@ -615,6 +675,9 @@
       "year": 2026
     },
     "european-commission-2026-proposal-cloud-ai": {
+      "aliases": [
+        "Cloud and AI Development Act"
+      ],
       "citation": "European Commission. *Proposal for a Cloud and AI Development Act*, COM(2026) 502. 3 June 2026.",
       "kind": "law",
       "title": "Proposal for a Cloud and AI Development Act",
@@ -624,6 +687,7 @@
       "citation": "European Union. *Directive 2002/14/EC Establishing a General Framework for Informing and Consulting Employees in the European Community*. 2002.",
       "kind": "framework",
       "title": "Directive 2002/14/EC Establishing a General Framework for Informing and Consulting Employees in the European Community",
+      "url": "https://eur-lex.europa.eu/eli/dir/2002/14/oj",
       "year": 2002
     },
     "federal-reserve-2026-revised-guidance-model": {
@@ -798,11 +862,15 @@
       "year": 2024
     },
     "iso-22301": {
+      "aliases": [
+        "ISO 22301"
+      ],
       "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
       "edition": "2019",
       "kind": "standard",
       "label": "ISO 22301:2019",
       "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
+      "url": "https://www.iso.org/standard/22301",
       "year": 2019
     },
     "iso-22361": {
@@ -819,6 +887,7 @@
       "kind": "standard",
       "label": "ISO 31000:2018",
       "title": "Risk Management — Guidelines",
+      "url": "https://www.iso.org/standard/31000",
       "year": 2018
     },
     "iso-iec-22989": {
@@ -830,6 +899,7 @@
       "kind": "standard",
       "label": "ISO/IEC 22989:2022",
       "title": "Information technology — Artificial intelligence — Artificial intelligence concepts and terminology",
+      "url": "https://www.iso.org/standard/74296.html",
       "year": 2022
     },
     "iso-iec-23894": {
@@ -852,6 +922,7 @@
       "kind": "standard",
       "label": "ISO/IEC 27001:2022",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
+      "url": "https://www.iso.org/standard/27001",
       "year": 2022
     },
     "iso-iec-27002": {
@@ -860,6 +931,7 @@
       "kind": "standard",
       "label": "ISO/IEC 27002:2022",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Controls",
+      "url": "https://www.iso.org/standard/75652.html",
       "year": 2022
     },
     "iso-iec-27005": {
@@ -868,9 +940,13 @@
       "kind": "standard",
       "label": "ISO/IEC 27005:2022",
       "title": "Guidance on Managing Information Security Risks",
+      "url": "https://www.iso.org/standard/80585.html",
       "year": 2022
     },
     "iso-iec-27036-series": {
+      "aliases": [
+        "ISO/IEC 27036"
+      ],
       "citation": "ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.",
       "kind": "standard",
       "label": "ISO/IEC 27036 series",
@@ -915,6 +991,7 @@
       "kind": "standard",
       "label": "ISO/IEC 42001:2023",
       "title": "Information Technology — Artificial Intelligence — Management System",
+      "url": "https://www.iso.org/standard/42001",
       "year": 2023
     },
     "iso-iec-42005": {
@@ -926,6 +1003,7 @@
       "kind": "standard",
       "label": "ISO/IEC 42005:2025",
       "title": "Information Technology — Artificial Intelligence — AI System Impact Assessment",
+      "url": "https://www.iso.org/standard/42005",
       "year": 2025
     },
     "iso-iec-42006": {
@@ -937,6 +1015,7 @@
       "kind": "standard",
       "label": "ISO/IEC 42006:2025",
       "title": "Requirements for Bodies Providing Audit and Certification of Artificial Intelligence Management Systems",
+      "url": "https://www.iso.org/standard/42006",
       "year": 2025
     },
     "iso-iec-5259-series": {
@@ -977,6 +1056,7 @@
       "kind": "standard",
       "label": "ISO/IEC TS 12791:2024",
       "title": "Information Technology — Artificial Intelligence — Treatment of Unwanted Bias in Classification and Regression Machine Learning Tasks",
+      "url": "https://www.iso.org/standard/84110.html",
       "year": 2024
     },
     "jones-2020-oauth-2-0": {
@@ -1136,11 +1216,15 @@
       "kind": "framework",
       "label": "NIST AI RMF",
       "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
       "year": 2023
     },
     "nist-2024-artificial-intelligence-risk": {
+      "aliases": [
+        "Generative AI Profile"
+      ],
       "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
-      "kind": "report",
+      "kind": "framework",
       "label": "NIST AI 600-1",
       "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
       "year": 2024
@@ -1170,8 +1254,12 @@
       "year": 2026
     },
     "nist-2026-si-rmf-2": {
+      "aliases": [
+        "SI RMF"
+      ],
       "citation": "National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public draft, December 2026.",
-      "kind": "report",
+      "kind": "framework",
+      "label": "SI RMF 2.0",
       "title": "SI RMF 2.0",
       "year": 2026
     },
@@ -1195,7 +1283,8 @@
     "object-management-group-business-process-model": {
       "citation": "Object Management Group. *Business Process Model and Notation (BPMN)*.",
       "kind": "framework",
-      "title": "Business Process Model and Notation (BPMN)"
+      "title": "Business Process Model and Notation (BPMN)",
+      "url": "https://www.omg.org/spec/BPMN/"
     },
     "object-management-group-decision-model-notation": {
       "citation": "Object Management Group. *Decision Model and Notation (DMN)*.",
@@ -1219,14 +1308,22 @@
       "year": 2024
     },
     "ogsp-2025-owasp-top-10": {
+      "aliases": [
+        "Top 10 for Agentic Applications"
+      ],
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
-      "kind": "web",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for Agentic Applications",
       "title": "OWASP Top 10 for Agentic Applications for 2026",
       "year": 2025
     },
     "ogsp-2026-owasp-top-10": {
+      "aliases": [
+        "Top 10 for LLM Applications"
+      ],
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
-      "kind": "web",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for LLM Applications",
       "title": "OWASP Top 10 for LLM Applications 2026",
       "year": 2026
     },
@@ -1236,7 +1333,8 @@
     },
     "opentelemetry-semantic-conventions-generative": {
       "citation": "OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing Foundation, in development.",
-      "kind": "web",
+      "kind": "specification",
+      "label": "OpenTelemetry semantic conventions for generative AI",
       "title": "Semantic Conventions for Generative AI Systems"
     },
     "osterwalder-2010-business-model-generation": {
@@ -1258,8 +1356,12 @@
       "year": 2026
     },
     "owasp-foundation-owasp-ai-exchange": {
+      "aliases": [
+        "AI Exchange"
+      ],
       "citation": "OWASP Foundation. *OWASP AI Exchange*. Current edition.",
-      "kind": "web",
+      "kind": "guideline",
+      "label": "OWASP AI Exchange",
       "title": "OWASP AI Exchange"
     },
     "parasuraman-2000-model-types-levels": {
@@ -1372,6 +1474,9 @@
       "year": 1976
     },
     "storment-2023-cloud-finops": {
+      "aliases": [
+        "Cloud FinOps"
+      ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
       "title": "Cloud FinOps",
@@ -1463,9 +1568,15 @@
       "year": 2026
     },
     "w3c-2023-web-content-accessibility": {
+      "aliases": [
+        "WCAG",
+        "Web Content Accessibility Guidelines"
+      ],
       "citation": "W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.",
       "kind": "guideline",
+      "label": "WCAG 2.2",
       "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "year": 2023
     },
     "wardley-wardley-maps": {
@@ -1499,696 +1610,1758 @@
   },
   "terms": {
     "a2a-acronym": {
+      "areas": [
+        "architecture",
+        "ai"
+      ],
       "definition": "Agent2Agent Protocol",
+      "full_name": "Agent2Agent Protocol",
       "source": "book:AIG:19.4.3",
       "term": "A2A"
     },
     "acceptance-of-risk": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A recorded decision by an authorized person to carry a residual risk, with conditions and an end date.",
       "source": "book:AIG:13.5.3",
       "term": "Acceptance (of risk)"
     },
     "adoption": {
+      "areas": [
+        "ai"
+      ],
       "definition": "Regular use of an AI function in the work for which it was intended, with a better result than before.",
+      "example": {
+        "source": "book:AIG:8.5.4",
+        "text": "Low use is treated as a question to the product and not as a fault of the users."
+      },
+      "note": "Not access or occasional use: adoption is regular use with a better result.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:8.5.4",
       "term": "Adoption"
     },
     "affected-person": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "Anybody on whom an AI system has an effect, whether that person uses it, knows about it or not.",
+      "example": {
+        "source": "book:AIG:13.3.2",
+        "text": "Indirectly affected people, such as colleagues who take over additional cases."
+      },
+      "not_confused_with": [
+        "deployer"
+      ],
+      "note": "An affected person need not be a user, and is not a role in the value chain of the AI Act.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:13.3.2",
       "term": "Affected person"
     },
     "agent": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIS": "A model with a goal, tools, a state, a control loop and limits, which chooses its own steps.",
+        "SW": "A loop in which a model chooses tools, observes their results and continues until a goal or a limit is reached."
+      },
+      "broader": [
+        "ai-system"
+      ],
       "definition": "An AI system that chooses its own steps towards a goal and causes effects through tools.",
+      "example": {
+        "source": "book:AIG:1.2.3",
+        "text": "An agent may call a forecasting model and then draft a message."
+      },
+      "not_confused_with": [
+        "grounded-assistant"
+      ],
+      "note": "Not every chat assistant is an agent: an agent chooses its steps and causes effects through tools.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:1.2.4",
       "term": "Agent"
     },
     "agent-registry": {
+      "areas": [
+        "security",
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The list of all agents with their owner, identity, mandate, tools and effects, connected with access rights.",
       "source": "book:AIG:19.2.1",
       "term": "Agent registry"
     },
     "ai-act": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "Regulation (EU) 2024/1689, as amended, which sets risk-based obligations for AI systems placed on the EU market or used in the EU."
+      },
       "definition": "Regulation (EU) 2024/1689, the European law on artificial intelligence, as amended in 2026.",
+      "example": {
+        "source": "book:AIG:11.1",
+        "text": "Regulation (EU) 2026/1744, known as the Digital Omnibus on AI, amended it in July 2026."
+      },
+      "not_confused_with": [
+        "gdpr-acronym"
+      ],
+      "note": "The AI Act regulates AI systems by risk; data protection stays with the GDPR.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:11.1",
       "term": "AI Act"
     },
     "ai-debt": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "Future effort caused by shortcuts in AI solutions, such as missing test cases or prompts adapted to an old model.",
       "source": "book:AIG:20.4.2",
       "term": "AI debt"
     },
     "ai-governance-board": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The body that takes the few AI decisions which must be made jointly for the whole enterprise.",
       "source": "book:AIG:9.2.2",
       "term": "AI governance board"
     },
     "ai-hub": {
+      "areas": [
+        "architecture",
+        "ai"
+      ],
       "definition": "A small central team that provides scarce abilities to the domains and does not own their uses.",
       "source": "book:AIG:3.5.2",
       "term": "AI hub"
     },
     "ai-literacy": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "DG": "AI literacy is the ability of staff to understand how AI systems use data, what they can do and which rules apply."
+      },
       "definition": "The ability of people to use, question and limit AI in their own tasks.",
       "source": "book:AIG:8.2",
       "term": "AI literacy"
     },
     "ai-management-system": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The policies, objectives, processes and reviews with which an organization directs its AI, for example according to ISO/IEC 42001.",
       "source": "book:AIG:10.1",
       "term": "AI management system"
     },
     "ai-portfolio": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The set of all AI uses, managed together according to value, risk, cost and dependencies.",
       "source": "book:AIG:6.2",
       "term": "AI portfolio"
     },
     "ai-rmf-acronym": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "Artificial Intelligence Risk Management Framework (NIST)",
+      "full_name": "Artificial Intelligence Risk Management Framework",
       "source": "book:AIG:13.2.1",
       "term": "AI RMF"
     },
     "ai-system": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIS": "A system that infers from its input how to produce outputs such as predictions, content, recommendations or decisions."
+      },
       "definition": "A machine-based system that infers from its input how to generate outputs such as predictions, content, recommendations or decisions.",
+      "example": {
+        "source": "book:AIG:1.2.1",
+        "text": "A rule that people wrote by hand, such as free delivery above a fixed amount, is not inference."
+      },
+      "not_confused_with": [
+        "model",
+        "use"
+      ],
+      "note": "The example shows what is not an AI system: the key word of the definition is infers.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:1.2.1",
       "term": "AI system"
     },
     "ambition": {
+      "areas": [
+        "ai"
+      ],
       "definition": "How far AI should change a capability: assist, redesign or reinvent.",
+      "example": {
+        "source": "book:AIG:2.2.1",
+        "text": "A company may stay in the first one for most capabilities and choose the third for a single one."
+      },
+      "not_confused_with": [
+        "maturity-level"
+      ],
+      "note": "Ambition is how far AI should change a capability, not a maturity level to climb.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:2.2.1",
       "term": "Ambition"
     },
     "annex-a": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "broader": [
+        "ai-management-system"
+      ],
       "definition": "The list of 38 reference controls in ISO/IEC 42001, arranged in nine groups.",
+      "example": {
+        "source": "book:AIG:10.3.1",
+        "text": "Nine groups, numbered A.2 to A.10."
+      },
+      "not_confused_with": [
+        "annex-iii"
+      ],
+      "note": "Annex A of ISO/IEC 42001, not Annex III of the AI Act.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:10.3.1",
       "term": "Annex A"
     },
     "annex-iii": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "broader": [
+        "high-risk"
+      ],
       "definition": "The list of areas in the AI Act in which a use can be high-risk, such as employment or credit.",
+      "example": {
+        "source": "book:AIG:11.1.3",
+        "text": "Annex III names areas such as employment, education, essential services, critical infrastructure and biometrics."
+      },
+      "not_confused_with": [
+        "annex-a"
+      ],
+      "note": "Annex III of the AI Act, not Annex A of ISO/IEC 42001.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:11.1.3",
       "term": "Annex III"
     },
     "applicability-matrix": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A table of rules that leads from facts about a use to duties, dates and controls.",
       "source": "book:AIG:11.6",
       "term": "Applicability matrix"
     },
     "approval": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "broader": [
+        "human-oversight"
+      ],
       "definition": "The consent of a person before a system acts; useful only if refusal is possible and time is available.",
+      "example": {
+        "source": "book:AIG:19.3.3",
+        "text": "A refusal rate of zero with three seconds per case is a sign that nobody is examining."
+      },
+      "not_confused_with": [
+        "human-oversight"
+      ],
+      "note": "Not human oversight as a whole: an approval is one decision before one action.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:19.3.3",
       "term": "Approval"
     },
     "assurance-case": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A structured argument, supported by evidence, that a use is acceptable for a defined purpose and environment.",
       "source": "book:AIG:21.1",
       "term": "Assurance case"
     },
     "authority-level": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "One of five levels, from *informs* to *acts alone*, that state how far a system may go in a type of decision.",
       "source": "book:AIG:7.2.2",
       "term": "Authority level"
     },
     "automated-decision": {
+      "areas": [
+        "ai"
+      ],
       "definition": "A decision without meaningful human involvement that has legal or similarly significant effects on a person.",
       "source": "book:AIG:11.3.3",
       "term": "Automated decision"
     },
     "baseline": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "AIE": "The state before a change, measured in the same way as the state after it.",
+        "AIS": "The present process or a simple method, with measured results, against which a system is compared."
+      },
       "definition": "The measured state before an AI use is introduced, against which its effect is judged.",
+      "example": {
+        "source": "book:AIG:4.1.3",
+        "text": "At least four typical weeks of measurement before release, with seasonal effects noted."
+      },
+      "note": "Not a target: the baseline is what was measured before the change.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:4.1.3",
       "term": "Baseline"
     },
     "benefits-owner": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "The person who answers for turning a calculated benefit into a real one.",
       "source": "book:AIG:4.4.5",
       "term": "Benefits owner"
     },
     "bizbok-acronym": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "Business Architecture Body of Knowledge: the Business Architecture Guild's guide to business architecture practice."
+      },
       "definition": "Business Architecture Body of Knowledge",
+      "full_name": "Business Architecture Body of Knowledge",
       "source": "book:AIG:7.8",
       "term": "BIZBOK"
     },
     "break-even-point": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "The rate of successful outcomes at which a use covers its cost.",
       "source": "book:AIG:4.3.2",
       "term": "Break-even point"
     },
     "central-assumption": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "The sentence on which an approval rests, and which must therefore be measured from the first day.",
       "source": "book:AIG:13.5.5",
       "term": "Central assumption"
     },
     "certification": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "DG": "A certification is an independent attestation by an accredited body that the enterprise's management system or controls meet a published standard."
+      },
       "definition": "Confirmation by an accredited body that a management system meets a standard within a stated scope.",
+      "example": {
+        "source": "book:AIG:10.1.4",
+        "text": "The scope, which is the most important line and the one that people read least."
+      },
+      "not_confused_with": [
+        "conformity-assessment"
+      ],
+      "note": "Certification covers a management system within its scope, not the conformity of each AI system under the AI Act.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:10.1.4",
       "term": "Certification"
     },
     "cets-acronym": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "Council of Europe Treaty Series",
+      "full_name": "Council of Europe Treaty Series",
       "source": "book:AIG:11.5.4",
       "term": "CETS"
     },
     "closing-question": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A yes-or-no question that can end the assessment of a proposal at once.",
       "source": "book:AIG:5.3.2",
       "term": "Closing question"
     },
     "cobit-acronym": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "A framework of governance and management objectives for enterprise information and technology, published by ISACA."
+      },
       "definition": "Governance framework of ISACA for information and technology",
       "source": "book:AIG:9.8",
       "term": "COBIT"
     },
     "concentration": {
+      "areas": [
+        "cloud-infrastructure",
+        "governance-compliance"
+      ],
       "definition": "Dependence of many uses on the same supplier, model, platform, region or person.",
+      "example": {
+        "source": "book:AIG:6.2.2",
+        "text": "Concentration is often reasonable, since a shared platform is concentration by design."
+      },
+      "note": "Concentration is to be known and decided, not always reduced.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:6.2.2",
       "term": "Concentration"
     },
     "conformity-assessment": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "The procedure that shows whether a high-risk system meets the requirements of the AI Act before it is placed on the market or put into service, also for the provider's own use.",
       "source": "book:AIG:21.2",
       "term": "Conformity assessment"
     },
     "control": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "DG": "A control is a measure that ensures a requirement is met, by preventing, detecting or correcting departures from it.",
+        "SEC": "A safeguard with a testable statement that treats one or more risks."
+      },
       "definition": "A safeguard with a testable sentence, a performer and evidence.",
+      "example": {
+        "source": "dictionary",
+        "text": "A principle such as fairness becomes a requirement, the requirement a control with a test, and the control produces evidence that a named person checks."
+      },
+      "not_confused_with": [
+        "guardrail"
+      ],
+      "note": "Not a principle or a policy: a control is testable and has a performer and evidence.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:14.1.2",
       "term": "Control"
     },
     "control-layer-for-agents": {
+      "areas": [
+        "architecture",
+        "security",
+        "ai"
+      ],
       "definition": "The common registry, rules and view for agents on products of different providers.",
       "source": "book:AIG:19.5.6",
       "term": "Control layer for agents"
     },
     "control-profile": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "The set of controls that applies automatically to a risk tier.",
       "source": "book:AIG:12.4.4",
       "term": "Control profile"
     },
     "cost-of-delay": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "The value that is lost for each month in which a use is not available.",
       "source": "book:AIG:6.1.2",
       "term": "Cost of delay"
     },
     "cost-per-successful-outcome": {
+      "areas": [
+        "ai",
+        "cloud-infrastructure"
+      ],
       "definition": "Total cost divided by the number of results that achieved the purpose, with failed attempts included in the cost.",
       "source": "book:AIG:4.2.2",
       "term": "Cost per successful outcome"
     },
     "counterpart-measure": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A second measure that would become worse if somebody only optimized the first one.",
       "source": "book:AIG:22.5.1",
       "term": "Counterpart measure"
     },
     "data-contract": {
+      "areas": [
+        "data"
+      ],
+      "book_definitions": {
+        "AIS": "An agreement between a source owner and an AI team on content, quality, timing, changes and permitted use.",
+        "DA": "An agreement on schema, meaning and guarantees between a producer and its consumers.",
+        "DE": "An agreement in code on schema, meaning, quality and service levels of a data set.",
+        "SA": "The versioned agreement between a data owner and its consumers covering schema, meaning, quality, freshness, permitted use and compatibility."
+      },
       "definition": "An agreement between a data producer and its consumers on meaning, quality, freshness and changes.",
       "source": "book:AIG:17.2.2",
       "term": "Data contract"
     },
     "data-product": {
+      "areas": [
+        "data"
+      ],
+      "book_definitions": {
+        "DA": "A data set with an owner, a contract, guarantees and consumers.",
+        "DE": "A data set offered to consumers with an owner, contract, documentation and support.",
+        "EA": "A data set published by a domain for others to use, with an owner, a contract, documentation and service levels."
+      },
       "definition": "A maintained set of data with an owner, a description and a promise to its users.",
       "source": "book:AIG:17.2.1",
       "term": "Data product"
     },
     "decision-list": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A list of recurring decisions with one decider, the roles to be heard, a maximum time and the evidence.",
       "source": "book:AIG:9.2.1",
       "term": "Decision list"
     },
     "decision-point": {
+      "areas": [
+        "architecture",
+        "ai"
+      ],
       "definition": "One of four moments in the life of a use: fund, release, re-evaluate and retire.",
       "source": "book:AIG:1.5.2",
       "term": "Decision point"
     },
     "deployer": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The role under the AI Act of an organization that uses an AI system under its authority.",
+      "example": {
+        "source": "dictionary",
+        "text": "A retailer that uses a supplier's screening tool for its own vacancies is its deployer."
+      },
+      "not_confused_with": [
+        "provider"
+      ],
+      "note": "The deployer uses a system under its authority; the provider places it on the market or puts it into service under its own name.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:11.2.1",
       "term": "Deployer"
     },
     "digital-sovereignty": {
+      "areas": [
+        "cloud-infrastructure",
+        "governance-compliance"
+      ],
       "definition": "The ability to decide independently on data, systems and suppliers, even under legal or political pressure.",
       "source": "book:AIG:18.4.3",
       "term": "Digital sovereignty"
     },
     "dmn-acronym": {
+      "areas": [
+        "architecture"
+      ],
       "definition": "Decision Model and Notation",
+      "full_name": "Decision Model and Notation",
       "source": "book:AIG:5.8",
       "term": "DMN"
     },
     "dora-acronym": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "AIE": "A research programme on software delivery at Google Cloud",
+        "DG": "Digital Operational Resilience Act",
+        "DIR": "EU Regulation 2022/2554 on digital operational resilience for financial entities; not applicable to the reference retailer.",
+        "SA": "Digital Operational Resilience Act (EU Regulation 2022/2554): ICT risk and resilience obligations for financial entities."
+      },
       "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
       "source": "book:AIG:3.1.5",
       "term": "DORA"
     },
     "dpia-acronym": {
+      "areas": [
+        "data",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SA": "Data protection impact assessment: the assessment required before high-risk processing of personal data.",
+        "SEC": "Data protection impact assessment: the GDPR assessment required before processing likely to result in high risk."
+      },
       "definition": "Data protection impact assessment",
+      "full_name": "Data protection impact assessment",
       "source": "book:AIG:13.4.1",
       "term": "DPIA"
     },
     "drift": {
+      "areas": [
+        "ai",
+        "data"
+      ],
+      "book_definitions": {
+        "AIS": "The gradual or sudden change of conditions through which a system becomes worse without having been changed.",
+        "SA": "A change in the distribution of inputs, sources, index freshness or model behavior that degrades outcomes without any code change.",
+        "SSD": "A difference between infrastructure as defined in code and as it actually exists."
+      },
       "definition": "A gradual change in data, behaviour or context that makes an earlier evaluation less valid.",
+      "not_confused_with": [
+        "freshness",
+        "context-degradation"
+      ],
       "source": "book:AIG:13.1.4",
       "term": "Drift"
     },
     "edpb-acronym": {
+      "areas": [
+        "data",
+        "governance-compliance"
+      ],
       "definition": "European Data Protection Board",
+      "full_name": "European Data Protection Board",
       "source": "book:AIG:11.3",
       "term": "EDPB"
     },
     "effective-challenge": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "Critical examination by people with the competence, independence and standing to change a result.",
       "source": "book:AIG:9.3.2",
       "term": "Effective challenge"
     },
     "embedded-ai": {
+      "areas": [
+        "architecture",
+        "ai"
+      ],
       "definition": "AI functions inside a purchased product, often activated by an update.",
       "source": "book:AIG:1.3.3",
       "term": "Embedded AI"
     },
     "evaluation": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIE": "The measurement of the behaviour of a model-backed component with cases and rates.",
+        "AIS": "The planned proof, with cases, of how well a system does its task and where it does not."
+      },
       "definition": "Systematic testing of outputs against defined expectations, before release and in operation.",
+      "example": {
+        "source": "book:AIG:16.3.1",
+        "text": "Automatic runs with each change of prompt, model or source."
+      },
+      "not_confused_with": [
+        "impact-assessment",
+        "evaluation-service"
+      ],
+      "note": "Evaluation tests outputs against expectations; it is not the impact assessment, which examines effects on people.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:16.3.1",
       "term": "Evaluation"
     },
     "evaluation-service": {
+      "areas": [
+        "ai"
+      ],
       "definition": "A shared platform service with tools, methods and storage for testing AI uses.",
+      "example": {
+        "source": "book:AIG:16.3.1",
+        "text": "Help with the first test set, since this is where most teams get stuck."
+      },
+      "not_confused_with": [
+        "evaluation"
+      ],
+      "note": "The service provides the means; each evaluation is done by the team that owns the use.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:16.3.1",
       "term": "Evaluation service"
     },
     "exception": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SA": "An authorized deviation from a control for a bounded scope and period, accepted by the role that policy names.",
+        "SEC": "An approved, time-limited departure from a standard or control, with compensating controls."
+      },
       "definition": "A limited, documented permission to deviate from a standard, with a compensating measure and an end date.",
+      "example": {
+        "source": "book:AIG:20.4.1",
+        "text": "Maximum duration of six months, with one extension."
+      },
+      "not_confused_with": [
+        "red-line"
+      ],
+      "note": "Not possible for legal duties or for red lines; a request that shows the standard to be wrong leads to its change.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:20.4.1",
       "term": "Exception"
     },
     "exit-plan": {
+      "areas": [
+        "cloud-infrastructure",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "A tested plan for moving a service away from a provider within an acceptable time and cost."
+      },
       "definition": "A description of how a use can leave its provider, in an orderly way or in an emergency.",
       "source": "book:AIG:18.4.4",
       "term": "Exit plan"
     },
     "extension-catalogue": {
+      "areas": [
+        "architecture",
+        "ai"
+      ],
       "definition": "The list of examined skills, plugins, connectors and tool servers that may be installed.",
       "source": "book:AIG:19.4.7",
       "term": "Extension catalogue"
     },
     "fallback": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "SA": "The designed degraded behavior when a model, index, provider or tool fails or returns something unacceptable."
+      },
       "definition": "The way in which work continues when an AI system is wrong, limited or absent.",
+      "example": {
+        "source": "book:AIG:7.5.3",
+        "text": "Service by people with a shorter list of functions."
+      },
+      "not_confused_with": [
+        "off-switch",
+        "warm-alternative"
+      ],
+      "note": "A fallback keeps the work going; an off switch stops the AI system.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:7.5.3",
       "term": "Fallback"
     },
     "fast-path": {
+      "areas": [
+        "architecture"
+      ],
       "definition": "An automatic route to approval for minimal uses, with a declaration, checks and later samples.",
       "source": "book:AIG:14.5.4",
       "term": "Fast path"
     },
     "finops": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "DA": "The practice of managing cloud cost together by engineering, finance and business.",
+        "EA": "A practice that brings financial accountability to variable cloud spend through collaboration between engineering, finance and business.",
+        "SA": "The practice that links cloud consumption to accountable teams and business value through cost allocation, optimization and forecasting."
+      },
       "definition": "The practice of making technology cost visible, assigning it and steering it together with those who cause it.",
       "source": "book:AIG:4.5",
       "term": "FinOps"
     },
     "fitness-for-use": {
+      "areas": [
+        "data"
+      ],
       "definition": "The quality of data in relation to one purpose, and not in general.",
       "source": "book:AIG:17.5.1",
       "term": "Fitness for use"
     },
     "foundation-increment": {
+      "areas": [
+        "architecture",
+        "ai"
+      ],
       "definition": "A limited improvement of a shared ability, delivered together with the first use that needs it.",
       "source": "book:AIG:3.4.3",
       "term": "Foundation increment"
     },
     "foundation-model": {
+      "areas": [
+        "ai"
+      ],
       "definition": "A model trained on broad data that can be adapted to many tasks; the AI Act speaks of general-purpose AI models.",
       "source": "book:AIG:1.2.2",
       "term": "Foundation model"
     },
     "frontier-safety-policy": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "A developer's published rules for judging dangerous capabilities of its largest models and for stopping or limiting them.",
       "source": "book:AIG:18.2.3",
       "term": "Frontier safety policy"
     },
     "fundamental-rights-impact-assessment-fria": {
+      "abbreviation": "FRIA",
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "An assessment that Article 27 of the AI Act requires from certain deployers of high-risk systems.",
       "source": "book:AIG:13.4.2",
       "term": "Fundamental rights impact assessment (FRIA)"
     },
     "gateway": {
+      "areas": [
+        "architecture",
+        "ai",
+        "cloud-infrastructure"
+      ],
       "definition": "The shared service through which uses reach models, with identity, limits, protection, records and fallback.",
+      "example": {
+        "source": "book:AIG:16.2.1",
+        "text": "The gateway knows the use that is calling and therefore its tier, its data class and its budget."
+      },
+      "not_confused_with": [
+        "guardrail"
+      ],
+      "note": "The gateway does not know whether an answer is correct for the business.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:16.2.1",
       "term": "Gateway"
     },
     "gdpr-acronym": {
+      "areas": [
+        "data",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SA": "General Data Protection Regulation (EU Regulation 2016/679): the EU law governing processing of personal data."
+      },
       "definition": "General Data Protection Regulation",
+      "full_name": "General Data Protection Regulation",
       "source": "book:AIG:11.3",
       "term": "GDPR"
     },
     "general-purpose-technology": {
+      "areas": [
+        "ai"
+      ],
       "definition": "A technology that spreads widely, keeps improving and depends on complementary changes for its benefits.",
       "source": "book:AIG:1.3.1",
       "term": "General-purpose technology"
     },
     "generative-ai": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "SA": "AI that produces text, images, code or other content."
+      },
+      "broader": [
+        "ai-system"
+      ],
       "definition": "AI that produces new content such as text, images, code or speech.",
+      "example": {
+        "source": "book:AIG:1.2.3",
+        "text": "Generative systems produce new content."
+      },
+      "not_confused_with": [
+        "predictive-ai"
+      ],
+      "note": "Generative AI produces content; predictive AI estimates a value or a class.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:1.2.3",
       "term": "Generative AI"
     },
     "golden-path": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "SA": "A supported, opinionated route for a common task that produces a result conforming to the organization’s standards by default.",
+        "SSD": "See paved road."
+      },
       "definition": "A supported, complete route from idea to operation in which the standards are already fulfilled.",
       "source": "book:AIG:20.3.1",
       "term": "Golden path"
     },
     "gpai-acronym": {
+      "areas": [
+        "ai"
+      ],
       "definition": "General-purpose artificial intelligence",
+      "full_name": "General-purpose artificial intelligence",
       "source": "book:AIG:11.1.5",
       "term": "GPAI"
     },
     "grounded-assistant": {
+      "areas": [
+        "architecture",
+        "ai"
+      ],
       "definition": "An assistant whose answers are based on approved sources and show them.",
       "source": "book:AIG:15.1.4",
       "term": "Grounded assistant"
     },
     "guardrail": {
+      "areas": [
+        "security",
+        "ai",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "AIS": "A check on inputs, outputs or actions that limits the consequences of errors of a model.",
+        "EA": "A mandatory rule expressed as an automated check or constraint that keeps teams within agreed limits without a manual review.",
+        "SA": "The repeatable, usually automated, control that makes the standard observable in everyday delivery.",
+        "SEC": "A preventive or detective control built into a platform, such as an organization policy in a landing zone.",
+        "SSD": "A control that keeps teams within safe limits while letting them move fast, often automated."
+      },
       "definition": "A limit within which teams may decide freely; technically, a check that enforces such a limit.",
+      "example": {
+        "source": "book:AIG:2.5.2",
+        "text": "Guardrails on data, autonomy, spending, transparency and suppliers."
+      },
+      "not_confused_with": [
+        "red-line",
+        "control"
+      ],
+      "note": "A guardrail leaves room to decide inside it; a red line excludes a use altogether.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:2.5.2",
       "term": "Guardrail"
     },
     "hand-over": {
+      "areas": [
+        "ai"
+      ],
       "definition": "The transfer of a case from AI to a person, with the facts and the open question.",
+      "example": {
+        "source": "book:AIG:7.3.3",
+        "text": "The original conversation beside the summary, since a summary can be wrong."
+      },
+      "not_confused_with": [
+        "fallback"
+      ],
+      "note": "Not a fallback: in a hand-over the system works, and a case goes to a person.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:7.3.3",
       "term": "Hand-over"
     },
     "high-risk": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The legal class of AI systems with extensive duties under the AI Act; in this book also the highest permitted enterprise tier.",
+      "example": {
+        "source": "book:AIG:11.1.3",
+        "text": "Recruitment, selection, promotion, allocation of tasks based on personal behaviour and evaluation of performance belong to the area of employment."
+      },
+      "not_confused_with": [
+        "risk-tier"
+      ],
+      "note": "The legal class of the AI Act is not the same as the enterprise's own risk tier.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:11.1.3",
       "term": "High-risk"
     },
     "horizon-scanning": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "DG": "Horizon scanning watches law, technology and practice for changes that will affect data governance, and decides when to act on each."
+      },
       "definition": "Regular observation of technology, regulation and research, with a filter and a link to decisions.",
       "source": "book:AIG:23.1",
       "term": "Horizon scanning"
     },
     "human-oversight": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SA": "The allocation of decision authority: which decisions may be automated, which need review, who is accountable and how a person can contest an outcome."
+      },
       "definition": "Supervision by a person who can recognize an error and act, under five conditions.",
       "source": "book:AIG:14.4",
       "term": "Human oversight"
     },
     "iia-acronym": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "Institute of Internal Auditors",
+      "full_name": "Institute of Internal Auditors",
       "source": "book:AIG:9.3.1",
       "term": "IIA"
     },
     "imda-acronym": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "Infocomm Media Development Authority, Singapore",
+      "full_name": "Infocomm Media Development Authority",
       "source": "book:AIG:19.4.5",
       "term": "IMDA"
     },
     "impact-assessment": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "An examination of the effects of an AI system on individuals, groups and society.",
+      "example": {
+        "source": "book:AIG:13.3",
+        "text": "It asks what the system means for individuals, groups and society, both good and bad, whether or not the enterprise is damaged."
+      },
+      "not_confused_with": [
+        "evaluation"
+      ],
+      "note": "Not the risk assessment of the enterprise: the point of view is that of the people concerned.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:13.3",
       "term": "Impact assessment"
     },
     "incident-ai": {
+      "areas": [
+        "security",
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "An event in which an AI system caused or nearly caused harm, or acted outside its limits.",
+      "example": {
+        "source": "book:AIG:21.5.2",
+        "text": "Exceeding of a mandate by an agent."
+      },
+      "not_confused_with": [
+        "near-miss"
+      ],
+      "note": "An AI incident need not be an IT fault, and near misses count as well.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:21.5.2",
       "term": "Incident (AI)"
     },
     "intended-purpose": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The use for which a system is meant according to its provider; it determines the legal class.",
       "source": "book:AIG:1.2.5",
       "term": "Intended purpose"
     },
     "inventory": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The register of all AI uses with the facts needed for decisions.",
+      "example": {
+        "source": "book:AIG:12.1",
+        "text": "An inventory with 80 fields is empty in 60 of them."
+      },
+      "not_confused_with": [
+        "agent-registry"
+      ],
+      "note": "The inventory lists uses; the agent registry lists agents and is connected to access rights.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:12.1",
       "term": "Inventory"
     },
     "knowledge-owner": {
+      "areas": [
+        "data"
+      ],
       "definition": "The person in the business who answers for the content and validity of a knowledge source.",
       "source": "book:AIG:17.3.2",
       "term": "Knowledge owner"
     },
     "mandate-of-an-agent": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "A one-page decision on what an agent may do, for whom, within which limits and until when.",
+      "example": {
+        "source": "book:AIG:19.3.1",
+        "text": "Limits: value, quantity, number per hour, group of customers, time of day."
+      },
+      "not_confused_with": [
+        "purchase-mandate"
+      ],
+      "note": "The mandate is a business decision; the technical access rights are derived from it.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:19.3.1",
       "term": "Mandate (of an agent)"
     },
     "marking": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "Machine-readable or visible information that content was generated or changed by AI.",
+      "example": {
+        "source": "book:AIG:14.3.2",
+        "text": "Keep the marking when images are processed."
+      },
+      "note": "Marking makes generated content recognizable; it does not say whether the content is true.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:14.3.2",
       "term": "Marking"
     },
     "maturity-level": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A state of a capability that an assessor can confirm or reject by looking at evidence.",
       "source": "book:AIG:3.2.1",
       "term": "Maturity level"
     },
     "model": {
+      "areas": [
+        "ai"
+      ],
+      "broader": [
+        "ai-system"
+      ],
       "definition": "The trained component that turns inputs into outputs; one part of an AI system.",
+      "example": {
+        "source": "book:AIG:1.2.2",
+        "text": "Specific models, trained for one task on the organization's own data, such as a forecast for replenishment."
+      },
+      "not_confused_with": [
+        "ai-system"
+      ],
+      "note": "A model is one part of an AI system; whoever provides the model answers for the model, whoever builds it into a system answers for the system.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:1.2.2",
       "term": "Model"
     },
     "model-card": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIS": "A description of a model on a few pages: intended use, training, results by group, limits and risks."
+      },
       "definition": "A short document on the purpose, results and limits of a model.",
+      "not_confused_with": [
+        "system-card"
+      ],
       "source": "book:AIG:14.3.4",
       "term": "Model card"
     },
     "model-catalogue": {
+      "areas": [
+        "architecture",
+        "ai"
+      ],
       "definition": "The list of approved models with versions, data classes, conditions and recommendations.",
       "source": "book:AIG:16.2.2",
       "term": "Model catalogue"
     },
     "model-context-protocol-mcp": {
+      "abbreviation": "MCP",
+      "areas": [
+        "architecture",
+        "ai"
+      ],
+      "book_definitions": {
+        "SA": "Model Context Protocol: an open protocol connecting AI host applications to servers that expose tools, resources and prompts."
+      },
       "definition": "An open protocol that connects AI applications with tools and data sources.",
       "source": "book:AIG:19.4.2",
       "term": "Model Context Protocol (MCP)"
     },
     "near-miss": {
+      "areas": [
+        "security",
+        "ai",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "DIR": "An event that could have become an incident but did not, recorded for learning."
+      },
       "definition": "An event that could have caused harm and did not, reported for the sake of learning.",
       "source": "book:AIG:22.3.3",
       "term": "Near miss"
     },
     "nist-acronym": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "DG": "National Institute of Standards and Technology",
+        "SA": "National Institute of Standards and Technology: the US body whose frameworks and special publications the book cites."
+      },
       "definition": "National Institute of Standards and Technology, United States",
+      "full_name": "National Institute of Standards and Technology",
       "source": "book:AIG:13.2.1",
       "term": "NIST"
     },
     "notified-body": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "An independent organization designated by a Member State to assess the conformity of certain systems.",
       "source": "book:AIG:21.2.2",
       "term": "Notified body"
     },
     "oecd-acronym": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "Organisation for Economic Co-operation and Development",
+      "full_name": "Organisation for Economic Co-operation and Development",
       "source": "book:AIG:14.1.1",
       "term": "OECD"
     },
     "off-switch": {
+      "areas": [
+        "security",
+        "ai"
+      ],
       "definition": "The tested ability of named roles to stop a system or an agent immediately.",
       "source": "book:AIG:9.1.5",
       "term": "Off switch"
     },
     "owasp-acronym": {
+      "areas": [
+        "security"
+      ],
+      "book_definitions": {
+        "SA": "Open Worldwide Application Security Project: the community that publishes the Top 10, ASVS, WSTG and related guidance.",
+        "SW": "Open Worldwide Application Security Project: a community that publishes application security standards and guides."
+      },
       "definition": "Open Worldwide Application Security Project",
+      "full_name": "Open Worldwide Application Security Project",
       "source": "book:AIG:19.4.5",
       "term": "OWASP"
     },
     "pattern": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "AIS": "A named structure of parts that solves a recurring task, with its conditions, weaknesses and checks."
+      },
+      "broader": [
+        "reference-architecture"
+      ],
       "definition": "A combination of building blocks for a recurring kind of use.",
+      "example": {
+        "source": "dictionary",
+        "text": "A grounded assistant that answers employees' questions from the approved policies."
+      },
+      "not_confused_with": [
+        "reference-architecture"
+      ],
+      "note": "A pattern is one combination for a kind of use; the reference architecture is the whole picture.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:15.1.4",
       "term": "Pattern"
     },
     "permitted-act": {
+      "areas": [
+        "ai",
+        "data"
+      ],
       "definition": "What may be done with a source: read, search, summarize or quote.",
       "source": "book:AIG:17.6",
       "term": "Permitted act"
     },
     "planted-error": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "A known mistake that is inserted into supervised work in order to measure whether it is found.",
       "source": "book:AIG:14.4.5",
       "term": "Planted error"
     },
     "portability": {
+      "areas": [
+        "architecture",
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "SA": "The degree to which a solution can move between providers or platforms without redesign."
+      },
       "definition": "The ability to move a use to another model with reasonable effort and known quality.",
       "source": "book:AIG:16.4.2",
       "term": "Portability"
     },
     "post-market-monitoring": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The duty of providers of high-risk systems to collect and analyse experience from operation.",
       "source": "book:AIG:21.5.1",
       "term": "Post-market monitoring"
     },
     "predictive-ai": {
+      "areas": [
+        "ai"
+      ],
       "definition": "AI that estimates a value or a class, such as a demand forecast.",
       "source": "book:AIG:1.2.3",
       "term": "Predictive AI"
     },
     "principal": {
+      "areas": [
+        "security",
+        "ai"
+      ],
       "definition": "The person or unit on whose behalf an agent acts.",
       "source": "book:AIG:19.1.3",
       "term": "Principal"
     },
     "productivity-j-curve": {
+      "areas": [
+        "ai"
+      ],
       "definition": "The observation that a new general-purpose technology first costs productivity, because complements must be built.",
       "source": "book:AIG:1.3.2",
       "term": "Productivity J-curve"
     },
     "prohibited-practice": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "A use of AI that Article 5 of the AI Act forbids.",
       "source": "book:AIG:11.1.2",
       "term": "Prohibited practice"
     },
     "prompt": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIE": "The instructions and materials that are given to a model in text.",
+        "AIS": "The input of a model for one call; in this book mostly divided into instruction and other context."
+      },
       "definition": "The instruction and context given to a generative model.",
+      "example": {
+        "source": "dictionary",
+        "text": "A customer service assistant receives its instructions, the approved policy passages and the customer's question in one prompt."
+      },
+      "not_confused_with": [
+        "retrieval"
+      ],
+      "note": "The prompt is what the model receives; retrieval supplies part of its context.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:15.1.2",
       "term": "Prompt"
     },
     "provider": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The role under the AI Act of an organization that develops an AI system, or has it developed, and places it on the market or puts it into service under its own name, also for its own use.",
+      "example": {
+        "source": "dictionary",
+        "text": "A retailer that builds a recruitment assistant and puts it into service under its own name is its provider, even if it uses it only internally."
+      },
+      "not_confused_with": [
+        "deployer"
+      ],
+      "note": "A provider develops a system or has it developed under its own name; a deployer uses it under its authority.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:11.2.1",
       "term": "Provider"
     },
     "purchase-mandate": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "A signed record of the limits within which an agent may buy for a person.",
       "source": "book:AIG:19.4.6",
       "term": "Purchase mandate"
     },
     "qms-acronym": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "Quality management system",
+      "full_name": "Quality management system",
       "source": "book:AIG:10.4",
       "term": "QMS"
     },
     "rag-acronym": {
+      "areas": [
+        "architecture",
+        "ai",
+        "data"
+      ],
+      "book_definitions": {
+        "AIS": "Retrieval-augmented generation",
+        "DA": "Retrieval-augmented generation",
+        "DE": "Retrieval-augmented generation",
+        "DG": "Retrieval-augmented generation",
+        "SEC": "Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary.",
+        "SW": "Supplying a model with information retrieved at request time so that its answers are grounded in the system's own data."
+      },
       "definition": "Retrieval-augmented generation: a model answers with passages that a search has supplied",
+      "full_name": "Retrieval-augmented generation",
       "source": "book:AIG:15.1.2",
       "term": "RAG"
     },
     "re-evaluation": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "A renewed decision on whether a use is still acceptable and worth its cost.",
       "source": "book:AIG:1.5.4",
       "term": "Re-evaluation"
     },
     "red-line": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A use that the enterprise will not pursue, whatever its value.",
+      "example": {
+        "source": "book:AIG:2.5.2",
+        "text": "Red lines from law, such as the prohibited practices of the EU AI Act, and red lines by choice."
+      },
+      "not_confused_with": [
+        "guardrail",
+        "prohibited-practice"
+      ],
+      "note": "A red line is never crossed; a guardrail is a limit inside which teams decide freely.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:2.5.2",
       "term": "Red line"
     },
     "reference-architecture": {
+      "areas": [
+        "architecture"
+      ],
       "definition": "A reusable description of building blocks, responsibilities and connections for a class of solutions.",
+      "example": {
+        "source": "book:AIG:15.1.1",
+        "text": "A description of each block with purpose, owner and available products."
+      },
+      "not_confused_with": [
+        "pattern",
+        "transition-architecture"
+      ],
+      "note": "A template for a class of systems, not the design of one system.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:15.1.1",
       "term": "Reference architecture"
     },
     "regulatory-sandbox": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "An environment in which an authority supervises the test of an AI system before it reaches the market.",
       "source": "book:AIG:11.1.6",
       "term": "Regulatory sandbox"
     },
     "renewal-calendar": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A common view of model versions, product changes, contracts, laws and peak seasons.",
       "source": "book:AIG:23.3.1",
       "term": "Renewal calendar"
     },
     "residual-risk": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SEC": "The risk that remains after treatment, compared with appetite and accepted by an authorized owner."
+      },
       "definition": "The risk that remains after all measures.",
       "source": "book:AIG:13.5",
       "term": "Residual risk"
     },
     "retrieval": {
+      "areas": [
+        "ai",
+        "data"
+      ],
+      "book_definitions": {
+        "AIS": "The search for passages or data that a model needs for a request.",
+        "SA": "The selection of content for the model’s context."
+      },
       "definition": "The search for relevant passages in approved sources, which are given to a model as context.",
+      "example": {
+        "source": "dictionary",
+        "text": "A customer service assistant searches the approved returns policy and gives the passages it finds to the model."
+      },
+      "not_confused_with": [
+        "prompt"
+      ],
+      "note": "Retrieval supplies context; the model still writes the answer.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:15.1.2",
       "term": "Retrieval"
     },
     "risk-appetite": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "EA": "The amount and type of risk an organization is willing to pursue or retain to achieve its objectives.",
+        "SEC": "The amount and type of risk an organization is willing to take, expressed in terms that guide design."
+      },
       "definition": "The amount and type of risk that the governing body will accept in pursuit of its goals.",
+      "example": {
+        "source": "book:AIG:2.2.3",
+        "text": "No AI system decides alone on hiring, dismissal or access to credit."
+      },
+      "not_confused_with": [
+        "residual-risk"
+      ],
+      "note": "Risk appetite is set by the governing body; residual risk is what remains for one use after its controls.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:2.2.3",
       "term": "Risk appetite"
     },
     "risk-statement": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A description of a risk as a chain of cause, behaviour, effect and affected person.",
       "source": "book:AIG:13.1.5",
       "term": "Risk statement"
     },
     "risk-tier": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "The enterprise's own class for a use, which determines controls, release and re-evaluation.",
+      "example": {
+        "source": "book:AIG:12.4",
+        "text": "A system that can bankrupt the enterprise may be legally harmless."
+      },
+      "not_confused_with": [
+        "high-risk"
+      ],
+      "note": "The enterprise's own class, beside the legal class of the AI Act.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:12.4",
       "term": "Risk tier"
     },
     "seam": {
+      "areas": [
+        "architecture"
+      ],
       "definition": "A hand-off where a decision of one level must be applied at another, or a fact must be reported back.",
       "source": "book:AIG:1.4.4",
       "term": "Seam"
     },
     "shadow-ai": {
+      "areas": [
+        "security",
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "AI tools that employees use for work without approval.",
       "source": "book:AIG:12.2",
       "term": "Shadow AI"
     },
     "stage-gate": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A moment at which a use continues, changes or stops, based on agreed evidence.",
       "source": "book:AIG:6.3.1",
       "term": "Stage gate"
     },
     "statement-of-applicability": {
+      "abbreviation": "SoA",
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SA": "Statement of Applicability: the ISO/IEC 27001 document that states which Annex A controls apply and why.",
+        "SEC": "The ISO/IEC 27001 document that lists the Annex A controls, whether they apply and why."
+      },
       "definition": "The document that lists the chosen controls of a management system and justifies each inclusion and exclusion.",
       "source": "book:AIG:10.3.2",
       "term": "Statement of applicability"
     },
     "stop-criterion": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "A result, agreed before a test, at which the work ends.",
       "source": "book:AIG:5.5.3",
       "term": "Stop criterion"
     },
     "three-lines-model": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SA": "A model that separates control owners in delivery, oversight functions and independent internal audit."
+      },
       "definition": "The distinction between managing risk, supporting and challenging it, and assuring independently.",
       "source": "book:AIG:9.3.1",
       "term": "Three lines model"
     },
     "togaf-acronym": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "The Open Group's enterprise architecture framework, comprising the ADM, content and capability guidance.",
+        "SA": "The Open Group Architecture Framework: an enterprise architecture standard with concepts, governance guidance and the ADM."
+      },
       "definition": "The Open Group Architecture Framework",
+      "full_name": "The Open Group Architecture Framework",
       "source": "book:AIG:15.1.1",
       "term": "TOGAF"
     },
     "token": {
+      "areas": [
+        "ai",
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "AIE": "The unit of text in which models read, write and are billed.",
+        "AIS": "The unit of text that a model reads and writes and for which a provider charges."
+      },
       "definition": "The unit in which language models process and bill text.",
+      "not_confused_with": [
+        "context-window"
+      ],
       "source": "book:AIG:4.5",
       "term": "Token"
     },
     "transition-architecture": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "A stable, valuable intermediate state between baseline and target architectures."
+      },
       "definition": "A stable state on the way to a target that brings benefit by itself.",
       "source": "book:AIG:23.2.3",
       "term": "Transition architecture"
     },
     "triage": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SSD": "The initial assessment of a finding to confirm validity, applicability and class."
+      },
       "definition": "The quick decision on what happens next with a proposal or a use.",
       "source": "book:AIG:5.3",
       "term": "Triage"
     },
     "trigger": {
+      "areas": [
+        "governance-compliance"
+      ],
       "definition": "An observable event that reopens a decision and belongs to a role.",
+      "example": {
+        "source": "book:AIG:2.4.4",
+        "text": "For waiting: the trigger, the person who watches it, the date of the next look and the cost of delay."
+      },
+      "not_confused_with": [
+        "stop-criterion"
+      ],
+      "note": "A trigger reopens a decision; a stop criterion ends an experiment.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:2.4.4",
       "term": "Trigger"
     },
     "trust-zone": {
+      "areas": [
+        "architecture",
+        "security"
+      ],
       "definition": "A class of content or components according to how far their origin can be trusted.",
       "source": "book:AIG:15.4.2",
       "term": "Trust zone"
     },
     "use": {
+      "areas": [
+        "ai"
+      ],
       "definition": "An AI system with a purpose, a context and a business owner; the unit of governance in this book.",
+      "example": {
+        "source": "book:AIG:1.2.5",
+        "text": "For each use: the purpose in one sentence, the accountable owner, the users, the people affected and the decision influenced."
+      },
+      "not_confused_with": [
+        "ai-system",
+        "intended-purpose"
+      ],
+      "note": "Not the AI system itself: one system can serve several uses, each governed on its own.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:1.2.5",
       "term": "Use"
     },
     "value-hypothesis": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
       "definition": "A testable statement about the effect of a use: measure, group, amount and date.",
       "source": "book:AIG:4.1.1",
       "term": "Value hypothesis"
     },
     "value-stream": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "EA": "An end-to-end set of value-adding stages that deliver a result to a customer or stakeholder."
+      },
       "definition": "The sequence of stages through which an organization creates a result for a customer or stakeholder.",
+      "example": {
+        "source": "book:AIG:5.1.1",
+        "text": "A mark for each step at which someone reads, compares, estimates or writes."
+      },
+      "note": "A value stream follows a result for a customer; a process may be only one part of it.",
+      "reviewed": "2026-12-28",
       "source": "book:AIG:5.1.1",
       "term": "Value stream"
     },
     "warm-alternative": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
       "definition": "A second model that carries a small share of real traffic, so that a switch is possible at any time.",
       "source": "book:AIG:16.4.3",
       "term": "Warm alternative"
     },
     "zone-for-building-without-code": {
+      "areas": [
+        "architecture",
+        "ai"
+      ],
       "definition": "A part of a platform with its own circle of builders, connectors, data and entry conditions.",
       "source": "book:AIG:19.2.6",
       "term": "Zone (for building without code)"
