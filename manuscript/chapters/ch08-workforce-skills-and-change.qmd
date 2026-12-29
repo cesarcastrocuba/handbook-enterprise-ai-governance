@@ -13,7 +13,7 @@ enterprise AI architecture. It names the roles that are new and the competencies
 need. It describes literacy programmes that go beyond a video. It shows how tasks and jobs can be
 redesigned without destroying the skills on which supervision depends. It discusses consultation and
 trust, and it applies proven methods of change to a technology that itself keeps changing. In the
-final example, the retailer brings an assistant to 7,200 employees in 180 stores, and almost loses
+final example, the retailer brings an assistant to its 180 own stores and almost loses
 one region through a single spreadsheet.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -670,7 +670,8 @@ Choose how strongly to require the use of an AI system.
 ## 8.6 Worked Example — Rolling Out an Assistant to Store Staff {#sec-rolling-out-store-assistant}
 
 **Context and constraints.** The policy search for stores belonged to the second wave of the
-portfolio. The retailer had 180 stores with about 7,200 employees. Operating rules filled 1,900
+portfolio. The retailer had about 220 stores and 7,200 employees. This roll-out covered the 180 own
+stores; the 40 acquired stores followed once they used the group's store systems. Operating rules filled 1,900
 pages in four systems. Employees with a question called the regional office, asked a colleague or
 guessed. The regional offices answered 5,200 calls a month, with a median wait of eleven minutes.
 Store staff had no personal e-mail account and shared about six handheld devices per store. Many

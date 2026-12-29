@@ -14,6 +14,7 @@ digraph G {
  release -> operate;
  learn -> retire [dir=back, label="yes"];
  retire -> reeval [dir=back];
+ retire -> operate [label="no", style=dashed, constraint=false];
  reeval -> operate [dir=back, label="time or event"];
  reeval -> operate [label="still valid", constraint=false];
  reeval -> build [label="change needed", constraint=false];

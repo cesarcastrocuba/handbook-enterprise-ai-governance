@@ -11,9 +11,9 @@
       "styled_source_sha256": "a3c258ea632be02761498ff9978d73ab3cc3e5604353646f2fd9c0d05acf5851"
     },
     "ch01-lifecycle": {
-      "png_sha256": "0439d53cbe983e8e30066cefbb6072e0bdbd1ff67c646ad4c8de2360ea9d5a91",
-      "source_sha256": "b3f777d29b93bfdae992934b5050610d0d502b6195b5cb461dd2c849b16d3918",
-      "styled_source_sha256": "76475e8d4d1d4076209ec3e1ba60ee3a733468d018e615a75af1f350457c2092"
+      "png_sha256": "f5fb76cc7bed96af0d2ee76160f25f9e8ac2ac5dfa55a192a19d89e95cfd50fa",
+      "source_sha256": "a96b755445150ac2eb8cb2e03523390303a7cef3bd2e20777a71b638b8e73f21",
+      "styled_source_sha256": "d1bff5102e4d8546c96b110c7e264d234e98b51b33e200a54d4a2adfabf23ad6"
     },
     "ch01-retailer-scope": {
       "png_sha256": "f7952e13ace2ccf2cf1c376a9277de69ea8095f2c3cc23d9d0d9e7fd28ca3fb7",
@@ -641,9 +641,9 @@
       "styled_source_sha256": "621ad8bd23b2dd75958a223f296d3700a5de1e3fc6cbcff77551ff1cf4d23369"
     },
     "ch22-reporting": {
-      "png_sha256": "0bb93be1a11e26058e493faf1af50705076b0bb31dc0e6a3efdc288209c8e9ad",
-      "source_sha256": "1582e52b737c211269f8688afb2b0a0246a2139720ab20bd537757485133c764",
-      "styled_source_sha256": "d5db4de1345352969e136ede90ea9676fc6b6d2b4697d82e6a03df6d79849182"
+      "png_sha256": "2ead2db4039b7dc8acaea1b5f0e7d03f6ebe54ed9a8ba7586060ec8b8bf7032f",
+      "source_sha256": "02464c70372d04a8075741e7ce87f630cd382b4309ea1cd4a3e055cab4f2bb9e",
+      "styled_source_sha256": "efbc904a0c367411bf5635b0e7a2583b503ca329de478dc15be3ed86c2120cd7"
     },
     "ch22-retailer-report": {
       "png_sha256": "bfcb8e6d59e67e86672e2a36a798fc0b8275131ad72871b9385f5358146e5cb1",

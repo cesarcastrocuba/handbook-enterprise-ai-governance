@@ -6,7 +6,7 @@
 | Subtitle | Strategy, Platforms and Assurance |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.8.1 |
+| Version | 1.8.2 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.8.2 | December 2026 | Corrections after review: the retailer has about 220 stores (180 own and 40 acquired) and 7,200 employees; Chapter 22 aligns its thresholds with Chapter 12, names its governing bodies and adds the Article 73 reporting clock; Chapters 1, 12 and 22 fix small inconsistencies, and Figures 1.5 and 22.4 follow. |
 | 1.8.1 | December 2026 | Links to the data trilogy: Chapter 17 opens with a paragraph on the three data handbooks, and the Further Reading of Chapters 3, 11, 13, 17 and 18 lists the sections of the *Data Governance Handbook*, the *Data Architecture Handbook* and the *Data Engineering Handbook* that go deeper (17 links). The link lock is refreshed. No other text changes. |
 | 1.8.0 | December 2026 | References, further reading and the glossary now come from the library's shared records, so a corrected source or a new edition of a standard reaches every book that cites it. Standards, laws and the products in the dated market tables of Chapters 16 and 18 are cited as records with their status and date of review. The whole book was read again: wording that read as translated is plain English now, Chapters 12 and 22 add where ISO/IEC 42001 applies, and Chapter 4 gives the break-even share as about 27.5%. |
 | 1.7.0 | December 2026 | Market examples with explanations: Chapter 16 adds model gateways run in house or as a service. Chapter 18 adds the channels for obtaining models, with what to check in the terms of each, and the frontier safety policies that model developers publish, with the Seoul commitments, the General-Purpose AI Code of Practice and California's SB 53. Chapter 15 adds the providers' guidance for reviewing AI workloads and how it relates to the enterprise reference architecture. Chapter 7 links assistants and AI search as a sales channel, and Chapter 12 adds physical systems to the inventory. Products are named only in dated tables, as examples and not recommendations. Appendices D, G and H and the references follow. |

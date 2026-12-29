@@ -12,8 +12,8 @@ All figures are illustrative. They describe a fictitious company and are not ben
 ## A.1 The Reference Organization
 
 **Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the
-companion trilogies. It sells through about 180 own stores with 7,200 employees, a web shop, a
-mobile app and a marketplace. A contact centre with 230 agents answers about 2.6 million contacts a
+companion trilogies. It sells through about 220 stores (180 own and 40 from an acquired chain), a
+web shop, a mobile app and a marketplace. It has about 7,200 employees. A contact centre with 230 agents answers about 2.6 million contacts a
 year, of which 600,000 concern orders. The company runs about 150 applications, supplies 62
 franchise stores and hires staff in nine countries.
 
@@ -226,7 +226,7 @@ change of the reference scenario.
 | Order contacts | About 600,000 of 2.6 million contacts a year; 230 agents | 4.6, 7.6 |
 | Order assistant | 450,000 euros to build; 470,400 a year; 34% resolved after six months | 4.6 |
 | Refund limit of the assistant | 20 euros without a person | 7.6 |
-| Store assistant | 180 stores, 7,200 employees; 94% correct; 54% regular users | 8.6 |
+| Store assistant | 180 own stores; 94% correct; 54% regular users | 8.6 |
 | AI governance board | 7 members, 9 central decisions, 41 decisions in year one, median 12 days | 9.6 |
 | Management system | 141 controls, 64 for both standards; certificate for online trade and marketplace | 10.6 |
 | Legal matrix | 38 duties from 11 laws, 21 controls | 11.6 |

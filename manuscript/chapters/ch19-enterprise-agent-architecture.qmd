@@ -832,7 +832,7 @@ Choose the organization for operating agents.
 
 ## 19.6 Worked Example — Registering the First Store Agents {#sec-first-store-agents}
 
-**Context and constraints.** In the second year, the retailer wanted to use agents in its 180
+**Context and constraints.** In the second year, the retailer wanted to use agents in its 220
 stores. Three were proposed. The first would order fresh goods, following the experience with order
 proposals (Chapter 15). The second would reduce prices of goods close to their expiry date. The
 third would create repair orders for refrigerators. All three had been tested separately, with good
