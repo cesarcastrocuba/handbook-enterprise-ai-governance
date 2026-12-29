@@ -207,11 +207,12 @@ References to the sibling AI books name the book and the topic it continues.
 All handbooks of the three trilogies use the same organization. This one uses the fictitious,
 mid-size omnichannel retailer of the *Enterprise Architecture Handbook*. Its assumptions are fixed:
 
-- The retailer sells through about 180 own stores, a web shop, a mobile app and a marketplace. It
-  has a contact centre with 230 agents, four distribution centres and about 150 applications.
+- The retailer sells through about 220 stores (180 own and 40 from an acquired chain), a web shop, a
+  mobile app and a marketplace. It has about 7,200 employees, a contact centre with 230 agents, four
+  distribution centres and about 150 applications.
 - It operates in the European Union, so the [AI Act]{source=eu-regulation-2024-1689}, data protection law and the rights of employee
-  representatives apply. It acquired a regional competitor with 40 stores and supplies 62 franchise
-  stores.
+  representatives apply. The acquired chain joined the group on 1 November 2024. The retailer also
+  supplies 62 franchise stores.
 - It has a working architecture practice, a security architecture and a data organization, which the
   companion books describe. AI is added to them and does not start on an empty field.
 - At the beginning of this book, nobody knows how many AI uses exist. An IT list has 12 entries. A

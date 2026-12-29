@@ -12,7 +12,8 @@ are better served or risks are under control. This chapter describes measures th
 It begins with the selection, continues with indicators for value and for risk, and shows how a
 report for executives is built. A separate section deals with misleading numbers, since AI produces
 them in abundance. The final example presents the retailer's quarterly report on one page. For two
-quarters, its best figure rose from 34% to 46%. The reason was that somebody had moved a button.
+quarters, its best figure rose from 34% to 46%. Most of the rise came from a button that somebody
+had moved.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - The board asks what the investment in AI has achieved, and the answer is a list of projects.
@@ -256,8 +257,9 @@ questions at the right moment instead of a yearly survey. Comments read in full 
 month. Comparison by groups, since averages hide differences (Chapter 17). Those who do not answer,
 or who left, are considered as well.
 
-**Why it is needed.** Internal numbers describe how the enterprise sees the matter. A contact counts
-as "resolved" if the customer does not write again within a day. Perhaps the answer was good.
+**Why it is needed.** Internal numbers describe how the enterprise sees the matter. In the
+retailer's first definition, a contact counted as "resolved" if the customer did not write again
+within a day (Section 22.6). Perhaps the answer was good.
 Perhaps the customer gave up. Both look the same in the system, and very different in the next
 quarter's sales.
 
@@ -328,7 +330,7 @@ examined first.
 | Control | Indicator | Threshold for action |
 | :--- | :--- | :--- |
 | Human supervision | Planted errors found | Below 80% |
-| Evaluation | Elevated uses with a result younger than 90 days | Below 95% |
+| Evaluation | Elevated uses with a result younger than six months, or since their last change | Below 95% |
 | Mandates of agents | Refused actions per 1,000 | Change by more than half |
 | Exceptions | Beyond the end date | Above 5% |
 | Emergency stop | Minutes in the exercise | More than 15 |
@@ -345,7 +347,10 @@ visible.
 **Purpose.** They show what has actually happened, and how quickly the enterprise reacts.
 
 **What it includes.** Incidents by class (Chapter 21). Ratio of near misses to incidents: a high
-value is a sign of attention. Time to discovery, to correction and to informing those affected. Who
+value is a sign of attention. Time to discovery, to correction and to informing those affected. For
+high-risk uses, add the time to report a serious incident to the market surveillance authority under
+Article 73 of the AI Act. A deployer must first inform the provider. Measure from the moment of
+awareness. Who
 discovered it: technology, employees or customers? Recurring causes. Complaints with reference to
 automatic decisions, and how many were justified. Number of concerns raised by employees. The report
 always contains one case in detail.
@@ -392,8 +397,8 @@ the quarter, with relief on all sides.
 the third quarter, the discovery rate for the order proposals fell from 86% to 71%. The threshold
 was 80%. No incident had occurred. The conversation showed that the group had grown and that new
 employees had been trained by reading. A training session with ten real cases brought the rate back
-to 88%. In the report to the board, this was the only item in red, and it was the only one that came
-with a solution.
+to 88%. In the quarterly report, it was one of two items in red, and the only one that came with a
+solution.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Traffic lights without rules. Every area sets its own colour, and "yellow" means "please do not
@@ -430,7 +435,9 @@ its responsibility for direction and supervision.
 of AI. This leads to five questions. Does AI serve our goals? Do we remain within our limits? Do we
 fulfil our duties? Do we have the necessary capabilities? What must we decide today? In contrast, the
 board does not need the names of models, the architecture or the number of prompts. Technical terms
-are avoided or explained in half a sentence.
+are avoided or explained in half a sentence. In this chapter, *board* means the governing body,
+such as a supervisory board. The *executive board* is executive management, which receives the
+quarterly page. The *AI board* is the AI governance board of Chapter 9.
 
 **Why it is needed.** Boards receive either too little, "everything is on track", or a course in
 machine learning. In both cases, they cannot perform their task. The five questions can be answered
@@ -461,7 +468,7 @@ special occasions.
 **Purpose.** It connects reports with the moments at which decisions are made.
 
 **What it includes.** Teams: weekly, in their own dashboards. AI board: monthly, with exceptions.
-Executive management: quarterly, one page. Supervisory body: twice a year, plus the yearly strategy.
+Executive board: quarterly, one page. Board: twice a year, plus the yearly strategy.
 Special occasions: serious incident on the same day, substantial change of law, proposed use with
 high risk. Alignment with budget planning, so that the autumn report comes before the budget
 decision. No additional reports for individual members without distribution to all.
@@ -671,11 +678,11 @@ hub and reports from risk, finance and the digital team. They used 23 different 
 report was to have one page, come from automatic sources and be ready within five working days after
 the end of the quarter. One analyst and the enterprise AI architect had six weeks.
 
-**Alternatives considered.** Three designs were tried with members of the board.
+**Alternatives considered.** Three designs were tried with members of the executive board.
 
 | Option | Advantage | Reason for the decision |
 | :--- | :--- | :--- |
-| Interactive dashboard | Always current, many details | Rejected for the board: opened by two of the nine members of the executive board |
+| Interactive dashboard | Always current, many details | Rejected: opened by two of the nine members of the executive board |
 | Detailed report with all uses | Complete | Rejected: one line per use, no message |
 | One page with twelve measures and text | Read completely by all | Chosen, dashboard as an appendix |
 
@@ -694,13 +701,13 @@ perspectives. An extract from the fourth quarter shows the form.
 ![Figure 22.6 — The path of the report, and the signal that was missing in it](../../assets/diagrams/rendered/ch22-retailer-report.png){#fig-22-6 width="100%"}
 
 **Costs and measures.** The four reports had taken 31 working days per quarter, and the new one
-takes four. Eleven of twelve measures are calculated automatically. In the first year, the board
-made nine decisions on the basis of the page, compared with two in the year before. Members read it
+takes four. Eleven of twelve measures are calculated automatically. In the first year, the executive
+board made nine decisions on the basis of the page, compared with two in the year before. Members read it
 in seven minutes on average, according to their own statements.
 
 **Failure scenario.** The first line of the report was the pride of the enterprise. The share of
 order contacts solved without staff had risen from 34% to 41% and then 46% within two quarters. The
-team was invited to the board meeting. In the same week, the head of store operations reported
+team was invited to the executive board meeting. In the same week, the head of store operations reported
 something that did not fit. Employees at the service desks were busier than ever. Customers were
 coming to the stores with questions about their online orders, and many of them were in a bad mood.
 

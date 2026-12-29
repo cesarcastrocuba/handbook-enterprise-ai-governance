@@ -570,7 +570,7 @@ enterprise's own environment or on devices.
 stays local. Limits: less general capability, distribution to many devices, maintenance of many
 versions. Possible places at the retailer: handheld devices in stores, cameras for shelves, cash
 desks. Preparation: test cases per task, a gateway that also knows local models, and a process for
-distributing updates to 180 stores. The decision follows the use and not the trend.
+distributing updates to 220 stores. The decision follows the use and not the trend.
 
 **Why it is needed.** Architecture that knows only large models in distant data centres excludes
 part of the solutions. Conversely, a model on 1,000 store devices is a version that must be updated

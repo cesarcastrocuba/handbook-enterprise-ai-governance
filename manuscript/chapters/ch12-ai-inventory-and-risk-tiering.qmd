@@ -258,7 +258,10 @@ the 28 embedded and private uses, and the supplier review had named 19. Nine app
 the sources were independent, this suggests a total of about 30, so two were probably missing. A
 closer examination of two departments found one: an image tool of a marketing agency, paid for
 through its invoices. It was entered after the first count had been closed at 47. The estimate was
-rough, and it changed the tone of the report. The board now receives a number and a range.
+rough, and it changed the tone of the report. The board now receives a number and a range. The
+method is called capture–recapture. It holds only when each source can find every kind of use. A
+supplier review never sees private tools, so estimate each route separately. The agency's tool
+belonged to a fourth route, results received from partners, that neither source covered.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Discovery as an investigation. The security team presents a list of names with private AI use to
@@ -329,7 +332,7 @@ the enterprise. If there is a match, an examination of the exceptions in Article
 natural persons excludes them. The assessment of the provider, requested in writing. The role of the
 enterprise. A decision by the legal department, and not by the project team. Reference to the
 version of the guidelines that was used, since the Commission's guidelines were still in draft at
-the end of 2026. The table shows typical pairs from retail.
+the time of writing (December 2026). The table shows typical pairs from retail.
 
 | Use | In Annex III? | Reason |
 | :--- | :--- | :--- |
@@ -660,7 +663,7 @@ systems would be "certainly minimal".
 
 **Outcome.** The owners answered the facts: purpose, people, data, authority, reversibility, scale
 and dependence. The rule produced a proposal. Two persons confirmed it independently of each other.
-If they differed, or if a system reached the upper tiers, a third person joined them.
+If they differed, a third person joined them. High-risk proposals went to the legal department.
 
 | Step | Number of uses | Effort |
 | :--- | :--- | :--- |
@@ -673,8 +676,9 @@ Of the nine disputed cases, three became minimal and six elevated. The final dis
 prohibited system, two high-risk, 21 elevated and 24 minimal. The most instructive dispute concerned
 the fraud rules. The payment team regarded them as internal. A customer whose order is stopped sees
 this differently, so the use became elevated. The second dispute concerned the forecast for fresh
-food. The rule proposed elevated because of its scale. The second line approved minimal, since it
-had no direct contact with people and planners confirmed every order.
+food. The rule proposed elevated because a failure would interrupt fresh deliveries. The second
+line approved minimal, since it had no direct contact with people, planners confirmed every order
+and they could order by hand.
 
 ![Figure 12.6 — How 47 uses passed through the classification](../../assets/diagrams/rendered/ch12-retailer-funnel.png){#fig-12-6 width="100%"}
 
@@ -682,8 +686,8 @@ had no direct contact with people and planners confirmed every order.
 table account for about 17 of them. The rest went into descriptions, coordination and the time of
 the owners. The control profiles then showed the actual consequence. Only 23 uses needed more than
 the minimum, and 14 of them already fulfilled more than half of the requirements. The board received
-a plan with nine months for the gaps, beginning with the two high-risk uses. A sample six months
-later examined 12 entries. Eleven tiers were still correct.
+a plan with nine months for the gaps, beginning with the two high-risk uses. Six months later, a
+one-off sample of 12 entries, beyond the quarterly samples, found eleven tiers still correct.
 
 **Failure scenario.** The twelfth was the forecast for fresh food. It predicted quantities per store
 and day, it was accurate and nobody had complained. In spring, the store operations team had

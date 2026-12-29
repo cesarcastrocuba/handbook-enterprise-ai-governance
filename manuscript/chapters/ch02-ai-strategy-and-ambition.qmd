@@ -392,7 +392,7 @@ act on behalf of customers and partners.
 **Example.** The retailer tested its three focus capabilities with the competitor question. Product
 descriptions failed it: any competitor could generate them. The use stayed in the strategy as an
 efficiency use, with a standard tool and a small budget. Forecasting passed, because it combined
-eight years of sales, substitutions and local events with control over 180 stores. The order
+eight years of sales, substitutions and local events with control over 220 stores. The order
 assistant passed only in part. The conversation could be copied; the live stock view and the ability
 to change an order could not. The team therefore moved effort from the tone of the assistant to the
 actions it could complete.

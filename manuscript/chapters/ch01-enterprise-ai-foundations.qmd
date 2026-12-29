@@ -29,7 +29,8 @@ level, and describes the lifecycle that the rest of the book follows.
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Govern uses of AI, not models. Set direction once for the enterprise, decide proportionately for
 each use, share what every system needs, and keep evidence that the decisions were followed.
-Everything else in this book is a way to do one of those four things.
+Each of these four things serves direction, enablement or assurance, and the rest of the book shows
+how.
 :::
 
 ## 1.1 What Enterprise AI Governance Covers {#sec-what-enterprise-ai-governance-covers}
@@ -199,7 +200,8 @@ rule applies to.
 **What it includes.** The key word is *infers*. A rule that people wrote by hand, such as free
 delivery above a fixed amount, is not inference. A model that estimates demand from past sales is.
 The OECD text adds that systems vary in autonomy and in how far they adapt after deployment.
-[ISO/IEC 22989:2022]{source=iso-iec-22989} supplies the wider vocabulary, and an amendment extends it to generative AI. An AI system
+[ISO/IEC 22989:2022]{source=iso-iec-22989} supplies the wider vocabulary. An amendment on generative AI was in final approval at the end of
+2026. An AI system
 contains more than its model: data pipelines, prompts, tools, user interface, human steps and
 monitoring all belong to it.
 
@@ -380,7 +382,8 @@ one.
 
 **What it includes.** Stanford's [*AI Index Report 2026*]{source=sihca-2026-artificial-intelligence-index} reports that organizational use of AI rose
 from 55% in 2023 to 88% in 2025. Such surveys measure whether any use exists, not its depth. The
-table links each route to the control that can influence it.
+table links each route to the control that can influence it. A fourth route, results received from
+partners, is easy to forget. Chapter 12 adds it to discovery.
 
 | Route | How it enters | Where to discover it | Control that reaches it |
 | :--- | :--- | :--- | :--- |
@@ -615,9 +618,9 @@ tier. A check for an existing system that already serves the need. A value hypot
 baseline. A short experiment when uncertainty is high, with a stop criterion agreed before it
 begins. Chapters 5 and 6 describe intake and prioritization.
 
-**Why it is needed.** Stopping early is a result. Of the 31 uses proposed at the retailer, 12 were
-funded. Six were stopped after their tests, most of them because they missed criteria agreed in
-advance. Those six cost a few weeks each. Stopped after launch, they would have cost contracts,
+**Why it is needed.** Stopping early is a result. Of the 31 uses proposed at the retailer, 18 received
+a short test. Six were stopped after it, most of them because they missed criteria agreed in advance,
+and 12 were funded. Those six cost a few weeks each. Stopped after launch, they would have cost contracts,
 integrations and reputations.
 
 ### 1.5.3 From Design to Release
@@ -708,7 +711,7 @@ committee. Customer service and e-commerce had each asked for money for an assis
 order questions. A supplier announced AI features in the human resources suite, already active. An
 internal audit asked for a list of AI systems, and IT produced one with 12 entries that nobody
 trusted. The committee asked the chief risk officer and the chief architect to propose a scope for
-AI governance within six weeks. The retailer had about 150 applications, 180 stores and customers in
+AI governance within six weeks. The retailer had about 150 applications, 220 stores and customers in
 the European Union. It ran an information security management system on [ISO/IEC 27001]{source=iso-iec-27001}. It had no AI
 policy, no AI budget line and nobody whose job was AI governance.
 
