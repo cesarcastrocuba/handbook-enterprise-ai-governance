@@ -62,7 +62,7 @@ difference to teams.
 **What it includes.** The idea comes from *Team Topologies* by Matthew Skelton and Manuel Pais, who
 speak of the thinnest viable platform. For AI, this can be a gateway with two models, a template and
 a guide of three pages. Further functions follow when at least two uses need them. The table shows a
-possible order. The team structures behind it are described in {EA:20.3} of the *Enterprise Architecture Handbook*.
+possible order. The team structures behind it are described in {EA:20.3}.
 
 | Stage | Functions | Signal for the next stage |
 | :--- | :--- | :--- |
@@ -104,7 +104,7 @@ development, data and integration.
 **What it includes.** Identity, deployment and monitoring from the developer platform. Data products
 from the data platform. Interfaces and events from the integration platform. The AI platform adds
 only what is specific to AI. A joint catalogue for teams. A regular meeting of the product managers.
-The portfolio of platforms is described in {EA:14.4} of the *Enterprise Architecture Handbook*.
+The portfolio of platforms is described in {EA:14.4}.
 
 **Why it is needed.** Every new topic tends to create its own portal. A team that builds an
 assistant then opens accounts in four places and learns four ways of requesting access. For the

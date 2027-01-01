@@ -11,7 +11,7 @@ day, when a team asks how fair is fair enough. This chapter crosses the distance
 and a control that somebody can perform and somebody else can check. It treats the three topics on
 which most promises are made: fairness, transparency and human oversight. It adds the daily rules
 for employees, including those who use unapproved tools. The security of AI systems is not repeated
-here, since {SEC:20.3} of the *Security Architecture Handbook* covers its controls. The final example builds the retailer's control set by
+here, since {SEC:20.3} covers its controls. The final example builds the retailer's control set by
 risk tier and shows how a control can be fulfilled while its purpose is missed.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}

@@ -325,7 +325,7 @@ triggering of actions as different kinds of access.
 Writing: only through services with their own business rules, never directly into a database. Checks
 in the service and not in the prompt. A unique key for each action (idempotency key), so that a
 repetition has no double effect. Limits in amount and value. A record of who triggered what on whose
-behalf. Integration in general is described in {EA:12} of the *Enterprise Architecture Handbook*.
+behalf. Integration in general is described in {EA:12}.
 
 **Why it is needed.** A model can propose any action, including a wrong one, ten times in a row. The
 service that executes it must treat it like an unknown caller. If the refund limit is enforced in
@@ -451,7 +451,7 @@ which system through all layers.
 **What it includes.** An identity for each user, each use and each agent. Passing on the user's
 rights to retrieval and tools. Separate rights for uses that act without a user. Short-lived
 credentials instead of stored keys. A check at every resource. The details for agents are described
-in {SEC:9.5} of the *Security Architecture Handbook*. In records, both appear: the person and the system.
+in {SEC:9.5}. In records, both appear: the person and the system.
 
 **Why it is needed.** Many first assistants use a technical account with access to everything. They
 then protect data through the instruction not to talk about it. An intern asks about salaries, and
@@ -570,7 +570,7 @@ use directly.
 entry already connected. A working example for each pattern, with source code. Documentation that
 begins with a task, "answer questions from policies". A person who helps in the first week.
 Measurement of the time from the start to the first answer in a test environment. Golden paths in
-general are described in {EA:6.4} of the *Enterprise Architecture Handbook*.
+general are described in {EA:6.4}.
 
 **Why it is needed.** A document of 60 pages competes with a deadline, and the deadline wins. A
 template that saves two weeks needs no enforcement. The best argument for a standard is a colleague

@@ -573,7 +573,7 @@ reason, and implications for design and for the choice of uses.
 **Purpose.** It gives a consistent answer to many cases that nobody foresaw.
 
 **What it includes.** Five to eight principles in the format used for architecture principles in
-{EA:6} of the *Enterprise Architecture Handbook*: name, statement, rationale, implications. The [OECD AI Principles]{source=oecd-2024-recommendation-council-artificial}, revised in 2024, are a
+{EA:6}: name, statement, rationale, implications. The [OECD AI Principles]{source=oecd-2024-recommendation-council-artificial}, revised in 2024, are a
 sound reference for content: inclusive growth, sustainable development and well-being; human rights
 and democratic values, including fairness and privacy; transparency and explainability; robustness,
 security and safety; and accountability. The enterprise

@@ -265,7 +265,7 @@ standards.
 elements, sector rules, [ISO/IEC 42001]{source=iso-iec-42001}. A matrix in which each piece of evidence is assigned to
 several requirements. The control catalogue from Chapter 14 is its basis. Separate conclusions,
 because the laws ask different questions. One responsible person per system who knows all
-examinations. {SEC:22.3} of the *Security Architecture Handbook* describes how evidence for several frameworks is collected automatically.
+examinations. {SEC:22.3} describes how evidence for several frameworks is collected automatically.
 
 **Why it is needed.** One of the retailer's AI suppliers was examined four times in one year: by
 security, data protection, purchasing and the AI team. Three of them asked for the same penetration
@@ -553,7 +553,7 @@ Decide on external confirmation of AI governance.
 
 An assurance case ends on the day of release only on paper. Actual proof begins there. This section
 covers observation after the start, the handling of incidents and the duties to report. Technical
-detection and response are described in {DIR:21.3} of the *Detection and Incident Response Handbook*.
+detection and response are described in {DIR:21.3}.
 
 At system level, the *AI Systems Architecture Handbook* covers limiting an incident, finding those
 affected and passing on the lesson in {AIS:21.5}. Figure 21.5 shows that a serious incident stops the use and preserves evidence first, and that the correction reaches past decisions and the people affected.

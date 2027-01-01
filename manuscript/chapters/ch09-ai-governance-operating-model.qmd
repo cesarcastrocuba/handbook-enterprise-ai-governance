@@ -172,7 +172,7 @@ decides, those who are heard and those who are informed.
 **What it includes.** Between twenty and forty decisions, collected from the four decision points of
 the lifecycle, from policies and from incidents. For each: one role that decides, the roles that
 must be heard, a maximum time and the evidence required. The table shows an extract. Decision
-matrices in general are described in {EA:18.1} of the *Enterprise Architecture Handbook*.
+matrices in general are described in {EA:18.1}.
 
 | Decision | Decides | Must be heard | Time |
 | :--- | :--- | :--- | :--- |
@@ -560,7 +560,7 @@ evidence and rhythm.
 A comparison with the AI decision list. The result usually falls into three parts: covered, covered
 with an additional question, and missing. Missing are often the supervision of behaviour after
 release, the assessment of effects on people and the control of features that suppliers activate.
-Relations between governance frameworks are described in {EA:18.5} of the *Enterprise Architecture Handbook*.
+Relations between governance frameworks are described in {EA:18.5}.
 
 **Why it is needed.** AI programmes tend to rebuild from the beginning, because their members do not
 know what procurement already does. Teams then answer the question about data storage for the fourth
@@ -635,7 +635,7 @@ acceptable speed.
 intended level. Uses found outside the process. Findings that recur. Incidents in which governance
 had seen the risk, and those in which it had not. The opinion of teams, asked twice a year with
 three questions. A yearly review in which at least one rule is removed. Signs of healthy governance
-are described in {EA:18.6} of the *Enterprise Architecture Handbook*.
+are described in {EA:18.6}.
 
 **Why it is needed.** Governance measures everybody except itself. Its costs appear in other
 people's projects, and no report adds them up. A function that reports its own waiting times and

@@ -179,7 +179,7 @@ obtaining its results, wherever they are booked.
 
 **What it includes.** The table groups the components. The share that each one takes differs greatly
 between uses, so percentages from elsewhere are only a prompt to look. General principles of total
-cost of ownership are covered in {EA:17.4} of the *Enterprise Architecture Handbook*.
+cost of ownership are covered in {EA:17.4}.
 
 | Group | Components | Often forgotten |
 | :--- | :--- | :--- |
@@ -429,7 +429,7 @@ and what it must show in return.
 **Purpose.** It aligns the behaviour that money encourages with the behaviour that the work needs.
 
 **What it includes.** The table assigns models to the kinds of AI spending. The *Enterprise
-Architecture Handbook* compares project, product and lean portfolio funding in general in {EA:17.5} of the *Enterprise Architecture Handbook*.
+Architecture Handbook* compares project, product and lean portfolio funding in general in {EA:17.5}.
 
 | Spending | Suitable model | Horizon | Evidence expected |
 | :--- | :--- | :--- | :--- |
@@ -506,7 +506,7 @@ business result and proving it.
 **What it includes.** A benefits owner in the business, named before funding. The changes that must
 happen beside the system, such as staffing plans, targets or contracts. Checks after three, six and
 twelve months against the hypothesis. A decision after each check: extend, correct or retire. Honest
-reporting of value that did not appear. The general method is described in {EA:17.3} of the *Enterprise Architecture Handbook*.
+reporting of value that did not appear. The general method is described in {EA:17.3}.
 
 **Why it is needed.** The delivery team celebrates the launch and moves on. If nobody changes the
 staffing plan, the released hours fill with other work, and the business case evaporates without any

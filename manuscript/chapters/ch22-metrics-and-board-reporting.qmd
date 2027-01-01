@@ -33,7 +33,7 @@ requests, and show the board at least one thing that went badly.
 
 It is easy to collect a hundred numbers about AI. It is difficult to choose ten. This section
 provides an order and criteria. The measurement of architecture in general is described in
-{EA:21.2} of the *Enterprise Architecture Handbook*.
+{EA:21.2}.
 
 Figure 22.1 shows that a measure is chosen only after the decision and the question it serves, and that it ends in an action.
 
@@ -295,7 +295,7 @@ Choose how the value of a use is proved during operation.
 
 Risks are not visible in results until it is too late. Indicators must therefore show exposure and
 the state of controls. This section describes which ones have proved useful. How risk indicators are
-formed in general is described in {SEC:23.1} of the *Security Architecture Handbook*.
+formed in general is described in {SEC:23.1}.
 
 At system level, the *AI Systems Architecture Handbook* covers dashboards and alarms with a reaction
 in {AIS:21.4}. Figure 22.3 shows how exposure, controls and events give the remaining risk, and where each use then lands against its value.
@@ -426,7 +426,7 @@ Decide how AI risk is reported.
 
 A report is successful if it leads to a better decision. This section describes content, form and
 rhythm. It takes into account that the members of a board have little time and different background
-knowledge. {SEC:22.5} of the *Security Architecture Handbook* treats the corresponding questions for security. Figure 22.4 shows that teams, the AI board, the executive board and the board read the same source at different levels of detail and frequency.
+knowledge. {SEC:22.5} treats the corresponding questions for security. Figure 22.4 shows that teams, the AI board, the executive board and the board read the same source at different levels of detail and frequency.
 
 ![Figure 22.4 — One source, three levels of detail](../../assets/diagrams/rendered/ch22-reporting.png){#fig-22-4 width="100%"}
 
@@ -550,7 +550,7 @@ Decide who presents AI to the board.
 
 Numbers mislead even when they are correct. With AI, this happens particularly often, because
 behaviour is difficult to describe and expectations are high. This section collects the most common
-patterns and countermeasures. {EA:21.5} of the *Enterprise Architecture Handbook* describes how to use measures without inviting people to
+patterns and countermeasures. {EA:21.5} describes how to use measures without inviting people to
 play with them.
 
 For engineering teams, the *AI Software Engineering Handbook* covers Goodhart's law and the misuse

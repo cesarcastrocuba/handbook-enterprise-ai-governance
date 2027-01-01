@@ -338,7 +338,7 @@ Decide what to do when a desired change would make the enterprise a provider.
 For most enterprises, the General Data Protection Regulation ([GDPR]{source=eu-regulation-2016-679}) affects more AI uses than the AI
 Act does. It applies as soon as personal data appear in training, prompts, logs or results. This
 section concentrates on questions that AI raises. Privacy architecture as such is described in
-{SEC:16} of the *Security Architecture Handbook*.
+{SEC:16}.
 
 At system level, the *AI Systems Architecture Handbook* covers purpose, retention periods and the
 deletion of derived data in {AIS:16.5}. Figure 11.3 shows that personal data can enter before, during and after use, so data protection applies at five points, not only to training.

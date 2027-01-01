@@ -16,7 +16,7 @@ were yes. Close with at most five findings, each with a reason, an owner and a d
 **Combined reviews.** AI questions belong in the review that already takes place. For general
 architecture, combine these lists with the checklists of the *Enterprise Architecture Handbook* and
 the *Solutions Architecture Handbook*. For the protection of AI systems, use the *Security
-Architecture Handbook* ({SEC:20} of the *Security Architecture Handbook*). A team should answer each question once.
+Architecture Handbook* ({SEC:20}). A team should answer each question once.
 
 ## D.1 Depth of Review
 

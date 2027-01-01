@@ -34,7 +34,7 @@ achieve together, since the effect lies in the decision and not in the component
 
 Standards are decisions made once so that others do not have to make them again. AI needs them as
 much as other fields do, but with a shorter shelf life. This section shows which standards help and
-how they stay current. How principles become standards in general is described in {EA:6.1} of the *Enterprise Architecture Handbook*. Figure 20.1 shows the layers by how long they last, from principles reviewed every two to three years down to product recommendations, and that exceptions and incidents feed the review.
+how they stay current. How principles become standards in general is described in {EA:6.1}. Figure 20.1 shows the layers by how long they last, from principles reviewed every two to three years down to product recommendations, and that exceptions and incidents feed the review.
 
 ![Figure 20.1 — Principles last for years, standards for months](../../assets/diagrams/rendered/ch20-standards.png){#fig-20-1 width="100%"}
 
@@ -104,7 +104,7 @@ examined again.
 months for young technology, twelve for others. If no one confirms a standard, it automatically
 falls back to "recommended". Events that lead to an earlier review: a new version, an incident,
 several exceptions for the same reason. Announcement of changes with a transition period. The
-general life cycle of standards is described in {EA:6.3} of the *Enterprise Architecture Handbook*.
+general life cycle of standards is described in {EA:6.3}.
 
 **Why it is needed.** A binding standard that everybody knows to be outdated harms all the others.
 Teams learn that rules are not meant seriously. The automatic fallback reverses the burden: not the
@@ -173,7 +173,7 @@ Choose the degree of standardization in the AI field.
 
 A review is a conversation between people who know a solution and people who know the enterprise. At
 its best, it improves both. This section describes how to make reviews effective for AI, and when to
-do without them. {EA:18.2} of the *Enterprise Architecture Handbook* treats compliance reviews for all solutions.
+do without them. {EA:18.2} treats compliance reviews for all solutions.
 
 At system level, the *AI Systems Architecture Handbook* covers decision records with evidence in
 {AIS:1.5.2}. For engineering teams, the *AI Software Engineering Handbook* covers architecture
@@ -313,7 +313,7 @@ Choose the form of architecture review for AI solutions.
 
 A golden path is a prepared, supported way from the idea to operation. Guardrails are automatic
 limits that apply on and beside the path. Together they replace a large part of the reviews. The
-general concept is described in {EA:6.4} of the *Enterprise Architecture Handbook*, and this section applies it to AI.
+general concept is described in {EA:6.4}, and this section applies it to AI.
 
 For engineering teams, the *AI Software Engineering Handbook* covers architecture checks in the
 pipeline in {AIE:17.4}. Figure 20.3 shows that a team on the golden path gets its checks and evidence built in, while a team with its own solution must prove the same things in a review.
@@ -433,7 +433,7 @@ Decide how strongly guardrails intervene.
 ## 20.4 Exceptions, Debt and Waivers {#sec-ai-exceptions-debt}
 
 No set of rules fits all cases, and AI produces unusual cases reliably. How an enterprise deals with
-exceptions says more about its governance than the rules do. {EA:6.5} of the *Enterprise Architecture Handbook* describes exceptions in
+exceptions says more about its governance than the rules do. {EA:6.5} describes exceptions in
 general.
 
 At system level, the *AI Systems Architecture Handbook* covers where technical debt accumulates in
@@ -553,7 +553,7 @@ Decide how to react when a use violates a standard and is already in operation.
 
 ## 20.5 AI in the Architecture Practice {#sec-ai-architecture-practice}
 
-Architects govern AI, and they use it. Both roles should be consistent. {EA:22.5} of the *Enterprise Architecture Handbook* describes the
+Architects govern AI, and they use it. Both roles should be consistent. {EA:22.5} describes the
 possibilities for the architecture practice. This section deals with rules, quality and effects on
 the profession.
 

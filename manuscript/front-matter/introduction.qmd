@@ -48,8 +48,8 @@ metrics, board reporting and evolution.
 **Out of scope.** The design of one AI system, such as its retrieval, prompts, evaluation,
 guardrails and operation, which the *AI Systems Architecture Handbook* covers. The engineering of
 software with models and coding agents, which the *AI Software Engineering Handbook* covers. The
-security design of AI systems, which {SEC:20} of the *Security Architecture Handbook* covers, and the response to incidents that involve AI,
-which {DIR:21} of the *Detection and Incident Response Handbook* covers. The training of large models, the mathematics of machine learning,
+security design of AI systems, which {SEC:20} covers, and the response to incidents that involve AI,
+which {DIR:21} covers. The training of large models, the mathematics of machine learning,
 product-specific configuration, and legal advice. Laws are described so that architects recognize
 their consequences. They are not interpreted here.
 
@@ -60,7 +60,7 @@ at the level of the enterprise, the solution and the system. The security trilog
 built, from design through delivery to operation. The AI trilogy follows the same descent from the
 enterprise to the code, for systems whose behaviour is learned and not written.
 
-The starting point of this book is one chapter of the *Enterprise Architecture Handbook*. {EA:22} of the *Enterprise Architecture Handbook*
+The starting point of this book is one chapter of the *Enterprise Architecture Handbook*. {EA:22}
 explains in one chapter what an enterprise architect must know about AI. This book needs
 twenty-three, because AI touches strategy, money, people, law, platforms and suppliers at the same
 time.
@@ -221,6 +221,6 @@ mid-size omnichannel retailer of the *Enterprise Architecture Handbook*. Its ass
   commissioned.
 - Of 31 proposals for new uses, 12 are funded. Its AI budget is 3.0 million euros a year.
 
-The facts that {EA:22} of the *Enterprise Architecture Handbook* published are inherited. Each chapter adds facts of its own, and also at
+The facts that {EA:22} published are inherited. Each chapter adds facts of its own, and also at
 least one failure. Appendix A assembles the examples into cases and lists the canonical facts of the
 scenario.
