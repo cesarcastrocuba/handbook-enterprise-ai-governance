@@ -104,7 +104,7 @@ references:
     - green-2022-flaws-policies-requiring
     - iavf-2024-model-ai-governance
     - iia-2020-iia-s-three
-    - isaca-2018-cobit-2019-framework
+    - isaca-2026-cobit-7-framework
     - iso-31000
     - iso-iec-23894
     - iso-iec-27001
@@ -470,7 +470,7 @@ further_reading:
     - nist-2023-artificial-intelligence-risk
     - iia-2020-iia-s-three
     - federal-reserve-2026-revised-guidance-model
-    - isaca-2018-cobit-2019-framework
+    - isaca-2026-cobit-7-framework
     - iavf-2024-model-ai-governance
     - blackman-2022-ethical-machines
     - eitel-porter-2025-governing-machine-how
@@ -623,7 +623,7 @@ further_reading:
     ch20:
     - iso-iec-38507
     - iso-iec-5338
-    - isaca-2018-cobit-2019-framework
+    - isaca-2026-cobit-7-framework
     - the-open-group-2022-togaf-standard-10th
     - agentic-ai-foundation-2026-model-context-protocol
     - bozdag-ai-governance-engineering

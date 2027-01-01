@@ -867,17 +867,19 @@
       "title": "Model AI Governance Framework for Agentic AI",
       "year": 2026
     },
-    "isaca-2018-cobit-2019-framework": {
-      "citation": "ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.",
-      "kind": "framework",
-      "title": "COBIT 2019 Framework: Governance and Management Objectives",
-      "year": 2018
-    },
     "isaca-2024-artificial-intelligence-audit": {
       "citation": "ISACA. *Artificial Intelligence Audit Toolkit*. 2024.",
       "kind": "web",
       "title": "Artificial Intelligence Audit Toolkit",
       "year": 2024
+    },
+    "isaca-2026-cobit-7-framework": {
+      "citation": "ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.",
+      "kind": "framework",
+      "label": "COBIT 7",
+      "reviewed": "2027-01-01",
+      "title": "COBIT 7: Governance and Management Objectives",
+      "year": 2026
     },
     "iso-22301": {
       "aliases": [

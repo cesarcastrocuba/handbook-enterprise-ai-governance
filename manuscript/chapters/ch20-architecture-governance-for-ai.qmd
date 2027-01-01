@@ -119,7 +119,7 @@ standards and controls.
 **Purpose.** It avoids double work and makes evidence reusable.
 
 **What it includes.** Existing frameworks for architecture and IT governance, such as TOGAF and
-COBIT 2019, supply processes and terms and remain valid. [ISO/IEC 38507]{source=iso-iec-38507} describes the consequences of
+[COBIT]{source=isaca-2026-cobit-7-framework}, supply processes and terms and remain valid. [ISO/IEC 38507]{source=iso-iec-38507} describes the consequences of
 AI for the governing body. [ISO/IEC 5338]{source=iso-iec-5338} describes life cycle processes for AI systems, based on
 known standards for systems and software. The mapping is a table and not a new framework. It belongs
 to the control catalogue (Chapter 14).
@@ -779,7 +779,7 @@ usually a sign of enthusiasm, and enthusiasm deserves company.
   use of artificial intelligence by organizations*.
 - ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle
   processes*.
-- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.
+- ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
 - The Open Group. *The TOGAF Standard, 10th Edition*. 2022.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
 - Bozdag, E. and Bennati, S. *AI Governance Engineering*. Manning, early access.

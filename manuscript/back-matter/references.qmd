@@ -189,7 +189,7 @@ in the version that was current in December
 - IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
 - Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of
   Defense*. 2020.
-- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.
+- ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
 - ISO 31000:2018. *Risk Management — Guidelines*.
 - ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk
   Management*.

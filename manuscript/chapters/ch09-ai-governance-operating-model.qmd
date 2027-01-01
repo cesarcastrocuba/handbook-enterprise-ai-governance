@@ -771,7 +771,7 @@ high-risk use, one member reads the evidence itself and not only the summary.
 - Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of
   Defense*. 2020.
 - Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April 2026.
-- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.
+- ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
 - IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
 - Blackman, R. *Ethical Machines*. Harvard Business Review Press, 2022.
 - Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the Risks of AI

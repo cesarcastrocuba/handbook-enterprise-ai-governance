@@ -27,7 +27,7 @@ are marked. Check the current edition before you rely on a clause or a date.
 | Generative AI Profile | [NIST AI 600-1]{source=nist-2024-artificial-intelligence-risk}, 2024 | Risks and actions for generative AI | 13 |
 | SI RMF 2.0 | NIST SP 2400-101, initial public draft, December 2026 | Planned successor of AI RMF 1.0; draft | 13, 23 |
 | Model AI Governance Frameworks | IMDA, Singapore: generative AI 2024, agentic AI 2026 | Practical guidance, also for agents | 9, 14, 19 |
-| COBIT 2019 | ISACA, 2018 | Governance objectives for information and technology | 9, 20 |
+| [COBIT 7]{source=isaca-2026-cobit-7-framework} | ISACA, November 2026; successor of COBIT 2019 | Governance objectives for information and technology, with AI risk scenarios | 9, 20 |
 | Three Lines Model | Institute of Internal Auditors, 2020 | Roles of management, challenge and assurance | 9 |
 
 : AI governance and management references
