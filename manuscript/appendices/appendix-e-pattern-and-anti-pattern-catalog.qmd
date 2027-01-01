@@ -227,8 +227,8 @@ enterprise finds itself in several of them.
 that every team knows. Select those that answer a problem you have now.
 
 **Pair each prohibition with a path.** An anti-pattern that is forbidden without an alternative
-returns under another name. The column *Better* names a first step, and the cited section describes
-the rest. If the better way takes longer than the wrong one, change the path first.
+returns under another name. The cited section describes the better way and the first step towards
+it. If the better way takes longer than the wrong one, change the path first.
 
 **Collect your own.** Exceptions, incidents and reviews show which patterns are missing (Sections
 20.3.4 and 23.4). Three teams that solve the same problem in the same way have found a pattern.

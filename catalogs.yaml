@@ -70,9 +70,9 @@ appendices:
 
     **Pair each prohibition with a path.** An anti-pattern that is forbidden without an alternative
 
-    returns under another name. The column *Better* names a first step, and the cited section describes
+    returns under another name. The cited section describes the better way and the first step towards
 
-    the rest. If the better way takes longer than the wrong one, change the path first.
+    it. If the better way takes longer than the wrong one, change the path first.
 
 
     **Collect your own.** Exceptions, incidents and reviews show which patterns are missing (Sections
