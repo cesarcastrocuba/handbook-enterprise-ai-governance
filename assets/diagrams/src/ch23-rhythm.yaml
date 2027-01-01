@@ -1,0 +1,10 @@
+type: bands
+title: Each part of the plan has its own rhythm
+alt: Principles every 2 to 3 years, strategy yearly, roadmap every 6 months, portfolio quarterly and work in weeks, with assumptions and triggers watched across all of them.
+across: "Assumptions and triggers: a change reopens the level above"
+items:
+  - {label: Principles, text: 2 to 3 years}
+  - {label: Strategy, text: yearly}
+  - {label: Roadmap, text: every 6 months, highlight: true}
+  - {label: Portfolio, text: quarterly}
+  - {label: Work, text: weeks}

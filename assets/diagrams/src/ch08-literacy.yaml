@@ -1,0 +1,10 @@
+type: steps
+orientation: landscape
+title: A literacy programme in layers, from common rules to practice in the job
+alt: A common core of about one hour for everybody; role modules with cases from own work, from 3 hours for regular users to 1 day for supervisors; exercises with real errors; practice at work with one hour of protected time a week; a practical test with five cases before and after.
+items:
+  - {label: Common core, text: "rules, limits, contact point; 1 hour for everybody"}
+  - {label: Role modules, text: "cases from own work; 3 hours for users, 1 day for supervisors"}
+  - {label: Exercises, text: with real errors}
+  - {label: Practice at work, text: "one hour of protected time a week"}
+  - {label: Practical test, text: "five cases, before and after", highlight: true}

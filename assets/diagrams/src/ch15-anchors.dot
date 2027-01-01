@@ -1,4 +1,4 @@
-digraph G { rankdir=LR;
+digraph G { rankdir=TB;
  p [label="Person\nidentity, rights"];
  u [label="AI use\nown identity, trust zones,\nspecific checks"];
  g [class="focal", label="Gateway\ndata class, input and\noutput protection"];

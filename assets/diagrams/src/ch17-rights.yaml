@@ -1,0 +1,10 @@
+type: steps
+orientation: landscape
+title: Four questions of rights before a source is used
+alt: For each source four questions in turn - personal data (legal basis and purpose), copyright (licence for this act), contract (limits set by partners) and the result (who owns it) - lead to the permitted acts, such as read, search, summarize or quote.
+items:
+  - {label: Persons, text: "legal basis and purpose?"}
+  - {label: Copyright, text: "licence for this act?"}
+  - {label: Contract, text: "limits by partners?"}
+  - {label: Result, text: "who owns it?"}
+  - {label: Permitted acts, text: "read, search, summarize, quote", highlight: true}

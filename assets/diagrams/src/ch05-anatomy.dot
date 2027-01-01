@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  input [label="Input\nfacts at the moment\nof decision"];
  output [label="Output\nprediction, text\nor answer"];
  judgement [class="focal", label="Judgement\nweighs the cost\nof each error"];

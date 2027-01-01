@@ -1,0 +1,9 @@
+type: cycle
+title: One principle translated step by step into evidence
+alt: The principle of fairness becomes the requirement that no group is served worse, the control of error rates compared by group, the evidence of a quarterly result and a person, the owner, who signs it; the signature leads back to the principle.
+items:
+  - {label: Principle, text: fairness}
+  - {label: Requirement, text: no group is served worse}
+  - {label: Control, text: error rates by group, highlight: true}
+  - {label: Evidence, text: quarterly result}
+  - {label: Person, text: "the owner signs"}

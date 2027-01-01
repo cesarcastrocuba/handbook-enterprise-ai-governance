@@ -1,10 +1,10 @@
 digraph G {
- rankdir=LR;
- model [label="Model\nspecific or\ngeneral-purpose"];
- system [label="AI system\nmodel, data, prompts,\ntools, people, monitoring"];
- use [class="focal", label="Use\npurpose, owner,\ncontext, autonomy"];
- affected [label="People affected\ncustomers, staff,\napplicants"];
- agent [label="Agent\nplans and acts\nthrough tools"];
+ rankdir=TB;
+ model [class="titled", label="Model\nspecific or\ngeneral-purpose"];
+ system [class="titled", label="AI system\nmodel, data, prompts,\ntools, people, monitoring"];
+ use [class="focal titled", label="Use\npurpose, owner,\ncontext, autonomy"];
+ affected [class="titled", label="People affected\ncustomers, staff,\napplicants"];
+ agent [class="titled", label="Agent\nplans and acts\nthrough tools"];
  model -> system [label="built into"];
  agent -> system [label="is a kind of", style=dashed];
  system -> use [label="serves"];

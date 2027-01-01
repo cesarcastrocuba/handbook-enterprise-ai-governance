@@ -1,0 +1,10 @@
+type: cycle
+title: The three-year cycle of certification
+alt: Internal audit and management review, stage 1 on documents and scope, stage 2 on effectiveness with conversations, a certificate for 3 years, surveillance in years 1 and 2 and recertification in year 3, which renews the certificate.
+items:
+  - {label: Internal audit and management review}
+  - {label: Stage 1, text: "documents, scope"}
+  - {label: Stage 2, text: "effectiveness, conversations", highlight: true}
+  - {label: Certificate, text: 3 years}
+  - {label: Surveillance, text: years 1 and 2}
+  - {label: Recertification, text: "year 3, renews the certificate"}

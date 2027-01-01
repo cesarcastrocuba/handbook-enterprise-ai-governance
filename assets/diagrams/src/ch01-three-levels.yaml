@@ -1,0 +1,11 @@
+type: pyramid
+title: Decisions at enterprise, system and software level
+alt: Enterprise level at the top, system level in the middle and software level at the base; tiers and controls, then thresholds and limits pass down, and test results, changes, incidents and evidence return.
+items:
+  - label: Enterprise level
+    text: "Strategy, portfolio, tiers, policy, platform, assurance. Sends tier and controls down; receives changes, incidents and evidence."
+    highlight: true
+  - label: System level
+    text: "Requirements, pattern, model, evaluation, oversight, operation. Sends thresholds and limits down."
+  - label: Software level
+    text: "Prompts, contracts, tests, coding agents, review. Sends test results up."

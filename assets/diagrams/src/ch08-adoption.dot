@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  reason [label="A reason\nfor this group"];
  perm [label="Clear\npermission"];
  step [label="Next group\nwith local support"];

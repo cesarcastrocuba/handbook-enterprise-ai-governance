@@ -1,0 +1,13 @@
+type: decision-tree
+title: Four questions lead to the legal class of a use
+alt: Is it an AI system; if not, other rules only. Is it a prohibited practice; if so, stop for legal review. Is the purpose high-risk, with the exception only without profiling; if so, provider or deployer duties. Transparency duties are checked always and lead to a notice or marking.
+nodes:
+  - {id: q1, label: "1 Is it an AI system?", kind: question}
+  - {id: x, label: Other rules only, parent: q1, answer: "no", tone: neutral}
+  - {id: q2, label: "2 Prohibited practice?", kind: question, parent: q1, answer: "yes"}
+  - {id: y, label: "Stop, legal review", parent: q2, answer: "yes", tone: critical}
+  - {id: q3, label: "3 High-risk purpose?", text: "exception only without profiling", kind: question, parent: q2, answer: "no"}
+  - {id: z, label: Provider or deployer duties, parent: q3, answer: "yes", tone: caution}
+  - {id: q4, label: "4 Duty to inform?", kind: question, parent: q3, answer: "always"}
+  - {id: w, label: Notice or marking, parent: q4, answer: "yes", tone: neutral}
+  - {id: v, label: No notice needed, parent: q4, answer: "no", tone: neutral}

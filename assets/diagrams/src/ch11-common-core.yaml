@@ -1,0 +1,10 @@
+type: bands
+title: A common core for all countries, with local additions
+alt: A common core of know the uses, assess impact, inform, human review, prevent discrimination, keep records and respond to incidents runs across local additions for the European Union, the United States, Asia and the United Kingdom.
+across: "Common core: know uses, assess impact, inform, human review, fairness, records, incidents"
+across_highlight: true
+items:
+  - {label: European Union, text: "roles, high-risk duties"}
+  - {label: United States, text: "state rules, bias audits"}
+  - {label: Asia, text: "labels, local agents"}
+  - {label: United Kingdom, text: existing regulators}

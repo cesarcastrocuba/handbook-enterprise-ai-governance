@@ -1,0 +1,10 @@
+type: steps
+orientation: landscape
+title: From use to effect, with a measure at each step
+alt: Available, used regularly, examined and accepted, process better and result confirmed, with the complete cost per result and the view of customers and employees beside the last steps.
+items:
+  - {label: Available}
+  - {label: Used regularly}
+  - {label: Examined and accepted, highlight: true}
+  - {label: Process better, text: as customers and employees see it}
+  - {label: Result confirmed, text: complete cost per result}

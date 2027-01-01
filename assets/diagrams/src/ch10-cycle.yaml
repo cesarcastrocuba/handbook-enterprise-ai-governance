@@ -1,0 +1,10 @@
+type: cycle
+title: The management system as a cycle
+alt: Six stages of ISO/IEC 42001 in a loop, context and leadership, planning of risks and impacts on people, support, operation of every use, evaluation and improvement, which leads back into planning.
+items:
+  - {label: Context and leadership, text: "Clauses 4, 5"}
+  - {label: Plan, text: "Risks and impacts on people; clause 6", highlight: true}
+  - {label: Support, text: "People, documents; clause 7"}
+  - {label: Operate, text: "Every use; clause 8"}
+  - {label: Evaluate, text: "Measure, audit, review; clause 9"}
+  - {label: Improve, text: "Clause 10, back into planning"}

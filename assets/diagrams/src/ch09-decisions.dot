@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  list [class="focal", label="Decision list\n20 to 40 entries"];
  test [label="Does the enterprise\nneed one answer?"];
  role [label="One role decides\nothers are heard"];

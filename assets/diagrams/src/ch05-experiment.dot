@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  before [label="Before the start\none question, real cases,\nsigned criteria"];
  run [label="Run\n4 to 8 weeks,\nfixed budget"];
  result [class="focal", label="Result against\nthe criteria"];

@@ -1,0 +1,8 @@
+type: steps
+title: Funding changes with the maturity of the platform
+alt: Start on a central budget for 18 to 24 months; growth with consumption visible but not charged, after the first uses; established with variable costs charged and basic costs central, after several uses; evaluation, register and protection always free.
+items:
+  - {label: Start, text: central budget 18 to 24 months}
+  - {label: Growth, text: "after the first uses: consumption visible, not charged", highlight: true}
+  - {label: Established, text: "after several uses: variable costs charged, basic costs central"}
+  - {label: Always free, text: "evaluation, register, protection"}

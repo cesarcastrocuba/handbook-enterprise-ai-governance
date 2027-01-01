@@ -1,10 +1,10 @@
 digraph G {
  rankdir=LR;
  use [label="Tested use"];
- value [label="Value\nnet benefit, strategy,\ncost of delay"];
- feas [label="Feasibility\nquality, readiness,\nchange"];
- risk [label="Risk condition\nred lines, tier"];
- talk [class="focal", label="Discussion\ndifferences, sensitivity,\nreasons"];
+ value [class="titled", label="Value\nnet benefit, strategy,\ncost of delay"];
+ feas [class="titled", label="Feasibility\nquality, readiness,\nchange"];
+ risk [class="titled", label="Risk condition\nred lines, tier"];
+ talk [class="focal titled", label="Discussion\ndifferences, sensitivity,\nreasons"];
  funded [label="Funded"]; next [label="Next"]; notnow [label="Not now"];
  use -> value; use -> feas; use -> risk;
  value -> talk; feas -> talk; risk -> talk [label="met"];

@@ -1,0 +1,10 @@
+type: timeline
+title: Application dates of the AI Act after the 2026 amendments
+alt: Six application dates from 2 February 2025 to 2 August 2028; the duties for high-risk systems in Annex III apply from 2 December 2027.
+items:
+  - {label: 2 Feb 2025, text: "Prohibited practices, literacy"}
+  - {label: 2 Aug 2025, text: "General-purpose AI models"}
+  - {label: 2 Aug 2026, text: "Transparency duties, general application"}
+  - {label: 2 Dec 2026, text: "New prohibitions, marking of older systems"}
+  - {label: 2 Dec 2027, text: "High-risk systems in Annex III", highlight: true}
+  - {label: 2 Aug 2028, text: "High-risk systems in products"}
