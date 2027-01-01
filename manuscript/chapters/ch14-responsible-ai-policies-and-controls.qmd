@@ -31,7 +31,7 @@ it. Design human oversight as a job with time, information and authority, and te
 ## 14.1 From Principles to Controls {#sec-principles-to-controls}
 
 A principle guides judgement, and a control changes behaviour. Both are needed, and there are steps
-between them. This section describes the translation and the sources that make it easier.
+between them. This section describes the translation and the sources that make it easier. Figure 14.1 shows one principle translated step by step into evidence.
 
 ![Figure 14.1 — One principle translated step by step into evidence](../../assets/diagrams/rendered/ch14-translation.png){#fig-14-1 width="100%"}
 
@@ -165,7 +165,7 @@ Choose how to build the control set.
 
 Fairness is a question of values with a technical part. Statistics can show differences, and people
 must decide which ones are acceptable. This section describes how to organize both. It complements
-the legal view in Chapter 11.
+the legal view in Chapter 11. Figure 14.2 shows fairness as a cycle from definition to correction.
 
 ![Figure 14.2 — Fairness as a cycle from definition to correction](../../assets/diagrams/rendered/ch14-fairness.png){#fig-14-2 width="100%"}
 
@@ -311,7 +311,7 @@ notices to people, marking of content, explanation of decisions and documentatio
 It takes into account the European rules that have applied since August 2026.
 
 At system level, the *AI Systems Architecture Handbook* covers saying that it is an AI and showing
-the part AI played in {AIS:13.5}.
+the part AI played in {AIS:13.5}. Figure 14.3 shows that four recipients need four kinds of transparency.
 
 ![Figure 14.3 — Four recipients need four kinds of transparency](../../assets/diagrams/rendered/ch14-transparency.png){#fig-14-3 width="100%"}
 
@@ -439,7 +439,7 @@ section describes the conditions under which people can really supervise a syste
 that they do.
 
 At system level, the *AI Systems Architecture Handbook* covers the choice of approval points,
-approval requests and habituation in {AIS:13.3}.
+approval requests and habituation in {AIS:13.3}. Figure 14.4 shows that oversight needs five conditions, and tests show whether they hold.
 
 ![Figure 14.4 — Oversight needs five conditions, and tests show whether they hold](../../assets/diagrams/rendered/ch14-oversight.png){#fig-14-4 width="100%"}
 
@@ -566,7 +566,7 @@ what to enter and what to believe. This section describes rules that they can re
 that makes the rules easy to follow.
 
 For engineering teams, the *AI Software Engineering Handbook* covers a clear engineering AI stance
-that allows as clearly as it forbids in {AIE:4.2}.
+that allows as clearly as it forbids in {AIE:4.2}. Figure 14.5 shows the way from unapproved use to an approved offer.
 
 ![Figure 14.5 — From unapproved use to an approved offer](../../assets/diagrams/rendered/ch14-shadow.png){#fig-14-5 width="100%"}
 
@@ -731,6 +731,8 @@ The next table shows by topic what each profile adds.
 | Operation | Approved model | Test set in every release, logs, alarm | Automatic switch-off, independent test |
 
 : What each control profile adds, by subject
+
+Figure 14.6 shows that three profiles and modules replace a list of 74 requirements.
 
 ![Figure 14.6 — Three profiles and modules replace a list of 74 requirements](../../assets/diagrams/rendered/ch14-retailer-controls.png){#fig-14-6 width="100%"}
 

@@ -37,7 +37,7 @@ and shows how to turn general terms into statements that can be examined.
 
 At system level, the *AI Systems Architecture Handbook* covers the threats to an AI system and the
 catalogues that list them in {AIS:16.1}. For engineering teams, the *AI Software Engineering
-Handbook* covers the failure modes of generated code in {AIE:2.3}.
+Handbook* covers the failure modes of generated code in {AIE:2.3}. Figure 13.1 shows that a risk is a chain from source to effect, with controls at each link.
 
 ![Figure 13.1 — A risk is a chain from source to effect, with controls at each link](../../assets/diagrams/rendered/ch13-risk-chain.png){#fig-13-1 width="100%"}
 
@@ -170,7 +170,7 @@ Choose how to identify risks for a use.
 
 The method for AI does not need to be new. [ISO/IEC 23894:2023]{source=iso-iec-23894} applies the general risk management of
 ISO 31000 to AI, and the NIST AI Risk Management Framework offers a complementary structure. This
-section combines them in a procedure that a team can complete in days.
+section combines them in a procedure that a team can complete in days. Figure 13.2 shows the assessment procedure, with tests as its source of evidence.
 
 ![Figure 13.2 — The assessment procedure, with tests as its source of evidence](../../assets/diagrams/rendered/ch13-procedure.png){#fig-13-2 width="100%"}
 
@@ -322,7 +322,7 @@ groups and society, both good and bad, whether or not the enterprise is damaged.
 gives guidance on how to perform and document it.
 
 At system level, the *AI Systems Architecture Handbook* covers the people who can be harmed and the
-safety requirements that follow in {AIS:15.1}.
+safety requirements that follow in {AIS:15.1}. Figure 13.3 shows impact assessment from the perspective of the people concerned.
 
 ![Figure 13.3 — Impact assessment from the perspective of the people concerned](../../assets/diagrams/rendered/ch13-impact.png){#fig-13-3 width="100%"}
 
@@ -447,7 +447,7 @@ Choose how to include affected people.
 ## 13.4 Fundamental Rights and Data Protection Assessments {#sec-fundamental-rights-data-protection}
 
 European law requires assessments that overlap with the enterprise's own. This section explains when
-each is needed and how to conduct them as one piece of work. Chapter 11 gives the legal background.
+each is needed and how to conduct them as one piece of work. Chapter 11 gives the legal background. Figure 13.4 shows that one description of the use serves several assessments.
 
 ![Figure 13.4 — One description of the use serves several assessments](../../assets/diagrams/rendered/ch13-one-file.png){#fig-13-4 width="100%"}
 
@@ -577,6 +577,8 @@ reduced, how the remainder is decided and how the decision remains valid.
 
 At system level, the *AI Systems Architecture Handbook* covers input and output guardrails in
 {AIS:15.2}.
+
+Figure 13.5 shows the way from treatment to a time-limited acceptance.
 
 ![Figure 13.5 — From treatment to a time-limited acceptance](../../assets/diagrams/rendered/ch13-acceptance.png){#fig-13-5 width="100%"}
 
@@ -744,7 +746,7 @@ The board approved the use for twelve months, for stores and logistics only. The
 notice to applicants, a human decision on every rejection, a quarterly comparison of groups and a
 trained recruiter. In the comparison, a ratio below 0.90 is examined, and below 0.80 the use stops.
 The residual risk was written in one sentence: some suitable applicants would be placed in the
-lowest group, and the samples should find them.
+lowest group, and the samples should find them. Figure 13.6 shows the assessment of candidate screening from question to conditional approval.
 
 ![Figure 13.6 — The assessment of candidate screening from question to conditional approval](../../assets/diagrams/rendered/ch13-retailer-screening.png){#fig-13-6 width="100%"}
 

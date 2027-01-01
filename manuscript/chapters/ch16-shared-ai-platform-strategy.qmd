@@ -32,7 +32,7 @@ differences. Treat a central change as a release that affects every use, because
 
 Internal platforms have customers who cannot choose, at least officially. That makes it easy to
 neglect them. This section applies product thinking: a purpose, users, a small beginning and an
-honest measure of success.
+honest measure of success. Figure 16.1 shows the platform as a product with internal customers.
 
 ![Figure 16.1 — The platform as a product with internal customers](../../assets/diagrams/rendered/ch16-product.png){#fig-16-1 width="100%"}
 
@@ -157,7 +157,7 @@ functions and its limits.
 
 At system level, the *AI Systems Architecture Handbook* covers the tool gateway and the tool
 register in {AIS:8.3}. For engineering teams, the *AI Software Engineering Handbook* covers ports
-and adapters behind the shared model access in {AIE:5.2}.
+and adapters behind the shared model access in {AIE:5.2}. Figure 16.2 shows the functions of the gateway on the path between use and model.
 
 ![Figure 16.2 — Functions of the gateway on the path between use and model](../../assets/diagrams/rendered/ch16-gateway.png){#fig-16-2 width="100%"}
 
@@ -308,7 +308,7 @@ onwards.
 
 At system level, the *AI Systems Architecture Handbook* covers traces that explain what an AI system
 did in {AIS:21.1}. For engineering teams, the *AI Software Engineering Handbook* covers evaluations
-in continuous integration in {AIE:10.4}.
+in continuous integration in {AIE:10.4}. Figure 16.3 shows that one loop connects evaluation before release with observation in operation.
 
 ![Figure 16.3 — One loop connects evaluation before release with observation in operation](../../assets/diagrams/rendered/ch16-evidence.png){#fig-16-3 width="100%"}
 
@@ -428,7 +428,7 @@ from an illusion of complete freedom. The selection of providers and contracts f
 
 At system level, the *AI Systems Architecture Handbook* covers replacing the model of a running
 system in {AIS:23.1}. For engineering teams, the *AI Software Engineering Handbook* covers
-localizing what depends on the model and preparing for model change in {AIE:9.4}.
+localizing what depends on the model and preparing for model change in {AIE:9.4}. Figure 16.4 shows what makes a change of model easy or hard.
 
 ![Figure 16.4 — What makes a change of model easy or hard](../../assets/diagrams/rendered/ch16-portability.png){#fig-16-4 width="100%"}
 
@@ -556,7 +556,7 @@ Choose the provider strategy for models.
 ## 16.5 Platform Funding and Adoption {#sec-platform-funding-adoption}
 
 The way in which a platform is paid for determines how it is used. This section connects funding,
-incentives and introduction. The general models of funding were compared in Chapter 4.
+incentives and introduction. The general models of funding were compared in Chapter 4. Figure 16.5 shows that funding changes with the maturity of the platform.
 
 ![Figure 16.5 — Funding changes with the maturity of the platform](../../assets/diagrams/rendered/ch16-funding.png){#fig-16-5 width="100%"}
 
@@ -699,7 +699,7 @@ followed in the fourth month. The order was determined by benefit and risk.
 
 A member of the platform team worked with each team for one or two weeks. The teams received logs,
 budgets and a test set in return. When the last key had been deleted, the closing date was three
-weeks away.
+weeks away. Figure 16.6 shows that five accesses become one in six months.
 
 ![Figure 16.6 — Five accesses become one in six months](../../assets/diagrams/rendered/ch16-retailer-consolidation.png){#fig-16-6 width="100%"}
 

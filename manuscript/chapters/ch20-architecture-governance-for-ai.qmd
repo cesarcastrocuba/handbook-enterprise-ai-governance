@@ -34,7 +34,7 @@ achieve together, since the effect lies in the decision and not in the component
 
 Standards are decisions made once so that others do not have to make them again. AI needs them as
 much as other fields do, but with a shorter shelf life. This section shows which standards help and
-how they stay current. How principles become standards in general is described in {EA:6.1}.
+how they stay current. How principles become standards in general is described in {EA:6.1}. Figure 20.1 shows that principles last for years, standards for months.
 
 ![Figure 20.1 — Principles last for years, standards for months](../../assets/diagrams/rendered/ch20-standards.png){#fig-20-1 width="100%"}
 
@@ -177,7 +177,7 @@ do without them. {EA:18.2} treats compliance reviews for all solutions.
 
 At system level, the *AI Systems Architecture Handbook* covers decision records with evidence in
 {AIS:1.5.2}. For engineering teams, the *AI Software Engineering Handbook* covers architecture
-reviews prepared and checked with AI in {AIE:16.4}.
+reviews prepared and checked with AI in {AIE:16.4}. Figure 20.2 shows three depths of review, chosen by novelty and tier.
 
 ![Figure 20.2 — Three depths of review, chosen by novelty and tier](../../assets/diagrams/rendered/ch20-reviews.png){#fig-20-2 width="100%"}
 
@@ -316,7 +316,7 @@ limits that apply on and beside the path. Together they replace a large part of 
 general concept is described in {EA:6.4}, and this section applies it to AI.
 
 For engineering teams, the *AI Software Engineering Handbook* covers architecture checks in the
-pipeline in {AIE:17.4}.
+pipeline in {AIE:17.4}. Figure 20.3 shows that the golden path contains the checks that others must prove.
 
 ![Figure 20.3 — The golden path contains the checks that others must prove](../../assets/diagrams/rendered/ch20-golden-path.png){#fig-20-3 width="100%"}
 
@@ -437,7 +437,7 @@ exceptions says more about its governance than the rules do. {EA:6.5} describes 
 general.
 
 At system level, the *AI Systems Architecture Handbook* covers where technical debt accumulates in
-an AI system in {AIS:23.2}.
+an AI system in {AIS:23.2}. Figure 20.4 shows that an exception is a loan with a date and an owner.
 
 ![Figure 20.4 — An exception is a loan with a date and an owner](../../assets/diagrams/rendered/ch20-exceptions.png){#fig-20-4 width="100%"}
 
@@ -558,7 +558,7 @@ possibilities for the architecture practice. This section deals with rules, qual
 the profession.
 
 For engineering teams, the *AI Software Engineering Handbook* covers the architecture decisions that
-stay human in {AIE:16.5}.
+stay human in {AIE:16.5}. Figure 20.5 shows that AI prepares, while architects decide and remain responsible.
 
 ![Figure 20.5 — AI prepares, architects decide and remain responsible](../../assets/diagrams/rendered/ch20-practice.png){#fig-20-5 width="100%"}
 
@@ -706,6 +706,8 @@ immediately. One in ten is examined by a person afterwards.
 | Sample | One in ten, within two weeks | Domain architect |
 
 : Steps of the fast path
+
+Figure 20.6 shows the fast path, and the question that was missing at its beginning.
 
 ![Figure 20.6 — The fast path, and the question that was missing at its beginning](../../assets/diagrams/rendered/ch20-retailer-fast-path.png){#fig-20-6 width="100%"}
 

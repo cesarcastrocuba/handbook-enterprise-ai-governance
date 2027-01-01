@@ -34,7 +34,7 @@ lies increasingly in what they do to each other.
 
 The word "agent" is used for very different things. For governance, neither the technology nor the
 marketing name matters. What matters is what a system can bring about. This section describes agents
-from the perspective of the enterprise.
+from the perspective of the enterprise. Figure 19.1 shows what makes a system an actor in the enterprise.
 
 ![Figure 19.1 — What makes a system an actor in the enterprise](../../assets/diagrams/rendered/ch19-actors.png){#fig-19-1 width="100%"}
 
@@ -165,7 +165,7 @@ An enterprise knows its employees and, with some effort, its servers. Agents lie
 They act like employees and multiply like software. This section describes how they become known.
 
 At system level, the *AI Systems Architecture Handbook* covers the identity under which an agent
-acts in {AIS:16.3}.
+acts in {AIS:16.3}. Figure 19.2 shows that there is no access without an entry in the registry.
 
 ![Figure 19.2 — No access without an entry in the registry](../../assets/diagrams/rendered/ch19-registry.png){#fig-19-2 width="100%"}
 
@@ -374,7 +374,7 @@ remains meaningful. The five levels of authority were introduced in Chapter 7.
 
 At system level, the *AI Systems Architecture Handbook* covers action guardrails that count limits
 outside the model in {AIS:15.3}. For engineering teams, the *AI Software Engineering Handbook*
-covers budgets, termination and the emergency stop in the runtime in {AIE:8.5}.
+covers budgets, termination and the emergency stop in the runtime in {AIE:8.5}. Figure 19.3 shows that limits are enforced between the agent and the system.
 
 ![Figure 19.3 — Limits are enforced between the agent and the system](../../assets/diagrams/rendered/ch19-mandate.png){#fig-19-3 width="100%"}
 
@@ -498,7 +498,7 @@ explains their purpose and the attitude an enterprise should take towards them.
 
 At system level, the *AI Systems Architecture Handbook* covers messages between agents and the
 Agent2Agent protocol in {AIS:11.3}. For engineering teams, the *AI Software Engineering Handbook*
-covers building MCP servers in {AIE:7.4}.
+covers building MCP servers in {AIE:7.4}. Figure 19.4 shows two kinds of connection, and the enterprise's own rules above them.
 
 ![Figure 19.4 — Two kinds of connection, and the enterprise's own rules above them](../../assets/diagrams/rendered/ch19-protocols.png){#fig-19-4 width="100%"}
 
@@ -688,7 +688,7 @@ One agent can be watched. For fifty, a different form of operation is needed. Ne
 cannot be seen in any single agent. This section describes supervision of the whole.
 
 At system level, the *AI Systems Architecture Handbook* covers the failure modes of multi-agent
-systems in {AIS:11.5}.
+systems in {AIS:11.5}. Figure 19.5 shows supervision of single agents and of their combined effect.
 
 ![Figure 19.5 — Supervision of single agents and of their combined effect](../../assets/diagrams/rendered/ch19-population.png){#fig-19-5 width="100%"}
 
@@ -874,7 +874,7 @@ ceiling for the store agents of the pilot.
 : Limits of the store agents in the pilot
 
 The pilot began in 24 stores. Employees saw all actions on their handheld devices, marked with a
-small symbol. They could reverse each one with two taps.
+small symbol. They could reverse each one with two taps. Figure 19.6 shows three store agents, their mandates and the loop that no one had drawn.
 
 ![Figure 19.6 — Three store agents, their mandates and the loop that no one had drawn](../../assets/diagrams/rendered/ch19-retailer-agents.png){#fig-19-6 width="100%"}
 

@@ -37,7 +37,7 @@ new duties. This section separates the few roles that must be created from the m
 It links both to competencies that can be observed.
 
 For engineering teams, the *AI Software Engineering Handbook* covers the skills engineers need when
-agents write code in {AIE:22.2}.
+agents write code in {AIE:22.2}. Figure 8.1 shows few new roles, many changed ones, and basic literacy for everybody.
 
 ![Figure 8.1 — Few new roles, many changed ones, and basic literacy for everybody](../../assets/diagrams/rendered/ch08-roles.png){#fig-8-1 width="100%"}
 
@@ -175,7 +175,7 @@ that change behaviour. A course that everybody has completed and nobody remember
 among them.
 
 For engineering teams, the *AI Software Engineering Handbook* covers why beginners are needed and
-how they learn in {AIE:22.3}.
+how they learn in {AIE:22.3}. Figure 8.2 shows a literacy programme in layers, from common rules to practice in the job.
 
 ![Figure 8.2 — A literacy programme in layers, from common rules to practice in the job](../../assets/diagrams/rendered/ch08-literacy.png){#fig-8-2 width="100%"}
 
@@ -306,7 +306,7 @@ composed. This section shows how to take that decision consciously, with attenti
 learning and to the people who will do the work.
 
 For engineering teams, the *AI Software Engineering Handbook* covers overreliance and the skills
-that must remain in {AIE:22.4}.
+that must remain in {AIE:22.4}. Figure 8.3 shows the way from a job to its tasks and back to a new job.
 
 ![Figure 8.3 — From a job to its tasks and back to a new job](../../assets/diagrams/rendered/ch08-job-redesign.png){#fig-8-3 width="100%"}
 
@@ -428,7 +428,7 @@ Choose what happens to the time that AI releases.
 Employees judge an AI initiative by what it does to them and by how honestly it was explained. In
 many countries they also have legal rights to information and consultation. This section treats
 consultation as a source of better design and trust as something that can be damaged in one
-afternoon.
+afternoon. Figure 8.4 shows what employees need to know, and when they need to know it.
 
 ![Figure 8.4 — What employees need to know, and when they need to know it](../../assets/diagrams/rendered/ch08-consultation.png){#fig-8-4 width="100%"}
 
@@ -553,7 +553,7 @@ and people hold strong opinions before they have seen it. This section adapts th
 conditions.
 
 For engineering teams, the *AI Software Engineering Handbook* covers the adoption stages of AI in
-engineering teams in {AIE:23.1}.
+engineering teams in {AIE:23.1}. Figure 8.5 shows adoption as a loop between use, feedback and improvement.
 
 ![Figure 8.5 — Adoption as a loop between use, feedback and improvement](../../assets/diagrams/rendered/ch08-adoption.png){#fig-8-5 width="100%"}
 
@@ -704,7 +704,7 @@ the rule in the official language as well, so that a supervisor can check it.
 The pilot took place in twelve stores, of which six had volunteered and six had been drawn by lot.
 The works council received the design at intake and added two rules: no names in the log, and
 deletion of questions after 30 days. Afterwards, six steps of 28 stores followed at intervals of two
-weeks.
+weeks. Figure 8.6 shows the introduction in stores, with the condition for each next step.
 
 ![Figure 8.6 — The introduction in stores, with the condition for each next step](../../assets/diagrams/rendered/ch08-retailer-rollout.png){#fig-8-6 width="100%"}
 

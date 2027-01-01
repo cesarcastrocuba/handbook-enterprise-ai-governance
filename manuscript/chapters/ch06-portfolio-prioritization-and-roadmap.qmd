@@ -33,7 +33,7 @@ decision, and move money from stopped uses to strong ones within the quarter.
 
 A score is a compact form of a conversation. Used well, it shows where people disagree and why. Used
 badly, it hides guesses behind a decimal point. This section uses few criteria, treats risk
-differently from the other two and keeps the final decision with people.
+differently from the other two and keeps the final decision with people. Figure 6.1 shows that value and feasibility rank a use, and risk sets its conditions.
 
 ![Figure 6.1 — Value and feasibility rank a use, and risk sets its conditions](../../assets/diagrams/rendered/ch06-scoring.png){#fig-6-1 width="100%"}
 
@@ -166,7 +166,7 @@ Choose how to rank the uses.
 
 Twelve individually sensible uses can form a foolish portfolio. All may depend on one supplier,
 serve one department or pay back in the fifth year. This section examines the combination: its kinds
-of use, its concentrations, its size and the rhythm in which it is reviewed.
+of use, its concentrations, its size and the rhythm in which it is reviewed. Figure 6.2 shows four checks on the combination of uses.
 
 ![Figure 6.2 — Four checks on the combination of uses](../../assets/diagrams/rendered/ch06-balance.png){#fig-6-2 width="100%"}
 
@@ -293,7 +293,7 @@ Chapter 4 showed how money is released in stages. This section describes the mom
 Gates have a poor reputation, because in many organizations they are ceremonies that everybody
 passes. A gate is useful only if one of its answers is no and if the answer arrives quickly.
 
-At system level, the *AI Systems Architecture Handbook* covers graded quality gates in {AIS:14.5}.
+At system level, the *AI Systems Architecture Handbook* covers graded quality gates in {AIS:14.5}. Figure 6.3 shows two gates with their evidence and their three possible answers.
 
 ![Figure 6.3 — Two gates with their evidence and their three possible answers](../../assets/diagrams/rendered/ch06-gates.png){#fig-6-3 width="100%"}
 
@@ -417,7 +417,7 @@ Choose how a use moves from pilot to full scale.
 The delivery date of an AI use is often decided outside its team. It depends on a gateway, on a
 cleaned data source or on the only person who knows the returns policy. This section makes those
 dependencies visible, and uses them to order the work. A foundation and its first uses should then
-arrive together.
+arrive together. Figure 6.4 shows uses, the foundations they need and the people behind them.
 
 ![Figure 6.4 — Uses, the foundations they need and the people behind them](../../assets/diagrams/rendered/ch06-dependencies.png){#fig-6-4 width="100%"}
 
@@ -546,6 +546,8 @@ retired. This section describes how to notice the moment, decide on it and end a
 
 At system level, the *AI Systems Architecture Handbook* covers the orderly retirement of a system in
 {AIS:23.4}.
+
+Figure 6.5 shows the way from a stop signal to an orderly end and released capacity.
 
 ![Figure 6.5 — From a stop signal to an orderly end and released capacity](../../assets/diagrams/rendered/ch06-stopping.png){#fig-6-5 width="100%"}
 
@@ -736,7 +738,7 @@ the focus capabilities, the first year cost 1.75 million euros. The assistant re
 forecast 520,000, store order proposals 230,000, the copilot 190,000 and product descriptions
 160,000. The service supplier's call summaries were paid by customer service, and the substitution
 suggestions waited for the second year. Other uses outside the focus capabilities were paid by the
-functions that wanted them.
+functions that wanted them. Figure 6.6 shows the retailer's three waves and the foundations between them.
 
 ![Figure 6.6 — The retailer's three waves and the foundations between them](../../assets/diagrams/rendered/ch06-retailer-waves.png){#fig-6-6 width="100%"}
 

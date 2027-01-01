@@ -35,7 +35,7 @@ An inventory with 80 fields is empty in 60 of them. This section describes the f
 support decisions, their structure and their connection with other registers.
 
 At system level, the *AI Systems Architecture Handbook* covers the model card, the system card and
-the list of parts in {AIS:22.2}.
+the list of parts in {AIS:22.2}. Figure 12.1 shows that one use connects a purpose with people, systems, models and data.
 
 ![Figure 12.1 — One use connects a purpose with people, systems, models and data](../../assets/diagrams/rendered/ch12-use-record.png){#fig-12-1 width="100%"}
 
@@ -162,7 +162,7 @@ Choose where the inventory lives.
 ## 12.2 Discovering Embedded and Shadow AI {#sec-discovering-embedded-shadow-ai}
 
 What is reported voluntarily is the part that causes least concern. The rest must be found. This
-section describes sources of discovery and the attitude that makes people cooperate.
+section describes sources of discovery and the attitude that makes people cooperate. Figure 12.2 shows that five sources of discovery lead to one register.
 
 ![Figure 12.2 — Five sources of discovery lead to one register](../../assets/diagrams/rendered/ch12-discovery.png){#fig-12-2 width="100%"}
 
@@ -287,7 +287,7 @@ Choose the main method of discovery.
 
 Legal classification answers a question that the enterprise cannot decide for itself. It needs a
 repeatable procedure and a written reason. This section describes one in four steps, based on the
-law as explained in Chapter 11.
+law as explained in Chapter 11. Figure 12.3 shows that four questions lead to the legal class of a use.
 
 ![Figure 12.3 — Four questions lead to the legal class of a use](../../assets/diagrams/rendered/ch12-legal-class.png){#fig-12-3 width="100%"}
 
@@ -414,7 +414,7 @@ Decide who performs the legal classification.
 
 The legal class is necessary and not sufficient. A system that can bankrupt the enterprise may be
 legally harmless. This section describes tiers that reflect the enterprise's own view of risk and
-determine how much governance a use receives.
+determine how much governance a use receives. Figure 12.4 shows that the highest answer decides the tier, and the tier decides the controls.
 
 ![Figure 12.4 — The highest answer decides the tier, and the tier decides the controls](../../assets/diagrams/rendered/ch12-tiering.png){#fig-12-4 width="100%"}
 
@@ -545,7 +545,7 @@ Choose the method for determining tiers.
 ## 12.5 Keeping the Inventory Current {#sec-keeping-inventory-current}
 
 An inventory loses value every day on which something changes and nothing is recorded. This section
-replaces the yearly campaign with events, automation and small checks.
+replaces the yearly campaign with events, automation and small checks. Figure 12.5 shows that events in daily work update the register, and samples verify it.
 
 ![Figure 12.5 — Events in daily work update the register, and samples verify it](../../assets/diagrams/rendered/ch12-current.png){#fig-12-5 width="100%"}
 
@@ -694,7 +694,7 @@ the fraud rules. The payment team regarded them as internal. A customer whose or
 this differently, so the use became elevated. The second dispute concerned the forecast for fresh
 food. The rule proposed elevated because a failure would interrupt fresh deliveries. The second
 line approved minimal, since it had no direct contact with people, planners confirmed every order
-and they could order by hand.
+and they could order by hand. Figure 12.6 shows how 47 uses passed through the classification.
 
 ![Figure 12.6 — How 47 uses passed through the classification](../../assets/diagrams/rendered/ch12-retailer-funnel.png){#fig-12-6 width="100%"}
 

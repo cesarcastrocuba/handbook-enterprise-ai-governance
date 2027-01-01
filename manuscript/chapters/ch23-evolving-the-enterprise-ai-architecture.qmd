@@ -33,7 +33,7 @@ keep the second replaceable, and decide in advance which signals will change the
 ## 23.1 Horizon Scanning for Technology and Regulation {#sec-ai-horizon-scanning}
 
 There is no lack of news about AI. What is lacking is a procedure for deciding what matters. This
-section describes a small, regular process that connects observation with decisions.
+section describes a small, regular process that connects observation with decisions. Figure 23.1 shows the way from many signals to a few decisions.
 
 ![Figure 23.1 — From many signals to a few decisions](../../assets/diagrams/rendered/ch23-horizon.png){#fig-23-1 width="100%"}
 
@@ -157,6 +157,8 @@ Choose how early the enterprise adopts new AI technology.
 Strategy and roadmap need stability, so that people can work, and revision, so that they work on the
 right things. This section describes how both are possible. The formats of roadmaps are described in
 {EA:16.5}.
+
+Figure 23.2 shows that each part of the plan has its own rhythm.
 
 ![Figure 23.2 — Each part of the plan has its own rhythm](../../assets/diagrams/rendered/ch23-rhythm.png){#fig-23-2 width="100%"}
 
@@ -290,7 +292,7 @@ not a disturbance but the normal state. This section turns it into planned work.
 
 At system level, the *AI Systems Architecture Handbook* covers knowing the end date of a model in
 {AIS:23.1.1}. For engineering teams, the *AI Software Engineering Handbook* covers pinning versions
-and changing tools in engineering in {AIE:23.4}.
+and changing tools in engineering in {AIE:23.4}. Figure 23.3 shows renewal as a repeatable procedure.
 
 ![Figure 23.3 — Renewal as a repeatable procedure](../../assets/diagrams/rendered/ch23-renewal.png){#fig-23-3 width="100%"}
 
@@ -414,7 +416,7 @@ Choose the rhythm for changing models.
 
 Two enterprises can have the same experiences, and only one becomes better through them. The
 difference lies in how experience is recorded, shared and used. This section describes simple means
-for this.
+for this. Figure 23.4 shows that experience becomes useful when it changes a default.
 
 ![Figure 23.4 — Experience becomes useful when it changes a default](../../assets/diagrams/rendered/ch23-learning.png){#fig-23-4 width="100%"}
 
@@ -539,7 +541,7 @@ the end of the section can be adapted and extended.
 
 At system level, the *AI Systems Architecture Handbook* covers longer tasks, small models and agents
 meeting agents in {AIS:23.5}. For engineering teams, the *AI Software Engineering Handbook* covers
-emerging directions in software engineering with agents in {AIE:23.5}.
+emerging directions in software engineering with agents in {AIE:23.5}. Figure 23.5 shows what changes quickly, and what remains valuable.
 
 ![Figure 23.5 — What changes quickly, and what remains valuable](../../assets/diagrams/rendered/ch23-durable.png){#fig-23-5 width="100%"}
 
@@ -701,7 +703,7 @@ pages that would survive a change of technology.
 
 For the third state, only direction, two options and four assumptions were written down. The board
 had wanted more detail at first. It agreed when the architect showed the plans from three years
-earlier, none of which had contained a language model.
+earlier, none of which had contained a language model. Figure 23.6 shows three states, with the renewal line that was added later.
 
 ![Figure 23.6 — Three states, with the renewal line that was added later](../../assets/diagrams/rendered/ch23-retailer-roadmap.png){#fig-23-6 width="100%"}
 
