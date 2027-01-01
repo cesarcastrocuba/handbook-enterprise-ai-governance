@@ -187,8 +187,7 @@ in the version that was current in December
 - Green, B. "The Flaws of Policies Requiring Human Oversight of Government Algorithms". *Computer
   Law & Security Review*, 2022.
 - IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
-- Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of
-  Defense*. 2020.
+- Institute of Internal Auditors. *Three Lines Model*. Statement of Position, 8 July 2026.
 - ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
 - ISO 31000:2018. *Risk Management — Guidelines*.
 - ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk
@@ -346,8 +345,8 @@ in the version that was current in December
 - Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.
 - Strathern, M. "'Improving Ratings': Audit in the British University System". *European Review*,
   5(3), 1997.
-- The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
-  September 2024.
+- The Institute of Internal Auditors. *The IIA's Artificial Intelligence Assurance Framework*. 15
+  December 2026.
 - US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making False and
   Misleading Statements about Their Use of Artificial Intelligence*. Press release 2024-36, March
   2024.

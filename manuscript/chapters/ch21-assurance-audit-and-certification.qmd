@@ -310,9 +310,9 @@ management and controls for the use of AI.
 **Purpose.** It gives the board an assessment that is not influenced by those responsible.
 
 **What it includes.** Four questions. Are the most important risks known? Are controls suitable? Do
-they work in daily life? Are decisions made by those authorized to do so? The Institute of Internal
-Auditors published an updated *Artificial Intelligence Auditing Framework* in 2024, which is based
-on its Three Lines Model. ISACA offers a toolkit for AI audits. Internal audit advises before the
+they work in daily life? Are decisions made by those authorized to do so? In December 2026 the Institute of
+Internal Auditors replaced its AI Auditing Framework with the
+[Artificial Intelligence Assurance Framework]{source=tiia-2026-artificial-intelligence-assurance}. ISACA offers a toolkit for AI audits. Internal audit advises before the
 start, but does not decide. It does not test models in place of the teams. It examines whether they
 are tested properly.
 
@@ -800,8 +800,8 @@ better than any guideline why an empty field is worth more than a wrong one.
   Purposes*. CEN and CENELEC.
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
   Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
-- The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
-  September 2024.
+- The Institute of Internal Auditors. *The IIA's Artificial Intelligence Assurance Framework*. 15
+  December 2026.
 - ISACA. *Artificial Intelligence Audit Toolkit*. 2024.
 - Raji, I. D. et al. "Closing the AI Accountability Gap: Defining an End-to-End Framework for
   Internal Algorithmic Auditing". *FAT\* '20*, 2020.

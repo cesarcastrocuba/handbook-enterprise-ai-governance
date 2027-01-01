@@ -292,8 +292,9 @@ special attention to the difficulty of being both helpful and independent.
 
 ### 9.3.1 The Three Lines Applied to AI
 
-**Definition.** The Three Lines Model of the Institute of Internal Auditors, revised in 2020,
-distinguishes three kinds of role. Some deliver and manage risk, some support and challenge, and
+**Definition.** The [Three Lines Model]{source=iia-2026-three-lines-model} of the Institute of
+Internal Auditors, revised in 2020 and restated for boards in July 2026, distinguishes three kinds of
+role. Some deliver and manage risk, some support and challenge, and
 internal audit assures independently.
 
 **Purpose.** It clarifies who manages AI risk, who questions the result and who assures the
@@ -768,8 +769,7 @@ high-risk use, one member reads the evidence itself and not only the summary.
   use of artificial intelligence by organizations*.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework
   (AI RMF 1.0)*. NIST AI 100-1, 2023.
-- Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of
-  Defense*. 2020.
+- Institute of Internal Auditors. *Three Lines Model*. Statement of Position, 8 July 2026.
 - Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April 2026.
 - ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
 - IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.

@@ -845,11 +845,14 @@
       "title": "Model AI Governance Framework for Generative AI",
       "year": 2024
     },
-    "iia-2020-iia-s-three": {
-      "citation": "Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of Defense*. 2020.",
+    "iia-2026-three-lines-model": {
+      "citation": "Institute of Internal Auditors. *Three Lines Model*. Statement of Position, 8 July 2026.",
       "kind": "framework",
-      "title": "The IIA's Three Lines Model: An Update of the Three Lines of Defense",
-      "year": 2020
+      "label": "Three Lines Model",
+      "reviewed": "2027-01-01",
+      "title": "Three Lines Model",
+      "url": "https://www.theiia.org/en/resources/statements-of-position/",
+      "year": 2026
     },
     "iiba-2015-business-analysis-body": {
       "citation": "International Institute of Business Analysis. *A Guide to the Business Analysis Body of Knowledge (BABOK Guide)*, version 3. 2015.",
@@ -874,6 +877,9 @@
       "year": 2024
     },
     "isaca-2026-cobit-7-framework": {
+      "aliases": [
+        "COBIT"
+      ],
       "citation": "ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.",
       "kind": "framework",
       "label": "COBIT 7",
@@ -1570,11 +1576,17 @@
       "kind": "web",
       "title": "TOGAF Series Guide: Value Streams"
     },
-    "tiia-2024-artificial-intelligence-auditing": {
-      "citation": "The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated September 2024.",
+    "tiia-2026-artificial-intelligence-assurance": {
+      "aliases": [
+        "Artificial Intelligence Assurance Framework"
+      ],
+      "citation": "The Institute of Internal Auditors. *The IIA's Artificial Intelligence Assurance Framework*. 15 December 2026.",
       "kind": "framework",
-      "title": "Artificial Intelligence Auditing Framework",
-      "year": 2024
+      "label": "AI Assurance Framework",
+      "reviewed": "2027-01-01",
+      "title": "The IIA's Artificial Intelligence Assurance Framework",
+      "url": "https://www.theiia.org/en/content/artificial-intelligence/tools/assurance-framework/",
+      "year": 2026
     },
     "tranquillin-2023-architecting-data-machine": {
       "citation": "Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly Media, 2023.",

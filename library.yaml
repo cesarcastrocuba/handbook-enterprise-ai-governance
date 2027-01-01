@@ -103,7 +103,7 @@ references:
     - freund-2014-measuring-managing-information
     - green-2022-flaws-policies-requiring
     - iavf-2024-model-ai-governance
-    - iia-2020-iia-s-three
+    - iia-2026-three-lines-model
     - isaca-2026-cobit-7-framework
     - iso-31000
     - iso-iec-23894
@@ -202,7 +202,7 @@ references:
     - raji-2020-closing-ai-accountability
     - sihca-2026-artificial-intelligence-index
     - strathern-1997-improving-ratings-audit
-    - tiia-2024-artificial-intelligence-auditing
+    - tiia-2026-artificial-intelligence-assurance
     - usec-2024-sec-charges-two
     documentation-for-the-market-examples:
     - model-gateways
@@ -468,7 +468,7 @@ further_reading:
     ch09:
     - iso-iec-38507
     - nist-2023-artificial-intelligence-risk
-    - iia-2020-iia-s-three
+    - iia-2026-three-lines-model
     - federal-reserve-2026-revised-guidance-model
     - isaca-2026-cobit-7-framework
     - iavf-2024-model-ai-governance
@@ -637,7 +637,7 @@ further_reading:
     - iso-iec-42006
     - en-18286
     - eu-regulation-2024-1689
-    - tiia-2024-artificial-intelligence-auditing
+    - tiia-2026-artificial-intelligence-assurance
     - isaca-2024-artificial-intelligence-audit
     - raji-2020-closing-ai-accountability
     - mokander-2023-auditing-large-language
