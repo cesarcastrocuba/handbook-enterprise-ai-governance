@@ -38,7 +38,7 @@ systems whose correctness cannot be proved.
 At system level, the *AI Systems Architecture Handbook* covers the evidence file and its readers in
 {AIS:22.5}.
 
-Figure 21.1 shows that claim, argument, evidence and doubt belong together.
+Figure 21.1 shows that a claim is only as strong as the argument that links it to dated evidence, and that its doubts are recorded next to it.
 
 ![Figure 21.1 — Claim, argument, evidence and doubt belong together](../../assets/diagrams/rendered/ch21-case.png){#fig-21-1 width="100%"}
 
@@ -177,7 +177,7 @@ For high-risk AI systems, the European Union requires an examination before they
 market or put into service. The duty falls mainly on providers. An enterprise that develops such a
 system for its own use is a provider and has the same duty. Enterprises that only use such systems
 must understand it too, since they rely on its result. The duties by role are explained in Chapter
-11. Figure 21.2 shows the way of a high-risk system to the market and beyond.
+11. Figure 21.2 shows the provider's path to the market and the deployer's duties after it, and that a substantial modification sends the system back to the start.
 
 ![Figure 21.2 — The way of a high-risk system to the market and beyond](../../assets/diagrams/rendered/ch21-conformity.png){#fig-21-2 width="100%"}
 
@@ -300,7 +300,7 @@ Choose how a provider prepares the assessment of a high-risk system.
 
 Internal audit is the third line. It examines independently whether governance and controls are
 effective, and it reports to the highest level. For many audit teams, AI is new. This section shows
-how they can begin without becoming data scientists. Figure 21.3 shows three layers at which AI can be audited.
+how they can begin without becoming data scientists. Figure 21.3 shows the three layers an auditor examines, governance, model and application, and that the effect of the measures is checked again after three to six months.
 
 ![Figure 21.3 — Three layers at which AI can be audited](../../assets/diagrams/rendered/ch21-audit-layers.png){#fig-21-3 width="100%"}
 
@@ -431,7 +431,7 @@ Choose how internal audit builds its competence in AI.
 
 Chapter 10 described how an AI management system is built, and what a certificate says. This section
 deals with the procedure of certification: how an audit runs, how to prepare for it, and what to do
-with the result. Figure 21.4 shows the three-year cycle of certification.
+with the result. Figure 21.4 shows the three-year cycle, in which stage 2 tests effectiveness through conversations, and surveillance audits follow in years 1 and 2.
 
 ![Figure 21.4 — The three-year cycle of certification](../../assets/diagrams/rendered/ch21-certification.png){#fig-21-4 width="100%"}
 
@@ -556,7 +556,7 @@ covers observation after the start, the handling of incidents and the duties to 
 detection and response are described in {DIR:21.3} of the *Detection and Incident Response Handbook*.
 
 At system level, the *AI Systems Architecture Handbook* covers limiting an incident, finding those
-affected and passing on the lesson in {AIS:21.5}. Figure 21.5 shows the way from observation to report, correction and learning.
+affected and passing on the lesson in {AIS:21.5}. Figure 21.5 shows that a serious incident stops the use and preserves evidence first, and that the correction reaches past decisions and the people affected.
 
 ![Figure 21.5 — From observation to report, correction and learning](../../assets/diagrams/rendered/ch21-incidents.png){#fig-21-5 width="100%"}
 
@@ -721,7 +721,7 @@ examiner for three days. The rehearsal traced 200 records and included eleven co
 
 : Findings of the rehearsal and actions before the audit
 
-Figure 21.6 shows preparation, disclosure and result of the first audit.
+Figure 21.6 shows that the 31 records created in one evening were marked and disclosed first, and that the audit still ended with four minor findings and no major one.
 
 ![Figure 21.6 — Preparation, disclosure and result of the first audit](../../assets/diagrams/rendered/ch21-retailer-audit.png){#fig-21-6 width="100%"}
 

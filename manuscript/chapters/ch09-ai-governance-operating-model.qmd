@@ -36,7 +36,7 @@ and how it reaches the people who need it. It also explains why accountability c
 along with the work.
 
 For engineering teams, the *AI Software Engineering Handbook* covers the accountability of author,
-reviewer and owner for generated work in {AIE:4.3}. Figure 9.1 shows that mandate flows down, and accountability flows back.
+reviewer and owner for generated work in {AIE:4.3}. Figure 9.1 shows that mandate and limits flow down from the governing body, while accountability flows back up the same chain.
 
 ![Figure 9.1 — Mandate flows down, and accountability flows back](../../assets/diagrams/rendered/ch09-mandate.png){#fig-9-1 width="100%"}
 
@@ -158,7 +158,7 @@ Choose the executive who answers for AI governance.
 
 The design of an operating model begins with a list of decisions. Bodies and roles follow from it.
 The reverse order is more common, and it produces committees in search of a purpose. This section
-keeps to the first order. Figure 9.2 shows the way from the list of decisions to roles, and only then to bodies.
+keeps to the first order. Figure 9.2 shows that most decisions go to one role, and that a board is created only for the few decisions that need one enterprise answer.
 
 ![Figure 9.2 — From the list of decisions to roles, and only then to bodies](../../assets/diagrams/rendered/ch09-decisions.png){#fig-9-2 width="100%"}
 
@@ -286,7 +286,7 @@ Choose the form of the central body.
 
 People who build something believe in it. This is a condition for good work and a reason for having
 someone else examine it. This section applies the established three lines model to AI. It pays
-special attention to the difficulty of being both helpful and independent. Figure 9.3 shows three lines for AI, with separate reporting to the governing body.
+special attention to the difficulty of being both helpful and independent. Figure 9.3 shows that the second line supports and challenges the first, while internal audit reports independently to the governing body.
 
 ![Figure 9.3 — Three lines for AI, with separate reporting to the governing body](../../assets/diagrams/rendered/ch09-three-lines.png){#fig-9-3 width="100%"}
 
@@ -417,7 +417,7 @@ Choose how to organize independent challenge.
 
 Every large enterprise discusses the right degree of centralization, and AI has reopened the
 discussion. The answer differs by type of decision. This section offers criteria, describes the
-common models and explains how authority can move over time. Figure 9.4 shows that authority moves outward as domains prove that they can use it.
+common models and explains how authority can move over time. Figure 9.4 shows that authority moves from the centre to a domain only when its conditions are met, and that it can be withdrawn.
 
 ![Figure 9.4 — Authority moves outward as domains prove that they can use it](../../assets/diagrams/rendered/ch09-federation.png){#fig-9-4 width="100%"}
 
@@ -545,7 +545,7 @@ usually the worst. This section shows how to connect AI with what exists and wha
 added.
 
 At system level, the *AI Systems Architecture Handbook* covers the evidence file that a system team
-hands over in {AIS:22.5}. Figure 9.5 shows one route for a use through existing governance, with AI questions added.
+hands over in {AIS:22.5}. Figure 9.5 shows that a use passes through the existing processes with AI questions added, and that only three elements are new.
 
 ![Figure 9.5 — One route for a use through existing governance, with AI questions added](../../assets/diagrams/rendered/ch09-integration.png){#fig-9-5 width="100%"}
 
@@ -700,7 +700,7 @@ all documents and does not vote. The nine central decisions form the entire agen
 The first meeting decided on the tiers and the red lines, using texts that had been sent two weeks
 earlier. The second approved three models for the gateway. From the third meeting onwards, every
 session began with the open decisions and their age. Decisions between meetings were possible with
-five votes and a written reason. Figure 9.6 shows the retailer's AI governance board and its connections.
+five votes and a written reason. Figure 9.6 shows that the board takes only nine decisions, while domains take seventeen and the existing functions keep eight.
 
 ![Figure 9.6 — The retailer's AI governance board and its connections](../../assets/diagrams/rendered/ch09-retailer-board.png){#fig-9-6 width="100%"}
 

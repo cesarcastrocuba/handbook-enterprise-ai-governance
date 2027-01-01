@@ -33,7 +33,7 @@ its scope and nothing else, and it does not replace legal duties.
 
 [ISO/IEC 42001:2023]{source=iso-iec-42001} was the first international standard for an AI management system that can be
 certified. Its structure is familiar to everyone who knows [ISO/IEC 27001]{source=iso-iec-27001} or ISO 9001. This section
-explains what it requires, what is special about AI and what a certificate says. Figure 10.1 shows the management system as a cycle, with AI risk and impact at its centre.
+explains what it requires, what is special about AI and what a certificate says. Figure 10.1 shows the six stages of the standard as a loop, with the planning of risks and impacts on people as the stage that is specific to AI.
 
 ![Figure 10.1 — The management system as a cycle, with AI risk and impact at its centre](../../assets/diagrams/rendered/ch10-cycle.png){#fig-10-1 width="100%"}
 
@@ -170,7 +170,7 @@ Decide how far to go with ISO/IEC 42001.
 ## 10.2 Scope, Policy and Objectives {#sec-scope-policy-objectives}
 
 Three short documents determine whether the management system will be useful: the scope, the policy
-and the objectives. This section shows how to write them so that they guide decisions. Figure 10.2 shows the way from context to scope, policy and measurable objectives.
+and the objectives. This section shows how to write them so that they guide decisions. Figure 10.2 shows that the scope is drawn from the register of uses, and that every exclusion from it needs a reason.
 
 ![Figure 10.2 — From context to scope, policy and measurable objectives](../../assets/diagrams/rendered/ch10-scope.png){#fig-10-2 width="100%"}
 
@@ -297,7 +297,7 @@ list. This section explains how to choose from it, how to connect it with the li
 verify that controls work.
 
 At system level, the *AI Systems Architecture Handbook* covers the records kept and their protection
-against change in {AIS:22.3}. Figure 10.3 shows that controls follow from risks, are compared with Annex A and are proven by records.
+against change in {AIS:22.3}. Figure 10.3 shows that controls are selected from risks first and only then compared with Annex A, and that records prove each control at the decision points.
 
 ![Figure 10.3 — Controls follow from risks, are compared with Annex A and are proven by records](../../assets/diagrams/rendered/ch10-controls.png){#fig-10-3 width="100%"}
 
@@ -444,7 +444,7 @@ Choose the source of the control list.
 European law adds a second system to the discussion. Providers of high-risk AI systems need a
 quality management system according to Article 17 of the [AI Act]{source=eu-regulation-2024-1689}. This section explains who is
 affected, how it differs from [ISO/IEC 42001]{source=iso-iec-42001} and what the first harmonised standard contributes. It
-gives orientation and does not replace legal advice. Figure 10.4 shows two systems with different questions and a common base.
+gives orientation and does not replace legal advice. Figure 10.4 shows that the two systems share a base but answer different questions, and that the certificate and the presumption of conformity cover different things.
 
 ![Figure 10.4 — Two systems with different questions and a common base](../../assets/diagrams/rendered/ch10-two-systems.png){#fig-10-4 width="100%"}
 
@@ -577,7 +577,7 @@ Choose the approach if the enterprise is a provider of high-risk systems.
 
 Most enterprises that consider [ISO/IEC 42001]{source=iso-iec-42001} already operate one or more management systems. The
 common structure of ISO standards permits one system for several disciplines. This section shows what
-can be shared, what must remain separate and how to avoid an integration that only joins documents. Figure 10.5 shows one common core with specific parts for each discipline.
+can be shared, what must remain separate and how to avoid an integration that only joins documents. Figure 10.5 shows that security, privacy, AI and quality share one core, and that only the specific parts differ between the disciplines.
 
 ![Figure 10.5 — One common core with specific parts for each discipline](../../assets/diagrams/rendered/ch10-integrated.png){#fig-10-5 width="100%"}
 
@@ -735,7 +735,7 @@ affected people. Finally, both statements of applicability were connected to one
 
 The scope for AI contained the customer services of online trade and marketplace, with 14 uses, nine
 of them in the elevated tier. The two high-risk uses in human resources were not included in the
-first cycle. The team documented this and planned the extension for the second year. Figure 10.6 shows that the retailer extends one certified system to a second standard.
+first cycle. The team documented this and planned the extension for the second year. Figure 10.6 shows how one certified security system grew in three steps into one control list of 141, of which 64 serve both standards.
 
 ![Figure 10.6 — The retailer extends one certified system to a second standard](../../assets/diagrams/rendered/ch10-retailer-system.png){#fig-10-6 width="100%"}
 

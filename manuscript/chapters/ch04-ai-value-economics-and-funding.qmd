@@ -34,7 +34,7 @@ that a bad result can stop.
 
 Value from AI is a prediction about the behaviour of people and processes after a change. Like any
 prediction, it should be written so that it can turn out to be wrong. This section shows how to
-state it, which kinds of benefit exist and why time saved is the most treacherous of them. Figure 4.1 shows the way from an AI output to a benefit that somebody can bank.
+state it, which kinds of benefit exist and why time saved is the most treacherous of them. Figure 4.1 shows that a benefit appears only when somebody decides what to do with the time or quality gained; without that decision it disappears into the day.
 
 ![Figure 4.1 — From an AI output to a benefit that somebody can bank](../../assets/diagrams/rendered/ch04-value-chain.png){#fig-4-1 width="100%"}
 
@@ -166,7 +166,7 @@ It draws attention to two parts that proposals tend to omit: human work and main
 
 At system level, the *AI Systems Architecture Handbook* covers the cost of one task and its
 distribution in {AIS:18.2}. For engineering teams, the *AI Software Engineering Handbook* covers the
-complete cost of a software change made with agents in {AIE:21.4}. Figure 4.2 shows the visible and the hidden costs behind one successful outcome.
+complete cost of a software change made with agents in {AIE:21.4}. Figure 4.2 shows that the visible costs are the smaller part, and that failed attempts belong in the cost per successful outcome.
 
 ![Figure 4.2 — The visible and the hidden costs behind one successful outcome](../../assets/diagrams/rendered/ch04-cost-structure.png){#fig-4-2 width="100%"}
 
@@ -297,7 +297,7 @@ Choose the main unit for reporting the cost of AI uses.
 
 An ordinary business case presents one number and defends it. For AI, that number is fiction,
 because quality, adoption and price are all uncertain at the time of the decision. A better case
-shows a range, says which assumption matters most and plans how to learn cheaply. Figure 4.3 shows money released in stages, each one bought with evidence.
+shows a range, says which assumption matters most and plans how to learn cheaply. Figure 4.3 shows that each stage must prove its condition before the next release of money, and that a stop returns the rest.
 
 ![Figure 4.3 — Money released in stages, each one bought with evidence](../../assets/diagrams/rendered/ch04-stages.png){#fig-4-3 width="100%"}
 
@@ -417,7 +417,7 @@ Choose how much to know before funding a use.
 
 AI spending has an awkward shape. Experiments are small and often fail, products need continuous
 money, and shared foundations serve everybody and belong to nobody. One funding model cannot fit all
-three. This section assigns a suitable model to each and explains who should pay for what. Figure 4.4 shows four kinds of AI spending with four sources of money.
+three. This section assigns a suitable model to each and explains who should pay for what. Figure 4.4 shows that each kind of spending has its own source of money, so experiments do not compete with shared foundations.
 
 ![Figure 4.4 — Four kinds of AI spending with four sources of money](../../assets/diagrams/rendered/ch04-funding-models.png){#fig-4-4 width="100%"}
 
@@ -542,7 +542,7 @@ extends the task. Consumption depends on the behaviour of users and agents, pric
 the cheapest option may damage quality. This section applies the discipline at enterprise level.
 
 At system level, the *AI Systems Architecture Handbook* covers cost attribution, forecasts, limits
-and alerts in {AIS:18.4}. Figure 4.5 shows the FinOps cycle for AI, with quality as a condition.
+and alerts in {AIS:18.4}. Figure 4.5 shows that cost is seen, limited, optimized and planned per use, with quality as a condition at every step.
 
 ![Figure 4.5 — The FinOps cycle for AI, with quality as a condition](../../assets/diagrams/rendered/ch04-finops-cycle.png){#fig-4-5 width="100%"}
 
@@ -721,7 +721,7 @@ The build was estimated at 450,000 euros, released in three stages. An experimen
 had to resolve at least 20% of a set of real, anonymized questions correctly. It used policies that
 nobody had prepared, so it asked only whether the approach works. A pilot on delivery questions for
 190,000 asked whether it pays: 42% of real conversations, with stable complaints. The last 200,000
-paid for returns, further channels, security tests and integration with the contact centre. Figure 4.6 shows the assistant's break-even point and what each stage had to prove.
+paid for returns, further channels, security tests and integration with the contact centre. Figure 4.6 shows the money spent at each stage and the evidence that released it, up to the owner's staffing plan.
 
 ![Figure 4.6 — The assistant's break-even point and what each stage had to prove](../../assets/diagrams/rendered/ch04-retailer-funding.png){#fig-4-6 width="100%"}
 

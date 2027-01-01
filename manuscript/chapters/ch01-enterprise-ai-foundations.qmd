@@ -37,7 +37,7 @@ how.
 
 The word governance is often heard as control: committees, policies and approvals. That is a small
 part of the subject. This section defines enterprise AI governance as the way an organization
-directs AI. It shows what the discipline covers, what it leaves to others and what it produces. Figure 1.1 shows direction, enablement and assurance around every use of AI.
+directs AI. It shows what the discipline covers, what it leaves to others and what it produces. Figure 1.1 shows that every use sits inside the same three duties, and that the neighbouring functions meet it through agreed interfaces rather than a second set of rules.
 
 ![Figure 1.1 — Direction, enablement and assurance around every use of AI](../../assets/diagrams/rendered/ch01-governance-scope.png){#fig-1-1 width="100%"}
 
@@ -190,7 +190,7 @@ Choose where to start building enterprise AI governance.
 Most disputes about AI rules are disputes about words. A policy that governs "models" misses the
 workflow around them, and a policy that governs "generative AI" misses the scoring model that ranks
 job candidates. This section fixes the terms used in the book and aligns them with the definitions
-that standards and regulation use. Figure 1.2 shows that a model becomes a system, and a system serves an intended use.
+that standards and regulation use. Figure 1.2 shows why governance attaches to the use: the same model can sit in many systems, and only the use names an owner and the people affected.
 
 ![Figure 1.2 — A model becomes a system, and a system serves an intended use](../../assets/diagrams/rendered/ch01-vocabulary.png){#fig-1-2 width="100%"}
 
@@ -336,7 +336,7 @@ Choose the unit that the enterprise registers and governs.
 AI is not one more application category. Economists describe a small group of technologies, such as
 electricity and computing, as general-purpose: they spread everywhere, keep improving and pay off
 only when other things change around them. Seeing AI this way explains several facts that otherwise
-look like management failures, and it changes what governance should plan for. Figure 1.3 shows the way from cheap access to value: the complements that decide the result.
+look like management failures, and it changes what governance should plan for. Figure 1.3 shows that access to models is the cheap, shared part, and that lasting value depends on the four complements the enterprise has to build itself.
 
 ![Figure 1.3 — From cheap access to value: the complements that decide the result](../../assets/diagrams/rendered/ch01-complements.png){#fig-1-3 width="100%"}
 
@@ -470,7 +470,7 @@ Choose how broadly to introduce AI in the first two years.
 Questions about AI arise at three levels, and each level has its own decisions, artefacts and
 people. The architecture trilogy uses the same three levels for architecture in general. This
 section applies them to AI and shows why the hand-offs between levels deserve as much attention as
-the levels themselves. Figure 1.4 shows decisions at enterprise, system and software level, with the evidence that returns.
+the levels themselves. Figure 1.4 shows that decisions flow down as tiers, controls, thresholds and limits, while test results and evidence flow back up.
 
 ![Figure 1.4 — Decisions at enterprise, system and software level, with the evidence that returns](../../assets/diagrams/rendered/ch01-three-levels.png){#fig-1-4 width="60%"}
 
@@ -598,7 +598,7 @@ decision points.
 
 At system level, the *AI Systems Architecture Handbook* covers the stages from exploration to change
 in {AIS:1.4}. For engineering teams, the *AI Software Engineering Handbook* covers the lifecycle of
-AI software from intent to observation in {AIE:1.4}. Figure 1.5 shows the enterprise AI lifecycle with its four decision points.
+AI software from intent to observation in {AIE:1.4}. Figure 1.5 shows that funding, release, re-evaluation and retirement are separate decisions, and that a refused or retired use still returns lessons.
 
 ![Figure 1.5 — The enterprise AI lifecycle with its four decision points](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-5 width="100%"}
 
@@ -751,7 +751,7 @@ catalogue, contracts, cloud accounts, network records and a short survey without
 47 AI uses, 19 of them embedded in purchased products and 9 of them employee tools used without
 approval. The other 19 were built or commissioned by the retailer. No use was prohibited, 2 were
 high-risk with the retailer as deployer, 21 were elevated and 24 minimal. The two requests for an
-order assistant became one use with one owner in customer operations. Figure 1.6 shows how the retailer's scope turned a list of 12 into a governed inventory of 47.
+order assistant became one use with one owner in customer operations. Figure 1.6 shows how searching by route, not asking IT, took the list from 12 systems to 47 uses, most of them in the two lower tiers.
 
 ![Figure 1.6 — How the retailer's scope turned a list of 12 into a governed inventory of 47](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 

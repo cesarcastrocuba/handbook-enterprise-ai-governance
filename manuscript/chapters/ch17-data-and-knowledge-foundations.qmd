@@ -41,7 +41,7 @@ protection. AI adds new kinds of use and asks old questions in a new way. This s
 remains and what must be added. The organization of data governance as such is described in
 {EA:10.5} of the *Enterprise Architecture Handbook*.
 
-Figure 17.1 shows existing data governance and the additions for AI.
+Figure 17.1 shows that AI needs only four additions to the data governance most enterprises already have, starting with owners for documents.
 
 ![Figure 17.1 — Existing data governance and the additions for AI](../../assets/diagrams/rendered/ch17-governance.png){#fig-17-1 width="100%"}
 
@@ -169,7 +169,7 @@ introduced in {EA:10.3} of the *Enterprise Architecture Handbook*. This section 
 product, and what they give back.
 
 At system level, the *AI Systems Architecture Handbook* covers checks, lineage and versions of data
-in the pipelines in {AIS:5.4}. Figure 17.2 shows that a data product serves reports, models and answers with one contract.
+in the pipelines in {AIS:5.4}. Figure 17.2 shows one data product under one contract serving reports, forecasts and answers, with errors and gaps reported back to the source owners.
 
 ![Figure 17.2 — A data product serves reports, models and answers with one contract](../../assets/diagrams/rendered/ch17-products.png){#fig-17-2 width="100%"}
 
@@ -299,7 +299,7 @@ manuals, contracts and minutes become a source for answers. This section shows h
 documents becomes reliable knowledge.
 
 At system level, the *AI Systems Architecture Handbook* covers permissions, freshness and citations
-in retrieval in {AIS:6.5}. Figure 17.3 shows the way from scattered documents to maintained knowledge.
+in retrieval in {AIS:6.5}. Figure 17.3 shows the steps from scattered documents to one source that serves all uses and is reviewed and pruned.
 
 ![Figure 17.3 — From scattered documents to maintained knowledge](../../assets/diagrams/rendered/ch17-knowledge.png){#fig-17-3 width="100%"}
 
@@ -418,7 +418,7 @@ Choose the organization of enterprise knowledge.
 
 Technical access is not permission. Data and texts have authors, subjects and contracts, and each
 may set limits. This section gives an orientation for architects. It does not replace legal advice,
-and the legal situation is still developing in several points. Figure 17.4 shows four questions of rights to answer before a source is used.
+and the legal situation is still developing in several points. Figure 17.4 shows the four questions of rights, on persons, copyright, contract and result, that together decide which acts are permitted.
 
 ![Figure 17.4 — Four questions of rights before a source is used](../../assets/diagrams/rendered/ch17-rights.png){#fig-17-4 width="100%"}
 
@@ -545,7 +545,7 @@ Decide on the use of personal data for adapting models.
 
 Good data for a report can be bad data for a model. Quality depends on the use. This section
 explains how to determine and document fitness, and how to deal with gaps that affect certain groups
-of people. Figure 17.5 shows that quality is judged against the use and documented with the data.
+of people. Figure 17.5 shows that data quality is judged against what the use decides, and that known gaps are written down rather than hidden.
 
 ![Figure 17.5 — Quality is judged against the use and documented with the data](../../assets/diagrams/rendered/ch17-quality.png){#fig-17-5 width="100%"}
 
@@ -695,7 +695,7 @@ system and proposed corrections, which a person confirmed. Every source received
 
 Attributes for the 6,200 articles were 96% complete, compared with 61% before. The share of usable
 texts for electronics rose from 34% to 72%, which exceeded the break-even value of 55% from Chapter
-4. Figure 17.6 shows one maintained source of product knowledge for three uses.
+4. Figure 17.6 shows 48,000 articles and three other sources reduced to 6,200 maintained articles with five owners, which serve three uses.
 
 ![Figure 17.6 — One maintained source of product knowledge for three uses](../../assets/diagrams/rendered/ch17-retailer-product.png){#fig-17-6 width="100%"}
 

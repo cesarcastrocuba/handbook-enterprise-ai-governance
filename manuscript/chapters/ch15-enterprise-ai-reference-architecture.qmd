@@ -39,7 +39,7 @@ most enterprises.
 At system level, the *AI Systems Architecture Handbook* covers the six views of an AI system in
 {AIS:1.5}.
 
-Figure 15.1 shows five layers with one cross-cutting column.
+Figure 15.1 shows that each layer only calls or retrieves from the one below, while identity, evaluation, records and the register cut across all five.
 
 ![Figure 15.1 — Five layers with one cross-cutting column](../../assets/diagrams/rendered/ch15-layers.png){#fig-15-1 width="100%"}
 
@@ -184,7 +184,7 @@ Choose the starting point for the reference architecture.
 ## 15.2 Shared and Local Responsibilities {#sec-shared-local-responsibilities}
 
 The most valuable line in a reference architecture is the one between shared and local. It decides
-who builds, who operates and who is called at night. This section describes criteria for drawing it. Figure 15.2 shows that shared blocks carry common controls, and local blocks carry the purpose.
+who builds, who operates and who is called at night. This section describes criteria for drawing it. Figure 15.2 shows what the use team keeps, its purpose, tests and reaction to alarms, and what it takes from the shared platform through extension points.
 
 ![Figure 15.2 — Shared blocks carry common controls, and local blocks carry the purpose](../../assets/diagrams/rendered/ch15-shared-local.png){#fig-15-2 width="100%"}
 
@@ -310,7 +310,7 @@ stock, policies and customers that live in other systems. This section describes
 with the existing landscape without damaging it.
 
 At system level, the *AI Systems Architecture Handbook* covers the way an AI system reaches systems
-of record in {AIS:8.4}. Figure 15.3 shows that AI uses reach core systems through governed interfaces.
+of record in {AIS:8.4}. Figure 15.3 shows that an AI use reads through data products and acts only through services that carry the business rules, with a protective layer in front of older systems.
 
 ![Figure 15.3 — AI uses reach core systems through governed interfaces](../../assets/diagrams/rendered/ch15-integration.png){#fig-15-3 width="100%"}
 
@@ -437,7 +437,7 @@ AI is connected with it. This section describes these anchors, and the *Security
 Handbook* explains the controls in {SEC:20}.
 
 At system level, the *AI Systems Architecture Handbook* covers delegated rights, short-lived secrets
-and traceability of who is acting in {AIS:16.3}. Figure 15.4 shows security anchors along the path of one request.
+and traceability of who is acting in {AIS:16.3}. Figure 15.4 shows that the request carries the person's rights all the way to the sources and tools, and that every step ends in one record.
 
 ![Figure 15.4 — Security anchors along the path of one request](../../assets/diagrams/rendered/ch15-anchors.png){#fig-15-4 width="100%"}
 
@@ -555,7 +555,7 @@ Choose with which rights an AI use accesses data.
 
 A reference architecture has an effect only when teams use it voluntarily, at least most of the
 time. This section describes how to deliver it, how to deal with deviations and how to renew it. It
-complements Chapter 20, which treats architecture governance. Figure 15.5 shows that the reference architecture improves through use and deviations.
+complements Chapter 20, which treats architecture governance. Figure 15.5 shows that deviations and incidents flow back to the reference, and that three similar deviations are the signal to change it.
 
 ![Figure 15.5 — The reference architecture improves through use and deviations](../../assets/diagrams/rendered/ch15-lifecycle.png){#fig-15-5 width="100%"}
 
@@ -700,7 +700,7 @@ platform. A block for tool registration was marked "observe" until the first age
 consequences (Section 16.1.2).
 
 Four patterns accompany the architecture, each with one use as the living example. The template for
-the grounded assistant contains everything from the register entry to the first evaluation. Figure 15.6 shows the retailer's reference architecture: six new blocks on four existing platforms.
+the grounded assistant contains everything from the register entry to the first evaluation. Figure 15.6 shows that twelve uses needed only six new blocks, because the four existing platforms already supplied identity, data, integration and the stores.
 
 ![Figure 15.6 — The retailer's reference architecture: six new blocks on four existing platforms](../../assets/diagrams/rendered/ch15-retailer-reference.png){#fig-15-6 width="100%"}
 

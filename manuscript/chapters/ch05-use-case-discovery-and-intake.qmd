@@ -33,7 +33,7 @@ on real cases, with the stop criterion written first.
 
 The origin of a proposal says a lot about its chances. Ideas that start from a process with a known
 problem already have an owner, a baseline and a reason. Ideas that start from a technology must find
-all three afterwards. This section describes five sources and how to use each one well. Figure 5.1 shows five sources of ideas that lead to one list.
+all three afterwards. This section describes five sources and how to use each one well. Figure 5.1 shows that ideas come from five different places, and that each is first translated into a task and a problem before it joins the single list.
 
 ![Figure 5.1 — Five sources of ideas that lead to one list](../../assets/diagrams/rendered/ch05-sources.png){#fig-5-1 width="100%"}
 
@@ -158,7 +158,7 @@ language of the business. If it needs technical words to explain the benefit, th
 clear.
 
 At system level, the *AI Systems Architecture Handbook* covers the goal statement and the chain of
-measures in {AIS:2.1}. Figure 5.2 shows the parts of a use: from input to outcome, with judgement between output and action.
+measures in {AIS:2.1}. Figure 5.2 shows that judgement sits between the model's output and the action, and that the measured outcome feeds back into the data and instructions.
 
 ![Figure 5.2 — The parts of a use: from input to outcome, with judgement between output and action](../../assets/diagrams/rendered/ch05-anatomy.png){#fig-5-2 width="100%"}
 
@@ -295,7 +295,7 @@ Choose how much description to require at intake.
 
 Intake is the point where ideas meet the enterprise's rules. Done badly, it is the place where they
 wait. This section describes a small process with one entrance, a few questions that can end the
-discussion early and a limited set of possible answers. Each answer comes with a reason and a date. Figure 5.3 shows triage: a few closing questions, then one of five answers.
+discussion early and a limited set of possible answers. Each answer comes with a reason and a date. Figure 5.3 shows that triage never ends in a vague yes: every proposal leaves with one of five answers and a provisional tier.
 
 ![Figure 5.3 — Triage: a few closing questions, then one of five answers](../../assets/diagrams/rendered/ch05-triage.png){#fig-5-3 width="100%"}
 
@@ -428,7 +428,7 @@ some tolerate no error and some cannot be solved by any prediction. This section
 arguments, so that a refusal rests on reasons and not on taste.
 
 At system level, the *AI Systems Architecture Handbook* covers the staircase toward the simplest
-sufficient pattern in {AIS:3.5}. Figure 5.4 shows four questions that lead away from a model.
+sufficient pattern in {AIS:3.5}. Figure 5.4 shows that three of the four questions can end the journey before a model is chosen, and only a tested task becomes a candidate for AI.
 
 ![Figure 5.4 — Four questions that lead away from a model](../../assets/diagrams/rendered/ch05-not-ai.png){#fig-5-4 width="100%"}
 
@@ -564,7 +564,7 @@ describes the few elements that make a test worth its money, including a respect
 At system level, the *AI Systems Architecture Handbook* covers exploration before commitment in
 {AIS:1.4.2}.
 
-Figure 5.5 shows an experiment that is designed to end.
+Figure 5.5 shows that the end of an experiment is fixed before it starts, and that even a stopped experiment publishes its result and removes its access.
 
 ![Figure 5.5 — An experiment that is designed to end](../../assets/diagrams/rendered/ch05-experiment.png){#fig-5-5 width="100%"}
 
@@ -722,7 +722,7 @@ three were merged into others, and one was refused because it set prices for ind
 Four more were deferred: two waited for data with a known owner, one for the shared platform, and
 one was returned as incomplete. This last one had no role and no date, against the group's own rule.
 The remaining 18 went to a test or, in the case of three simple uses on approved tools, to a short
-check with real users. Figure 5.6 shows thirty-one proposals, their answers and what followed.
+check with real users. Figure 5.6 shows how the thirty-one proposals narrowed at each step, and that most of the stopped tests were stopped by their own criterion.
 
 ![Figure 5.6 — Thirty-one proposals, their answers and what followed](../../assets/diagrams/rendered/ch05-retailer-triage.png){#fig-5-6 width="100%"}
 

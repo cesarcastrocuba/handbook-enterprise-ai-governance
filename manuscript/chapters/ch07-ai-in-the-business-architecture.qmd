@@ -33,7 +33,7 @@ able to work when the AI is wrong or absent.
 
 The business architecture describes what an enterprise does and how value reaches the customer. AI
 uses need a place in that description. Otherwise they form a second, invisible organization of
-tools. This section places them and then follows the flow around them. Figure 7.1 shows that a faster step moves the queue unless the flow is redesigned.
+tools. This section places them and then follows the flow around them. Figure 7.1 shows the upper flow, where the faster step only moves the queue, against the lower flow, where the redesigned process gives the result in one pass.
 
 ![Figure 7.1 — A faster step moves the queue unless the flow is redesigned](../../assets/diagrams/rendered/ch07-flow.png){#fig-7-1 width="100%"}
 
@@ -161,7 +161,7 @@ This section offers a way to assign decision rights consciously, and to make the
 than a formality.
 
 At system level, the *AI Systems Architecture Handbook* covers autonomy levels per action and limits
-outside the model in {AIS:10.4}. Figure 7.2 shows five levels of machine authority, chosen by consequence and reversibility.
+outside the model in {AIS:10.4}. Figure 7.2 shows that authority is raised one level at a time with evidence, but lowered at once when something changes.
 
 ![Figure 7.2 — Five levels of machine authority, chosen by consequence and reversibility](../../assets/diagrams/rendered/ch07-decision-levels.png){#fig-7-2 width="100%"}
 
@@ -291,7 +291,7 @@ An agent that can plan and use tools behaves less like a program and more like a
 unusual gaps. It works quickly, never complains and does not know what it does not know. Processes
 were not designed for such a participant. This section describes what to change in the work. The
 technical architecture of agents belongs to Chapter 19 and to the *AI Systems Architecture
-Handbook*. Figure 7.3 shows work shared between an agent, a specialist and a supervisor.
+Handbook*. Figure 7.3 shows that the limits are enforced outside the model, so a request above the limit goes to the specialist whatever the agent decides.
 
 ![Figure 7.3 — Work shared between an agent, a specialist and a supervisor](../../assets/diagrams/rendered/ch07-agent-work.png){#fig-7-3 width="100%"}
 
@@ -413,7 +413,7 @@ Choose how agents enter a process.
 
 An enterprise decides to use AI, and its customers and partners live with the result. They did not
 take part in the business case. This section describes what they may expect, what the enterprise
-owes them and how the relationship changes when they use AI as well. Figure 7.4 shows what the enterprise owes to customers and partners when AI takes part.
+owes them and how the relationship changes when they use AI as well. Figure 7.4 shows the four duties owed to customers and the three owed to partners, all answered by the enterprise rather than by its supplier.
 
 ![Figure 7.4 — What the enterprise owes to customers and partners when AI takes part](../../assets/diagrams/rendered/ch07-customer-partner.png){#fig-7-4 width="100%"}
 
@@ -556,7 +556,7 @@ autumn. This section applies the usual thinking about continuity ({EA:15.6} of t
 unusual properties. It can fail completely, but it can also continue to work and be wrong.
 
 At system level, the *AI Systems Architecture Handbook* covers provider failure, the second model
-and work without a model in {AIS:19.2}. Figure 7.5 shows four ways to fail and the fallback for each.
+and work without a model in {AIS:19.2}. Figure 7.5 shows that the most dangerous failure is the one that seems to work, and that its fallback is to pause the function rather than wait.
 
 ![Figure 7.5 — Four ways to fail and the fallback for each](../../assets/diagrams/rendered/ch07-continuity.png){#fig-7-5 width="100%"}
 
@@ -714,7 +714,7 @@ Three approval steps for refunds became one limit and one weekly sample. Six que
 for complex orders and one for sensitive cases. The six-minute target was abolished. It was replaced
 by the share of customers who did not need a second contact. Four experienced agents became
 supervisors of the assistant, with half of their time reserved for this work. The agents' copilot
-received the same knowledge base, so that customers heard the same answer in every channel. Figure 7.6 shows the redesigned order service with its limits and hand-over.
+received the same knowledge base, so that customers heard the same answer in every channel. Figure 7.6 shows where the assistant's authority ends, at refunds of 20 euros, and that the hand-over to an agent carries the facts with it.
 
 ![Figure 7.6 — The redesigned order service with its limits and hand-over](../../assets/diagrams/rendered/ch07-retailer-service.png){#fig-7-6 width="100%"}
 

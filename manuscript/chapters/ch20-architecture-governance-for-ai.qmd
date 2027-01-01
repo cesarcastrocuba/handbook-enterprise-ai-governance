@@ -34,7 +34,7 @@ achieve together, since the effect lies in the decision and not in the component
 
 Standards are decisions made once so that others do not have to make them again. AI needs them as
 much as other fields do, but with a shorter shelf life. This section shows which standards help and
-how they stay current. How principles become standards in general is described in {EA:6.1} of the *Enterprise Architecture Handbook*. Figure 20.1 shows that principles last for years, standards for months.
+how they stay current. How principles become standards in general is described in {EA:6.1} of the *Enterprise Architecture Handbook*. Figure 20.1 shows the layers by how long they last, from principles reviewed every two to three years down to product recommendations, and that exceptions and incidents feed the review.
 
 ![Figure 20.1 — Principles last for years, standards for months](../../assets/diagrams/rendered/ch20-standards.png){#fig-20-1 width="100%"}
 
@@ -177,7 +177,7 @@ do without them. {EA:18.2} of the *Enterprise Architecture Handbook* treats comp
 
 At system level, the *AI Systems Architecture Handbook* covers decision records with evidence in
 {AIS:1.5.2}. For engineering teams, the *AI Software Engineering Handbook* covers architecture
-reviews prepared and checked with AI in {AIE:16.4}. Figure 20.2 shows three depths of review, chosen by novelty and tier.
+reviews prepared and checked with AI in {AIE:16.4}. Figure 20.2 shows that the depth of review grows with tier and novelty, from automatic checks to a small group, and that each review ends in at most five findings.
 
 ![Figure 20.2 — Three depths of review, chosen by novelty and tier](../../assets/diagrams/rendered/ch20-reviews.png){#fig-20-2 width="100%"}
 
@@ -316,7 +316,7 @@ limits that apply on and beside the path. Together they replace a large part of 
 general concept is described in {EA:6.4} of the *Enterprise Architecture Handbook*, and this section applies it to AI.
 
 For engineering teams, the *AI Software Engineering Handbook* covers architecture checks in the
-pipeline in {AIE:17.4}. Figure 20.3 shows that the golden path contains the checks that others must prove.
+pipeline in {AIE:17.4}. Figure 20.3 shows that a team on the golden path gets its checks and evidence built in, while a team with its own solution must prove the same things in a review.
 
 ![Figure 20.3 — The golden path contains the checks that others must prove](../../assets/diagrams/rendered/ch20-golden-path.png){#fig-20-3 width="100%"}
 
@@ -437,7 +437,7 @@ exceptions says more about its governance than the rules do. {EA:6.5} of the *En
 general.
 
 At system level, the *AI Systems Architecture Handbook* covers where technical debt accumulates in
-an AI system in {AIS:23.2}. Figure 20.4 shows that an exception is a loan with a date and an owner.
+an AI system in {AIS:23.2}. Figure 20.4 shows that every exception has an owner and an end date, can be extended only once, and that more than three of the same kind change the standard.
 
 ![Figure 20.4 — An exception is a loan with a date and an owner](../../assets/diagrams/rendered/ch20-exceptions.png){#fig-20-4 width="100%"}
 
@@ -558,7 +558,7 @@ possibilities for the architecture practice. This section deals with rules, qual
 the profession.
 
 For engineering teams, the *AI Software Engineering Handbook* covers the architecture decisions that
-stay human in {AIE:16.5}. Figure 20.5 shows that AI prepares, while architects decide and remain responsible.
+stay human in {AIE:16.5}. Figure 20.5 shows that AI collects, compares and drafts, while the architect checks, weighs and decides, and that questions without a good answer go back into the standards.
 
 ![Figure 20.5 — AI prepares, architects decide and remain responsible](../../assets/diagrams/rendered/ch20-practice.png){#fig-20-5 width="100%"}
 
@@ -707,7 +707,7 @@ immediately. One in ten is examined by a person afterwards.
 
 : Steps of the fast path
 
-Figure 20.6 shows the fast path, and the question that was missing at its beginning.
+Figure 20.6 shows the fast path with the question that was added at its start, which decision the use feeds, after three uses were found to serve one decision.
 
 ![Figure 20.6 — The fast path, and the question that was missing at its beginning](../../assets/diagrams/rendered/ch20-retailer-fast-path.png){#fig-20-6 width="100%"}
 

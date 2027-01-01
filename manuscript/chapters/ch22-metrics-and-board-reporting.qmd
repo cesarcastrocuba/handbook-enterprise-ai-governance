@@ -35,7 +35,7 @@ It is easy to collect a hundred numbers about AI. It is difficult to choose ten.
 provides an order and criteria. The measurement of architecture in general is described in
 {EA:21.2} of the *Enterprise Architecture Handbook*.
 
-Figure 22.1 shows the way from the decision to the measure, and not the other way round.
+Figure 22.1 shows that a measure is chosen only after the decision and the question it serves, and that it ends in an action.
 
 ![Figure 22.1 — From the decision to the measure, and not the other way round](../../assets/diagrams/rendered/ch22-decision.png){#fig-22-1 width="100%"}
 
@@ -165,7 +165,7 @@ indicators with which value and use are followed across the portfolio, from the 
 end.
 
 For engineering teams, the *AI Software Engineering Handbook* covers delivery and quality metrics
-for teams that use agents in {AIE:21.2}. Figure 22.2 shows the way from use to effect, with a measure at each step.
+for teams that use agents in {AIE:21.2}. Figure 22.2 shows the five steps from available to confirmed result, with the store assistant's bottleneck in regular use, at 23% in month one.
 
 ![Figure 22.2 — From use to effect, with a measure at each step](../../assets/diagrams/rendered/ch22-value.png){#fig-22-2 width="100%"}
 
@@ -426,7 +426,7 @@ Decide how AI risk is reported.
 
 A report is successful if it leads to a better decision. This section describes content, form and
 rhythm. It takes into account that the members of a board have little time and different background
-knowledge. {SEC:22.5} of the *Security Architecture Handbook* treats the corresponding questions for security. Figure 22.4 shows one source with three levels of detail.
+knowledge. {SEC:22.5} of the *Security Architecture Handbook* treats the corresponding questions for security. Figure 22.4 shows that teams, the AI board, the executive board and the board read the same source at different levels of detail and frequency.
 
 ![Figure 22.4 — One source, three levels of detail](../../assets/diagrams/rendered/ch22-reporting.png){#fig-22-4 width="100%"}
 
@@ -554,7 +554,7 @@ patterns and countermeasures. {EA:21.5} of the *Enterprise Architecture Handbook
 play with them.
 
 For engineering teams, the *AI Software Engineering Handbook* covers Goodhart's law and the misuse
-of metrics in engineering in {AIE:21.5}. Figure 22.5 shows that every main measure has a counterpart.
+of metrics in engineering in {AIE:21.5}. Figure 22.5 shows each main measure paired with the measure that would reveal its cost, and that the report shows both together.
 
 ![Figure 22.5 — Every main measure has a counterpart](../../assets/diagrams/rendered/ch22-pairs.png){#fig-22-5 width="100%"}
 
@@ -710,7 +710,7 @@ perspectives. An extract from the fourth quarter shows the form.
 
 : An extract of the quarterly AI report
 
-Figure 22.6 shows the path of the report, and the signal that was missing in it.
+Figure 22.6 shows how the 45% target led to a version that hid the button, so the main measure rose to 46% while repeated contact rose from 9% to 20%.
 
 ![Figure 22.6 — The path of the report, and the signal that was missing in it](../../assets/diagrams/rendered/ch22-retailer-report.png){#fig-22-6 width="100%"}
 

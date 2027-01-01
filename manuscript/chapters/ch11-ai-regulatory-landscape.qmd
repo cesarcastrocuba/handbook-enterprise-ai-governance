@@ -38,7 +38,7 @@ Regulation (EU) 2024/1689, the [AI Act]{source=eu-regulation-2024-1689}, regulat
 structure and the dates that now apply.
 
 At system level, the *AI Systems Architecture Handbook* covers turning the articles for high-risk
-systems into design in {AIS:22.4}. Figure 11.1 shows application dates of the AI Act after the 2026 amendments.
+systems into design in {AIS:22.4}. Figure 11.1 shows the six application dates in order, with the high-risk systems of Annex III now due in December 2027.
 
 ![Figure 11.1 — Application dates of the AI Act after the 2026 amendments](../../assets/diagrams/rendered/ch11-timeline.png){#fig-11-1 width="100%"}
 
@@ -206,7 +206,7 @@ Decide how to use the additional time for high-risk duties.
 
 The duties of an enterprise depend on its role for each system. The same company can have four roles
 at once. This section explains the roles, the events that change them and the information that must
-flow between them. Figure 11.2 shows roles in the value chain, and the three changes that turn a deployer into a provider.
+flow between them. Figure 11.2 shows the duties of each role in the value chain, and the three changes that turn a deployer into a provider with a provider's duties.
 
 ![Figure 11.2 — Roles in the value chain, and the three changes that turn a deployer into a provider](../../assets/diagrams/rendered/ch11-roles.png){#fig-11-2 width="100%"}
 
@@ -341,7 +341,7 @@ section concentrates on questions that AI raises. Privacy architecture as such i
 {SEC:16} of the *Security Architecture Handbook*.
 
 At system level, the *AI Systems Architecture Handbook* covers purpose, retention periods and the
-deletion of derived data in {AIS:16.5}. Figure 11.3 shows that personal data can enter an AI use at five points.
+deletion of derived data in {AIS:16.5}. Figure 11.3 shows that personal data can enter before, during and after use, so data protection applies at five points, not only to training.
 
 ![Figure 11.3 — Personal data can enter an AI use at five points](../../assets/diagrams/rendered/ch11-data-points.png){#fig-11-3 width="100%"}
 
@@ -468,7 +468,7 @@ A system can satisfy the [AI Act]{source=eu-regulation-2024-1689} and still caus
 section covers rules that are often discovered late, because they do not contain the word "AI".
 
 For engineering teams, the *AI Software Engineering Handbook* covers licences of generated output,
-protection of own knowledge and copyright in {AIE:4.4}. Figure 11.4 shows one wrong answer, seen by four areas of law.
+protection of own knowledge and copyright in {AIE:4.4}. Figure 11.4 shows that one wrong answer raises four legal questions at once, and that the same evidence answers all four.
 
 ![Figure 11.4 — One wrong answer, seen by four areas of law](../../assets/diagrams/rendered/ch11-one-answer.png){#fig-11-4 width="100%"}
 
@@ -597,7 +597,7 @@ Choose how to limit liability for statements to customers.
 
 Enterprises sell, hire and buy across borders. AI rules differ in form and in strictness, and they
 influence each other. This section gives an overview as of December 2026 and recommends a common
-core with local additions. Figure 11.5 shows a common core for all countries, with local additions.
+core with local additions. Figure 11.5 shows the different focus of each region, from the roles and duties of the European Union to the existing regulators of the United Kingdom.
 
 ![Figure 11.5 — A common core for all countries, with local additions](../../assets/diagrams/rendered/ch11-common-core.png){#fig-11-5 width="100%"}
 
@@ -766,7 +766,7 @@ The extract shows the result for four uses.
 : Applicability matrix: result for four uses
 
 The rules contained 38 duties from eleven laws. They led to only 21 different controls, because many
-duties require the same thing. Fourteen controls already existed. Figure 11.6 shows the way from four facts in the register to duties, dates and controls.
+duties require the same thing. Fourteen controls already existed. Figure 11.6 shows that owners keep four facts and legal keeps the rules, so duties, dates and controls follow from the register without a new analysis for each use.
 
 ![Figure 11.6 — From four facts in the register to duties, dates and controls](../../assets/diagrams/rendered/ch11-retailer-matrix.png){#fig-11-6 width="100%"}
 

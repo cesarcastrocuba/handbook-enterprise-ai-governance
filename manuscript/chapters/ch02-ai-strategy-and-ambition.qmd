@@ -33,7 +33,7 @@ finished.
 
 AI strategy has no independent goals. Its goals come from the business strategy, and its
 contribution is a set of choices about means. This section shows what a usable AI strategy contains,
-how to derive it and how to notice a broken chain. Figure 2.1 shows the way from a business goal to a funded use, and back through measures.
+how to derive it and how to notice a broken chain. Figure 2.1 shows that a use is funded only after the limit and the best remedy are named, and that its measured result flows back to confirm or correct the strategy.
 
 ![Figure 2.1 — From a business goal to a funded use, and back through measures](../../assets/diagrams/rendered/ch02-strategy-chain.png){#fig-2-1 width="100%"}
 
@@ -160,7 +160,7 @@ Choose what form the AI strategy should take.
 
 Two enterprises with the same goals can choose very different levels of AI ambition, and both can be
 right. Ambition is a choice about how much of the business should change and how soon. It must agree
-with a second choice that is often left unspoken: how much risk leaders will accept on the way. Figure 2.2 shows three horizons, with the evidence needed to move between them.
+with a second choice that is often left unspoken: how much risk leaders will accept on the way. Figure 2.2 shows that moving from one horizon to the next needs evidence, and that risk appetite sets the pace of the whole path.
 
 ![Figure 2.2 — Three horizons, with the evidence needed to move between them](../../assets/diagrams/rendered/ch02-horizons.png){#fig-2-2 width="100%"}
 
@@ -296,7 +296,7 @@ Choose how to set the level of ambition.
 General-purpose models are available to everyone, including competitors. Using one well is
 worthwhile, but it is rarely an advantage for long. This section looks at what remains scarce when
 the model is not: proprietary data, redesigned decisions, distribution, trust and the ability to
-learn faster than others. Figure 2.3 shows sources of advantage around a model that everyone can buy.
+learn faster than others. Figure 2.3 shows that the advantage lies in what competitors cannot buy, because the model itself is available to everyone.
 
 ![Figure 2.3 — Sources of advantage around a model that everyone can buy](../../assets/diagrams/rendered/ch02-advantage.png){#fig-2-3 width="100%"}
 
@@ -429,7 +429,7 @@ designed. This section sets the sourcing posture at strategic level. Chapter 18 
 models and suppliers in detail.
 
 At system level, the *AI Systems Architecture Handbook* covers the choice between hosted,
-self-hosted and edge models in {AIS:4.4}. Figure 2.4 shows one sourcing decision per layer.
+self-hosted and edge models in {AIS:4.4}. Figure 2.4 shows that the lower layers are usually bought and the upper ones usually owned, with applications decided use by use.
 
 ![Figure 2.4 — One sourcing decision per layer](../../assets/diagrams/rendered/ch02-sourcing.png){#fig-2-4 width="100%"}
 
@@ -561,7 +561,7 @@ they rule something out. This section turns principles into guardrails that are 
 full sense: they shape which uses the enterprise will pursue.
 
 For engineering teams, the *AI Software Engineering Handbook* covers principles that guide AI use in
-engineering in {AIE:4.1}. Figure 2.5 shows the way from a value to a principle, a guardrail and a check.
+engineering in {AIE:4.1}. Figure 2.5 shows how a value becomes something that can be checked, and that the checks feed back into the principle.
 
 ![Figure 2.5 — From a value to a principle, a guardrail and a check](../../assets/diagrams/rendered/ch02-guardrails.png){#fig-2-5 width="100%"}
 
@@ -732,7 +732,7 @@ four red lines were short.
 
 : The four red lines and their sources
 
-Figure 2.6 shows the retailer's strategic choices and what each one ruled out.
+Figure 2.6 shows that the one-page strategy is defined as much by what it ruled out as by the three uses it funded.
 
 ![Figure 2.6 — The retailer's strategic choices and what each one ruled out](../../assets/diagrams/rendered/ch02-retailer-strategy.png){#fig-2-6 width="100%"}
 
