@@ -58,6 +58,8 @@ organization decides how, in proportion to its size and its risks.
 | 9 | Performance evaluation | Does it work, according to measures and audits? |
 | 10 | Improvement | What do we correct, and does the correction last? |
 
+: Clauses of ISO/IEC 42001 and the question each asks about AI
+
 **Why it is needed.** Many enterprises are strong in clauses 5 and 6 and weak in 9 and 10. They have
 a policy and a risk list from the year of the project. A management system asks every year whether
 both are still true. With AI, the answer is usually no.
@@ -133,6 +135,8 @@ three kinds. Some remain the same for AI, some must be adapted and some are new.
 | ISO/IEC 42005:2025 | Impact assessment | 13 |
 | ISO/IEC 5338:2023 | Life cycle processes | 20 |
 | ISO/IEC 42006:2025 | Requirements for certification bodies | 21 |
+
+: Related standards and the chapters that use them
 
 **Why it is needed.** The number of AI standards grows faster than anyone can read them. A
 management system needs one main standard and a few methods. Teams should receive the resulting
@@ -241,6 +245,8 @@ individual uses, which the benefits owner pursues (Chapter 4).
 | We learn from incidents | Measures completed on time | 90% |
 | People can judge results | Pass rate in literacy exercise | 75% |
 
+: Measurable objectives of the AI management system
+
 **Why it is needed.** "Improve responsible AI" cannot fail and therefore cannot succeed. A target of
 three unregistered uses can fail. When it does, the enterprise learns something about its intake.
 That is precisely the information that a management system should produce.
@@ -319,6 +325,8 @@ add controls of their own and take others from different sources.
 | A.9 | Use of AI systems | Intended use, rules for use |
 | A.10 | Suppliers and customers | Allocation of duties, supplier evaluation |
 
+: The nine control groups of ISO/IEC 42001 Annex A
+
 **Why it is needed.** Every organization has blind spots. Technology companies often forget group
 A.8, and companies that buy AI forget A.7, because "the supplier has the data". The comparison takes
 a day and regularly finds one or two topics that were never considered.
@@ -340,6 +348,8 @@ demanded from suppliers. This is an adaptation and seldom an exclusion. Three li
 | Origin of data (A.7) | Included, adapted | Models are bought; own sources and test data remain | Source list, supplier statement |
 | Communication of incidents (A.8) | Included | Customers act on wrong answers | Template, incident record |
 | Suppliers (A.10) | Included | Most uses are purchased | Supplier record with role |
+
+: Three lines of a statement of applicability
 
 **Why it is needed.** Without the statement, two mistakes are possible. Everything is implemented,
 including things that make no sense. Or something is missing, and the intention behind it is
@@ -364,6 +374,8 @@ four controls and a high-risk use with all of them.
 | Release | Evaluation, notices, supervision, logs | Team, platform, reviewer |
 | Re-evaluate | Drift, complaints, supplier changes | Owner, evaluation lead |
 | Retire | Data deletion, records, information to users | Owner, platform |
+
+: Controls at the points of the lifecycle
 
 **Why it is needed.** A control that is not connected to an event takes place before the audit. A
 control in the release pipeline takes place at every release. Employees do not experience it as
@@ -512,6 +524,8 @@ audit and improvement. They differ in what they protect and for whom.
 | Risk for whom | Organization, people, society | Health, safety and fundamental rights |
 | Legal effect in the EU | None directly | Presumption of conformity with Article 17 |
 
+: ISO/IEC 42001 and EN 18286 compared
+
 **Why it is needed.** In tenders, both appear as "the AI certificate". A supplier of a high-risk
 product with ISO/IEC 42001 alone has shown good organization and has not demonstrated compliance. A
 deployer without its own products, in turn, does not need EN 18286. It needs suppliers who have done
@@ -587,6 +601,8 @@ basis, because both standards use risk treatment and a statement of applicabilit
 | Risk assessment | Method and register | Effects on people, uncertainty of behaviour |
 | Supplier evaluation | Process | Model changes, data use, role |
 | Impact assessment | Partly, with privacy | Groups, society, non-personal effects |
+
+: What the AI management system shares with existing systems
 
 **Why it is needed.** An enterprise with four separate systems holds four management reviews with
 the same participants. In the fourth, the audience has stopped listening. A joint review of two
@@ -700,6 +716,8 @@ time.
 | Self-declaration without audit | 120 days | Rejected: partner accepted it for one year only |
 | Extension of the existing system, combined audit | 230 days | Chosen |
 
+: Options considered for adding AI to the management system
+
 **Outcome.** The team extended the existing system in three stages. First came the common core: the
 context, the management review, the audit programme and the list of measures received AI questions.
 Then came the specific parts: impact assessment, evaluation, data for AI and information for
@@ -712,6 +730,8 @@ affected people. Finally, both statements of applicability were connected to one
 | Documents for employees | 23 | 19 |
 | Management reviews a year | 3 | 2, for all disciplines |
 | Internal audits a year | 6 by standard | 5 by business process |
+
+: The management system before and after AI was added
 
 The scope for AI contained the customer services of online trade and marketplace, with 14 uses, nine
 of them in the elevated tier. The two high-risk uses in human resources were not included in the

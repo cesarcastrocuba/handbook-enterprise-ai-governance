@@ -76,6 +76,8 @@ gives anchors for the three questions on value.
 | Does it serve the strategy? | No link | Supports a focus capability | Changes a focus capability |
 | What does a delay cost? | Nothing noticeable | A steady monthly loss | A date or season is lost |
 
+: Scoring anchors for value
+
 **Why it is needed.** Rankings by total value favour large and slow projects. A use worth 160,000
 euros a year that needs two months may deserve to precede one worth 400,000 that needs a year. In
 retail, a date often dominates everything else. An assistant that is ready in January has missed the
@@ -97,6 +99,8 @@ third comes from the people who will use the system.
 | Is quality sufficient on real cases? | Not tested | Near the criterion | Clearly above it |
 | Are data, platform and skills ready? | Two or more missing | One missing, with a plan | All available |
 | Will the process and the people change? | Nobody asked | Owner agrees in principle | Changes planned with the staff |
+
+: Scoring anchors for feasibility
 
 **Why it is needed.** Feasibility is usually estimated by technical staff, who judge the technology.
 The process change remains unmentioned, and it stops more AI uses than technology does. A use with a
@@ -183,6 +187,8 @@ starting point. For AI, a mix by kind is easier to apply.
 | Shared foundations | Later uses become faster | 25% | No named first customer |
 | Literacy and experiments | Learning, options | 15% | Nothing was stopped |
 | Efficiency uses in functions | Lower cost in standard work | Paid by the functions | Functions build their own platforms |
+
+: The portfolio mix by kind of use
 
 **Why it is needed.** Without agreed shares, urgent work consumes the money for foundations, because
 foundations never have an angry customer. After two years, each new use is as slow as the first. The
@@ -343,6 +349,8 @@ Production readiness is a separate matter and belongs to the release decision of
 | People | Named testers and supervisors | Training, support and staffing plan |
 | Risk | Provisional tier checked | Controls tested, assessment complete |
 
+: The two gates from experiment to scale
+
 **Why it is needed.** Many pilots owe their success to their conditions: volunteers, a project team
 that corrects data at night, and the attention of a director. At scale, all three disappear. The
 gate asks for evidence that the result survives without them. If it was obtained in two enthusiastic
@@ -448,6 +456,8 @@ chose for the first year.
 | Policy knowledge base, delivery part | Order assistant | Agents' copilot | Store operating manuals |
 | Evaluation service with real cases | Order assistant | Product descriptions | Automatic comparison of suppliers |
 | Forecast data with substitutions | Fresh-food forecast | Store order proposals | Non-food history |
+
+: Foundation increments paired with their first uses
 
 **Why it is needed.** "First the platform, then the uses" delays all value and produces a platform
 for imagined needs. "Only the uses" produces five gateways. A pair avoids both, because the first
@@ -557,6 +567,8 @@ argue for continuation. This reverses the usual burden of proof.
 | Cost | Cost per success above break-even | Above the agreed limit for a quarter |
 | Use | Pilot group stops using it | Active users falling for three months |
 | Context | Owner leaves without a successor | Supplier ends the model; law changes; better option exists |
+
+: Stop signals in progress and in production
 
 **Why it is needed.** Everybody involved in a declining use sees the decline, and everybody has a
 reason to wait. The sponsor hopes, the team is loyal, and the controller is new. A signal written a
@@ -675,6 +687,8 @@ from mid-November until January.
 | Fund the four with the highest scores | Clear focus | Rejected: ignores dependencies and cheap uses |
 | Sequence by dependency and cost of delay | Firm first wave, conditional second and third | Chosen |
 
+: Options considered for dividing the AI budget
+
 **Outcome.** The six stopped uses were closed first, each with a one-page result. Their reasons were
 instructive, since technology alone explains only half of them.
 
@@ -686,6 +700,8 @@ instructive, since technology alone explains only half of them.
 | Voice search in stores | Noise; customers preferred to ask a person |
 | Automatic replies to product reviews | Quality sufficient, but no measurable effect |
 | Theft patterns in till data | Alarms could not be followed up by staff |
+
+: Stopped uses and the main reason for each
 
 The twelve funded uses were scored by two people each, connected with their foundations and placed
 in three waves. Each dimension had three questions, and the score is their average. Five uses show
@@ -699,6 +715,8 @@ how scores became an order.
 | Contract terms | 3.7 | 3.7 | 3 | Same total, but five months of work |
 | Substitution suggestions | 4.0 | 1.7 | 3 | Live stock view missing |
 
+: Scores and places of the funded uses
+
 The highest value did not decide alone. Substitution suggestions had a high one and had to wait for
 their data. The table shows all three waves.
 
@@ -707,6 +725,8 @@ their data. The table shows all three waves.
 | 1, released right after the peak | Order assistant for deliveries; fresh-food forecast; product descriptions; delivery-note matching; general assistant for office staff | Gateway and evaluation service available |
 | 2, from March | Agents' copilot; order assistant for returns; store order proposals; policy search for stores; call summaries; invoice reader | Knowledge base complete; forecast error below target |
 | 3, second year | Substitution suggestions; contract terms | Live stock view covers 60% of orders |
+
+: The three waves of the AI roadmap
 
 The order assistant appears in two waves and counts once. The limit of three uses in the evaluation
 service was respected. In the first wave, only the order assistant, the product descriptions and the

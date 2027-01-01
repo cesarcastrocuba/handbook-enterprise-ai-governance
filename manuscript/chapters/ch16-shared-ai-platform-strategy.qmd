@@ -71,6 +71,8 @@ possible order. The team structures behind it are described in {EA:20.3}.
 | 3 Knowledge | Shared retrieval, approved texts | Third use with documents |
 | 4 Action | Tool registration, agent identity | First agents with consequences |
 
+: Stages of the thinnest useful platform
+
 **Why it is needed.** Providers show complete suites, and the wish arises to have everything from
 the first day. Two years later, a platform with 40 functions has six users. A thin platform with
 twelve satisfied teams is in a better position, because it knows what the thirteenth will ask for.
@@ -179,12 +181,14 @@ not know whether an answer is correct for the business.
 | Protection of data | Fewer own checks | Uniform minimum |
 | Fallback | Higher availability | Less dependence |
 
-**Market examples (as of December 2026).**
+: Functions of a model gateway
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Gateways run by the enterprise | [Kong AI Gateway]{product=kong-ai-gateway}, [LiteLLM]{product=litellm}, [Portkey Gateway]{product=portkey-gateway} | Run in the enterprise's own network or cloud; keys, records and prompts stay there; the enterprise operates and updates them |
 | Gateways as a service | [Cloudflare AI Gateway]{product=cloudflare-ai-gateway}, [OpenRouter]{product=openrouter}, [Vercel AI Gateway]{product=vercel-ai-gateway} | Run by the provider; nothing to operate; prompts and answers pass through a further company, which becomes a processor of the data |
+
+: Market examples of model gateways (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -447,6 +451,8 @@ rare. Each reason requires a different preparation, so "avoid lock-in" is too va
 | New terms, price, data rules | Weeks to months | Contract, alternative tested |
 | Provider no longer available | Uncertain | Exit plan for critical uses |
 
+: Reasons to change a model provider and the preparation each needs
+
 **Why it is needed.** Enterprises prepare for the great divorce and stumble over the yearly change
 of version. Whoever masters the frequent case is also better prepared for the rare one. The opposite
 is not true: an exit plan in the drawer does not help when a version disappears in 60 days.
@@ -676,6 +682,8 @@ within six months. No use in operation was to be interrupted, and the team consi
 | Only new uses on the gateway | No effort for old ones | Rejected: the keys remained for years |
 | Gradual change with help from the platform team | Low risk | Chosen, with a closing date |
 
+: Options considered for consolidating model access
+
 **Outcome.** The gateway started with two models from the main provider, and the second provider
 followed in the fourth month. The order was determined by benefit and risk.
 
@@ -686,6 +694,8 @@ followed in the fourth month. The order was determined by benefit and risk.
 | Marketing | 4 | 3 | Largest model, no test cases |
 | Subsidiary | 1 | 4 | Own contract until the end of the year |
 | Supplier | 2 | 6 | Calls had to be separated in the contract |
+
+: Order of the move of five model accesses to the gateway
 
 A member of the platform team worked with each team for one or two weeks. The teams received logs,
 budgets and a test set in return. When the last key had been deleted, the closing date was three

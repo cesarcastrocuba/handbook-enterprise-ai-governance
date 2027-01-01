@@ -72,6 +72,8 @@ promising candidate.
 | Which delivery to check in detail | Daily | Random choice | Undetected cooling faults |
 | Whether to list a new product | Weekly, centrally | Buyer's judgement and supplier data | Shelf space without sales |
 
+: Listing decisions as a source of candidate uses
+
 **Why it is needed.** Processes hide decisions inside steps with neutral names, such as "prepare
 order". Listing them directly reveals that a step contains four guesses, of which one matters.
 
@@ -182,6 +184,8 @@ the first version of the use record in the inventory (Chapter 12).
 | Measure | What improves, from which baseline? | "Efficiency" | "Wrong routing falls from 11% to below 4%" |
 | Owner | Who answers for value and harm? | "IT" | "Head of returns" |
 
+: The one-page description of a proposed use
+
 **Why it is needed.** Long templates are completed by the best writers, not by the owners of the
 best ideas. Eight short answers take less than an hour. Most weak proposals reveal themselves while
 they are being written, and their authors withdraw them without any committee.
@@ -205,6 +209,8 @@ and each should be named and tested on its own.
 | Generate | Product description | Share usable without rewriting | Convincing false statement |
 | Answer | Question about a delivery | Correct answer with its source | Outdated or unauthorized source |
 | Act | Change a delivery address | Correct action, and no unwanted one | Action with real consequences |
+
+: AI tasks, quality measures and typical risks
 
 **Why it is needed.** "Chatbot" describes a surface. Behind the same window, one system may answer
 from a leaflet and another may refund money. Their value, cost and risk tier have nothing in common.
@@ -331,6 +337,8 @@ can change it.
 | Is there a problem with a baseline? | Return | Measure for four weeks |
 | Does it need AI at all? | Redirect | Fix the rule, form or process |
 | Is there no existing use that covers it? | Merge | Join the existing use or proposal |
+
+: Closing questions of intake
 
 **Why it is needed.** Detailed scoring of every idea looks fair and consumes the time of the
 scarcest people. Most of it is spent on proposals that one question would have settled. At the
@@ -518,6 +526,8 @@ formulations that worked.
 | Crosses a red line | "Not compliant" | "We do not set prices by person; try offers by store" |
 | Data not ready | "Later" | "Possible when returns have a recorded reason; review in October" |
 
+: Weak and better ways to decline a proposal
+
 **Why it is needed.** The problem behind a declined proposal is usually real. If the answer
 addresses only the AI, the problem remains and returns as an unapproved tool. A redirected problem
 that gets solved wins more trust for the intake than a funded system.
@@ -690,6 +700,8 @@ consultants were hired.
 | Let each director choose two | Fast and accepted | Rejected: favours departments, not problems |
 | Describe, close, then test | Uses little expert time | Chosen; needs analysts for two weeks |
 
+: Options considered for the accumulated list of proposals
+
 **Outcome.** Two analysts spent ten days with the authors and rewrote every entry on one page. The
 first count was sobering. Of the original 31 texts, 19 named a product or a technology and no
 problem. The origin of the ideas also explained much of what followed.
@@ -700,6 +712,8 @@ problem. The origin of the ideas also explained much of what followed.
 | Employees and departments | 12 | 7 | 5 |
 | Value stream and decision analysis | 6 | 6 | 5 |
 | **Total** | **31** | **18** | **12** |
+
+: Proposals by origin: tested and funded
 
 In the two sessions, the closing questions settled nine proposals. Five were solved without AI,
 three were merged into others, and one was refused because it set prices for individual customers.

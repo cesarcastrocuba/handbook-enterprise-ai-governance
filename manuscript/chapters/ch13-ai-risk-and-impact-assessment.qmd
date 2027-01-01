@@ -62,6 +62,8 @@ collection is a source of questions and not a form to be completed.
 | Dependence | Supplier changes model, price or terms |
 | Organization | No owner, no fallback, lost skills |
 
+: Families of AI risk
+
 **Why it is needed.** A workshop without structure finds eight variants of "the model makes
 mistakes". It overlooks that the staff can no longer perform the task by hand. Families direct
 attention to quiet topics, and dependence and lost skills are usually the quietest.
@@ -135,6 +137,8 @@ a test, if available. The table contrasts vague and useful statements.
 | Bias | Gaps in employment reduce the score, so parents returning to work are invited less often |
 | Dependence on supplier | The supplier replaces the model overnight, so answers change without a test |
 
+: Vague and useful risk statements
+
 **Why it is needed.** "Bias: medium" can neither be tested nor reduced. The second version
 immediately suggests what to do: examine the feature, compare the groups, remove the cause. A good
 statement contains half of its treatment. The other half is a person who feels responsible.
@@ -192,6 +196,8 @@ risk method is described in {EA:15.2}.
 | How likely and how severe? | Analysis, evaluation | Measure |
 | What do we do about it? | Treatment, monitoring | Manage |
 
+: One risk procedure with ISO/IEC 23894 and the NIST AI RMF
+
 **Why it is needed.** Specialists can debate for months which framework is the right one. Teams need
 four steps and an example. If the procedure contains the elements of both, any auditor can be
 answered in the auditor's own language.
@@ -248,6 +254,8 @@ levels with its risk function, and then leave them unchanged for some time.
 | 3 Serious | Lost opportunity, exposure of private data | Up to 5 million euros, authority involved |
 | 4 Severe | Loss of income, health or rights | Survival of a business area |
 
+: Severity levels for the person and for the enterprise
+
 The number of affected people then gives the risk level. Severity counts more than frequency.
 
 | Severity | Under 10 people a month | 10 to 1,000 | Over 1,000 |
@@ -256,6 +264,8 @@ The number of affected people then gives the risk level. Severity counts more th
 | 2 Noticeable | Slight | Noticeable | Serious |
 | 3 Serious | Noticeable | Serious | Serious |
 | 4 Severe | Serious | Severe | Severe |
+
+: Risk level from severity and the number of people affected
 
 The level decides who may accept the risk (Section 13.5.3). The limits are an example, and each
 enterprise sets its own.
@@ -369,6 +379,8 @@ severity, extent, duration and reversibility.
 | Health and safety | Can advice, omission or stress cause harm? |
 | Dignity | Would people feel treated as a case and not as a person? |
 | Society and environment | What happens if everyone does this? |
+
+: Categories of impact on people
 
 **Why it is needed.** Privacy is well established, so assessments tend to end there. A system can
 protect all data perfectly and treat people unfairly. The seven questions take an hour, and often
@@ -494,6 +506,8 @@ tier, the role and the data. The legal department maintains the rules.
 | FRIA | Deployers named in Article 27 | Fundamental rights in the context of use |
 | Security assessment | Elevated or higher | Attackers and assets |
 
+: Assessments and what triggers each
+
 **Why it is needed.** Without a map, a team receives five questionnaires from five senders. It
 answers the first one carefully and the fifth one with copies. The map shows that one use rarely
 needs all five, and that their common part must be written only once.
@@ -583,6 +597,8 @@ risk to an insurer is not a treatment. It pays the enterprise and does not help 
 | Reduce | Less authority, better data, thresholds, supervision |
 | Share | Warranty and support from the supplier, insurance |
 | Accept | Known minor errors in internal drafts |
+
+: Options for treating AI risk
 
 Insurance needs a second look, because the conditions are changing. Since January 2026, a widely
 used set of forms in the United States has contained optional clauses on generative AI. They exclude
@@ -708,6 +724,8 @@ without".
 | Check of stated requirements only | Understandable | Moderate time saving |
 | Three groups with reasons, no score | Fast and explainable | Chosen for a limited trial |
 
+: Options considered for candidate screening
+
 **Outcome.** The team worked with one file. It spoke with eleven applicants, among them two parents
 returning to work and a person with a visual impairment. Their greatest wish was a quick and honest
 answer. Then the supplier's function was tested with 2,400 old applications that three experienced
@@ -719,6 +737,8 @@ recruiters had assessed independently.
 | Hidden text influenced the result | 4 of 20 manipulated files rose by one group | Files are converted to visible text first |
 | Unusual formats were read badly | 6% of files, more often from older applicants | Alternative form; these files go directly to a recruiter |
 | Recruiters agree with the groups too easily | Expected from literature, not yet measured | Reasons shown, random samples from the lowest group |
+
+: Findings of the candidate screening assessment and their treatment
 
 The board approved the use for twelve months, for stores and logistics only. The conditions were a
 notice to applicants, a human decision on every rejection, a quarterly comparison of groups and a

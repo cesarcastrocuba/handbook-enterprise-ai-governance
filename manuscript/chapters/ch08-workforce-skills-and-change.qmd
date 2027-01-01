@@ -60,6 +60,8 @@ Decision rights for each role follow in Chapter 9.
 | AI supervisor | Daily observation and correction of a system | Experienced specialist in the domain |
 | AI risk specialist | Assessment, controls, independent challenge | Risk, privacy or security |
 
+: New AI roles and the roles they are often combined with
+
 **Why it is needed.** When supervision is "part of the job", it is the first thing to disappear on a
 busy day. A role with hours in the staffing plan survives. The opposite error is also common.
 Creating a "prompt engineer" for each department isolates an ability that everybody will soon need.
@@ -100,6 +102,8 @@ described at three levels, so that a team can compare itself with them in an hou
 | Checking results | Verifies facts before use | Knows typical errors of the task | Designs checks and samples |
 | Protecting data and people | Knows the data classes | Notices unfair effects | Advises in difficult cases |
 | Taking responsibility | Discloses AI use where required | Rejects a poor result with reasons | Stops a system when necessary |
+
+: AI competencies at three levels
 
 **Why it is needed.** Knowledge of a product ages with its next version. The five competencies
 remain valid when the tool changes. They also show an uncomfortable truth: checking results requires
@@ -214,6 +218,8 @@ such as warehouse staff with planned shifts, also receive an explanation.
 | Supervisors and reviewers | Error patterns, authority, stopping | Exercises with faulty cases | 1 day and quarterly |
 | Managers | Expectations, staffing, fairness | Discussion of cases | Half a day |
 | Board and executives | Ambition, appetite, accountability | Two decisions simulated | 2 hours a year |
+
+: AI learning by role
 
 **Why it is needed.** A general course explains neural networks to cashiers. They forget it by the
 evening, rightly. Ten minutes on the question "when must I not trust the answer about allergens?"
@@ -623,6 +629,8 @@ stopped using the system are especially valuable, because they had a reason.
 | Fit | Do they use it for the right tasks? | Share of questions within the scope |
 | Effect | Is the work better? | Time to answer, errors, satisfaction |
 
+: Levels of adoption and example measures
+
 **Why it is needed.** Numbers of logins rise whenever a manager asks for them. They say nothing
 about value. A system used by 45% for the right cases may be more successful than one used by 90%
 because its button cannot be avoided.
@@ -686,6 +694,8 @@ allowed no additional staff in the stores.
 | Volunteers first, others when they ask | Friendly | Rejected: results from volunteers would say little |
 | Steps of about 28 stores, mixed groups | Learning between steps | Chosen, with waiting stores as comparison |
 
+: Options considered for introducing the store assistant
+
 **Outcome.** The scope was limited to four topics that caused 70% of the calls: returns, promotions,
 food safety and cash handling. Every answer shows its source, and questions about allergens lead
 directly to the product database. The assistant answers in the language of the question. It states
@@ -716,6 +726,8 @@ step. The table shows the results six months after the last step.
 | Median time to an answer | 11 minutes | 2 minutes |
 | Correct answers in monthly sample | Not measured | 94% |
 | Employees using it in at least three of four weeks | 0% | 54% |
+
+: Results six months after the store assistant roll-out
 
 **Failure scenario.** In the fourth step, use in one region fell from 61% to 22% within ten days.
 The system worked, and quality had not changed. A visit revealed the cause. A regional manager had

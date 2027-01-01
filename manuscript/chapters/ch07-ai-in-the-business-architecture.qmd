@@ -72,6 +72,8 @@ only the change of a step.
 | Flow | Return approved, label sent and refund started in one contact | Limits, roles, policies, interfaces | Days per case |
 | Stream | Orders that inform, correct and compensate without a request | Suppliers, targets, organization, customer promise | Fewer cases |
 
+: Step, flow or value stream: the scope of change
+
 **Why it is needed.** The last column has different units for a reason. A step saves effort in a
 case. A redesigned flow removes waiting, which is usually far longer than the work. A redesigned
 stream prevents the case. A business case that measures only effort will always recommend the
@@ -197,6 +199,8 @@ four can be automated to a different degree. For portfolio purposes, five levels
 | 3 Acts after approval | Prepares the complete action | Approves each case | Prepares a refund of 80 euros |
 | 4 Acts within limits | Decides and acts below a limit | Handles the rest, checks samples | Refunds up to 20 euros |
 | 5 Acts alone | Decides and acts in all cases | Watches results and changes rules | Sorts incoming messages by language |
+
+: Five levels of machine authority
 
 **Why it is needed.** One use often contains several levels at once. The order assistant informs
 about deliveries, changes an address within limits and only prepares larger refunds. A single label
@@ -516,6 +520,8 @@ questions are treated in {EA:12.6}.
 | Use of partner data | Product texts used to train or instruct a model | Agreement on rights and limits |
 | Work passed on | Supplier must provide data in a new format | Support, or a share of the benefit |
 
+: Effects of AI on partners and suppliers and a fair response
+
 **Why it is needed.** Partners notice the consequences of an optimization before its owner does.
 Forecasts that change orders every day may save the retailer 2% and cost a small supplier a second
 delivery van. If the system was introduced without a word, the supplier will pass the cost on or
@@ -588,6 +594,8 @@ The third is the most dangerous, because everything seems to function.
 | Slow or limited | Usage limit reached on a peak day | Waiting time | Reduce to essential functions |
 | Wrong | New model version misreads delivery codes | Samples, complaints, changed distribution | Pause affected function, use rules |
 | Withdrawn | Supplier ends a product; a regulator forbids the use | Notice, sometimes short | Planned replacement or manual process |
+
+: Four ways an AI system fails in the business
 
 **Why it is needed.** Continuity plans usually describe the building without electricity. They
 rarely describe a system that gives confident and wrong information for two days. For this case, the
@@ -686,6 +694,8 @@ Works council representatives took part from the first day.
 | Copilot only | Agents work faster | Accepted by everyone; customers wait as long as before |
 | Redesigned flow | Prevent, answer, act within limits, hand over | Chosen: 60% of cases need no second step |
 
+: Options considered for the redesign of order service
+
 **Outcome.** The group described one outcome: the customer knows where the order is, or the problem
 is solved, in a single contact. It then sorted the reasons for contact and assigned each to the
 simplest solution.
@@ -697,6 +707,8 @@ simplest solution.
 | Change or cancel | 17% | Assistant acts until the order is packed | 4 Acts within limits |
 | Damaged or missing item | 10% | Assistant collects facts and photos and prepares the solution; a person approves it | 3 Acts after approval |
 | Other and sensitive topics | 6% | Straight to a person | None |
+
+: Reasons for contact, new treatment and authority of the assistant
 
 Three approval steps for refunds became one limit and one weekly sample. Six queues became two, one
 for complex orders and one for sensitive cases. The six-minute target was abolished. It was replaced

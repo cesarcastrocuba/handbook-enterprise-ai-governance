@@ -74,6 +74,8 @@ year.
 | Risk | Are effects and exposure within limits? | Uses beyond their review date |
 | Capability | Are we becoming better at it? | Weeks from funding to first operation |
 
+: Four perspectives of AI measurement
+
 **Why it is needed.** If only value is reported, risks grow out of sight. If only risks are
 reported, AI appears as a danger that is best avoided. In both cases, the board decides with one eye
 closed. Four perspectives fit on one page and lead to better questions.
@@ -335,6 +337,8 @@ examined first.
 | Exceptions | Beyond the end date | Above 5% |
 | Emergency stop | Minutes in the exercise | More than 15 |
 
+: Indicators of control effectiveness
+
 **Why it is needed.** Most risk reports count the controls that exist. Their number only rises, and
 so does the feeling of safety. The effectiveness can fall at the same time. After six months,
 supervisors no longer look as closely as on the first day. This decline is normal, and it must be
@@ -573,6 +577,8 @@ with bonuses. The table shows pairs that have proved useful.
 | Uses released | Uses are divided up | Uses per decision |
 | Number of incidents | Reports are suppressed | Near misses per use |
 
+: Main measures, possible distortions and counterparts
+
 **Why it is needed.** Nobody has to be dishonest for this to happen. A team receives a goal, looks
 for ways and finds one that works. The number improves, everyone is pleased, and there is no reason
 to look more closely. The counterpart is this reason.
@@ -686,6 +692,8 @@ the end of the quarter. One analyst and the enterprise AI architect had six week
 | Detailed report with all uses | Complete | Rejected: one line per use, no message |
 | One page with twelve measures and text | Read completely by all | Chosen, dashboard as an appendix |
 
+: Options considered for the quarterly AI report
+
 **Outcome.** The page has the six parts from Section 22.4. The measures are assigned to the four
 perspectives. An extract from the fourth quarter shows the form.
 
@@ -697,6 +705,8 @@ perspectives. An extract from the fourth quarter shows the form.
 | Elevated uses with current evaluation | 91% | 96% | At least 95% |
 | Planted errors found, weakest team | 71% | 88% | At least 80% |
 | Weeks from funding to operation | 7 | 5 | 4 |
+
+: An extract of the quarterly AI report
 
 ![Figure 22.6 — The path of the report, and the signal that was missing in it](../../assets/diagrams/rendered/ch22-retailer-report.png){#fig-22-6 width="100%"}
 
@@ -741,6 +751,8 @@ The corrected page shows how the other parts are written.
 | What went badly | The way to a person was hidden in a menu. Stores noticed it, and our report did not. |
 | Outlook | High-risk rules apply from 2 December 2027. Supplier evidence is in progress. |
 | Request | Replace the target of 45% with "solved at first attempt". Recommendation: approve. |
+
+: The corrected page of the quarterly report
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Metrics and Board Reporting"}
 - [ ] Every measure in the report belongs to a decision and has an owner.

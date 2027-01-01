@@ -354,7 +354,7 @@ in the version that was current in December
 
 ## Documentation for the Market Examples
 
-The tables marked "Market examples (as of December 2026)" name products and published policies as
+The tables captioned "Market examples of … (December 2026)" name products and published policies as
 examples, not as recommendations. Their documentation is updated continuously and is cited without a
 date.
 

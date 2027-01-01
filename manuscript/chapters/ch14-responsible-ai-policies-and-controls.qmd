@@ -72,6 +72,8 @@ form of this demand.
 | Transparency | People know that they are talking to AI | Notice at the start of the conversation | Screenshot test in every release, by the product team |
 | Human control | Serious decisions are taken by a person | No release without individual opening of the file | Log of opened files, read by the recruiting lead |
 
+: From principle to requirement, control and evidence
+
 **Why it is needed.** Without the translation, a principle reaches the team as an appeal: "please
 pay attention to fairness". The team agrees and carries on. With the translation, it receives a task
 with an end, and the auditor has a question with an answer.
@@ -112,6 +114,8 @@ a different kind of help: patterns for governance, process and product that team
 | ETSI EN 304 223 | Baseline security for AI models and systems |
 | NIST AI 600-1 | Actions for generative AI risks |
 | Model AI Governance Framework for Generative AI (Singapore) | Nine dimensions from accountability to incident reporting |
+
+: Control catalogues for AI and their emphasis
 
 **Why it is needed.** Catalogues prevent gaps, and they also seduce. Together, the five sources
 contain several hundred controls, many of them with the same meaning. An enterprise that adopts all
@@ -185,6 +189,8 @@ the system, in the way people use its results.
 | Objective | Optimizing for a short call punishes complicated concerns |
 | Use | Recruiters read only the first page |
 
+: Sources of bias
+
 **Why it is needed.** "The model is biased" suggests that a better model is the solution. In three
 of the five rows, the model has done exactly what it was asked to do. The objective and the use are
 decisions of the enterprise, and the enterprise can change them more quickly than any model.
@@ -210,6 +216,8 @@ therefore equal, and the results are not.
 | Unsuitable people selected | 5 of 50 | 7 of 70 |
 | Selection rate | 45% | 31% |
 | Suitable among those selected | 89% | 77% |
+
+: Two groups under different definitions of fairness
 
 The ratio of the selection rates is 0.69, although the same rule was applied to everybody. The
 choice depends on the harm. It belongs to the owner, with advice from legal, representatives and
@@ -343,6 +351,8 @@ and define who decides in borderline cases.
 | Machine-readable marking | Provider of the generating system | Generated or manipulated audio, image, video and text |
 | Visible disclosure | Deployer | Deepfakes; texts informing the public on matters of public interest, unless reviewed under editorial responsibility |
 
+: Duties for marking generated content
+
 **Why it is needed.** Enterprises rarely think of themselves as publishers of deepfakes. According
 to the guidelines, a realistic product image that makes a product look more appealing than it is can
 fall under the term. The marketing department and its agencies need this information more urgently
@@ -469,6 +479,8 @@ people can supervise them effectively (Article 14).
 | Supervision with intervention | High volume, errors recognizable in patterns | Late reaction, needs good indicators |
 | Limits set in advance | Very fast or small decisions | Unforeseen cases, needs strong technical controls |
 
+: Three forms of human oversight
+
 **Why it is needed.** The first form is chosen reflexively, as it sounds the safest. With 900 cases
 per day and person, it is the least safe one, since 30 seconds are not enough to think about a case.
 An honest limit on the amount for a machine can protect people better than a tired person.
@@ -578,6 +590,8 @@ employees' own work. One address for questions, with an answer within a day.
 | Do not let AI decide about people | No ranking of colleagues or applicants |
 | Report mistakes and surprises | One click, no blame |
 
+: Rules for employees' own use of AI
+
 **Why it is needed.** The original version of such rules often consists of nine pages with
 definitions. Employees sign it and use AI as before. Six rules can be remembered, and a manager can
 discuss them in a team meeting. What does not fit into the head has no effect at the desk.
@@ -686,6 +700,8 @@ controls.
 | Individual selection per use | Exact | Rejected: every selection needs a specialist |
 | Three profiles, plus modules | Clear, expandable | Chosen |
 
+: Options considered for structuring the control set
+
 **Outcome.** The 74 requirements were reduced to 31 controls by merging duplicates. Each has a
 purpose, a performer, evidence and a place in the lifecycle. Profiles build on one another: four
 controls for minimal, 17 for elevated and all 31 for high-risk uses. Modules are added when a
@@ -702,6 +718,8 @@ the infrastructure and general security. The four controls for minimal uses read
 | Its users have confirmed the internal rules of use | Domain AI lead | Confirmation in the training record |
 | The owner examines samples once a year | Owner | Result in the register |
 
+: The four controls for minimal uses
+
 The next table shows by topic what each profile adds.
 
 | Subject | Minimal | Elevated adds | High-risk adds |
@@ -711,6 +729,8 @@ The next table shows by topic what each profile adds.
 | Transparency | Internal rule | Notice, source, way to a person | Explanation of the individual case |
 | Oversight | Owner looks at samples | Defined role and indicators | Five conditions, planted errors |
 | Operation | Approved model | Test set in every release, logs, alarm | Automatic switch-off, independent test |
+
+: What each control profile adds, by subject
 
 ![Figure 14.6 — Three profiles and modules replace a list of 74 requirements](../../assets/diagrams/rendered/ch14-retailer-controls.png){#fig-14-6 width="100%"}
 

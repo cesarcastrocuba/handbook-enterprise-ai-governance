@@ -180,6 +180,8 @@ have happened. Their most frequent result is the confirmation of the plan, and t
 | Portfolio | Quarterly | What do we begin, extend, stop? |
 | Work of the teams | Weeks | What do we learn next? |
 
+: Review rhythms by level
+
 **Why it is needed.** After every new model, someone asks for a new strategy. If it concerned the
 strategy, the old one was a list of products. Conversely, a team that must wait a year for
 permission to change a prompt is governed at the wrong level. Different rhythms take pressure off
@@ -638,6 +640,8 @@ twice as good?
 | Rule in a law's first version | Register, tiers, evidence | Build controls that serve many rules |
 | Skill with one tool | Judgement about results | Train evaluation and not operation |
 
+: What is short-lived and what is durable
+
 **Why it is needed.** In a field that moves so quickly, the temptation is great to invest nothing
 until it calms down. It will not calm down. The table shows that waiting is not necessary either.
 Much of the most important work can be done today, and it will not become obsolete.
@@ -683,6 +687,8 @@ pages that would survive a change of technology.
 | Vision and quarterly planning only | Maximum flexibility | Rejected: data and platform work need longer preparation |
 | Three stable states with conditions | Direction and room for learning | Chosen |
 
+: Options considered for the three-year roadmap
+
 **Outcome.** Each state describes capabilities, a business result and the condition for the next one.
 
 | State | Capabilities | Business result | Condition for the next state |
@@ -690,6 +696,8 @@ pages that would survive a change of technology.
 | 1 Reliable, month 9 | Second model exercised by region, evidence by default, shopping assistant for two categories | 50% of order contacts solved | Repeated contact below 10% |
 | 2 Connected, month 21 | Agents in stores and logistics with mandates, one source of product knowledge for all categories | Food waste a fifth lower | Interactions tested, supervision above 85% |
 | 3 Open, month 36 | Agents of partners and customers, local models where useful | To be determined in month 18 | Not applicable |
+
+: The three states of the AI roadmap
 
 For the third state, only direction, two options and four assumptions were written down. The board
 had wanted more detail at first. It agreed when the architect showed the plans from three years

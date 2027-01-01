@@ -82,6 +82,8 @@ capability needs an owner and a yearly assessment.
 | Assure | Monitoring and incidents | Failures are noticed and handled before they spread |
 | Assure | Audit and reporting | Claims about AI can be proved to an outsider |
 
+: Twelve AI capabilities in three groups
+
 **Why it is needed.** Attention concentrates on the platform and on engineering, because they are
 visible and familiar. The map puts ten other abilities beside them at the same size. In many
 enterprises the row with the weakest evidence is evaluation, and it stays unnoticed until the first
@@ -191,6 +193,8 @@ them to one capability, evaluation.
 | 4 Managed | Measured and steered by results | Release depends on results; trends are reviewed |
 | 5 Adaptive | Improves from experience and outside change | New failures enter the test sets within days |
 
+: Maturity levels that can be tested, shown for evaluation
+
 **Why it is needed.** Words such as "advanced" or "leading" cannot be tested, so they drift upwards.
 A level that requires *every elevated use* to have something can be checked by taking three elevated
 uses at random. If one of them lacks it, the level has not been reached.
@@ -209,6 +213,8 @@ consultancies publish many others. Read those with the question of what the auth
 | :--- | :--- | :--- |
 | [MITRE AI Maturity Model]{source=the-mitre-corporation-2023-mitre-ai-maturity} | Six pillars, twenty dimensions, five assessment levels from initial to optimized | A thorough organizational assessment, including responsible use |
 | MIT CISR Enterprise AI Maturity Model | Four stages, from experiment and prepare to AI future ready | A conversation with executives about the next stage |
+
+: Published AI maturity models
 
 **Why it is needed.** The [MIT CISR briefing of 2024]{source=weill-2024-building-enterprise-ai} rests on a survey of 721 companies carried out
 in October 2022. It reports that 62% were in the first two stages, and that these performed below
@@ -243,6 +249,8 @@ capabilities. The twelfth, evaluation, appears in Section 3.2.1.
 | Inventory and classification | Five uses found by other means are registered |
 | Monitoring and incidents | The last incident followed the agreed route |
 | Audit and reporting | One claim is proved without interviews |
+
+: Evidence that confirms level 3 for each capability
 
 **Why it is needed.** Self-assessments drift upwards, and rarely from dishonesty. A manager
 remembers the policy that was approved, not the project that ignored it. When each claim must point
@@ -404,6 +412,8 @@ row is chosen too rarely.
 | Data weak, use otherwise strong | Prepare first | Fund the data work with the use's owner as its customer |
 | Several areas weak, value uncertain | Stop or wait | Record the reason and a trigger |
 
+: Results of the readiness test and the decision they lead to
+
 **Why it is needed.** A readiness test that can only approve or delay invites people to answer
 "ready". Reducing the scope is usually the better exit. One product group, one language or one
 region is enough to learn, and it asks far less of the foundations.
@@ -473,6 +483,8 @@ table gives examples of better wording.
 | Evaluation | From level 1 to level 3 | No elevated use is measured against cases that its business owner has approved |
 | Inventory | Tool missing | Supplier features become active without anybody registering them |
 | Skills and change | More training | Team leaders cannot judge when to overrule a proposal |
+
+: Weak and useful descriptions of capability gaps
 
 **Why it is needed.** "Tool missing" always leads to the purchase of a tool. In the second row of
 the table the real cause was a contract without a notification duty, and a tool would have changed
@@ -580,6 +592,8 @@ enterprise.
 | Business domains | Uses, value, evaluation content, daily oversight | Depend on context |
 | Existing functions | Data, sourcing, policy, skills, incidents | Already have process and authority |
 | Independent line | Audit and review of the highest tier | Must not check its own work |
+
+: Where each capability lives
 
 **Why it is needed.** Placing everything in the hub is tempting while the subject is new. The hub
 then owns results that it cannot influence, such as the savings of a department. Placing everything
@@ -694,6 +708,8 @@ external budget, to deliver a profile that could carry an investment decision.
 | Commission an external assessment | Independence and comparison with peers | Postponed: too late for the budget and too general |
 | Review evidence in nine uses | Direct link to real obstacles | Chosen: affordable, and it taught the teams the method |
 
+: Options considered for obtaining the maturity baseline
+
 **Outcome.** The architect took nine uses: both high-risk ones, four elevated and three minimal. For
 each claimed level the architect asked for one case. The table shows the profile. The average fell
 from 2.9 to 1.8.
@@ -712,6 +728,8 @@ from 2.9 to 1.8.
 | Inventory and classification | 3 | 3 | 3 | None |
 | Monitoring and incidents | 3 | 1 | 3 | AI incident route and definitions |
 | Audit and reporting | 2 | 1 | 2 | Yearly sample by internal audit |
+
+: Claimed and evidenced maturity, targets and first increments
 
 Two rows had no increment, because their level was sufficient. Four rows had fallen by two levels:
 sourcing, data, evaluation and monitoring. All four explained at least one of the waiting uses.

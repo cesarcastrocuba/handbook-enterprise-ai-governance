@@ -61,6 +61,8 @@ options can be combined within one portfolio, and they usually are.
 | Self-hosted open-weight model | High | Infrastructure, security, staff | Sensitive data, stable version |
 | Own model from own data | Full | Complete life cycle | Forecasts, recommendations |
 
+: The range of sourcing options
+
 **Why it is needed.** The debate is often "buy or build", as if there were two options. Teams then
 compare a finished product with an imagined development. The more useful question is: at which level
 does our knowledge begin? Below it, buying is sensible. Above it, the enterprise's own work creates
@@ -115,14 +117,14 @@ later versions. Through an integrator or application: least effort, least insigh
 different conditions: storage, location and notice periods can differ by channel. The approval of a
 model in the catalogue therefore applies to a model in one channel.
 
-**Market examples (as of December 2026).** Channels and what to check in each:
-
 | Channel | Examples | What to check in the terms |
 | :--- | :--- | :--- |
 | The developer's own service | [Anthropic API]{product=anthropic-api}, [Cohere]{product=cohere}, [Google Gemini API]{product=google-gemini-api}, [Mistral AI]{product=mistral-ai}, [OpenAI API]{product=openai-api} | Retention of prompts, use for training, processing region, notice before a version is retired |
 | Catalogue of a cloud platform | [Amazon Bedrock]{product=amazon-bedrock}, [Gemini Enterprise Agent Platform]{product=gemini-enterprise-agent-platform} (formerly Vertex AI), [IBM watsonx.ai]{product=ibm-watsonx-ai}, [Microsoft Foundry Models]{product=microsoft-foundry-models}, [Oracle Cloud Infrastructure Generative AI]{product=oci-generative-ai} | Which models run in which regions, who processes the data, indemnity for generated output |
 | Open-weight models run by the enterprise | Model families such as [Gemma]{product=gemma}, [gpt-oss]{product=gpt-oss}, [Llama]{product=llama}, [Mistral]{product=mistral-open-weights} and [Qwen]{product=qwen}, obtained from hubs such as [Hugging Face]{product=hugging-face-hub} | Licence and acceptable-use terms, who applies fixes, the enterprise's own role as operator |
 | Model inside an application | Assistants and agents built into office, customer service and business suites | Section 18.5: activation, settings and the supplier's terms |
+
+: Market examples of channels for buying model access (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -252,7 +254,7 @@ a model (Chapter 10).
 | Documentation by the supplier | Medium | Not independent |
 | Completed questionnaire | Low | Written by the sales department |
 
-**Market examples (as of December 2026).** Frontier safety policies published by model developers:
+: Evidence about a model and its strength
 
 | Developer | Published policy |
 | :--- | :--- |
@@ -263,6 +265,8 @@ a model (Chapter 10).
 | Microsoft | Frontier Governance Framework |
 | OpenAI | Preparedness Framework |
 | xAI | Risk Management Framework |
+
+: Market examples of frontier safety policies (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -731,6 +735,8 @@ called A in this book.
 | C, European provider | -4 points | 12 months | 66,000 euros |
 | D, large provider, direct | -1 point | 6 months | 84,000 euros |
 | E, self-hosted open-weight model | -7 points | Unlimited | 210,000 euros |
+
+: Candidates for the second model provider
 
 **Outcome.** Provider B was chosen. It fulfilled all conditions, had a notice period twice as long
 as D and could be added to an existing contract. The difference of one point between B and D lay

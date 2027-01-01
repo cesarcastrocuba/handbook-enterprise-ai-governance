@@ -76,6 +76,8 @@ typical claims. A useful question for each piece of evidence: which result would
 | Groups are treated fairly | No complaints | Ratio by group in 5,000 decisions |
 | It can be switched off | The procedure is described | Exercise in October: 6 minutes |
 
+: Weak and strong evidence for typical claims
+
 **Why it is needed.** Most files consist of weak evidence, because it is easy to produce. An auditor
 sees a signed policy and knows only that somebody can sign. With one planted error per hundred
 cases, the enterprise learns more about its supervision than from a year of signatures.
@@ -148,6 +150,8 @@ extract shows the form.
 | Refunds stay within the mandate | Series stopped after 26 refunds, 494 euros | Slow series over several days | Supported |
 | Service continues if the model fails | Switch in nine minutes | Both models in one region | Open |
 | Answers use valid sources | Deletion effective after four hours | New product groups | Supported |
+
+: An extract of an assurance case
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Writing the case after the decision. The use is in operation, an audit is coming, and somebody
@@ -333,6 +337,8 @@ its layer. Results of one layer do not answer the questions of another.
 | Governance | Do roles, decisions and register work? | Internal audit |
 | Model | Was the purchased model examined suitably? | Second line, external reports |
 | Application | Does this use do what was approved? | Internal audit with a specialist |
+
+: Three layers of AI audit
 
 **Why it is needed.** "The model was audited" reassures many people. The question of whether
 employees check its suggestions is not touched by that. Conversely, a well-governed enterprise can
@@ -591,6 +597,8 @@ larger.
 | 3 Serious | Systematic disadvantage, large loss | Switch off, crisis team, board on the same day |
 | 4 Reportable | Serious incident within the meaning of the law | As 3, plus report to the authority |
 
+: Classes of AI incident
+
 **Why it is needed.** The system runs, all servers are green, and the assistant has been giving
 wrong information about guarantees for a week. No technical definition of an outage fits. Without a
 separate class, the event lands with the service centre as "customer complaint, miscellaneous". It
@@ -696,6 +704,8 @@ service centre before the Christmas season.
 | Check all 14 uses completely | No surprises | Rejected: 90 days of work within seven weeks |
 | Rehearsal with samples, as the auditors would do | Realistic, finds patterns | Chosen: five uses, 40 records each |
 
+: Options considered for preparing the certification audit
+
 **Outcome.** An internal auditor from the finance area, who did not know the AI projects, played the
 examiner for three days. The rehearsal traced 200 records and included eleven conversations.
 
@@ -706,6 +716,8 @@ examiner for three days. The rehearsal traced 200 records and included eleven co
 | Supervision | 31 suspicious records, see below | Disclosed, not repaired |
 | Suppliers | Three contracts without notice period | Known gap, measure with date |
 | Employees | Procedure for concerns unknown to four of eleven | Short information in team meetings |
+
+: Findings of the rehearsal and actions before the audit
 
 ![Figure 21.6 — Preparation, disclosure and result of the first audit](../../assets/diagrams/rendered/ch21-retailer-audit.png){#fig-21-6 width="100%"}
 

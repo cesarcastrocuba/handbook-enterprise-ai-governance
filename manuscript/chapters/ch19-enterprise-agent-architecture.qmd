@@ -57,6 +57,8 @@ the effect decides. Systems that can send, buy, change or delete are registered 
 | Assistant that can create a refund | Partly | Yes | Yes |
 | System that plans and orders goods | Yes | Yes | Yes |
 
+: Which systems count as agents
+
 **Why it is needed.** Suppliers rename existing functions "agents", and teams avoid the word in
 order to escape the rules. Both make lists useless. With the two features, a product owner can
 classify a system in a minute, and the result is the same in every department.
@@ -188,6 +190,8 @@ requirements for such a registry are listed in {SEC:9.5}.
 | Effects | Order quantities, sales signal | Search for interactions |
 | Off switch | Who, how, fallback mode | Incidents |
 
+: Facts in the agent registry
+
 **Why it is needed.** In an incident, the first question is: which agents can do this? If the answer
 requires a survey, it comes on Thursday. A registry that is only a table is outdated after a month.
 A registry on which access depends stays current, because without an entry nothing works.
@@ -281,6 +285,8 @@ first zone.
 | Personal | Everybody after a short training | Own data; drafts and changes only in the builder's own mailbox and files; no sending | The builder | Collective rule, automatic entry |
 | Team | Trained builders in the business | Approved connectors, limited writing | One team or department | Owner, second person, test cases; standard mandate for agents |
 | Enterprise | Professional developers with the business | As the architecture review or the mandate allows | Several units, customers | Architecture review, operation; own mandate for agents |
+
+: Zones for flows and agents built without code
 
 A flow with fixed steps follows the rules for AI uses (Chapter 12) and needs no mandate. In the team
 and enterprise zones, an agent that causes effects needs an entry, an identity of its own and a
@@ -641,6 +647,8 @@ the enterprise is responsible?
 | With programs or access to data | Connection to the calendar | Security check, fixed version |
 | From outside | Package from a public marketplace | As above, plus supplier check; copy in the own catalogue |
 
+: Classes of extensions and their examination
+
 The tools are set centrally so that only the catalogue can be used. A request for a new entry
 receives an answer within five working days, otherwise people find other ways. Entries that nobody
 has used for six months are removed. If a weakness becomes known, one query shows who has the
@@ -793,6 +801,8 @@ stopping needs a right in the foreign system. The three are examined separately.
 | Stop | Withdrawal of the identity and its valid tokens, without the provider's console; stop at the provider as a second step | Exercise with a stopwatch, including open sessions |
 | Leave | Export of instructions, mandates and records | Test export once a year |
 
+: Minimum abilities over agents of several providers
+
 Withdrawing the identity protects the enterprise's own systems. It does not end the agent at the
 provider, which may still hold data and reach other services. The contract therefore names a stop at
 the provider, with a time limit. The registry of Section 19.2.1 stays the leading one, whatever
@@ -848,6 +858,8 @@ of authority.
 | Full authority with a monthly report | Greatest relief | Rejected: no evidence for real stores yet |
 | Limits per agent, confirmation above them | Balance of both | Chosen, with lower limits in the first month |
 
+: Options considered for the authority of the store agents
+
 **Outcome.** Each agent received one page. The control point enforced the limits, independently of
 the model. The general ceiling of 20 euros per case and 5,000 euros a day (Section 2.2) was made for
 refunds and was too low for ordering goods. The board of directors therefore set a separate, higher
@@ -858,6 +870,8 @@ ceiling for the store agents of the pilot.
 | Orders | Up to 300 euros per article and day | Above, or new article | Store manager |
 | Price reductions | Up to 40%, from two days before expiry; 1,500 euros per store and day | More than 40%, or above the daily total | Store manager |
 | Repairs | Orders up to 200 euros | Above, or second order in a week | Store manager, head of technology |
+
+: Limits of the store agents in the pilot
 
 The pilot began in 24 stores. Employees saw all actions on their handheld devices, marked with a
 small symbol. They could reverse each one with two taps.

@@ -55,13 +55,13 @@ most important decisions. A list of what is not included. The TOGAF Standard des
 architectures become specific to an organization step by step. A cloud provider's template is
 generic, and the enterprise's own is specific.
 
-**Market examples (as of December 2026).** Provider guidance for reviewing AI workloads:
-
 | Provider | Guidance | Emphasis |
 | :--- | :--- | :--- |
 | Amazon Web Services | Well-Architected Generative AI Lens; Machine Learning Lens | Questions and best practices per pillar for generative and classic machine learning workloads |
 | Google Cloud | Well-Architected Framework: AI and ML Perspective | Recommendations per pillar for AI and machine learning systems |
 | Microsoft | Azure Well-Architected Framework: AI workloads | Design areas and principles for AI workloads, including responsible AI |
+
+: Market examples of provider guidance for reviewing AI workloads (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -96,6 +96,8 @@ and the sources. The model proposes; it calls nothing itself.
 | Model access | Gateway, routing, catalogue of models | Models every few months |
 | Knowledge and tools | Retrieval, tool interfaces, features | With processes |
 | Data and systems | Data products, core applications, events | Slowly |
+
+: The five layers of the AI reference architecture
 
 **Why it is needed.** Without separation, the prompt of an assistant contains the refund policy, the
 model name and the layout of the answer. A change in the policy then requires a new release of the
@@ -133,6 +135,8 @@ design of these patterns in depth in {AIS:3.1} and {AIS:3.4}.
 | Grounded assistant | Answers from policies | Quality of sources, permissions |
 | Prediction service | Demand forecast | Drift, use of results |
 | Acting agent | Booking a return | Authority, limits, approval |
+
+: Reference patterns for AI uses
 
 **Why it is needed.** Teams do not begin with layers. They begin with "we want something like the
 order assistant". A pattern is the answer in their language. If four patterns are not enough, a
@@ -218,6 +222,8 @@ cloud provider and its customers.
 | Evaluation | Tool, methods, reports | Cases, thresholds, judgement |
 | Observation | Collection, dashboards, alarms | Meaning, reaction |
 | Tools for agents | Registration, identity, checks | Business rules of the action |
+
+: What the platform provides and what the use team contributes
 
 **Why it is needed.** Teams assume that "the platform evaluates". The platform offers a tool, and it
 does not know what a good answer about a delivery is. The same misunderstanding occurs in the other
@@ -357,6 +363,8 @@ belong on the diagram, beside the line. The use team compares them with its need
 | Response time | How long can the user wait? | Order status: 1 second |
 | Availability | What happens if the source is silent? | Say so, offer a person |
 | Completeness | What is missing? | Marketplace orders of partners |
+
+: Qualities of a connection
 
 **Why it is needed.** A person who sees yesterday's stock in a table notices the date. A model
 writes "there are 14 pieces in stock" and does not mention that this was yesterday. AI removes the
@@ -670,6 +678,8 @@ platforms had to be used wherever possible.
 | Each use decides, unify later | No waiting | Rejected: two uses already differed after four months |
 | Thin fifth platform on four existing ones | Reuse, clear owners | Chosen |
 
+: Options considered as the starting point of the reference architecture
+
 **Outcome.** The architecture has 15 blocks. Nine existed already and received a connection for AI.
 Six are new.
 
@@ -679,6 +689,8 @@ Six are new.
 | Models and knowledge | Search, integration platform | Model gateway, approved texts |
 | Data | Data platform, event stream | None |
 | Cross-cutting | Identity | Prompt storage, evaluation, register of uses |
+
+: Existing and new building blocks by group
 
 Three functions have no block of their own. Protection of inputs and outputs and the records of
 model calls belong to the gateway. Other logs and alarms use the monitoring of the developer

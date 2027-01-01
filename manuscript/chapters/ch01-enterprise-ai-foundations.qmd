@@ -83,6 +83,8 @@ happens when a function is missing.
 | Enable | Rules that teams cannot follow at reasonable cost | Provide one approved way to reach models and data |
 | Assure | Policies that everyone signs and nobody checks | Test a sample of systems against the policy |
 
+: What the organization sees when a governance function is missing
+
 **Why it is needed.** Direction without enablement produces rules that teams work around. Enablement
 without direction produces an expensive platform looking for uses. Both without assurance produce
 confidence that nobody has tested. A useful health check is to ask which of the three receives the
@@ -109,6 +111,8 @@ starting point; Chapter 9 turns it into an operating model.
 | Privacy and legal | Lawful processing and regulatory interpretation | Classification and obligations per use |
 | Ethics panel | Positions on contested uses | Advice on cases that the policy does not settle |
 
+: Neighbouring disciplines and what AI governance asks of them
+
 **Why it is needed.** AI cuts across every one of these functions, so each can plausibly claim it.
 Without agreed interfaces, a team that proposes an AI use fills in five forms with the same facts.
 Alternatively, it finds that the question everybody considered important was reviewed by nobody.
@@ -131,6 +135,8 @@ for the recurring ones.
 | Policy and control catalogue | Delivery teams | What must I do for a system of this tier? |
 | Reference architecture and platform catalogue | Solution architects | What is already available and approved? |
 | Assurance report | Board, regulators, customers | How do we know it works? |
+
+: Outputs of AI governance and their readers
 
 **Why it is needed.** Governance that produces meetings and advice cannot be reused, measured or
 audited. An output without a reader is also waste. A practice that writes forty pages of principles
@@ -252,6 +258,8 @@ a forecasting model and then draft a message.
 | Predictive | Demand forecast, fraud score | Silent decline as the world changes; bias between groups | Error by segment over time |
 | Generative | Customer answers, product descriptions | Fluent content that is wrong or unsupported | Graded samples against sources |
 | Agentic | Handling a return from request to refund | A wrong action, or correct steps toward a wrong goal | Completed tasks, actions attempted and blocked |
+
+: Predictive, generative and agentic systems: uses, failures and evidence
 
 **Why it is needed.** Public attention moves to the newest family, and governance tends to follow
 it. Yet in many enterprises the older predictive systems make the decisions that affect people most,
@@ -390,6 +398,8 @@ partners, is easy to forget. Chapter 12 adds it to discovery.
 | Built or commissioned | Project or product funding | Portfolio, code and cloud accounts | Intake, platform and design review |
 | Embedded in products | A supplier release or a new contract | Contracts, release notes, supplier questionnaires | Procurement terms and feature settings |
 | Adopted by employees | A browser and an e-mail address | Network and expense records, surveys | Approved alternatives, training and data rules |
+
+: Routes by which AI enters the enterprise
 
 **Why it is needed.** Most governance processes are attached to project funding and see only the
 first route. In the retailer's inventory of 47 uses, 19 were embedded in purchased products and 9
@@ -531,6 +541,8 @@ simple test.
 | Design to code | Thresholds, oversight points, tool limits | Technical lead | Does an automated test fail when a limit is exceeded? |
 | Operation to inventory | Changes of use, model or autonomy | Business owner | When did the register entry last change, and why? |
 | Incident to policy | What failed and which rule was missing | Enterprise AI architect | Which policy changed after the last incident? |
+
+: Seams between the levels and how to test them
 
 **Why it is needed.** Failures of governance often have the same form: every level did its part, and
 each believed that another one held the control. Walking one system through all four seams takes an
@@ -682,6 +694,8 @@ The four decision points of the lifecycle need different people and different ev
 | Re-evaluate | Is the evidence still true? | Business owner | Monitoring, incidents, changes |
 | Retire | Would we fund it again? | Portfolio owner | Value achieved, cost, alternatives |
 
+: Decision points of the AI lifecycle
+
 **Example.** A price-tag reader used in 60 of the retailer's stores had passed its release review
 with good accuracy. Eleven months later a new label design reached the stores, and errors tripled
 within a week. No trigger existed for a change of input, so the stores found the problem themselves.
@@ -724,6 +738,8 @@ policy, no AI budget line and nobody whose job was AI governance.
 | High-risk systems only | Uses listed in Annex III of the AI Act | Nothing is learned about value, cost or duplication |
 | Every use, with depth by tier | All routes, light registration, deep control where needed | Needs discovery work and many owners |
 
+: Options considered for the scope of AI governance
+
 The first two were quick to start, but each would have missed at least one of the three events that
 had raised the question. The third satisfied the lawyers and offered nothing to the business. The
 committee accepted the fourth, on condition that registering a minimal-risk use took less than 15
@@ -748,6 +764,8 @@ The table records how the scope answered the questions that had started the work
 | Central decisions about AI | Not defined | 9, held by the governance board |
 | Time to register a minimal-risk use | No process | Under 15 minutes |
 | Order assistants requested | 2, separately | 1, shared |
+
+: The starting questions before and after the scoping work
 
 **Costs and measures.** The work took six weeks. It used the chief architect for two days a week,
 one analyst full time and about 60 days of business owners' time in total. No tool was bought; the

@@ -75,6 +75,8 @@ counting them.
 | Reduced risk | Fewer wrong allergen statements | Frequency and cost of past cases |
 | Learning | First use of a new platform | A named later use that will rely on it |
 
+: Kinds of benefit and acceptable evidence
+
 **Why it is needed.** Proposals often add avoided cost, saved time and "strategic value" into a
 single amount. The total impresses, and it persuades nobody who controls a budget. Two
 well-supported lines have more effect than seven hopeful ones.
@@ -187,6 +189,8 @@ cost of ownership are covered in {EA:17.4}.
 | People | Oversight, corrections, knowledge maintenance | Supervisors' time and training |
 | Assurance | Assessments, audits, red-team tests | Repetition after each major change |
 | Change and exit | Model replacements, retirement, data return | Parallel operation during a change |
+
+: Cost components of an AI use
 
 **Why it is needed.** Costs are booked in different places: consumption in IT, corrections in the
 business unit, assessments in risk. Each budget looks acceptable, and nobody sees the sum. The use
@@ -348,6 +352,8 @@ consider are already known.
 | Pilot | Do people use it, and does the process improve? | 30 to 40% | Usage or counter-measures disappoint |
 | Scale | Does the effect hold for everyone? | The remainder | Cost per success exceeds the agreed limit |
 
+: Funding an AI use in stages
+
 **Why it is needed.** Full funding at the start creates commitment. After spending most of the
 money, few sponsors can say that the use should stop. With stages, a stop after the experiment is an
 inexpensive result and carries no shame. It also returns the unspent portion to the portfolio, which
@@ -431,6 +437,8 @@ Architecture Handbook* compares project, product and lean portfolio funding in g
 | Focus uses | Product funding in the business domain | Yearly, adjusted quarterly | Business result against the hypothesis |
 | Shared platform and evaluation | Central product budget | Two to three years | Use by domains, service level, unit cost |
 | Purchased AI features | Budget of the owning function | Contract period | Active use and effect on the process |
+
+: Matching funding models to the purpose of the spending
 
 **Why it is needed.** Project funding, applied to an assistant, ends on the day when learning
 begins. Product funding, applied to an experiment, keeps weak ideas alive. Most complaints about
@@ -610,6 +618,8 @@ evaluation as a new release, because each one can alter the answers.
 | Processing in batches | Lower price without immediate answer | Deadlines |
 | Commitments | Discount for guaranteed volume | Freedom to change models |
 
+: Levers that reduce cost without losing quality
+
 **Why it is needed.** Attention goes first to negotiation and model prices. The largest saving is
 often in the first row, where work is simply not needed. After that, optimization should stop when
 the effort costs more than it returns. A use that costs 200 euros a month deserves no project.
@@ -675,6 +685,8 @@ committee.
 | Assistant embedded in the service suite | Answers general questions | No access to orders and stock, which most contacts need |
 | Assistant on the shared platform | Resolves order questions with live data | Chosen, with staged funding |
 
+: Options considered for customer order service
+
 **Outcome.** The new case counted every recurring cost. It assumed that 60% of contacts would start
 with the assistant.
 
@@ -686,6 +698,8 @@ with the assistant.
 | Quality samples and monitoring | 70,000 |
 | Product team for changes and maintenance | 140,000 |
 | **Total** | **470,400** |
+
+: Recurring yearly cost of the customer service assistant
 
 Model consumption, the only cost in the first proposal, was 11% of the total. Break-even followed
 directly. Resolving one contact was worth 3.10 euros, so the assistant had to resolve 25% of the
@@ -700,6 +714,8 @@ committee saw three scenarios.
 | Low | 20% | 372,000 | −98,400 |
 | Expected | 30% | 558,000 | 87,600 |
 | High | 45% | 837,000 | 366,600 |
+
+: Scenarios for the customer service assistant
 
 The build was estimated at 450,000 euros, released in three stages. An experiment for 60,000 euros
 had to resolve at least 20% of a set of real, anonymized questions correctly. It used policies that

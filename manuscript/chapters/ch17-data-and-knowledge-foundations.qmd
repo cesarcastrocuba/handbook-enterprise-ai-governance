@@ -62,6 +62,8 @@ this distinction are either too strict or too weak.
 | Test | Real customer questions | Does it represent reality, and is it protected? |
 | Records | Prompts and answers | How long do we keep what people wrote? |
 
+: Four ways AI uses data
+
 **Why it is needed.** Many policies were written for training, because that was the first public
 discussion. In practice, most enterprises train little and use a great deal as context. The most
 frequent errors are therefore outdated texts and missing access rights, and the policy is silent
@@ -205,6 +207,8 @@ sides. Chapter 15 showed why freshness belongs in it.
 | Freshness | Time of update | Time until deletion takes effect in copies |
 | Permission | Access roles | Permitted ways of use |
 | Change | Notice period | Notice also of changes in distribution |
+
+: What a data contract promises, with additions for AI
 
 **Why it is needed.** Software fails loudly when a field disappears. A model fails silently when the
 meaning of a field changes. If "available" suddenly includes reserved goods, all values remain valid
@@ -673,6 +677,8 @@ months, two data specialists and half the time of six category managers.
 | Index all documents as they are | Ready in three weeks | Rejected: contradictions and missing owners |
 | Prepare the articles behind 80% of questions | Early benefit, limited scope | Chosen: 6,200 articles in five categories |
 
+: Options considered for making product knowledge ready
+
 **Outcome.** Each category received a knowledge owner. A model compared data sheets with the product
 system and proposed corrections, which a person confirmed. Every source received four fields.
 
@@ -682,6 +688,8 @@ system and proposed corrections, which a person confirmed. Every source received
 | Validity | From when until when is it true? | Not recorded | For all items |
 | Purpose | For which uses is it permitted? | Unknown | Recorded, see below |
 | Removal | How fast does a deletion take effect? | Up to 3 weeks | 4 hours |
+
+: Four fields for every knowledge source, before and after
 
 Attributes for the 6,200 articles were 96% complete, compared with 61% before. The share of usable
 texts for electronics rose from 34% to 72%, which exceeded the break-even value of 55% from Chapter

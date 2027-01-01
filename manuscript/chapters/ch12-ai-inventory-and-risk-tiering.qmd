@@ -77,6 +77,8 @@ assessments, evaluation results and approvals, which are linked and not copied.
 | Tier, date | Which controls are required, and since when? |
 | Status | Is it in test, in operation or retired? |
 
+: The minimum record of an AI use
+
 **Why it is needed.** Every additional field costs time in every entry and in every update. Unused
 fields are filled with guesses, and guesses reduce trust in the other fields. An inventory with nine
 reliable facts is better than one with 80 uncertain ones.
@@ -180,6 +182,8 @@ receiving AI functions.
 | Embedded in a product | Ranking in the HR suite | Supplier notes, users |
 | Chosen by employees | Private assistant, browser extension | Network, colleagues |
 | Received from partners | Texts, scores or images from others | Often nobody |
+
+: Four ways AI enters the enterprise and who notices it first
 
 **Why it is needed.** Discovery that asks the IT department finds the first route. The fourth is
 almost always forgotten. A credit agency's score, an agency's image and a supplier's forecast may
@@ -342,6 +346,8 @@ the time of writing (December 2026). The table shows typical pairs from retail.
 | Credit check for purchase on invoice | Yes, point 5 | Creditworthiness of a person |
 | Detection of payment fraud | No | Point 5 excludes financial fraud detection |
 
+: Retail uses checked against Annex III
+
 **Why it is needed.** This step contains real difficulty, because words like "intended to be used
 for" leave room. Two mistakes are possible. An overcautious classification wastes effort, and a
 careless one denies people their protection. A written reason makes it possible to correct either
@@ -450,6 +456,8 @@ output. It is a good source for the enterprise's own selection.
 | Scale | How many cases per day? | More than people can check | Never alone; it strengthens other answers |
 | Dependence | What happens if it fails? | A service is interrupted | Safety is endangered |
 
+: Dimensions of the tiering decision
+
 **Why it is needed.** Without dimensions, the tier depends on who is sitting at the table. A sceptic
 sees danger, and an enthusiast sees a tool. Six questions do not remove judgement. They ensure that
 everybody is judging the same thing.
@@ -488,6 +496,8 @@ that nobody has a reason to avoid it. Nine short facts and one confirmation are 
 | Supervision | General | Defined and measured | Trained persons with authority |
 | Release | Owner | Owner with specialists | Board |
 | Re-evaluation | Yearly | Half-yearly and on change | Quarterly and on change |
+
+: Controls required by each risk tier
 
 **Why it is needed.** A tier without consequences is a label. A tier with too many consequences is
 avoided. The table makes the relation visible to teams from the beginning. They sometimes change the
@@ -557,6 +567,8 @@ should be short, and each event needs a responsible person.
 | More authority for the system | Change request | Tier questions again |
 | Owner leaves | Human resources process | New owner within 10 days |
 | Incident or complaint | Incident process | Review of tier and controls |
+
+: Events that require an update of the register
 
 **Why it is needed.** Three months after a change, nobody remembers the details. On the day of the
 change, the update takes two minutes. If the release process requires the entry to be current, the
@@ -661,6 +673,8 @@ systems would be "certainly minimal".
 | Self-classification by owners | 15 days | Rejected: strong incentive for low tiers |
 | Tier questions for all, second opinion where needed | 55 days | Chosen |
 
+: Options considered for classifying the AI uses
+
 **Outcome.** The owners answered the facts: purpose, people, data, authority, reversibility, scale
 and dependence. The rule produced a proposal. Two persons confirmed it independently of each other.
 If they differed, a third person joined them. High-risk proposals went to the legal department.
@@ -671,6 +685,8 @@ If they differed, a third person joined them. High-risk proposals went to the le
 | Clear result, elevated | 15 | 2 hours each |
 | Different opinions | 9 | Half a day each |
 | Legal examination for high risk | 2 | 4 days each |
+
+: Steps of the classification and the effort each took
 
 Of the nine disputed cases, three became minimal and six elevated. The final distribution was no
 prohibited system, two high-risk, 21 elevated and 24 minimal. The most instructive dispute concerned
