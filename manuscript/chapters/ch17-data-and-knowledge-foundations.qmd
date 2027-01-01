@@ -523,7 +523,7 @@ variant with real data. It could be used at once, in all nine countries, and no 
 technically implemented.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"It is on the internet." A team collects texts and images from public websites for a source or a
+It is on the internet, so it is free to use. A team collects texts and images from public websites for a source or a
 test set. Public accessibility says nothing about permitted use. Terms, reservations against data
 mining and personal data apply there as well. Record for each external source where it came from,
 when, and on what basis it is used.
