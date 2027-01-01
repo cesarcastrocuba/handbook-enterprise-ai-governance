@@ -135,9 +135,9 @@ The chapters are grouped in five parts, each answering one question.
 - **Part V (Chapters 20–23)** covers architecture governance, assurance and certification, metrics
   and board reporting, and evolution.
 - **Conclusions** draw the principles together. **Appendices A–D** provide the worked cases with the
-  canonical facts, artifact schemas, reference models and a review checklist. **Appendices E–H**
-  provide patterns and anti-patterns, a decision catalog, the standards and regulations cited, and
-  the glossary. **References** list the sources.
+  canonical facts, artifact schemas, reference models and a review checklist. **Appendices E–I**
+  provide patterns and anti-patterns, a decision catalog, the standards and regulations cited, the
+  glossary and the answers to the review questions. **References** list the sources.
 
 Every chapter follows the same anatomy. It opens with when to use it and a key takeaway. Its
 sections are made of units that say what a concept is, what it is for, what it includes and why it
@@ -173,6 +173,7 @@ Rows follow the reading sequence of the handbook.
 | Report AI to the board | Chapter 22 |
 | Plan three years in a field that changes monthly | Chapter 23 |
 | Review a use or the whole practice against a checklist | Appendix D |
+| Check your answers to the review questions | Appendix I |
 
 : Reading routes by need
 

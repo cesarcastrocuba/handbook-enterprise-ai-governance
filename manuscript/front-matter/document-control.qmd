@@ -6,12 +6,12 @@
 | Subtitle | Strategy, Platforms and Assurance |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.8.3 |
+| Version | 1.9.0 |
 | Status | Released |
-| Date | December 2026 |
+| Date | January 2027 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
-| Scope | The Enterprise AI Architect Role, Chapters 1–23, Conclusions, Appendices A–H and References |
+| Scope | The Enterprise AI Architect Role, Chapters 1–23, Conclusions, Appendices A–I and References |
 | Companion works | The architecture trilogy, the security trilogy and the sibling AI books, *AI Systems Architecture Handbook* and *AI Software Engineering Handbook*; all are cross-referenced rather than repeated |
 | Review cycle | At least every six months, and whenever a referenced law, standard or framework publishes a new version |
 
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.9.0 | January 2027 | Figures and study edition: the 138 figures share one book look (grey boxes, one blue key box, bold titles over grey detail, about 9 pt text, boxes fitted to their text); 21 are drawn as DiagramForge types such as pyramids, cycles, steps, timelines, bands, bars, a funnel and decision trees, 28 wide figures are laid out top to bottom, and Figure 15.6 no longer shows 180 stores (the retailer has 220). Every chapter table is numbered and titled, and the tables of market examples are dated in their titles. Appendix E (patterns and anti-patterns) and Appendix F (decisions) are generated from the chapters. Each chapter's reference card fills a full page. Learning inside the book: Appendix I, Answers to the Review Questions (one short answer per review question, each restating the section it cites), a "Practice this chapter" box after each chapter's Review Questions and a "Study this book" section. Every release file carries a GitHub attestation of its origin (see Authenticity of This Edition) (toolkit 0.54.0). |
 | 1.8.3 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. |
 | 1.8.2 | December 2026 | Corrections after review: the retailer has about 220 stores (180 own and 40 acquired) and 7,200 employees; Chapter 22 aligns its thresholds with Chapter 12, names its governing bodies and adds the Article 73 reporting clock; Chapters 1, 12 and 22 fix small inconsistencies, and Figures 1.5 and 22.4 follow. |
 | 1.8.1 | December 2026 | Links to the data trilogy: Chapter 17 opens with a paragraph on the three data handbooks, and the Further Reading of Chapters 3, 11, 13, 17 and 18 lists the sections of the *Data Governance Handbook*, the *Data Architecture Handbook* and the *Data Engineering Handbook* that go deeper (17 links). The link lock is refreshed. No other text changes. |
@@ -34,7 +35,7 @@
 | 1.2.0 | December 2026 | Reference cards gathered on one Reference Cards page at the end of the book, before the References, no longer inside the Introduction and each chapter, and without the boxes that repeated the chapter's text (toolkit 0.50.0) |
 | 1.1.0 | December 2026 | Reference cards: the Introduction opens the book with a card of its parts and chapters, and every chapter has a card after "When to Use This Chapter" (one of nine shapes chosen from what the chapter holds), each quoting the chapter word for word and followed by its boxes as text; in Word the card is drawn with native shapes and text boxes laid out as in the PDF (toolkit 0.48.0) |
 | 1.0.1 | December 2026 | Clarification: the board of directors set a separate, higher ceiling for the store agents of Section 19.6, above the general limit of Section 2.2 |
-| 1.0.0 | December 2026 | First edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–H and References, written to the standard handbook profile with the omnichannel retailer reference scenario |
+| 1.0.0 | December 2026 | First edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–I and References, written to the standard handbook profile with the omnichannel retailer reference scenario |
 
 : Version history
 
