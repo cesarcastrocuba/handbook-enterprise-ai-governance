@@ -49,7 +49,7 @@ change.
 **What it includes.** An ability stated as an outcome, such as *evaluate AI systems against agreed
 quality*. The roles, processes, information and tools that produce it. An owner who answers for its
 level. The definition follows the general concept of business capability in the *Enterprise
-Architecture Handbook*, explained in {EA:8.1}, and in the TOGAF Series Guides.
+Architecture Handbook*, explained in {EA:8.1} of the *Enterprise Architecture Handbook*, and in the TOGAF Series Guides.
 
 **Why it is needed.** Projects describe what will be delivered, and tools describe what was bought.
 Neither says whether the enterprise can now do something it could not do before. An evaluation tool
@@ -283,7 +283,7 @@ for results.
 **What it includes.** Four rules. Do not link individual bonuses to a maturity level. Do not publish
 rankings of departments. Do not assume that level 5 is better than level 3, since each level has a
 cost. Always show the profile beside at least one outcome, such as value delivered or incidents. The
-general limits of such models are discussed in {EA:21.1}.
+general limits of such models are discussed in {EA:21.1} of the *Enterprise Architecture Handbook*.
 
 **Why it is needed.** If a low score brings punishment, the next assessment will be high and
 useless. The most valuable sentence in an assessment is "we thought we did this, and we do not".
@@ -500,7 +500,7 @@ new state within a few months.
 **What it includes.** A result that a named use will employ on a named date. Changes in people,
 process, information and technology together, since one alone seldom raises a level. A test that
 shows the increment is in use. A limit of about four months. The concept comes from capability-based
-planning, described in {EA:8.4} and in the TOGAF guide to *Business Capability Planning*.
+planning, described in {EA:8.4} of the *Enterprise Architecture Handbook* and in the TOGAF guide to *Business Capability Planning*.
 
 **Why it is needed.** Foundations have no natural end. "Improve the platform" can absorb any budget
 for any length of time. "The order assistant is released through the evaluation service in May"

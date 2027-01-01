@@ -1,0 +1,10 @@
+digraph G { rankdir=TB;
+ subgraph cluster_s { label="Three states";
+  {rank=same; s1; s2; s3;}
+  s1 [label="Month 9\nState 1 Reliable\nnext when repeated\ncontact is below 10%"];
+  s2 [label="Month 21\nState 2 Connected\nagents with mandates; next\nwhen supervision is above 85%"];
+  s3 [label="Month 36\nState 3 Open\ndirection only"];
+  s1 -> s2 -> s3; }
+ r [class="focal", label="Renewal line under all three states, added later:\n22% of capacity reserved throughout for versions, platform, contracts", width=6.5];
+ s2 -> r [style=invis];
+}

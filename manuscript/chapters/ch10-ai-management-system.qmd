@@ -193,7 +193,7 @@ explicitly left out.
 
 ### 10.2.2 Interested Parties
 
-**Definition.** Interested parties are persons and organizations that affect the enterprise's AI,
+**Definition.** Interested parties are people and organizations that affect the enterprise's AI,
 are affected by it or believe that they are.
 
 **Purpose.** It ensures that requirements come from outside as well as inside.
@@ -618,7 +618,7 @@ evidence.
 
 **What it includes.** The assessment of impacts on individuals, groups and society. Evaluation of
 behaviour. Data for training and testing. Supervision by people. Transparency towards affected
-persons. Own expertise in audits. For risk assessment, the scale must be able to represent harm to
+people. Own expertise in audits. For risk assessment, the scale must be able to represent harm to
 others. In many information security registers, a person's loss appears only as damage to the
 enterprise's reputation.
 

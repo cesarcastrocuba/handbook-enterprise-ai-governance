@@ -1,5 +1,7 @@
 digraph G { rankdir=LR;
  l [label="Legal class\nas the floor"]; q [label="Six questions\npeople, authority, data,\nreversibility, scale,\ndependence"];
- r [class="focal", label="Highest answer\ndecides"]; h [label="High-risk\nfull assessment, board"]; e [label="Elevated\ntest set, thresholds"]; m [label="Minimal\nnine facts, owner"];
- l -> r; q -> r; r -> h; r -> e; r -> m;
+ r [class="focal", label="Highest answer\ndecides"]; p [label="Prohibited\nstop"]; h [label="High-risk\nfull assessment, board"]; e [label="Elevated\ntest set, thresholds"]; m [label="Minimal\nnine facts, owner"];
+ s [label="Second line"];
+ l -> r; q -> r; r -> p; r -> h; r -> e; r -> m;
+ s -> r [style=dashed, label="approves any tier\nlower than the rule"];
 }

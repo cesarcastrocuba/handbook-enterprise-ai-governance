@@ -88,7 +88,7 @@ Where no A appears in a row, another role holds the accountability. It is the ow
 strategy, the chair of the AI governance board or, for the risk tier, the domain AI lead. For the
 design of one system, it is its solutions or AI architect, described in the *AI Systems Architecture
 Handbook*. This architect also brings evidence back from operation. The security architect designs
-the protection of AI systems ({SEC:20}). The data organization owns data governance and extends it
+the protection of AI systems ({SEC:20} of the *Security Architecture Handbook*). The data organization owns data governance and extends it
 to knowledge.
 
 Suppliers deserve a deliberate relationship. The architect meets the strategic providers twice a

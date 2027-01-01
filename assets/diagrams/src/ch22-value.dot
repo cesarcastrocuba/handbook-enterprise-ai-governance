@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ a [label="Available\nwho could use it"]; u [class="focal", label="Used regularly\nstore assistant: 23%\nin month one"]; t [label="Examined\nand accepted"]; p [label="Process better\nas customers and\nemployees see it"]; r [label="Result confirmed\ncomplete cost\nper result"];
+ a -> u -> t -> p -> r;
+ b [label="The bottleneck step\ngets the attention;\nthe others are observed"];
+ b -> u [style=dashed];
+}

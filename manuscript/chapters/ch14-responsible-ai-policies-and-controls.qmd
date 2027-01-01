@@ -11,7 +11,7 @@ day, when a team asks how fair is fair enough. This chapter crosses the distance
 and a control that somebody can perform and somebody else can check. It treats the three topics on
 which most promises are made: fairness, transparency and human oversight. It adds the daily rules
 for employees, including those who use unapproved tools. The security of AI systems is not repeated
-here, since {SEC:20.3} covers its controls. The final example builds the retailer's control set by
+here, since {SEC:20.3} of the *Security Architecture Handbook* covers its controls. The final example builds the retailer's control set by
 risk tier and shows how a control can be fulfilled while its purpose is missed.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -368,7 +368,7 @@ a result and what they can do.
 **What it includes.** The main reasons in the individual case, not a description of the algorithm.
 The data that were used. What would have led to a different result. The role of the human being. The
 way to object, with a time for the answer. A test with real people: can they repeat the reason in
-their own words? Under Article 86 of the [AI Act]{source=eu-regulation-2024-1689}, persons affected by decisions based on certain
+their own words? Under Article 86 of the [AI Act]{source=eu-regulation-2024-1689}, people affected by decisions based on certain
 high-risk systems have a right to an explanation. Data protection law contains related rights.
 
 **Why it is needed.** "Your application was assessed using a variety of factors" is grammatical and

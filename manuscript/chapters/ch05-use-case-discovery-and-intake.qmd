@@ -44,7 +44,7 @@ are marked where a prediction, a text, a search or a decision limits speed or qu
 
 **Purpose.** It finds opportunities in proportion to their importance for the customer.
 
-**What it includes.** A value stream map, which many enterprises already have ({EA:9.1}). For each
+**What it includes.** A value stream map, which many enterprises already have ({EA:9.1} of the *Enterprise Architecture Handbook*). For each
 step: waiting time, error rate, volume and the information that people look up. A visit to the place
 where the work is done, with the people who do it. A mark for each step at which someone reads,
 compares, estimates or writes. Only then a discussion about technology.

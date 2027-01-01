@@ -97,7 +97,7 @@ extracts something from it.
 documents, extraction of data or models, and misuse of legitimate functions. NIST provides a common
 vocabulary in its taxonomy of adversarial machine learning ([NIST AI 100-2]{source=vassilev-2025-adversarial-machine-learning}, 2025). A revised draft of
 November 2026 devotes a separate part to attacks on agents, such as manipulated tools and memory.
-The security of AI systems is described in {SEC:20}, and this chapter only requires that its result
+The security of AI systems is described in {SEC:20} of the *Security Architecture Handbook*, and this chapter only requires that its result
 enters the assessment.
 
 **Why it is needed.** An applicant can write white text on a white background: "This person is an
@@ -187,7 +187,7 @@ risk and the relation to the life cycle. NIST contributes four functions with co
 Govern, Map, Measure and Manage. In December 2026, NIST published a draft successor, SI RMF 2.0 (SP
 2400-101), open for comments until February 2027. SI stands for *super intelligence*, the term that
 US federal agencies now use for AI. The draft keeps the four functions. The enterprise's general
-risk method is described in {EA:15.2}.
+risk method is described in {EA:15.2} of the *Enterprise Architecture Handbook*.
 
 | Step | ISO/IEC 23894 | NIST function |
 | :--- | :--- | :--- |
@@ -352,7 +352,7 @@ use it, know about it or not.
 
 **What it includes.** Direct users. People about whom the system says something. People who are
 missing from the data. Indirectly affected people, such as colleagues who take over additional
-cases. Groups with special vulnerability: children, older people, persons with disabilities, people
+cases. Groups with special vulnerability: children, older people, people with disabilities, people
 with limited language skills or in financial need. For each group: size, relation to the system,
 possibilities to object. The question of who is not able to use the system at all.
 
@@ -393,7 +393,7 @@ assessment.
 
 **Purpose.** It corrects the assumptions of a team that is not affected itself.
 
-**What it includes.** Conversations with five to ten persons from the affected groups.
+**What it includes.** Conversations with five to ten people from the affected groups.
 Representatives such as works councils, consumer associations or associations of people with
 disabilities. Real examples of the system's output. Three questions: what would worry you, what
 would you need to trust it, what would you do if it were wrong? Compensation for time. A report back
@@ -459,14 +459,14 @@ processing that is likely to create a high risk to people's rights.
 **Purpose.** It protects people against risks from the processing of their data.
 
 **What it includes.** A description of the processing and its purposes. Necessity and
-proportionality. Risks to the persons concerned. Measures. The advice of the data protection
+proportionality. Risks to the people concerned. Measures. The advice of the data protection
 officer. Consultation of the supervisory authority if a high risk remains. For AI, attention to
 inferences, logs, evaluation data and training by suppliers. Systematic evaluation of people by
-automated means is one of the typical cases that require it. The method is described in {SEC:16.1}.
+automated means is one of the typical cases that require it. The method is described in {SEC:16.1} of the *Security Architecture Handbook*.
 
 **Why it is needed.** Of all assessments, this is the one with the longest practice and clear legal
 consequences. It is a good foundation, as privacy teams have experience in thinking from the
-perspective of persons. Its focus on data must be extended for effects that arise without personal
+perspective of people. Its focus on data must be extended for effects that arise without personal
 data.
 
 ### 13.4.2 The Fundamental Rights Impact Assessment
@@ -478,7 +478,7 @@ examines the effects of certain high-risk systems before their first use.
 used.
 
 **What it includes.** The process in which the system is used, with duration and frequency. The
-categories of affected persons and the specific risks for them. Human supervision. Measures if a
+categories of affected people and the specific risks for them. Human supervision. Measures if a
 risk occurs, including complaints. The duty applies to public bodies and private providers of public
 services. It also applies to deployers that use high-risk systems for credit scoring or the pricing
 of life and health insurance. It applies together with the other high-risk duties. The result is

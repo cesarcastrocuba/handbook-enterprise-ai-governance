@@ -92,7 +92,7 @@ is responsible for the agent itself.
 rights than this person has. Or it acts for a function, such as store replenishment, with its own
 narrowly defined rights. The owner is always a named person in the business. The developer or
 supplier is responsible for the technology. The agent itself is responsible for nothing. How
-identity and delegation are implemented technically is described in {SEC:9.5}.
+identity and delegation are implemented technically is described in {SEC:9.5} of the *Security Architecture Handbook*.
 
 **Why it is needed.** "The agent ordered it" is not an answer for a supplier who demands payment. In
 law and in the organization, someone has always ordered. If the role of the principal is unclear, it
@@ -180,7 +180,7 @@ mandate and state.
 use can have several agents. The table shows the additional facts. Two of them are often forgotten:
 what the agent changes, and which other agents read that. Entries are created by the platform when
 an agent is set up. For agents of suppliers, the product owner makes the entry. Technical
-requirements for such a registry are listed in {SEC:9.5}.
+requirements for such a registry are listed in {SEC:9.5} of the *Security Architecture Handbook*.
 
 | Fact | Example | Used for |
 | :--- | :--- | :--- |
@@ -456,7 +456,7 @@ immediately and in an orderly manner.
 **Purpose.** It limits damage when something unexpected happens.
 
 **What it includes.** Levels: one action, one agent, all agents with a certain tool, all agents.
-Persons authorized to do it, including the shift supervisor on site. Effect within minutes.
+People authorized to do it, including the shift supervisor on site. Effect within minutes.
 Treatment of tasks in progress: complete, reverse or hand over. Fallback mode for the business, with
 people who know how to do the work. Exercise twice a year. After switching off: who decides on
 switching on again?
@@ -702,7 +702,7 @@ people with the means to intervene.
 **What it includes.** For each agent: actions per day, refused actions, cost, corrections by people,
 result for the business. Limits for alarms. For all agents: a common view by tool, by process and by
 owner. Responsibility: the owner for the result, operations for the technical state, and security
-for suspicious behaviour. The security side of monitoring is described in {DIR:21.2}. Working time
+for suspicious behaviour. The security side of monitoring is described in {DIR:21.2} of the *Detection and Incident Response Handbook*. Working time
 for supervision is planned, roughly one hour a week per agent in the retailer's experience.
 
 **Why it is needed.** Agents work at night and at weekends, without fatigue and without doubt. An
@@ -913,7 +913,7 @@ manager with the pencil now takes part in the approval of new agents, for two ho
 - [ ] A written mandate names actions, limits, totals, handovers and duration.
 - [ ] Limits are enforced outside the model and recorded.
 - [ ] Approvals are few, informed and measured.
-- [ ] The off switch has been practised, and the responsible persons know that they may use it.
+- [ ] The off switch has been practised, and the responsible people know that they may use it.
 - [ ] Tools and servers come from an approved catalogue.
 - [ ] Direct and indirect effects on other agents were examined.
 - [ ] A business measure for the whole process has an owner.

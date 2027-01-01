@@ -265,7 +265,7 @@ standards.
 elements, sector rules, [ISO/IEC 42001]{source=iso-iec-42001}. A matrix in which each piece of evidence is assigned to
 several requirements. The control catalogue from Chapter 14 is its basis. Separate conclusions,
 because the laws ask different questions. One responsible person per system who knows all
-examinations. {SEC:22.3} describes how evidence for several frameworks is collected automatically.
+examinations. {SEC:22.3} of the *Security Architecture Handbook* describes how evidence for several frameworks is collected automatically.
 
 **Why it is needed.** One of the retailer's AI suppliers was examined four times in one year: by
 security, data protection, purchasing and the AI team. Three of them asked for the same penetration
@@ -391,7 +391,7 @@ agreed measure.
 
 **Purpose.** It leads to improvement at the cause and not to additional forms.
 
-**What it includes.** A description that the persons concerned recognize as correct. The cause,
+**What it includes.** A description that the people concerned recognize as correct. The cause,
 asked for several times: why was the control not performed? Rating according to consequence. The
 measure is proposed by those responsible, with a date. Follow-up with an examination of the effect
 after three to six months. Positive findings, because good practice is also worth spreading.
@@ -553,7 +553,7 @@ Decide on external confirmation of AI governance.
 
 An assurance case ends on the day of release only on paper. Actual proof begins there. This section
 covers observation after the start, the handling of incidents and the duties to report. Technical
-detection and response are described in {DIR:21.3}.
+detection and response are described in {DIR:21.3} of the *Detection and Incident Response Handbook*.
 
 At system level, the *AI Systems Architecture Handbook* covers limiting an incident, finding those
 affected and passing on the lesson in {AIS:21.5}. Figure 21.5 shows the way from observation to report, correction and learning.
@@ -621,7 +621,7 @@ the provider first, and then the importer or distributor and the market surveill
 uses under Annex III, both duties apply from 2 December 2027. The Commission's guidelines on this
 were still a draft in 2026. Other duties may apply at the same time, such as data protection with 72
 hours or NIS2 with its first warning after 24 hours. One table shows all periods, recipients and
-responsible persons.
+responsible people.
 
 **Why it is needed.** The period begins when the enterprise becomes aware, and not when it is
 certain. In the exercise at the retailer, it took four days until the legal department heard of the

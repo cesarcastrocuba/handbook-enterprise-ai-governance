@@ -135,7 +135,7 @@ team stays within what its members can understand well.
 **Purpose.** It prevents AI from becoming an additional burden on teams that are already full.
 
 **What it includes.** An estimate of cognitive load for each team before it receives an AI system,
-following Matthew Skelton and Manuel Pais ({EA:20.3}). Something that leaves the team when something
+following Matthew Skelton and Manuel Pais ({EA:20.3} of the *Enterprise Architecture Handbook*). Something that leaves the team when something
 new arrives. Support from the AI hub for the first uses, with a planned end. Platforms and templates
 that hide technical detail. A question in each quarterly review: which team has received too much?
 
@@ -499,7 +499,7 @@ without disadvantage.
 wrong result, with an answer within days. Credit for those who stop a system for good reason, even
 if the alarm proves false. No punishment for disclosed use of an unapproved tool, followed by help
 in finding an approved one. A clear distinction between honest error and deliberate violation. The
-cultural side is developed in {EA:20.5}.
+cultural side is developed in {EA:20.5} of the *Enterprise Architecture Handbook*.
 
 **Why it is needed.** Systems fail in patterns, and employees see the pattern first. A cashier knows
 after two days that the price reader confuses two labels. Whether the enterprise learns this in two
@@ -547,7 +547,7 @@ Choose how to involve employee representatives.
 
 ## 8.5 Adoption and Change Management {#sec-adoption-change-management}
 
-The general methods of change management apply to AI, and {EA:19.4} describes them. Three features
+The general methods of change management apply to AI, and {EA:19.4} of the *Enterprise Architecture Handbook* describes them. Three features
 make AI different. The product changes after its introduction, its quality varies from case to case,
 and people hold strong opinions before they have seen it. This section adapts the methods to these
 conditions.
@@ -711,9 +711,9 @@ weeks. Figure 8.6 shows the introduction in stores, with the condition for each 
 Each store had one contact person with four paid hours a month. Training took 25 minutes in groups
 of five, on the sales floor and with the device in hand. Its central part was an exercise with three
 wrong answers. The next step began only when at least 90% of sampled answers were correct, no
-serious error was open and the contact persons agreed.
+serious error was open and the contact people agreed.
 
-**Costs and measures.** Training used 3,000 working hours, and the contact persons needed 720 hours
+**Costs and measures.** Training used 3,000 working hours, and the contact people needed 720 hours
 a month across all stores. This was the largest cost of the whole use, larger than the technology.
 Measured by avoided calls alone, the use would not have paid. It was justified by shorter waits for
 customers and by correct answers on food safety. The first pilot weeks had shown that 14% of the

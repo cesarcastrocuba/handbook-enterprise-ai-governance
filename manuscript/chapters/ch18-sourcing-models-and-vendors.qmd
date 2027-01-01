@@ -189,7 +189,7 @@ Choose the basic approach for a new use.
 
 A supplier can be excellent and its model unsuitable, or the other way round. The examination
 therefore has two objects. This section describes both, together with the question of how much
-effort is appropriate. The general assessment of third parties is described in {SEC:19.1}.
+effort is appropriate. The general assessment of third parties is described in {SEC:19.1} of the *Security Architecture Handbook*.
 
 At system level, the *AI Systems Architecture Handbook* covers comparing models on your own data in
 {AIS:4.3}.
@@ -435,7 +435,7 @@ decision must know this sentence.
 ### 18.3.5 From Contract to Operation
 
 **Definition.** Contract implementation translates agreements into settings, controls and duties of
-named persons.
+named people.
 
 **Purpose.** It ensures that negotiated rights are used.
 
@@ -494,7 +494,7 @@ shows common points. Applications of different suppliers often use the same mode
 often run in the same cloud region. The layers below, such as chips, are beyond the influence of
 most enterprises, and they are noted, not managed. The register of uses provides the data if it
 contains supplier and model. Concentration risk with suppliers in general is described in
-{SEC:19.3}.
+{SEC:19.3} of the *Security Architecture Handbook*.
 
 **Why it is needed.** After the invoices had been cleaned, the retailer's list of suppliers showed
 31 names for AI and looked diverse. The view by model showed that 22 of them rested on two
@@ -531,7 +531,7 @@ operation by staff, control of keys, access to technology in a crisis. A locatio
 only the first. In the European Union, the discussion is intense. In June 2026, the Commission
 proposed a Cloud and AI Development Act, COM(2026) 502, with criteria for the sovereignty of cloud
 services. It was still a proposal at the end of that year. Approach: assign uses to classes, with a
-required level for each. {EA:14.3} describes sovereignty for the cloud as a whole.
+required level for each. {EA:14.3} of the *Enterprise Architecture Handbook* describes sovereignty for the cloud as a whole.
 
 **Why it is needed.** Sovereignty is demanded in general and paid for in particular. A European
 alternative may be 8% worse in quality or cost twice as much. For the generation of advertising

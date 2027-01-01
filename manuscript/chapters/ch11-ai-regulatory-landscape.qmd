@@ -217,7 +217,7 @@ chain.
 
 **Purpose.** They distribute duties to those who are able to fulfil them.
 
-**What it includes.** The table shows the roles that matter to most enterprises. Affected persons
+**What it includes.** The table shows the roles that matter to most enterprises. Affected people
 are not a role in the chain, yet they have rights, such as an explanation of individual decisions
 made with certain high-risk systems.
 
@@ -241,11 +241,11 @@ fulfil, mainly under Article 26.
 
 **Purpose.** They ensure that a compliant product is also used responsibly.
 
-**What it includes.** Use according to the instructions. Supervision by persons with competence,
+**What it includes.** Use according to the instructions. Supervision by people with competence,
 training and authority. Input data that are relevant and representative, as far as the deployer
 controls them. Monitoring, and suspension of use in case of risk. Reporting of serious incidents.
 Retention of logs for at least six months, if they are under the deployer's control. Information for
-employees and for persons who are subject to decisions. For certain deployers, such as public bodies
+employees and for people who are subject to decisions. For certain deployers, such as public bodies
 or users of credit scoring, there is also an assessment of the impact on fundamental rights (Article
 27). Violations of Article 26 or of the transparency duties can cost up to 15 million euros or 3% of
 worldwide yearly turnover, whichever is higher. Incorrect information to authorities can cost up to
@@ -338,7 +338,7 @@ Decide what to do when a desired change would make the enterprise a provider.
 For most enterprises, the General Data Protection Regulation ([GDPR]{source=eu-regulation-2016-679}) affects more AI uses than the AI
 Act does. It applies as soon as personal data appear in training, prompts, logs or results. This
 section concentrates on questions that AI raises. Privacy architecture as such is described in
-{SEC:16}.
+{SEC:16} of the *Security Architecture Handbook*.
 
 At system level, the *AI Systems Architecture Handbook* covers purpose, retention periods and the
 deletion of derived data in {AIS:16.5}. Figure 11.3 shows that personal data can enter an AI use at five points.
@@ -352,7 +352,7 @@ deletion of derived data in {AIS:16.5}. Figure 11.3 shows that personal data can
 **Purpose.** They make the assessment complete, because attention usually rests on one of them only.
 
 **What it includes.** Training and fine-tuning. Prompts and attached documents. Knowledge sources
-for retrieval. Outputs, which may contain new statements about persons. Logs, evaluation sets and
+for retrieval. Outputs, which may contain new statements about people. Logs, evaluation sets and
 feedback. For each point: which data, for what purpose, on what legal basis, for how long and in
 which country. The answers can differ within one use. A customer's request may be processed to
 answer it. This does not mean that it may be used to train a supplier's model.
@@ -371,7 +371,7 @@ operation lawful.
 **What it includes.** Contract, legal obligation, consent and legitimate interests are the most
 important ones for enterprises. For legitimate interests, the European Data Protection Board (EDPB)
 described a three-step test for AI models in its Opinion 28/2024. The interest must be legitimate,
-the processing necessary, and the rights of the persons must not prevail. Reasonable expectations
+the processing necessary, and the rights of the people must not prevail. Reasonable expectations
 and mitigating measures count in the balance. Special categories of data need an additional
 justification. Since July 2026, Article 4a of the [AI Act]{source=eu-regulation-2024-1689} permits processing of such data to detect
 and correct bias under strict conditions.
@@ -442,8 +442,8 @@ these questions precisely is the better one, and not only for legal reasons.
 **Example.** The retailer examined the data points of the order assistant. The prompt was exemplary:
 customer number, order, no address. Then the team found the evaluation set. It contained 600 real
 conversations with names, addresses and, in eleven cases, remarks about illness that customers had
-used to explain a late return. The set was stored in a project folder with 85 authorized persons. It
-was replaced within three weeks by conversations with invented persons. The test results changed by
+used to explain a late return. The set was stored in a project folder with 85 authorized people. It
+was replaced within three weeks by conversations with invented people. The test results changed by
 less than one percentage point.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -495,11 +495,11 @@ from the model's memory.
 **Definition.** Product liability makes manufacturers and certain other companies responsible for
 damage caused by defective products, regardless of fault.
 
-**Purpose.** It compensates injured persons and creates an incentive for safety.
+**Purpose.** It compensates injured people and creates an incentive for safety.
 
 **What it includes.** [Directive (EU) 2024/2853]{source=eu-directive-2024-2853} applies to products placed on the market or put into
 service after 9 December 2026. It names software, including AI, as a product. Defects may arise from
-missing security updates or from learning after sale. Injured persons can obtain evidence, and
+missing security updates or from learning after sale. Injured people can obtain evidence, and
 courts may presume defects in complex cases. Covered damage includes injury, medically recognized
 psychological harm, property and the loss of private data. A company that puts its brand on a
 product or modifies it substantially can be treated as a manufacturer. National laws implement the
@@ -521,7 +521,7 @@ regardless of the technology used.
 **What it includes.** The prohibition of misleading statements, including product texts written by a
 model. The prohibition of pressure through invented scarcity or false reviews. Information if a
 price has been personalized by automated decision-making. Transparency about ranking in
-marketplaces. Accessibility of digital services for persons with disabilities. An assistant that
+marketplaces. Accessibility of digital services for people with disabilities. An assistant that
 recommends products gives commercial advice, and paid placement must be recognizable.
 
 **Why it is needed.** A model optimized for sales will discover pressure on its own, since pressure
@@ -741,7 +741,7 @@ department could contribute 25 days.
 : Options considered for tracking regulatory applicability
 
 **Outcome.** The matrix works in two steps. In the first, four facts are recorded for each use:
-country of the affected persons, role, tier and groups of affected persons. Two entries of the
+country of the affected people, role, tier and groups of affected people. Two entries of the
 register complete them: the data categories, and whether the use talks to people or generates
 content. In the second, rules connect combinations of facts with duties, dates and controls. The
 legal department maintains the rules, and the owners maintain the facts. Three rules show the form.

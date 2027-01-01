@@ -156,7 +156,7 @@ Choose how early the enterprise adopts new AI technology.
 
 Strategy and roadmap need stability, so that people can work, and revision, so that they work on the
 right things. This section describes how both are possible. The formats of roadmaps are described in
-{EA:16.5}.
+{EA:16.5} of the *Enterprise Architecture Handbook*.
 
 Figure 23.2 shows that each part of the plan has its own rhythm.
 
@@ -217,7 +217,7 @@ architecture that already brings benefit.
 **What it includes.** Two to four states for three years. Each is described by what is possible in
 it, which building blocks exist and which old ones have been removed. Each can remain in place for
 longer if money or priorities change. Removal is part of the step. Dependencies on other programmes,
-such as the data platform or a new merchandise system. The concept is described in {EA:16.4}. For
+such as the data platform or a new merchandise system. The concept is described in {EA:16.4} of the *Enterprise Architecture Handbook*. For
 AI, the states should not name models but capabilities.
 
 **Why it is needed.** A target picture for the third year is a sketch at best. A next stable state
@@ -528,7 +528,7 @@ Decide how openly the enterprise speaks about AI failures.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| Only among those involved | Legal proceedings, protection of persons | Discretion; others repeat the error |
+| Only among those involved | Legal proceedings, protection of people | Discretion; others repeat the error |
 | Within the whole enterprise, without names | Normal case | Broad learning; needs careful description |
 | Publicly, in talks or databases | Resolved case, confident culture | Trust and exchange; coordination with legal needed |
 :::

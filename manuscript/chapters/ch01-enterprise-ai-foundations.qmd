@@ -472,7 +472,7 @@ people. The architecture trilogy uses the same three levels for architecture in 
 section applies them to AI and shows why the hand-offs between levels deserve as much attention as
 the levels themselves. Figure 1.4 shows decisions at enterprise, system and software level, with the evidence that returns.
 
-![Figure 1.4 — Decisions at enterprise, system and software level, with the evidence that returns](../../assets/diagrams/rendered/ch01-three-levels.png){#fig-1-4 width="100%"}
+![Figure 1.4 — Decisions at enterprise, system and software level, with the evidence that returns](../../assets/diagrams/rendered/ch01-three-levels.png){#fig-1-4 width="60%"}
 
 ### 1.4.1 The Enterprise Level
 

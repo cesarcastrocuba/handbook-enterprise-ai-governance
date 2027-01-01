@@ -39,7 +39,7 @@ missing, the source is a risk that looks like an asset.
 Data governance exists in most large enterprises. It was created for reports, master data and data
 protection. AI adds new kinds of use and asks old questions in a new way. This section shows what
 remains and what must be added. The organization of data governance as such is described in
-{EA:10.5}.
+{EA:10.5} of the *Enterprise Architecture Handbook*.
 
 Figure 17.1 shows existing data governance and the additions for AI.
 
@@ -132,7 +132,7 @@ prompts, indexes, tests and records.
 travels with the copy. Only the necessary fields enter a prompt. Personal details are removed or
 replaced where the task does not need them. Records have a period of storage and restricted access.
 A search for sensitive content before a collection is indexed. The controls for data are described
-in {SEC:14.5}, and the analysis of threats to privacy in {SEC:16.1}.
+in {SEC:14.5} of the *Security Architecture Handbook*, and the analysis of threats to privacy in {SEC:16.1} of the *Security Architecture Handbook*.
 
 **Why it is needed.** An index makes everything easy to find, including things that were safe only
 because they were hard to find. Many enterprises learned this with their first general assistant. A
@@ -165,7 +165,7 @@ Decide where governance of data for AI is located.
 ## 17.2 Data Products and Data Contracts {#sec-data-products-contracts}
 
 A data product offers data with an owner, a description and a promise on quality. The concept is
-introduced in {EA:10.3}. This section explains which additional promises AI uses need from a data
+introduced in {EA:10.3} of the *Enterprise Architecture Handbook*. This section explains which additional promises AI uses need from a data
 product, and what they give back.
 
 At system level, the *AI Systems Architecture Handbook* covers checks, lineage and versions of data
@@ -364,7 +364,7 @@ that can be queried.
 **What it includes.** Levels with increasing effort: metadata on documents, a common glossary, a
 classification of products and subjects, and a knowledge graph with explicit relationships. The
 glossary of the enterprise is the most useful beginning, because it exists in many places
-({EA:10.1}). A graph is worthwhile for questions such as "which products contain a part from this
+({EA:10.1} of the *Enterprise Architecture Handbook*). A graph is worthwhile for questions such as "which products contain a part from this
 supplier?". Models can help to extract relationships, and people confirm them.
 
 **Why it is needed.** A search finds similar texts. The question about the supplier's part is not
@@ -430,7 +430,7 @@ training data, prompts, sources, tests and records.
 **Purpose.** Recognizing it is the condition for lawful use.
 
 **What it includes.** Under the [GDPR]{source=eu-regulation-2016-679}: a legal basis, a defined purpose, minimization, informing the
-persons concerned, storage limits, and the rights of access, correction and deletion. In its Opinion
+people concerned, storage limits, and the rights of access, correction and deletion. In its Opinion
 28/2024, the European Data Protection Board dealt with models trained with personal data. Whether
 such a model is anonymous must be examined case by case. The legitimate interest can be a legal
 basis if a three-step test is passed. Unlawful processing in development can affect later use.
@@ -482,10 +482,10 @@ One that must ask internally for three weeks loses trust, even if the answer is 
 
 ### 17.4.4 Consent and Objection
 
-**Definition.** Consent and objection are declarations by persons that permit or end certain uses of
+**Definition.** Consent and objection are declarations by people that permit or end certain uses of
 their data.
 
-**Purpose.** They give persons influence and set limits that technology must be able to implement.
+**Purpose.** They give people influence and set limits that technology must be able to implement.
 
 **What it includes.** Consent that is freely given, specific, informed and revocable, and therefore
 rarely a stable basis for training. In relationships with employees, consent is usually not
@@ -536,7 +536,7 @@ Decide on the use of personal data for adapting models.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| None: synthetic or anonymized data | The task does not depend on persons | Simple legal position; small loss of quality possible |
+| None: synthetic or anonymized data | The task does not depend on people | Simple legal position; small loss of quality possible |
 | Personal data within the original purpose | Purpose covers it, tests show the need | Better quality; duties to delete and inform |
 | New purpose with a separate legal basis | High benefit, careful examination passed | Long preparation; objections must be implemented |
 :::
@@ -629,7 +629,7 @@ real data.
 
 **What it includes.** Suitable purposes: rare cases for tests, training without personal data,
 development environments. Limits: it contains only what its creator or model knows. Surprises of
-reality are missing. Close imitation of a small data set can reveal real persons. Marking as
+reality are missing. Close imitation of a small data set can reveal real people. Marking as
 synthetic in the catalogue. A test with real data before release. A limit on the share, and no
 repeated training on the results of the same model.
 

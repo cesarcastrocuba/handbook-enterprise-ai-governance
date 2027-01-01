@@ -53,7 +53,7 @@ points or more.
 **Why it is needed.** The difference between the two scorers carries most of the information. If the
 business gives a use a 5 for value and finance gives a 2, one of them knows something that the other
 does not. An average of 3.5 would bury this discovery. General methods of prioritization are
-compared in {EA:17.2}.
+compared in {EA:17.2} of the *Enterprise Architecture Handbook*.
 
 ### 6.1.2 Value and the Cost of Delay
 
@@ -205,7 +205,7 @@ source, team or person.
 people. A mark wherever more than a third of the portfolio's value depends on one entry. A response
 for each mark: accept, reduce or prepare an alternative. Concentration is often reasonable, since a
 shared platform is concentration by design. The aim is to know it. Supplier concentration is
-examined further in Chapter 18 and in {SEC:19.3}.
+examined further in Chapter 18 and in {SEC:19.3} of the *Security Architecture Handbook*.
 
 **Why it is needed.** Each business case is written alone. Each says "depends on model supplier X:
 low risk", and each is right for itself. Nobody has written the sentence "nine of our twelve uses
@@ -508,9 +508,9 @@ that each wave should reach.
 **What it includes.** Two or three waves, of which only the first has firm dates. For each wave, the
 uses, the foundation increments and one result that a customer or employee will notice. The
 conditions for starting the next one. Expected changes in the market: Simon Wardley's maps show how
-components evolve from novelty to commodity ({EA:7.4}). A component that will soon be a standard
+components evolve from novelty to commodity ({EA:7.4} of the *Enterprise Architecture Handbook*). A component that will soon be a standard
 service should be rented for a short time and not built. Formats for roadmaps are described in
-{EA:16.5}.
+{EA:16.5} of the *Enterprise Architecture Handbook*.
 
 **Why it is needed.** A chart with exact dates for eighteen months is outdated after the next model
 release. It then survives as a decoration. Waves with conditions stay valid when dates move, because

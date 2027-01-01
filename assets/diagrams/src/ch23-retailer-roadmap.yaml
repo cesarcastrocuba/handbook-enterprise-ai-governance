@@ -1,8 +1,0 @@
-type: timeline
-title: Three states, with the renewal line that was added later
-alt: State 1 Reliable at month 9, state 2 Connected at month 21 and state 3 Open at month 36, direction only; each state starts when the condition of the one before is met. A renewal line reserves 22% of capacity for model versions, platform and contracts, with a change freeze before Christmas.
-items:
-  - {label: "Month 9: State 1 Reliable", text: "Next when repeated contact is below 10%"}
-  - {label: "Month 21: State 2 Connected", text: "Agents with mandates; next when supervision is above 85%"}
-  - {label: "Month 36: State 3 Open", text: "Direction only"}
-  - {label: "Renewal line, added later", text: "22% of capacity for versions, platform, contracts", highlight: true}
