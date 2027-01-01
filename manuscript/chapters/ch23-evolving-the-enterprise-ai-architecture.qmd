@@ -776,8 +776,9 @@ one sentence: "Nothing happened, and it was planned."
 - Bengio, Y. et al. *International AI Safety Report 2026*. February 2026.
 - National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public
   draft, December 2026.
-- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
-  of Trust* (AI Basic Act), in force since January 2026.
+- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and the Creation
+  of a Foundation for Trust* (AI Basic Act), in force since January 2026. English translation by the
+  Korea Legislation Research Institute.
 - State of Colorado. *Senate Bill 26-189*, 2026, replacing *Senate Bill 24-205*.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
   Information Processing Systems* 28, 2015.

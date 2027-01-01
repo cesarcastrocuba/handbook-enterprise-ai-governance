@@ -852,8 +852,9 @@ does the system produce?
 - Council of Europe. *Framework Convention on Artificial Intelligence and Human Rights, Democracy
   and the Rule of Law* (CETS No. 225). 2024.
 - State of Colorado. *Senate Bill 26-189*, 2026, replacing *Senate Bill 24-205*.
-- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
-  of Trust* (AI Basic Act), in force since January 2026.
+- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and the Creation
+  of a Foundation for Trust* (AI Basic Act), in force since January 2026. English translation by the
+  Korea Legislation Research Institute.
 - Directive (EU) 2019/882 on the accessibility requirements for products and services (European
   Accessibility Act).
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union

@@ -113,7 +113,8 @@ in the version that was current in December
   under Generative AI*. NBER Working Paper 33777, 2025.
 - International Institute of Business Analysis. *A Guide to the Business Analysis Body of Knowledge
   (BABOK Guide)*, version 3. 2015.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - Kersten, M. *Project to Product*. IT Revolution, 2018.
 - Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.
 - Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
@@ -226,8 +227,9 @@ in the version that was current in December
 - Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
 - Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
   elements (Cyber Resilience Act).
-- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
-  of Trust* (AI Basic Act), in force since January 2026.
+- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and the Creation
+  of a Foundation for Trust* (AI Basic Act), in force since January 2026. English translation by the
+  Korea Legislation Research Institute.
 - Slattery, P. et al. *The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy
   of Risks from Artificial Intelligence*. MIT, 2024.
 - State of Colorado. *Senate Bill 26-189*, 2026, replacing *Senate Bill 24-205*.

@@ -732,7 +732,10 @@ from 2.9 to 1.8.
 : Claimed and evidenced maturity, targets and first increments
 
 Two rows had no increment, because their level was sufficient. Four rows had fallen by two levels:
-sourcing, data, evaluation and monitoring. All four explained at least one of the waiting uses.
+sourcing, data, evaluation and monitoring. All four explained at least one of the waiting uses. The
+order assistant waited for owners of customer policies and an owned test set, the product texts for a
+test set, the agents' copilot for an incident route, and the call summaries from a supplier for a
+notice clause.
 
 ![Figure 3.6 — The gaps that blocked the retailer's waiting uses](../../assets/diagrams/rendered/ch03-retailer-gaps.png){#fig-3-6 width="100%"}
 
