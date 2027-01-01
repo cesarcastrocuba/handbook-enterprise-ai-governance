@@ -577,7 +577,7 @@ Choose the approach if the enterprise is a provider of high-risk systems.
 
 Most enterprises that consider [ISO/IEC 42001]{source=iso-iec-42001} already operate one or more management systems. The
 common structure of ISO standards permits one system for several disciplines. This section shows what
-can be shared, what must remain separate and how to avoid an integration that only joins documents. Figure 10.5 shows that security, privacy, AI and quality share one core, and that only the specific parts differ between the disciplines.
+can be shared, what must remain separate and how to avoid an integration that only joins documents. Figure 10.5 shows that security (ISO/IEC 27001), privacy (ISO/IEC 27701), AI (ISO/IEC 42001) and quality (ISO 9001) share one core, and that only the specific parts differ between the disciplines.
 
 ![Figure 10.5 — One common core with specific parts for each discipline](../../assets/diagrams/rendered/ch10-integrated.png){#fig-10-5 width="100%"}
 
