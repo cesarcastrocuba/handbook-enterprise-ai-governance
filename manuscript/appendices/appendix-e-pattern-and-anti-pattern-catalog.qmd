@@ -178,7 +178,7 @@ enterprise finds itself in several of them.
 | First clean up everything | The enterprise decides that AI must wait until all data has been cleaned. | 17.1 |
 | Contracts for everything | A programme writes contracts for 200 data sets, most of which have one consumer. | 17.2 |
 | Connecting everything | The search is connected to the complete file storage, and the enterprise is proud of eleven million documents. | 17.3 |
-| "It is on the internet." | A team collects texts and images from public websites for a source or a test set. | 17.4 |
+| It is on the internet, so it is free to use | A team collects texts and images from public websites for a source or a test set. | 17.4 |
 | Data quality as a percentage | A dashboard shows 98.7% quality for all data. | 17.5 |
 | Choosing a model by ranking | A public benchmark puts a model in first place, and the enterprise signs a contract. | 18.1 |
 | Examination after the decision | The department has negotiated for four months and promised a start date, when security and data protection are asked for "a quick check". | 18.2 |

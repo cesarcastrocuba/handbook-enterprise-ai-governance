@@ -1,5 +1,5 @@
 {
-  "commit": "42dcf971de6dc1a2fa0c62adf31ed929dcf5b39d",
+  "commit": "2f85cfc80ce7a590b4333af8e8b8d4193a8ddff2",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -218,12 +218,14 @@
       ],
       "citation": "Agrawal, A., Gans, J. and Goldfarb, A. *Prediction Machines: The Simple Economics of Artificial Intelligence*. Harvard Business Review Press, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Prediction Machines: The Simple Economics of Artificial Intelligence",
       "year": 2018
     },
     "agrawal-2018-simple-tool-start": {
       "citation": "Agrawal, A., Gans, J. and Goldfarb, A. \"A Simple Tool to Start Making Decisions with the Help of AI\". *Harvard Business Review*, April 2018.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A Simple Tool to Start Making Decisions with the Help of AI",
       "year": 2018
     },
@@ -233,6 +235,7 @@
       ],
       "citation": "Agrawal, A., Gans, J. and Goldfarb, A. *Power and Prediction: The Disruptive Economics of Artificial Intelligence*. Harvard Business Review Press, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Power and Prediction: The Disruptive Economics of Artificial Intelligence",
       "year": 2022
     },
@@ -246,6 +249,7 @@
     "aicpa-2022-trust-services-criteria": {
       "citation": "AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy*. 2017, revised points of focus 2022.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy",
       "year": 2022
     },
@@ -276,12 +280,14 @@
     "bainbridge-1983-ironies-automation": {
       "citation": "Bainbridge, L. \"Ironies of Automation\". *Automatica*, 19(6), 1983.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Ironies of Automation",
       "year": 1983
     },
     "barocas-2023-fairness-machine-learning": {
       "citation": "Barocas, S., Hardt, M. and Narayanan, A. *Fairness and Machine Learning: Limitations and Opportunities*. MIT Press, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Fairness and Machine Learning: Limitations and Opportunities",
       "year": 2023
     },
@@ -302,6 +308,7 @@
     "blackman-2022-ethical-machines": {
       "citation": "Blackman, R. *Ethical Machines*. Harvard Business Review Press, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Ethical Machines",
       "year": 2022
     },
@@ -324,12 +331,14 @@
       ],
       "citation": "Bresnahan, T. F. and Trajtenberg, M. \"General purpose technologies: 'Engines of growth'?\" *Journal of Econometrics*, 65(1), 1995.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "General purpose technologies: 'Engines of growth'?",
       "year": 1995
     },
     "brown-c4-model-visualising": {
       "citation": "Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "The C4 Model for Visualising Software Architecture"
     },
     "brynjolfsson-2021-productivity-j-curve": {
@@ -338,24 +347,28 @@
       ],
       "citation": "Brynjolfsson, E., Rock, D. and Syverson, C. \"The Productivity J-Curve: How Intangibles Complement General Purpose Technologies\". *American Economic Journal: Macroeconomics*, 13(1), 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Productivity J-Curve: How Intangibles Complement General Purpose Technologies",
       "year": 2021
     },
     "brynjolfsson-2025-generative-ai-work": {
       "citation": "Brynjolfsson, E., Li, D. and Raymond, L. R. \"Generative AI at Work\". *The Quarterly Journal of Economics*, 140(2), 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Generative AI at Work",
       "year": 2025
     },
     "budzyn-2025-endoscopist-deskilling-risk": {
       "citation": "Budzyń, K. et al. \"Endoscopist Deskilling Risk after Exposure to Artificial Intelligence in Colonoscopy: A Multicentre, Observational Study\". *The Lancet Gastroenterology & Hepatology*, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Endoscopist Deskilling Risk after Exposure to Artificial Intelligence in Colonoscopy: A Multicentre, Observational Study",
       "year": 2025
     },
     "business-architecture-guild-business-architecture-body": {
       "citation": "Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)*.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)"
     },
     "cirnar-2024": {
@@ -405,6 +418,7 @@
     "cooper-2017-winning-new-products": {
       "citation": "Cooper, R. G. *Winning at New Products: Creating Value Through Innovation*. Basic Books, 5th edition, 2017.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Winning at New Products: Creating Value Through Innovation",
       "year": 2017
     },
@@ -425,18 +439,21 @@
     "ctad-2023-cncf-platforms-white": {
       "citation": "CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation, 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "CNCF Platforms White Paper",
       "year": 2023
     },
     "ctad-2023-platform-engineering-maturity": {
       "citation": "CNCF TAG App Delivery. *Platform Engineering Maturity Model*. Cloud Native Computing Foundation, 2023.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Platform Engineering Maturity Model",
       "year": 2023
     },
     "cunningham-1992-wycash-portfolio-management": {
       "citation": "Cunningham, W. \"The WyCash Portfolio Management System\". *OOPSLA '92 Experience Report*, 1992.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The WyCash Portfolio Management System",
       "year": 1992
     },
@@ -447,11 +464,13 @@
       "reviewed": "2027-01-01",
       "title": "Machine Learning Bill of Materials (ML-BOM)"
     },
-    "dahlquist-2022-principles-finance": {
-      "citation": "Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.",
+    "dahlquist-2026-principles-finance-2e": {
+      "citation": "Dahlquist, J. and Knight, R. *Principles of Finance*, 2nd edition. OpenStax, 2026.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Principles of Finance",
-      "year": 2022
+      "url": "https://openstax.org/books/principles-finance-2e/pages/preface",
+      "year": 2026
     },
     "dama-international-2017-dama-dmbok-data": {
       "citation": "DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd edition, 2017.",
@@ -463,18 +482,21 @@
     "davenport-2023-all-ai-how": {
       "citation": "Davenport, T. H. and Mittal, N. *All-in on AI: How Smart Companies Win Big with Artificial Intelligence*. Harvard Business Review Press, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "All-in on AI: How Smart Companies Win Big with Artificial Intelligence",
       "year": 2023
     },
     "dehghani-2022-data-mesh-delivering": {
       "citation": "Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Data Mesh: Delivering Data-Driven Value at Scale",
       "year": 2022
     },
     "dell-acqua-2023-navigating-jagged-technological": {
       "citation": "Dell'Acqua, F. et al. \"Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality\". *Organization Science*, 37(2), 2026; first published as a Harvard Business School working paper, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
       "year": 2023
     },
@@ -534,6 +556,7 @@
       ],
       "citation": "Eloundou, T., Manning, S., Mishkin, P. and Rock, D. \"GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models\". arXiv:2303.10130, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models",
       "year": 2023
     },
@@ -781,18 +804,21 @@
     "ford-2022-building-evolutionary-architectures": {
       "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Building Evolutionary Architectures",
       "year": 2022
     },
     "forsgren-2018-accelerate-science-lean": {
       "citation": "Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Accelerate: The Science of Lean Software and DevOps",
       "year": 2018
     },
     "forsgren-2021-space-developer-productivity": {
       "citation": "Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. \"The SPACE of Developer Productivity\". *ACM Queue*, 19(1), 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The SPACE of Developer Productivity",
       "year": 2021
     },
@@ -821,6 +847,7 @@
     "gebru-2021-datasheets-datasets": {
       "citation": "Gebru, T. et al. \"Datasheets for Datasets\". *Communications of the ACM*, 64(12), 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Datasheets for Datasets",
       "year": 2021
     },
@@ -833,18 +860,21 @@
     "green-2022-flaws-policies-requiring": {
       "citation": "Green, B. \"The Flaws of Policies Requiring Human Oversight of Government Algorithms\". *Computer Law & Security Review*, 2022.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Flaws of Policies Requiring Human Oversight of Government Algorithms",
       "year": 2022
     },
     "hammer-1990-reengineering-work-don": {
       "citation": "Hammer, M. \"Reengineering Work: Don't Automate, Obliterate\". *Harvard Business Review*, July–August 1990.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Reengineering Work: Don't Automate, Obliterate",
       "year": 1990
     },
     "hiatt-2006-adkar-model-change": {
       "citation": "Hiatt, J. *ADKAR: A Model for Change in Business, Government and Our Community*. Prosci, 2006.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "ADKAR: A Model for Change in Business, Government and Our Community",
       "year": 2006
     },
@@ -858,12 +888,14 @@
     "hohpe-2024-platform-strategy-innovation": {
       "citation": "Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Platform Strategy: Innovation Through Harmonization",
       "year": 2024
     },
     "humlum-2025-still-waters-rapid": {
       "citation": "Humlum, A. and Vestergaard, E. *Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI*. NBER Working Paper 33777, 2025.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI",
       "year": 2025
     },
@@ -880,6 +912,7 @@
       ],
       "citation": "Iansiti, M. and Lakhani, K. R. *Competing in the Age of AI*. Harvard Business Review Press, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Competing in the Age of AI",
       "year": 2020
     },
@@ -902,6 +935,7 @@
     "iiba-2015-business-analysis-body": {
       "citation": "International Institute of Business Analysis. *A Guide to the Business Analysis Body of Knowledge (BABOK Guide)*, version 3. 2015.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide)",
       "year": 2015
     },
@@ -1170,60 +1204,70 @@
     "jones-2026-how-does-agentic": {
       "citation": "Jones, A. \"How Does Agentic Commerce Work?\". Agentic AI Foundation, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "How Does Agentic Commerce Work?",
       "year": 2026
     },
     "kaplan-1996-balanced-scorecard-translating": {
       "citation": "Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*. Harvard Business School Press, 1996.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Balanced Scorecard: Translating Strategy into Action",
       "year": 1996
     },
     "kersten-2018-project-product": {
       "citation": "Kersten, M. *Project to Product*. IT Revolution, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Project to Product",
       "year": 2018
     },
     "kotter-1996-leading-change": {
       "citation": "Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Leading Change",
       "year": 1996
     },
     "kotusev-2021-practice-enterprise-architecture": {
       "citation": "Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment*. SK Publishing, 2nd edition, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment",
       "year": 2021
     },
     "lankhorst-2017-enterprise-architecture-work": {
       "citation": "Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*. Springer, 4th edition, 2017.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Enterprise Architecture at Work: Modelling, Communication and Analysis",
       "year": 2017
     },
     "lewis-2020-retrieval-augmented-generation": {
       "citation": "Lewis, P. et al. \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\". *Advances in Neural Information Processing Systems 33*, 2020.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
       "year": 2020
     },
     "liu-2026-agent-skills-wild": {
       "citation": "Liu, Y. et al. \"Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale\". arXiv 2601.10338, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale",
       "year": 2026
     },
     "lu-2023-responsible-ai-best": {
       "citation": "Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy AI Systems*. Addison-Wesley, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Responsible AI: Best Practices for Creating Trustworthy AI Systems",
       "year": 2023
     },
     "lyons-2026-arising-out-ai": {
       "citation": "Lyons, A. \"Arising Out of AI? New AI Exclusions and the Coming Coverage Fights\". *Insurance Journal*, 7 December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Arising Out of AI? New AI Exclusions and the Coming Coverage Fights",
       "year": 2026
     },
@@ -1241,6 +1285,7 @@
     "martin-2013-value-stream-mapping": {
       "citation": "Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Value Stream Mapping",
       "year": 2013
     },
@@ -1284,6 +1329,7 @@
     "mitchell-2019-model-cards-model": {
       "citation": "Mitchell, M. et al. \"Model Cards for Model Reporting\". *Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT\\*)*, 2019.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Model Cards for Model Reporting",
       "year": 2019
     },
@@ -1295,24 +1341,28 @@
     "mokander-2023-auditing-large-language": {
       "citation": "Mökander, J., Schuett, J., Kirk, H. R. and Floridi, L. \"Auditing Large Language Models: A Three-Layered Approach\". *AI and Ethics*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Auditing Large Language Models: A Three-Layered Approach",
       "year": 2023
     },
     "mollick-2024-co-intelligence-living": {
       "citation": "Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Co-Intelligence: Living and Working with AI",
       "year": 2024
     },
     "nagji-2012-managing-your-innovation": {
       "citation": "Nagji, B. and Tuff, G. \"Managing Your Innovation Portfolio\". *Harvard Business Review*, May 2012.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Managing Your Innovation Portfolio",
       "year": 2012
     },
     "narayanan-2024-ai-snake-oil": {
       "citation": "Narayanan, A. and Kapoor, S. *AI Snake Oil: What Artificial Intelligence Can Do, What It Can't, and How to Tell the Difference*. Princeton University Press, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "AI Snake Oil: What Artificial Intelligence Can Do, What It Can't, and How to Tell the Difference",
       "year": 2024
     },
@@ -1383,12 +1433,14 @@
     "nygard-2011-documenting-architecture-decisions": {
       "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Documenting Architecture Decisions",
       "year": 2011
     },
     "nygard-2018-release-it-design": {
       "citation": "Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd edition, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Release It! Design and Deploy Production-Ready Software",
       "year": 2018
     },
@@ -1401,6 +1453,7 @@
     "object-management-group-business-process-model": {
       "citation": "Object Management Group. *Business Process Model and Notation (BPMN)*.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Business Process Model and Notation (BPMN)",
       "url": "https://www.omg.org/spec/BPMN/"
     },
@@ -1465,6 +1518,7 @@
     "osterwalder-2010-business-model-generation": {
       "citation": "Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Business Model Generation",
       "year": 2010
     },
@@ -1495,6 +1549,7 @@
     "parasuraman-2000-model-types-levels": {
       "citation": "Parasuraman, R., Sheridan, T. B. and Wickens, C. D. \"A Model for Types and Levels of Human Interaction with Automation\". *IEEE Transactions on Systems, Man, and Cybernetics, Part A*, 30(3), 2000.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A Model for Types and Levels of Human Interaction with Automation",
       "year": 2000
     },
@@ -1508,24 +1563,28 @@
     "raji-2020-closing-ai-accountability": {
       "citation": "Raji, I. D. et al. \"Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing\". *FAT\\* '20*, 2020.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing",
       "year": 2020
     },
     "raji-2022-fallacy-ai-functionality": {
       "citation": "Raji, I. D., Kumar, I. E., Horowitz, A. and Selbst, A. D. \"The Fallacy of AI Functionality\". *ACM Conference on Fairness, Accountability, and Transparency (FAccT)*, 2022.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Fallacy of AI Functionality",
       "year": 2022
     },
     "reinertsen-2009-principles-product-development": {
       "citation": "Reinertsen, D. G. *The Principles of Product Development Flow: Second Generation Lean Product Development*. Celeritas Publishing, 2009.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Principles of Product Development Flow: Second Generation Lean Product Development",
       "year": 2009
     },
     "reis-2022-fundamentals-data-engineering": {
       "citation": "Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Fundamentals of Data Engineering",
       "year": 2022
     },
@@ -1540,12 +1599,14 @@
     "rosenthal-2020-chaos-engineering-system": {
       "citation": "Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O'Reilly Media, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Chaos Engineering: System Resiliency in Practice",
       "year": 2020
     },
     "ross-2006-enterprise-architecture-as": {
       "citation": "Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard Business School Press, 2006.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Enterprise Architecture as Strategy",
       "year": 2006
     },
@@ -1555,12 +1616,14 @@
       ],
       "citation": "Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business, 2011.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Good Strategy/Bad Strategy: The Difference and Why It Matters",
       "year": 2011
     },
     "sculley-2015-hidden-technical-debt": {
       "citation": "Sculley, D. et al. \"Hidden Technical Debt in Machine Learning Systems\". *Advances in Neural Information Processing Systems* 28, 2015.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Hidden Technical Debt in Machine Learning Systems",
       "year": 2015
     },
@@ -1585,6 +1648,7 @@
     "slattery-2024-ai-risk-repository": {
       "citation": "Slattery, P. et al. *The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy of Risks from Artificial Intelligence*. MIT, 2024.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy of Risks from Artificial Intelligence",
       "year": 2024
     },
@@ -1605,6 +1669,7 @@
     "staw-1976-knee-deep-big": {
       "citation": "Staw, B. M. \"Knee-Deep in the Big Muddy: A Study of Escalating Commitment to a Chosen Course of Action\". *Organizational Behavior and Human Performance*, 16(1), 1976.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Knee-Deep in the Big Muddy: A Study of Escalating Commitment to a Chosen Course of Action",
       "year": 1976
     },
@@ -1614,18 +1679,21 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Cloud FinOps",
       "year": 2023
     },
     "strathern-1997-improving-ratings-audit": {
       "citation": "Strathern, M. \"'Improving Ratings': Audit in the British University System\". *European Review*, 5(3), 1997.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "'Improving Ratings': Audit in the British University System",
       "year": 1997
     },
     "strengholt-2023-data-management-scale": {
       "citation": "Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Data Management at Scale",
       "year": 2023
     },
@@ -1649,16 +1717,19 @@
     "the-open-group-togaf-business-capabilities": {
       "citation": "The Open Group. *TOGAF Series Guide: Business Capabilities*. The TOGAF Standard, 10th Edition.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "TOGAF Series Guide: Business Capabilities"
     },
     "the-open-group-togaf-business-capability": {
       "citation": "The Open Group. *TOGAF Series Guide to Business Capability Planning*. The TOGAF Standard, 10th Edition.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "TOGAF Series Guide to Business Capability Planning"
     },
     "the-open-group-togaf-value-streams": {
       "citation": "The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "TOGAF Series Guide: Value Streams"
     },
     "tiia-2026-artificial-intelligence-assurance": {
@@ -1690,6 +1761,7 @@
     "unesco-2021-recommendation-ethics-artificial": {
       "citation": "UNESCO. *Recommendation on the Ethics of Artificial Intelligence*. 2021.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Recommendation on the Ethics of Artificial Intelligence",
       "year": 2021
     },
@@ -1732,6 +1804,7 @@
     "wardley-wardley-maps": {
       "citation": "Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Wardley Maps"
     },
     "weill-2024-building-enterprise-ai": {
@@ -1757,6 +1830,7 @@
     "zinkevich-rules-machine-learning": {
       "citation": "Zinkevich, M. *Rules of Machine Learning: Best Practices for ML Engineering*. Google for Developers.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Rules of Machine Learning: Best Practices for ML Engineering"
     }
   },

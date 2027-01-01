@@ -8,7 +8,7 @@ references:
     - bresnahan-1995-general-purpose-technologies
     - brynjolfsson-2025-generative-ai-work
     - brynjolfsson-2021-productivity-j-curve
-    - dahlquist-2022-principles-finance
+    - dahlquist-2026-principles-finance-2e
     - davenport-2023-all-ai-how
     - dora-2025-dora-ai-capabilities
     - dora-2025-state-ai-assisted
@@ -415,7 +415,7 @@ further_reading:
     - sculley-2015-hidden-technical-debt
     - agrawal-2022-power-prediction-disruptive
     - kaplan-1996-balanced-scorecard-translating
-    - dahlquist-2022-principles-finance
+    - dahlquist-2026-principles-finance-2e
     ch05:
     - agrawal-2018-prediction-machines-simple
     - agrawal-2018-simple-tool-start

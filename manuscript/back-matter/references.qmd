@@ -20,7 +20,7 @@ in the version that was current in December
   Economics*, 140(2), 2025.
 - Brynjolfsson, E., Rock, D. and Syverson, C. "The Productivity J-Curve: How Intangibles Complement
   General Purpose Technologies". *American Economic Journal: Macroeconomics*, 13(1), 2021.
-- Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
+- Dahlquist, J. and Knight, R. *Principles of Finance*, 2nd edition. OpenStax, 2026.
 - Davenport, T. H. and Mittal, N. *All-in on AI: How Smart Companies Win Big with Artificial
   Intelligence*. Harvard Business Review Press, 2023.
 - DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.
