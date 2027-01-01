@@ -1,5 +1,5 @@
 {
-  "commit": "abe983daa3d1ebabc3bd01054856da8539d66101",
+  "commit": "42dcf971de6dc1a2fa0c62adf31ed929dcf5b39d",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -449,7 +449,7 @@
     },
     "dahlquist-2022-principles-finance": {
       "citation": "Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.",
-      "kind": "web",
+      "kind": "book",
       "title": "Principles of Finance",
       "year": 2022
     },
@@ -523,7 +523,7 @@
     },
     "eitel-porter-2025-governing-machine-how": {
       "citation": "Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the Risks of AI and Unlock Its True Potential*. Bloomsbury, 2025.",
-      "kind": "web",
+      "kind": "book",
       "reviewed": "2027-01-01",
       "title": "Governing the Machine: How to Navigate the Risks of AI and Unlock Its True Potential",
       "year": 2025
@@ -813,8 +813,10 @@
       "year": 2014
     },
     "frontier-safety-policies": {
-      "citation": "Frontier safety policies, from the developers' websites: Amazon Frontier Model Safety Framework, Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta Frontier AI Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness Framework, xAI Risk Management Framework.",
-      "kind": "documentation"
+      "citation": "Frontier safety policies, from the developers' websites: Amazon Frontier Model Safety Framework, Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta Superintelligence Scaling Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness Framework, xAI Frontier Artificial Intelligence Framework.",
+      "kind": "documentation",
+      "reviewed": "2027-01-01",
+      "url": "https://metr.org/fsp"
     },
     "gebru-2021-datasheets-datasets": {
       "citation": "Gebru, T. et al. \"Datasheets for Datasets\". *Communications of the ACM*, 64(12), 2021.",
@@ -855,13 +857,13 @@
     },
     "hohpe-2024-platform-strategy-innovation": {
       "citation": "Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.",
-      "kind": "web",
+      "kind": "book",
       "title": "Platform Strategy: Innovation Through Harmonization",
       "year": 2024
     },
     "humlum-2025-still-waters-rapid": {
       "citation": "Humlum, A. and Vestergaard, E. *Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI*. NBER Working Paper 33777, 2025.",
-      "kind": "web",
+      "kind": "report",
       "title": "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI",
       "year": 2025
     },
@@ -884,6 +886,7 @@
     "iavf-2024-model-ai-governance": {
       "citation": "IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Model AI Governance Framework for Generative AI",
       "year": 2024
     },
@@ -1226,7 +1229,8 @@
     },
     "m": {
       "citation": "Model services and platforms, from their documentation: Amazon Bedrock, Anthropic API, Cohere, Gemini Enterprise Agent Platform and Google Gemini API, Hugging Face Hub, IBM watsonx.ai, Microsoft Foundry Models, Mistral AI, OpenAI API, Oracle Cloud Infrastructure Generative AI.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "madr-contributors-markdown-architectural-decision": {
       "citation": "MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.",
@@ -1236,7 +1240,7 @@
     },
     "martin-2013-value-stream-mapping": {
       "citation": "Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.",
-      "kind": "web",
+      "kind": "book",
       "title": "Value Stream Mapping",
       "year": 2013
     },
@@ -1285,7 +1289,8 @@
     },
     "model-gateways": {
       "citation": "Model gateways, from their documentation: Cloudflare AI Gateway, Kong AI Gateway, LiteLLM, OpenRouter, Portkey Gateway, Vercel AI Gateway.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "mokander-2023-auditing-large-language": {
       "citation": "Mökander, J., Schuett, J., Kirk, H. R. and Floridi, L. \"Auditing Large Language Models: A Three-Layered Approach\". *AI and Ethics*, 2023.",
@@ -1295,7 +1300,7 @@
     },
     "mollick-2024-co-intelligence-living": {
       "citation": "Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.",
-      "kind": "web",
+      "kind": "book",
       "title": "Co-Intelligence: Living and Working with AI",
       "year": 2024
     },
@@ -1390,6 +1395,7 @@
     "object-management-group-business-motivation-model": {
       "citation": "Object Management Group. *Business Motivation Model (BMM)*.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Business Motivation Model (BMM)"
     },
     "object-management-group-business-process-model": {
@@ -1401,6 +1407,7 @@
     "object-management-group-decision-model-notation": {
       "citation": "Object Management Group. *Decision Model and Notation (DMN)*.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Decision Model and Notation (DMN)"
     },
     "oecd-2022-oecd-framework-classification": {
@@ -1445,7 +1452,8 @@
     },
     "open-weight-model-families": {
       "citation": "Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss (OpenAI), Llama (Meta), Mistral (Mistral AI), Qwen (Alibaba Cloud).",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "opentelemetry-semantic-conventions-generative": {
       "citation": "OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing Foundation, in development.",
@@ -1481,6 +1489,7 @@
       "citation": "OWASP Foundation. *OWASP AI Exchange*. Current edition.",
       "kind": "guideline",
       "label": "OWASP AI Exchange",
+      "reviewed": "2027-01-01",
       "title": "OWASP AI Exchange"
     },
     "parasuraman-2000-model-types-levels": {
@@ -1492,6 +1501,7 @@
     "public-buyers-community-2025-eu-model-contractual": {
       "citation": "Public Buyers Community. *EU Model Contractual Clauses for the Procurement of AI*, updated version. 2025.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "EU Model Contractual Clauses for the Procurement of AI",
       "year": 2025
     },
@@ -1544,7 +1554,7 @@
         "Richard Rumelt's"
       ],
       "citation": "Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business, 2011.",
-      "kind": "web",
+      "kind": "book",
       "title": "Good Strategy/Bad Strategy: The Difference and Why It Matters",
       "year": 2011
     },
@@ -1685,8 +1695,10 @@
     },
     "usec-2024-sec-charges-two": {
       "citation": "US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making False and Misleading Statements about Their Use of Artificial Intelligence*. Press release 2024-36, March 2024.",
-      "kind": "book",
+      "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "SEC Charges Two Investment Advisers with Making False and Misleading Statements about Their Use of Artificial Intelligence",
+      "url": "https://www.sec.gov/newsroom/press-releases/2024-36",
       "year": 2024
     },
     "vassilev-2025-adversarial-machine-learning": {
@@ -1728,6 +1740,7 @@
       ],
       "citation": "Weill, P., Woerner, S. L. and Sebastian, I. M. \"Building Enterprise AI Maturity\". MIT CISR Research Briefing, Vol. XXIV, No. 12, December 2024.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Building Enterprise AI Maturity",
       "year": 2024
     },
@@ -1737,6 +1750,7 @@
       ],
       "citation": "Woerner, S. L., Sebastian, I. M., Weill, P. and Káganer, E. \"Grow Enterprise AI Maturity for Bottom-Line Impact\". MIT CISR Research Briefing, 2025.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Grow Enterprise AI Maturity for Bottom-Line Impact",
       "year": 2025
     },

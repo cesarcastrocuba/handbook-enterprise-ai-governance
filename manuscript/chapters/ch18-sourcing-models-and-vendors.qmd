@@ -261,10 +261,10 @@ a model (Chapter 10).
 | Amazon | Frontier Model Safety Framework |
 | Anthropic | Responsible Scaling Policy |
 | Google DeepMind | Frontier Safety Framework |
-| Meta | Frontier AI Framework |
+| Meta | Superintelligence Scaling Framework |
 | Microsoft | Frontier Governance Framework |
 | OpenAI | Preparedness Framework |
-| xAI | Risk Management Framework |
+| xAI | Frontier Artificial Intelligence Framework |
 
 : Market examples of frontier safety policies (December 2026)
 

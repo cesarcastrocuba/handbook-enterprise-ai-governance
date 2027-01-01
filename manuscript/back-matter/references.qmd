@@ -368,8 +368,8 @@ date.
 - Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss (OpenAI),
   Llama (Meta), Mistral (Mistral AI), Qwen (Alibaba Cloud).
 - Frontier safety policies, from the developers' websites: Amazon Frontier Model Safety Framework,
-  Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta Frontier AI
-  Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness Framework, xAI Risk
-  Management Framework.
+  Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta
+  Superintelligence Scaling Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness
+  Framework, xAI Frontier Artificial Intelligence Framework.
 
 <!-- /library -->
