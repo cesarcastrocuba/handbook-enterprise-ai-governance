@@ -1,5 +1,5 @@
 {
-  "commit": "3ffd638968296512f5606442f08ad69ef3313661",
+  "commit": "6e179265e0216e6b3137db897caa30ba307b352f",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -208,7 +208,7 @@
       "citation": "Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.",
       "kind": "specification",
       "label": "Model Context Protocol",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Model Context Protocol Specification",
       "year": 2026
     },
@@ -249,8 +249,9 @@
     "aicpa-2022-trust-services-criteria": {
       "citation": "AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy*. 2017, revised points of focus 2022.",
       "kind": "web",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy",
+      "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
       "year": 2022
     },
     "amazon-web-services-2025-aws-well-architected": {
@@ -387,8 +388,9 @@
     "cjeu-2025-case-c-203": {
       "citation": "Court of Justice of the European Union. *Case C-203/22, Dun & Bradstreet Austria*. Judgment of 27 February 2025.",
       "kind": "web",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Case C-203/22, Dun & Bradstreet Austria",
+      "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-02/cp250022en.pdf",
       "year": 2025
     },
     "cjeu-2026-case-c-250": {
@@ -453,7 +455,7 @@
     "cunningham-1992-wycash-portfolio-management": {
       "citation": "Cunningham, W. \"The WyCash Portfolio Management System\". *OOPSLA '92 Experience Report*, 1992.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "The WyCash Portfolio Management System",
       "year": 1992
     },
@@ -489,8 +491,9 @@
     "dehghani-2022-data-mesh-delivering": {
       "citation": "Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Data Mesh: Delivering Data-Driven Value at Scale",
+      "url": "https://www.oreilly.com/library/view/data-mesh/9781492092384/",
       "year": 2022
     },
     "dell-acqua-2023-navigating-jagged-technological": {
@@ -538,7 +541,7 @@
       "citation": "European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models*. December 2024.",
       "kind": "guideline",
       "label": "EDPB Opinion 28/2024",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models",
       "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en",
       "year": 2024
@@ -585,7 +588,7 @@
       "citation": "Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*. 2019.",
       "kind": "law",
       "label": "Directive (EU) 2019/790",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Directive on Copyright and Related Rights in the Digital Single Market",
       "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
       "year": 2019
@@ -804,15 +807,17 @@
     "ford-2022-building-evolutionary-architectures": {
       "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Building Evolutionary Architectures",
+      "url": "https://www.oreilly.com/library/view/building-evolutionary-architectures-2nd/9781492097532/",
       "year": 2022
     },
     "forsgren-2018-accelerate-science-lean": {
       "citation": "Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Accelerate: The Science of Lean Software and DevOps",
+      "url": "https://www.oreilly.com/library/view/accelerate/9781457191435/",
       "year": 2018
     },
     "forsgren-2021-space-developer-productivity": {
@@ -847,7 +852,7 @@
     "gebru-2021-datasheets-datasets": {
       "citation": "Gebru, T. et al. \"Datasheets for Datasets\". *Communications of the ACM*, 64(12), 2021.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Datasheets for Datasets",
       "year": 2021
     },
@@ -1156,7 +1161,7 @@
       "citation": "ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning (ML)*, Parts 1 to 5. 2024 and 2025.",
       "kind": "standard",
       "label": "ISO/IEC 5259 series",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Artificial intelligence — Data quality for analytics and machine learning (ML)",
       "year": 2025
     },
@@ -1249,7 +1254,7 @@
     "lewis-2020-retrieval-augmented-generation": {
       "citation": "Lewis, P. et al. \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\". *Advances in Neural Information Processing Systems 33*, 2020.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
       "year": 2020
     },
@@ -1436,8 +1441,9 @@
     "nygard-2011-documenting-architecture-decisions": {
       "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Documenting Architecture Decisions",
+      "url": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
       "year": 2011
     },
     "nygard-2018-release-it-design": {
@@ -1587,7 +1593,7 @@
     "reis-2022-fundamentals-data-engineering": {
       "citation": "Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Fundamentals of Data Engineering",
       "year": 2022
     },
@@ -1626,8 +1632,9 @@
     "sculley-2015-hidden-technical-debt": {
       "citation": "Sculley, D. et al. \"Hidden Technical Debt in Machine Learning Systems\". *Advances in Neural Information Processing Systems* 28, 2015.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Hidden Technical Debt in Machine Learning Systems",
+      "url": "https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
       "year": 2015
     },
     "sihca-2026-artificial-intelligence-index": {
@@ -1682,7 +1689,7 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Cloud FinOps",
       "year": 2023
     },
@@ -1696,8 +1703,9 @@
     "strengholt-2023-data-management-scale": {
       "citation": "Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Data Management at Scale",
+      "url": "https://www.oreilly.com/library/view/data-management-at/9781098138851/",
       "year": 2023
     },
     "the-mitre-corporation-2023-mitre-ai-maturity": {
