@@ -39,6 +39,8 @@ most enterprises.
 At system level, the *AI Systems Architecture Handbook* covers the six views of an AI system in
 {AIS:1.5}.
 
+Figure 15.1 shows that each layer only calls or retrieves from the one below, while identity, evaluation, records and the register cut across all five.
+
 ![Figure 15.1 — Five layers with one cross-cutting column](../../assets/diagrams/rendered/ch15-layers.png){#fig-15-1 width="100%"}
 
 ### 15.1.1 What a Reference Architecture Is
@@ -55,13 +57,13 @@ most important decisions. A list of what is not included. The TOGAF Standard des
 architectures become specific to an organization step by step. A cloud provider's template is
 generic, and the enterprise's own is specific.
 
-**Market examples (as of December 2026).** Provider guidance for reviewing AI workloads:
-
 | Provider | Guidance | Emphasis |
 | :--- | :--- | :--- |
 | Amazon Web Services | Well-Architected Generative AI Lens; Machine Learning Lens | Questions and best practices per pillar for generative and classic machine learning workloads |
 | Google Cloud | Well-Architected Framework: AI and ML Perspective | Recommendations per pillar for AI and machine learning systems |
 | Microsoft | Azure Well-Architected Framework: AI workloads | Design areas and principles for AI workloads, including responsible AI |
+
+: Market examples of provider guidance for reviewing AI workloads (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -96,6 +98,8 @@ and the sources. The model proposes; it calls nothing itself.
 | Model access | Gateway, routing, catalogue of models | Models every few months |
 | Knowledge and tools | Retrieval, tool interfaces, features | With processes |
 | Data and systems | Data products, core applications, events | Slowly |
+
+: The five layers of the AI reference architecture
 
 **Why it is needed.** Without separation, the prompt of an assistant contains the refund policy, the
 model name and the layout of the answer. A change in the policy then requires a new release of the
@@ -133,6 +137,8 @@ design of these patterns in depth in {AIS:3.1} and {AIS:3.4}.
 | Grounded assistant | Answers from policies | Quality of sources, permissions |
 | Prediction service | Demand forecast | Drift, use of results |
 | Acting agent | Booking a return | Authority, limits, approval |
+
+: Reference patterns for AI uses
 
 **Why it is needed.** Teams do not begin with layers. They begin with "we want something like the
 order assistant". A pattern is the answer in their language. If four patterns are not enough, a
@@ -178,7 +184,7 @@ Choose the starting point for the reference architecture.
 ## 15.2 Shared and Local Responsibilities {#sec-shared-local-responsibilities}
 
 The most valuable line in a reference architecture is the one between shared and local. It decides
-who builds, who operates and who is called at night. This section describes criteria for drawing it.
+who builds, who operates and who is called at night. This section describes criteria for drawing it. Figure 15.2 shows what the use team keeps, its purpose, tests and reaction to alarms, and what it takes from the shared platform through extension points.
 
 ![Figure 15.2 — Shared blocks carry common controls, and local blocks carry the purpose](../../assets/diagrams/rendered/ch15-shared-local.png){#fig-15-2 width="100%"}
 
@@ -218,6 +224,8 @@ cloud provider and its customers.
 | Evaluation | Tool, methods, reports | Cases, thresholds, judgement |
 | Observation | Collection, dashboards, alarms | Meaning, reaction |
 | Tools for agents | Registration, identity, checks | Business rules of the action |
+
+: What the platform provides and what the use team contributes
 
 **Why it is needed.** Teams assume that "the platform evaluates". The platform offers a tool, and it
 does not know what a good answer about a delivery is. The same misunderstanding occurs in the other
@@ -302,7 +310,7 @@ stock, policies and customers that live in other systems. This section describes
 with the existing landscape without damaging it.
 
 At system level, the *AI Systems Architecture Handbook* covers the way an AI system reaches systems
-of record in {AIS:8.4}.
+of record in {AIS:8.4}. Figure 15.3 shows that an AI use reads through data products and acts only through services that carry the business rules, with a protective layer in front of older systems.
 
 ![Figure 15.3 — AI uses reach core systems through governed interfaces](../../assets/diagrams/rendered/ch15-integration.png){#fig-15-3 width="100%"}
 
@@ -357,6 +365,8 @@ belong on the diagram, beside the line. The use team compares them with its need
 | Response time | How long can the user wait? | Order status: 1 second |
 | Availability | What happens if the source is silent? | Say so, offer a person |
 | Completeness | What is missing? | Marketplace orders of partners |
+
+: Qualities of a connection
 
 **Why it is needed.** A person who sees yesterday's stock in a table notices the date. A model
 writes "there are 14 pieces in stock" and does not mention that this was yesterday. AI removes the
@@ -427,7 +437,7 @@ AI is connected with it. This section describes these anchors, and the *Security
 Handbook* explains the controls in {SEC:20}.
 
 At system level, the *AI Systems Architecture Handbook* covers delegated rights, short-lived secrets
-and traceability of who is acting in {AIS:16.3}.
+and traceability of who is acting in {AIS:16.3}. Figure 15.4 shows that the request carries the person's rights all the way to the sources and tools, and that every step ends in one record.
 
 ![Figure 15.4 — Security anchors along the path of one request](../../assets/diagrams/rendered/ch15-anchors.png){#fig-15-4 width="100%"}
 
@@ -545,7 +555,7 @@ Choose with which rights an AI use accesses data.
 
 A reference architecture has an effect only when teams use it voluntarily, at least most of the
 time. This section describes how to deliver it, how to deal with deviations and how to renew it. It
-complements Chapter 20, which treats architecture governance.
+complements Chapter 20, which treats architecture governance. Figure 15.5 shows that deviations and incidents flow back to the reference, and that three similar deviations are the signal to change it.
 
 ![Figure 15.5 — The reference architecture improves through use and deviations](../../assets/diagrams/rendered/ch15-lifecycle.png){#fig-15-5 width="100%"}
 
@@ -670,6 +680,8 @@ platforms had to be used wherever possible.
 | Each use decides, unify later | No waiting | Rejected: two uses already differed after four months |
 | Thin fifth platform on four existing ones | Reuse, clear owners | Chosen |
 
+: Options considered as the starting point of the reference architecture
+
 **Outcome.** The architecture has 15 blocks. Nine existed already and received a connection for AI.
 Six are new.
 
@@ -680,13 +692,15 @@ Six are new.
 | Data | Data platform, event stream | None |
 | Cross-cutting | Identity | Prompt storage, evaluation, register of uses |
 
+: Existing and new building blocks by group
+
 Three functions have no block of their own. Protection of inputs and outputs and the records of
 model calls belong to the gateway. Other logs and alarms use the monitoring of the developer
 platform. A block for tool registration was marked "observe" until the first agents with
 consequences (Section 16.1.2).
 
 Four patterns accompany the architecture, each with one use as the living example. The template for
-the grounded assistant contains everything from the register entry to the first evaluation.
+the grounded assistant contains everything from the register entry to the first evaluation. Figure 15.6 shows that twelve uses needed only six new blocks, because the four existing platforms already supplied identity, data, integration and the stores.
 
 ![Figure 15.6 — The retailer's reference architecture: six new blocks on four existing platforms](../../assets/diagrams/rendered/ch15-retailer-reference.png){#fig-15-6 width="100%"}
 
@@ -694,7 +708,7 @@ the grounded assistant contains everything from the register entry to the first 
 the first wave, the time from funding to a version in the test environment had been eleven weeks.
 For the second wave, it was four. Of the 14 elevated uses examined after a year, nine followed all
 blocks. The estimate for a separate AI suite had been 520,000 euros a year. The six new blocks cost
-310,000, including two persons in the platform team.
+310,000, including two people in the platform team.
 
 **Failure scenario.** In the second wave, the order proposals for stores went into operation in 24
 pilot stores. The team followed the pattern "prediction service" exactly. It read stock from the

@@ -35,7 +35,7 @@ An inventory with 80 fields is empty in 60 of them. This section describes the f
 support decisions, their structure and their connection with other registers.
 
 At system level, the *AI Systems Architecture Handbook* covers the model card, the system card and
-the list of parts in {AIS:22.2}.
+the list of parts in {AIS:22.2}. Figure 12.1 shows that the registered use is the centre that links purpose, people, products, models and data, and connects to the other registers of the enterprise.
 
 ![Figure 12.1 — One use connects a purpose with people, systems, models and data](../../assets/diagrams/rendered/ch12-use-record.png){#fig-12-1 width="100%"}
 
@@ -76,6 +76,8 @@ assessments, evaluation results and approvals, which are linked and not copied.
 | Level of authority | What may it do alone? |
 | Tier, date | Which controls are required, and since when? |
 | Status | Is it in test, in operation or retired? |
+
+: The minimum record of an AI use
 
 **Why it is needed.** Every additional field costs time in every entry and in every update. Unused
 fields are filled with guesses, and guesses reduce trust in the other fields. An inventory with nine
@@ -160,7 +162,7 @@ Choose where the inventory lives.
 ## 12.2 Discovering Embedded and Shadow AI {#sec-discovering-embedded-shadow-ai}
 
 What is reported voluntarily is the part that causes least concern. The rest must be found. This
-section describes sources of discovery and the attitude that makes people cooperate.
+section describes sources of discovery and the attitude that makes people cooperate. Figure 12.2 shows that no single source finds everything, and that the register keeps an estimate of what is still missing.
 
 ![Figure 12.2 — Five sources of discovery lead to one register](../../assets/diagrams/rendered/ch12-discovery.png){#fig-12-2 width="100%"}
 
@@ -180,6 +182,8 @@ receiving AI functions.
 | Embedded in a product | Ranking in the HR suite | Supplier notes, users |
 | Chosen by employees | Private assistant, browser extension | Network, colleagues |
 | Received from partners | Texts, scores or images from others | Often nobody |
+
+: Four ways AI enters the enterprise and who notices it first
 
 **Why it is needed.** Discovery that asks the IT department finds the first route. The fourth is
 almost always forgotten. A credit agency's score, an agency's image and a supplier's forecast may
@@ -253,15 +257,16 @@ have not been examined.
 governing body should know how thorough the search was. An honest estimate also protects the team
 when the forty-eighth system appears on a Monday morning.
 
-**Example.** The retailer compared its sources after the first search. The survey had named 14 of
-the 28 embedded and private uses, and the supplier review had named 19. Nine appeared in both. If
-the sources were independent, this suggests a total of about 30, so two were probably missing. A
-closer examination of two departments found one: an image tool of a marketing agency, paid for
-through its invoices. It was entered after the first count had been closed at 47. The estimate was
-rough, and it changed the tone of the report. The board now receives a number and a range. The
-method is called capture–recapture. It holds only when each source can find every kind of use. A
-supplier review never sees private tools, so estimate each route separately. The agency's tool
-belonged to a fourth route, results received from partners, that neither source covered.
+**Example.** The retailer compared its sources after the first search. The method it used is
+called capture–recapture, and it needs two sources that can both find any use of the kind being
+counted, so each route was estimated separately. The supplier review sees every contract and had
+found all 19 embedded uses, so there was nothing to estimate there. For private tools the survey and
+the network records were compared: each named six, and four appeared in both. Six times six divided
+by four gives about nine, and nine private tools were known, so few were probably missing. A closer
+examination of two departments still found one more use: an image tool of a marketing agency, paid
+for through its invoices. It belonged to a fourth route, results received from partners, that none
+of the sources covered, and it was entered after the first count had been closed at 47. The board
+now receives a number, a range and the list of routes that have not been examined.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Discovery as an investigation. The security team presents a list of names with private AI use to
@@ -283,7 +288,7 @@ Choose the main method of discovery.
 
 Legal classification answers a question that the enterprise cannot decide for itself. It needs a
 repeatable procedure and a written reason. This section describes one in four steps, based on the
-law as explained in Chapter 11.
+law as explained in Chapter 11. Figure 12.3 shows that the first two questions can end the classification, while the fourth question, on the duty to inform, is asked for every use.
 
 ![Figure 12.3 — Four questions lead to the legal class of a use](../../assets/diagrams/rendered/ch12-legal-class.png){#fig-12-3 width="100%"}
 
@@ -302,7 +307,7 @@ reason should be one or two sentences long.
 
 **Why it is needed.** Teams have an interest in describing a system as "only statistics". For a
 harmless forecast, the difference is unimportant. For a system that ranks people, the debate about
-definitions should not take longer than the examination of its effects. Those affected do not ask
+definitions should not take longer than examining its effects. Those affected do not ask
 which method was used.
 
 ### 12.3.2 Is the Practice Prohibited?
@@ -341,6 +346,8 @@ the time of writing (December 2026). The table shows typical pairs from retail.
 | Hours per store from a forecast | No, with a review date | No data on individuals |
 | Credit check for purchase on invoice | Yes, point 5 | Creditworthiness of a person |
 | Detection of payment fraud | No | Point 5 excludes financial fraud detection |
+
+: Retail uses checked against Annex III
 
 **Why it is needed.** This step contains real difficulty, because words like "intended to be used
 for" leave room. Two mistakes are possible. An overcautious classification wastes effort, and a
@@ -408,7 +415,7 @@ Decide who performs the legal classification.
 
 The legal class is necessary and not sufficient. A system that can bankrupt the enterprise may be
 legally harmless. This section describes tiers that reflect the enterprise's own view of risk and
-determine how much governance a use receives.
+determine how much governance a use receives. Figure 12.4 shows that the legal class is only the floor, that the highest of six answers sets the tier, and that any lower tier needs the second line's approval.
 
 ![Figure 12.4 — The highest answer decides the tier, and the tier decides the controls](../../assets/diagrams/rendered/ch12-tiering.png){#fig-12-4 width="100%"}
 
@@ -427,7 +434,7 @@ explained.
 
 **Why it is needed.** A purchasing agent that orders goods worth 200,000 euros a day affects no
 fundamental right. An error can still be expensive. An assistant that answers allergy questions is
-not listed in Annex III. Whoever uses only the legal classes gives both the same attention as a
+not listed in Annex III. An enterprise that uses only the legal classes gives both the same attention as a
 spelling aid.
 
 ### 12.4.2 Dimensions of the Decision
@@ -449,6 +456,8 @@ output. It is a good source for the enterprise's own selection.
 | Reversibility | Can an error be undone? | Only with effort or after days | Not for the affected person |
 | Scale | How many cases per day? | More than people can check | Never alone; it strengthens other answers |
 | Dependence | What happens if it fails? | A service is interrupted | Safety is endangered |
+
+: Dimensions of the tiering decision
 
 **Why it is needed.** Without dimensions, the tier depends on who is sitting at the table. A sceptic
 sees danger, and an enthusiast sees a tool. Six questions do not remove judgement. They ensure that
@@ -485,9 +494,11 @@ that nobody has a reason to avoid it. Nine short facts and one confirmation are 
 | :--- | :--- | :--- | :--- |
 | Assessment | Tier questions | Short risk assessment | Full risk and impact assessment |
 | Evaluation | Owner checks samples | Test set, thresholds | Independent test, groups compared |
-| Supervision | General | Defined and measured | Trained persons with authority |
+| Supervision | General | Defined and measured | Trained people with authority |
 | Release | Owner | Owner with specialists | Board |
 | Re-evaluation | Yearly | Half-yearly and on change | Quarterly and on change |
+
+: Controls required by each risk tier
 
 **Why it is needed.** A tier without consequences is a label. A tier with too many consequences is
 avoided. The table makes the relation visible to teams from the beginning. They sometimes change the
@@ -495,12 +506,12 @@ design in order to need fewer controls, for example by reducing authority. That 
 
 ### 12.4.5 Agreement Between Reviewers
 
-**Definition.** Reviewer agreement measures how often different persons assign the same tier to the
+**Definition.** Reviewer agreement measures how often different people assign the same tier to the
 same use.
 
 **Purpose.** It shows whether the rule is clear enough to be applied by many people.
 
-**What it includes.** A calibration round with 15 to 20 real cases that several persons classify
+**What it includes.** A calibration round with 15 to 20 real cases that several people classify
 independently. Comparison and discussion of differences. Improvement of the question and not only of
 the answer. Repetition every year and when new reviewers join. An acceptable level, for example 85%
 exact agreement and no difference of two tiers. A collection of examples for typical borderline
@@ -529,13 +540,13 @@ Choose the method for determining tiers.
 | :--- | :--- | :--- |
 | Highest answer decides | Most enterprises | Simple, robust; sometimes too strict |
 | Weighted points | Many similar uses with statistics | Fine ranking; can be optimized and hides extremes |
-| Expert judgement | Few, unusual uses | Considers context; depends on persons |
+| Expert judgement | Few, unusual uses | Considers context; depends on people |
 :::
 
 ## 12.5 Keeping the Inventory Current {#sec-keeping-inventory-current}
 
 An inventory loses value every day on which something changes and nothing is recorded. This section
-replaces the yearly campaign with events, automation and small checks.
+replaces the yearly campaign with events, automation and small checks. Figure 12.5 shows that the register is kept current by events in daily work and automation, and that samples find the differences that correct the process.
 
 ![Figure 12.5 — Events in daily work update the register, and samples verify it](../../assets/diagrams/rendered/ch12-current.png){#fig-12-5 width="100%"}
 
@@ -558,6 +569,8 @@ should be short, and each event needs a responsible person.
 | Owner leaves | Human resources process | New owner within 10 days |
 | Incident or complaint | Incident process | Review of tier and controls |
 
+: Events that require an update of the register
+
 **Why it is needed.** Three months after a change, nobody remembers the details. On the day of the
 change, the update takes two minutes. If the release process requires the entry to be current, the
 inventory is maintained by people who have never heard of it.
@@ -571,7 +584,7 @@ inventory is maintained by people who have never heard of it.
 **What it includes.** Models, versions, volume and cost from the gateway. Owners from the personnel
 directory. Evaluation results from the test environment. Status from deployment. Differences between
 register and reality as a daily list. A block for the use of approved models by unregistered uses,
-after a period of transition. People remain responsible for purpose, affected persons and tier.
+after a period of transition. People remain responsible for purpose, affected people and tier.
 
 **Why it is needed.** Nobody enjoys copying version numbers. Mistakes in such fields damage the
 credibility of the whole register. When the gateway asks for a registered use with each request, the
@@ -661,16 +674,20 @@ systems would be "certainly minimal".
 | Self-classification by owners | 15 days | Rejected: strong incentive for low tiers |
 | Tier questions for all, second opinion where needed | 55 days | Chosen |
 
+: Options considered for classifying the AI uses
+
 **Outcome.** The owners answered the facts: purpose, people, data, authority, reversibility, scale
-and dependence. The rule produced a proposal. Two persons confirmed it independently of each other.
+and dependence. The rule produced a proposal. Two reviewers confirmed it independently of each other.
 If they differed, a third person joined them. High-risk proposals went to the legal department.
 
 | Step | Number of uses | Effort |
 | :--- | :--- | :--- |
-| Clear result, both persons agree, minimal | 21 | 20 minutes each |
+| Clear result, both people agree, minimal | 21 | 20 minutes each |
 | Clear result, elevated | 15 | 2 hours each |
 | Different opinions | 9 | Half a day each |
 | Legal examination for high risk | 2 | 4 days each |
+
+: Steps of the classification and the effort each took
 
 Of the nine disputed cases, three became minimal and six elevated. The final distribution was no
 prohibited system, two high-risk, 21 elevated and 24 minimal. The most instructive dispute concerned
@@ -678,7 +695,7 @@ the fraud rules. The payment team regarded them as internal. A customer whose or
 this differently, so the use became elevated. The second dispute concerned the forecast for fresh
 food. The rule proposed elevated because a failure would interrupt fresh deliveries. The second
 line approved minimal, since it had no direct contact with people, planners confirmed every order
-and they could order by hand.
+and they could order by hand. Figure 12.6 shows that two reviewers classified 36 uses at once, while 11 needed a third opinion or a legal examination before the final tiers of 24, 21 and 2.
 
 ![Figure 12.6 — How 47 uses passed through the classification](../../assets/diagrams/rendered/ch12-retailer-funnel.png){#fig-12-6 width="100%"}
 

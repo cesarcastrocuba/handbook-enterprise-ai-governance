@@ -1,4 +1,9 @@
-digraph G { rankdir=LR;
- e [label="Exposure\ntiers, agents,\nconcentration"]; c [class="focal", label="Controls\nplanted errors,\nage of evidence"]; v [label="Events\nincidents, near misses,\ncomplaints"]; p [label="Picture of\nremaining risk"]; w [label="Confirmed value"]; d [label="Extend, improve,\nsimplify, end"];
- e -> p; c -> p; v -> p; p -> d; w -> d;
+digraph G { rankdir=LR; newrank=true; compound=true;
+ e [label="Exposure\ntiers, agents,\nconcentration"]; c [class="focal", label="Controls\nplanted errors,\nage of evidence"]; v [label="Events\nincidents, near misses,\ncomplaints"]; p [label="Remaining risk"]; w [label="Confirmed value"];
+ subgraph cluster_m { label="Uses placed by value and remaining risk";
+  hl [label="High value, low risk\nextend"]; hh [label="High value, high risk\nimprove controls"];
+  ll [label="Low value, low risk\nsimplify or leave"]; lh [label="Low value, high risk\nend"];
+  {rank=same; hl; ll;} {rank=same; hh; lh;}
+  hl -> hh [style=invis]; ll -> lh [style=invis]; }
+ e -> p; c -> p; v -> p; p -> hl [lhead=cluster_m]; w -> ll [lhead=cluster_m];
 }

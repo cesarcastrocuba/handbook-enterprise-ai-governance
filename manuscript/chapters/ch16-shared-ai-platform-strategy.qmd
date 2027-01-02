@@ -32,7 +32,7 @@ differences. Treat a central change as a release that affects every use, because
 
 Internal platforms have customers who cannot choose, at least officially. That makes it easy to
 neglect them. This section applies product thinking: a purpose, users, a small beginning and an
-honest measure of success.
+honest measure of success. Figure 16.1 shows the platform run as a product, with a promise to use teams as its customers and the time a new team needs as its first measure.
 
 ![Figure 16.1 — The platform as a product with internal customers](../../assets/diagrams/rendered/ch16-product.png){#fig-16-1 width="100%"}
 
@@ -70,6 +70,8 @@ possible order. The team structures behind it are described in {EA:20.3}.
 | 2 Quality | Evaluation, prompt versions, dashboards | Teams compare results by hand |
 | 3 Knowledge | Shared retrieval, approved texts | Third use with documents |
 | 4 Action | Tool registration, agent identity | First agents with consequences |
+
+: Stages of the thinnest useful platform
 
 **Why it is needed.** Providers show complete suites, and the wish arises to have everything from
 the first day. Two years later, a platform with 40 functions has six users. A thin platform with
@@ -155,7 +157,7 @@ functions and its limits.
 
 At system level, the *AI Systems Architecture Handbook* covers the tool gateway and the tool
 register in {AIS:8.3}. For engineering teams, the *AI Software Engineering Handbook* covers ports
-and adapters behind the shared model access in {AIE:5.2}.
+and adapters behind the shared model access in {AIE:5.2}. Figure 16.2 shows that every call passes four checks in the gateway, which can route it to a second model or an own model when the main one fails.
 
 ![Figure 16.2 — Functions of the gateway on the path between use and model](../../assets/diagrams/rendered/ch16-gateway.png){#fig-16-2 width="100%"}
 
@@ -179,12 +181,14 @@ not know whether an answer is correct for the business.
 | Protection of data | Fewer own checks | Uniform minimum |
 | Fallback | Higher availability | Less dependence |
 
-**Market examples (as of December 2026).**
+: Functions of a model gateway
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Gateways run by the enterprise | [Kong AI Gateway]{product=kong-ai-gateway}, [LiteLLM]{product=litellm}, [Portkey Gateway]{product=portkey-gateway} | Run in the enterprise's own network or cloud; keys, records and prompts stay there; the enterprise operates and updates them |
 | Gateways as a service | [Cloudflare AI Gateway]{product=cloudflare-ai-gateway}, [OpenRouter]{product=openrouter}, [Vercel AI Gateway]{product=vercel-ai-gateway} | Run by the provider; nothing to operate; prompts and answers pass through a further company, which becomes a processor of the data |
+
+: Market examples of model gateways (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -304,7 +308,7 @@ onwards.
 
 At system level, the *AI Systems Architecture Handbook* covers traces that explain what an AI system
 did in {AIS:21.1}. For engineering teams, the *AI Software Engineering Handbook* covers evaluations
-in continuous integration in {AIE:10.4}.
+in continuous integration in {AIE:10.4}. Figure 16.3 shows that the same test cases owned by the business are used before release and in operation, and that confirmed errors return as new cases.
 
 ![Figure 16.3 — One loop connects evaluation before release with observation in operation](../../assets/diagrams/rendered/ch16-evidence.png){#fig-16-3 width="100%"}
 
@@ -424,7 +428,7 @@ from an illusion of complete freedom. The selection of providers and contracts f
 
 At system level, the *AI Systems Architecture Handbook* covers replacing the model of a running
 system in {AIS:23.1}. For engineering teams, the *AI Software Engineering Handbook* covers
-localizing what depends on the model and preparing for model change in {AIE:9.4}.
+localizing what depends on the model and preparing for model change in {AIE:9.4}. Figure 16.4 shows that test cases, rules and sources move easily, while fine-tuning and proprietary agents turn a change of model into new development.
 
 ![Figure 16.4 — What makes a change of model easy or hard](../../assets/diagrams/rendered/ch16-portability.png){#fig-16-4 width="100%"}
 
@@ -446,6 +450,8 @@ rare. Each reason requires a different preparation, so "avoid lock-in" is too va
 | Better or cheaper model | As desired | Test cases, budget |
 | New terms, price, data rules | Weeks to months | Contract, alternative tested |
 | Provider no longer available | Uncertain | Exit plan for critical uses |
+
+: Reasons to change a model provider and the preparation each needs
 
 **Why it is needed.** Enterprises prepare for the great divorce and stumble over the yearly change
 of version. Whoever masters the frequent case is also better prepared for the rare one. The opposite
@@ -550,7 +556,7 @@ Choose the provider strategy for models.
 ## 16.5 Platform Funding and Adoption {#sec-platform-funding-adoption}
 
 The way in which a platform is paid for determines how it is used. This section connects funding,
-incentives and introduction. The general models of funding were compared in Chapter 4.
+incentives and introduction. The general models of funding were compared in Chapter 4. Figure 16.5 shows how the funding moves from a central budget to charging variable costs, while evaluation, register and protection always stay free.
 
 ![Figure 16.5 — Funding changes with the maturity of the platform](../../assets/diagrams/rendered/ch16-funding.png){#fig-16-5 width="100%"}
 
@@ -676,6 +682,8 @@ within six months. No use in operation was to be interrupted, and the team consi
 | Only new uses on the gateway | No effort for old ones | Rejected: the keys remained for years |
 | Gradual change with help from the platform team | Low risk | Chosen, with a closing date |
 
+: Options considered for consolidating model access
+
 **Outcome.** The gateway started with two models from the main provider, and the second provider
 followed in the fourth month. The order was determined by benefit and risk.
 
@@ -687,9 +695,11 @@ followed in the fourth month. The order was determined by benefit and risk.
 | Subsidiary | 1 | 4 | Own contract until the end of the year |
 | Supplier | 2 | 6 | Calls had to be separated in the contract |
 
+: Order of the move of five model accesses to the gateway
+
 A member of the platform team worked with each team for one or two weeks. The teams received logs,
 budgets and a test set in return. When the last key had been deleted, the closing date was three
-weeks away.
+weeks away. Figure 16.6 shows five separate accesses opened over six months and closed into one gateway with two providers and the test cases of all uses.
 
 ![Figure 16.6 — Five accesses become one in six months](../../assets/diagrams/rendered/ch16-retailer-consolidation.png){#fig-16-6 width="100%"}
 

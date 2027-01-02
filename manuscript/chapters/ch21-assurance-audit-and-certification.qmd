@@ -38,6 +38,8 @@ systems whose correctness cannot be proved.
 At system level, the *AI Systems Architecture Handbook* covers the evidence file and its readers in
 {AIS:22.5}.
 
+Figure 21.1 shows that a claim is only as strong as the argument that links it to dated evidence, and that its doubts are recorded next to it.
+
 ![Figure 21.1 — Claim, argument, evidence and doubt belong together](../../assets/diagrams/rendered/ch21-case.png){#fig-21-1 width="100%"}
 
 ### 21.1.1 Claim, Argument and Evidence
@@ -75,6 +77,8 @@ typical claims. A useful question for each piece of evidence: which result would
 | People supervise effectively | A person confirms each case | 84% of planted errors were found |
 | Groups are treated fairly | No complaints | Ratio by group in 5,000 decisions |
 | It can be switched off | The procedure is described | Exercise in October: 6 minutes |
+
+: Weak and strong evidence for typical claims
 
 **Why it is needed.** Most files consist of weak evidence, because it is easy to produce. An auditor
 sees a signed policy and knows only that somebody can sign. With one planted error per hundred
@@ -149,6 +153,8 @@ extract shows the form.
 | Service continues if the model fails | Switch in nine minutes | Both models in one region | Open |
 | Answers use valid sources | Deletion effective after four hours | New product groups | Supported |
 
+: An extract of an assurance case
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Writing the case after the decision. The use is in operation, an audit is coming, and somebody
 writes an argument that fits. It will always fit. Begin the case with the first test, with empty
@@ -171,7 +177,7 @@ For high-risk AI systems, the European Union requires an examination before they
 market or put into service. The duty falls mainly on providers. An enterprise that develops such a
 system for its own use is a provider and has the same duty. Enterprises that only use such systems
 must understand it too, since they rely on its result. The duties by role are explained in Chapter
-11.
+11. Figure 21.2 shows the provider's path to the market and the deployer's duties after it, and that a substantial modification sends the system back to the start.
 
 ![Figure 21.2 — The way of a high-risk system to the market and beyond](../../assets/diagrams/rendered/ch21-conformity.png){#fig-21-2 width="100%"}
 
@@ -294,7 +300,7 @@ Choose how a provider prepares the assessment of a high-risk system.
 
 Internal audit is the third line. It examines independently whether governance and controls are
 effective, and it reports to the highest level. For many audit teams, AI is new. This section shows
-how they can begin without becoming data scientists.
+how they can begin without becoming data scientists. Figure 21.3 shows the three layers an auditor examines, governance, model and application, and that the effect of the measures is checked again after three to six months.
 
 ![Figure 21.3 — Three layers at which AI can be audited](../../assets/diagrams/rendered/ch21-audit-layers.png){#fig-21-3 width="100%"}
 
@@ -306,9 +312,9 @@ management and controls for the use of AI.
 **Purpose.** It gives the board an assessment that is not influenced by those responsible.
 
 **What it includes.** Four questions. Are the most important risks known? Are controls suitable? Do
-they work in daily life? Are decisions made by those authorized to do so? The Institute of Internal
-Auditors published an updated *Artificial Intelligence Auditing Framework* in 2024, which is based
-on its Three Lines Model. ISACA offers a toolkit for AI audits. Internal audit advises before the
+they work in daily life? Are decisions made by those authorized to do so? In December 2026 the Institute of
+Internal Auditors replaced its AI Auditing Framework with the
+[Artificial Intelligence Assurance Framework]{source=tiia-2026-artificial-intelligence-assurance}. ISACA offers a toolkit for AI audits. Internal audit advises before the
 start, but does not decide. It does not test models in place of the teams. It examines whether they
 are tested properly.
 
@@ -333,6 +339,8 @@ its layer. Results of one layer do not answer the questions of another.
 | Governance | Do roles, decisions and register work? | Internal audit |
 | Model | Was the purchased model examined suitably? | Second line, external reports |
 | Application | Does this use do what was approved? | Internal audit with a specialist |
+
+: Three layers of AI audit
 
 **Why it is needed.** "The model was audited" reassures many people. The question of whether
 employees check its suggestions is not touched by that. Conversely, a well-governed enterprise can
@@ -383,7 +391,7 @@ agreed measure.
 
 **Purpose.** It leads to improvement at the cause and not to additional forms.
 
-**What it includes.** A description that the persons concerned recognize as correct. The cause,
+**What it includes.** A description that the people concerned recognize as correct. The cause,
 asked for several times: why was the control not performed? Rating according to consequence. The
 measure is proposed by those responsible, with a date. Follow-up with an examination of the effect
 after three to six months. Positive findings, because good practice is also worth spreading.
@@ -423,7 +431,7 @@ Choose how internal audit builds its competence in AI.
 
 Chapter 10 described how an AI management system is built, and what a certificate says. This section
 deals with the procedure of certification: how an audit runs, how to prepare for it, and what to do
-with the result.
+with the result. Figure 21.4 shows the three-year cycle, in which stage 2 tests effectiveness through conversations, and surveillance audits follow in years 1 and 2.
 
 ![Figure 21.4 — The three-year cycle of certification](../../assets/diagrams/rendered/ch21-certification.png){#fig-21-4 width="100%"}
 
@@ -548,7 +556,7 @@ covers observation after the start, the handling of incidents and the duties to 
 detection and response are described in {DIR:21.3}.
 
 At system level, the *AI Systems Architecture Handbook* covers limiting an incident, finding those
-affected and passing on the lesson in {AIS:21.5}.
+affected and passing on the lesson in {AIS:21.5}. Figure 21.5 shows that a serious incident stops the use and preserves evidence first, and that the correction reaches past decisions and the people affected.
 
 ![Figure 21.5 — From observation to report, correction and learning](../../assets/diagrams/rendered/ch21-incidents.png){#fig-21-5 width="100%"}
 
@@ -591,6 +599,8 @@ larger.
 | 3 Serious | Systematic disadvantage, large loss | Switch off, crisis team, board on the same day |
 | 4 Reportable | Serious incident within the meaning of the law | As 3, plus report to the authority |
 
+: Classes of AI incident
+
 **Why it is needed.** The system runs, all servers are green, and the assistant has been giving
 wrong information about guarantees for a week. No technical definition of an outage fits. Without a
 separate class, the event lands with the service centre as "customer complaint, miscellaneous". It
@@ -611,7 +621,7 @@ the provider first, and then the importer or distributor and the market surveill
 uses under Annex III, both duties apply from 2 December 2027. The Commission's guidelines on this
 were still a draft in 2026. Other duties may apply at the same time, such as data protection with 72
 hours or NIS2 with its first warning after 24 hours. One table shows all periods, recipients and
-responsible persons.
+responsible people.
 
 **Why it is needed.** The period begins when the enterprise becomes aware, and not when it is
 certain. In the exercise at the retailer, it took four days until the legal department heard of the
@@ -696,6 +706,8 @@ service centre before the Christmas season.
 | Check all 14 uses completely | No surprises | Rejected: 90 days of work within seven weeks |
 | Rehearsal with samples, as the auditors would do | Realistic, finds patterns | Chosen: five uses, 40 records each |
 
+: Options considered for preparing the certification audit
+
 **Outcome.** An internal auditor from the finance area, who did not know the AI projects, played the
 examiner for three days. The rehearsal traced 200 records and included eleven conversations.
 
@@ -706,6 +718,10 @@ examiner for three days. The rehearsal traced 200 records and included eleven co
 | Supervision | 31 suspicious records, see below | Disclosed, not repaired |
 | Suppliers | Three contracts without notice period | Known gap, measure with date |
 | Employees | Procedure for concerns unknown to four of eleven | Short information in team meetings |
+
+: Findings of the rehearsal and actions before the audit
+
+Figure 21.6 shows that the 31 records created in one evening were marked and disclosed first, and that the audit still ended with four minor findings and no major one.
 
 ![Figure 21.6 — Preparation, disclosure and result of the first audit](../../assets/diagrams/rendered/ch21-retailer-audit.png){#fig-21-6 width="100%"}
 
@@ -788,8 +804,8 @@ better than any guideline why an empty field is worth more than a wrong one.
   Purposes*. CEN and CENELEC.
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
   Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
-- The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
-  September 2024.
+- The Institute of Internal Auditors. *The IIA's Artificial Intelligence Assurance Framework*. 15
+  December 2026.
 - ISACA. *Artificial Intelligence Audit Toolkit*. 2024.
 - Raji, I. D. et al. "Closing the AI Accountability Gap: Defining an End-to-End Framework for
   Internal Algorithmic Auditing". *FAT\* '20*, 2020.

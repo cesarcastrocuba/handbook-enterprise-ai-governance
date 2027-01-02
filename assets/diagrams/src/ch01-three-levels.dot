@@ -1,10 +1,9 @@
-digraph G {
- rankdir=TB;
- ent [class="focal", label="Enterprise level\nstrategy, portfolio, tiers, policy,\nplatform, assurance"];
- sys [label="System level\nrequirements, pattern, model,\nevaluation, oversight, operation"];
- sw [label="Software level\nprompts, contracts, tests,\ncoding agents, review"];
- ent -> sys [label=" tier and controls"];
- sys -> sw [label=" thresholds and limits"];
- sw -> sys [label=" test results", style=dashed];
- sys -> ent [label=" changes, incidents, evidence", style=dashed];
+digraph G { rankdir=TB; nodesep=1.2;
+ e [class="focal", label="Enterprise level\nstrategy, portfolio, tiers, policy,\nplatform, assurance"];
+ s [label="System level\nrequirements, pattern, model,\nevaluation, oversight, operation"];
+ w [label="Software level\nprompts, contracts, tests,\ncoding agents, review"];
+ e -> s [label="tier and controls"];
+ s -> w [label="thresholds and limits"];
+ w -> s [label="test results", style=dashed];
+ s -> e [label="changes, incidents,\nevidence", style=dashed];
 }

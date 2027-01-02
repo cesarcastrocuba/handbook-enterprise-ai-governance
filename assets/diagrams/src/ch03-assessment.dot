@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  claim [label="Claimed level\nquestionnaire"];
  sample [label="Sample of real uses\nthree per tier"];
  evid [class="focal", label="Evidence\nexists, is used,\nhas an effect"];

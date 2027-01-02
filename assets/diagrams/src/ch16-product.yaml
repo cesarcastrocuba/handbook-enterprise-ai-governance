@@ -1,0 +1,9 @@
+type: cycle
+title: The platform as a product with internal customers
+alt: A product loop; conversations and observation show the needs of teams, a promise and a small set of functions answer them, a platform team with a product manager and engineers serves the use teams as customers, and the time a new team needs to its first call measures the result and leads back to the needs.
+items:
+  - {label: Needs of teams, text: "conversations, observation"}
+  - {label: Promise, text: and a small set of functions}
+  - {label: Platform team, text: "product manager, engineers"}
+  - {label: Use teams, text: as customers}
+  - {label: Measures, text: "time of a new team first, satisfaction", highlight: true}

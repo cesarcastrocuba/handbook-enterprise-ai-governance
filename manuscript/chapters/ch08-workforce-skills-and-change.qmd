@@ -37,7 +37,7 @@ new duties. This section separates the few roles that must be created from the m
 It links both to competencies that can be observed.
 
 For engineering teams, the *AI Software Engineering Handbook* covers the skills engineers need when
-agents write code in {AIE:22.2}.
+agents write code in {AIE:22.2}. Figure 8.1 shows that only three roles are new, while many existing roles change and everybody needs the same basic literacy.
 
 ![Figure 8.1 — Few new roles, many changed ones, and basic literacy for everybody](../../assets/diagrams/rendered/ch08-roles.png){#fig-8-1 width="100%"}
 
@@ -59,6 +59,8 @@ Decision rights for each role follow in Chapter 9.
 | Evaluation lead | Methods, test cases, thresholds | Quality or data science |
 | AI supervisor | Daily observation and correction of a system | Experienced specialist in the domain |
 | AI risk specialist | Assessment, controls, independent challenge | Risk, privacy or security |
+
+: New AI roles and the roles they are often combined with
 
 **Why it is needed.** When supervision is "part of the job", it is the first thing to disappear on a
 busy day. A role with hours in the staffing plan survives. The opposite error is also common.
@@ -100,6 +102,8 @@ described at three levels, so that a team can compare itself with them in an hou
 | Checking results | Verifies facts before use | Knows typical errors of the task | Designs checks and samples |
 | Protecting data and people | Knows the data classes | Notices unfair effects | Advises in difficult cases |
 | Taking responsibility | Discloses AI use where required | Rejects a poor result with reasons | Stops a system when necessary |
+
+: AI competencies at three levels
 
 **Why it is needed.** Knowledge of a product ages with its next version. The five competencies
 remain valid when the tool changes. They also show an uncomfortable truth: checking results requires
@@ -171,7 +175,7 @@ that change behaviour. A course that everybody has completed and nobody remember
 among them.
 
 For engineering teams, the *AI Software Engineering Handbook* covers why beginners are needed and
-how they learn in {AIE:22.3}.
+how they learn in {AIE:22.3}. Figure 8.2 shows that literacy is built in layers and ends in a practical test at work, not in a course completed.
 
 ![Figure 8.2 — A literacy programme in layers, from common rules to practice in the job](../../assets/diagrams/rendered/ch08-literacy.png){#fig-8-2 width="100%"}
 
@@ -214,6 +218,8 @@ such as warehouse staff with planned shifts, also receive an explanation.
 | Supervisors and reviewers | Error patterns, authority, stopping | Exercises with faulty cases | 1 day and quarterly |
 | Managers | Expectations, staffing, fairness | Discussion of cases | Half a day |
 | Board and executives | Ambition, appetite, accountability | Two decisions simulated | 2 hours a year |
+
+: AI learning by role
 
 **Why it is needed.** A general course explains neural networks to cashiers. They forget it by the
 evening, rightly. Ten minutes on the question "when must I not trust the answer about allergens?"
@@ -300,7 +306,7 @@ composed. This section shows how to take that decision consciously, with attenti
 learning and to the people who will do the work.
 
 For engineering teams, the *AI Software Engineering Handbook* covers overreliance and the skills
-that must remain in {AIE:22.4}.
+that must remain in {AIE:22.4}. Figure 8.3 shows that a job is taken apart into tasks and put back together, with some skills protected by practice without AI.
 
 ![Figure 8.3 — From a job to its tasks and back to a new job](../../assets/diagrams/rendered/ch08-job-redesign.png){#fig-8-3 width="100%"}
 
@@ -422,7 +428,7 @@ Choose what happens to the time that AI releases.
 Employees judge an AI initiative by what it does to them and by how honestly it was explained. In
 many countries they also have legal rights to information and consultation. This section treats
 consultation as a source of better design and trust as something that can be damaged in one
-afternoon.
+afternoon. Figure 8.4 shows that employees are told something different at each of the five stages, beginning at intake, not at release.
 
 ![Figure 8.4 — What employees need to know, and when they need to know it](../../assets/diagrams/rendered/ch08-consultation.png){#fig-8-4 width="100%"}
 
@@ -547,7 +553,7 @@ and people hold strong opinions before they have seen it. This section adapts th
 conditions.
 
 For engineering teams, the *AI Software Engineering Handbook* covers the adoption stages of AI in
-engineering teams in {AIE:23.1}.
+engineering teams in {AIE:23.1}. Figure 8.5 shows that adoption is a loop in which feedback improves the system before the next group is invited.
 
 ![Figure 8.5 — Adoption as a loop between use, feedback and improvement](../../assets/diagrams/rendered/ch08-adoption.png){#fig-8-5 width="100%"}
 
@@ -623,6 +629,8 @@ stopped using the system are especially valuable, because they had a reason.
 | Fit | Do they use it for the right tasks? | Share of questions within the scope |
 | Effect | Is the work better? | Time to answer, errors, satisfaction |
 
+: Levels of adoption and example measures
+
 **Why it is needed.** Numbers of logins rise whenever a manager asks for them. They say nothing
 about value. A system used by 45% for the right cases may be more successful than one used by 90%
 because its button cannot be avoided.
@@ -686,6 +694,8 @@ allowed no additional staff in the stores.
 | Volunteers first, others when they ask | Friendly | Rejected: results from volunteers would say little |
 | Steps of about 28 stores, mixed groups | Learning between steps | Chosen, with waiting stores as comparison |
 
+: Options considered for introducing the store assistant
+
 **Outcome.** The scope was limited to four topics that caused 70% of the calls: returns, promotions,
 food safety and cash handling. Every answer shows its source, and questions about allergens lead
 directly to the product database. The assistant answers in the language of the question. It states
@@ -694,16 +704,16 @@ the rule in the official language as well, so that a supervisor can check it.
 The pilot took place in twelve stores, of which six had volunteered and six had been drawn by lot.
 The works council received the design at intake and added two rules: no names in the log, and
 deletion of questions after 30 days. Afterwards, six steps of 28 stores followed at intervals of two
-weeks.
+weeks. Figure 8.6 shows that the introduction reached all 180 stores only after the pilot met its condition, in six steps of 28 stores.
 
 ![Figure 8.6 — The introduction in stores, with the condition for each next step](../../assets/diagrams/rendered/ch08-retailer-rollout.png){#fig-8-6 width="100%"}
 
 Each store had one contact person with four paid hours a month. Training took 25 minutes in groups
 of five, on the sales floor and with the device in hand. Its central part was an exercise with three
 wrong answers. The next step began only when at least 90% of sampled answers were correct, no
-serious error was open and the contact persons agreed.
+serious error was open and the contact people agreed.
 
-**Costs and measures.** Training used 3,000 working hours, and the contact persons needed 720 hours
+**Costs and measures.** Training used 3,000 working hours, and the contact people needed 720 hours
 a month across all stores. This was the largest cost of the whole use, larger than the technology.
 Measured by avoided calls alone, the use would not have paid. It was justified by shorter waits for
 customers and by correct answers on food safety. The first pilot weeks had shown that 14% of the
@@ -716,6 +726,8 @@ step. The table shows the results six months after the last step.
 | Median time to an answer | 11 minutes | 2 minutes |
 | Correct answers in monthly sample | Not measured | 94% |
 | Employees using it in at least three of four weeks | 0% | 54% |
+
+: Results six months after the store assistant roll-out
 
 **Failure scenario.** In the fourth step, use in one region fell from 61% to 22% within ten days.
 The system worked, and quality had not changed. A visit revealed the cause. A regional manager had

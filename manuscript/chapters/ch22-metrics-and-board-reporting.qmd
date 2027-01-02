@@ -35,6 +35,8 @@ It is easy to collect a hundred numbers about AI. It is difficult to choose ten.
 provides an order and criteria. The measurement of architecture in general is described in
 {EA:21.2}.
 
+Figure 22.1 shows that a measure is chosen only after the decision and the question it serves, and that it ends in an action.
+
 ![Figure 22.1 — From the decision to the measure, and not the other way round](../../assets/diagrams/rendered/ch22-decision.png){#fig-22-1 width="100%"}
 
 ### 22.1.1 Measures for Decisions
@@ -73,6 +75,8 @@ year.
 | Adoption | Do people use it as intended? | Share of suggestions examined and used |
 | Risk | Are effects and exposure within limits? | Uses beyond their review date |
 | Capability | Are we becoming better at it? | Weeks from funding to first operation |
+
+: Four perspectives of AI measurement
 
 **Why it is needed.** If only value is reported, risks grow out of sight. If only risks are
 reported, AI appears as a danger that is best avoided. In both cases, the board decides with one eye
@@ -131,11 +135,11 @@ before a target. Review once a year.
 reader decides for themselves, usually in favour of their own project. If the threshold of 3.9 was
 set beforehand, a value of 3.8 begins a conversation and not a discussion about the scale.
 
-**Example.** The AI hub reduced its own dashboard from 64 numbers to eleven for the board. The
+**Example.** The AI hub reduced its own dashboard from 64 numbers to eleven for the executive board. The
 criterion was a sentence beginning "If this falls below...". For "number of employees trained", the
 sentence stayed unfinished. It was replaced with "share of correct decisions in the practical
 exercise", from Chapter 8. The two people who had calculated the monthly report now have time for a
-quarterly examination of causes. Three months later, a board member asked about one of the deleted
+quarterly examination of causes. Three months later, a member of the executive board asked about one of the deleted
 numbers. It was the only question, and the answer was in the system.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -161,7 +165,7 @@ indicators with which value and use are followed across the portfolio, from the 
 end.
 
 For engineering teams, the *AI Software Engineering Handbook* covers delivery and quality metrics
-for teams that use agents in {AIE:21.2}.
+for teams that use agents in {AIE:21.2}. Figure 22.2 shows the five steps from available to confirmed result, with the store assistant's bottleneck in regular use, at 23% in month one.
 
 ![Figure 22.2 — From use to effect, with a measure at each step](../../assets/diagrams/rendered/ch22-value.png){#fig-22-2 width="100%"}
 
@@ -294,9 +298,9 @@ the state of controls. This section describes which ones have proved useful. How
 formed in general is described in {SEC:23.1}.
 
 At system level, the *AI Systems Architecture Handbook* covers dashboards and alarms with a reaction
-in {AIS:21.4}.
+in {AIS:21.4}. Figure 22.3 shows how exposure, controls and events give the remaining risk, and where each use then lands against its value.
 
-![Figure 22.3 — Exposure, controls and events give a complete picture](../../assets/diagrams/rendered/ch22-risk.png){#fig-22-3 width="100%"}
+![Figure 22.3 — Remaining risk from exposure, controls and events, placed against value](../../assets/diagrams/rendered/ch22-risk.png){#fig-22-3 width="100%"}
 
 ### 22.3.1 Exposure
 
@@ -334,6 +338,8 @@ examined first.
 | Mandates of agents | Refused actions per 1,000 | Change by more than half |
 | Exceptions | Beyond the end date | Above 5% |
 | Emergency stop | Minutes in the exercise | More than 15 |
+
+: Indicators of control effectiveness
 
 **Why it is needed.** Most risk reports count the controls that exist. Their number only rises, and
 so does the feeling of safety. The effectiveness can fall at the same time. After six months,
@@ -420,7 +426,7 @@ Decide how AI risk is reported.
 
 A report is successful if it leads to a better decision. This section describes content, form and
 rhythm. It takes into account that the members of a board have little time and different background
-knowledge. {SEC:22.5} treats the corresponding questions for security.
+knowledge. {SEC:22.5} treats the corresponding questions for security. Figure 22.4 shows that teams, the AI board, the executive board and the board read the same source at different levels of detail and frequency.
 
 ![Figure 22.4 — One source, three levels of detail](../../assets/diagrams/rendered/ch22-reporting.png){#fig-22-4 width="100%"}
 
@@ -520,7 +526,7 @@ version of the truth beforehand than to explain two afterwards.
 meeting, there were eleven minutes for it and no question. The next one had one page. Under "What
 went badly" was the outage of the assistant on the Saturday before Christmas, with three sentences
 on the cause. The discussion lasted 35 minutes and ended with two decisions. Afterwards, the chair
-of the board said that this was the first time they had understood what the enterprise was doing
+of the executive board said that this was the first time they had understood what the enterprise was doing
 with AI. The page had taken longer to write than the 38.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -548,7 +554,7 @@ patterns and countermeasures. {EA:21.5} describes how to use measures without in
 play with them.
 
 For engineering teams, the *AI Software Engineering Handbook* covers Goodhart's law and the misuse
-of metrics in engineering in {AIE:21.5}.
+of metrics in engineering in {AIE:21.5}. Figure 22.5 shows each main measure paired with the measure that would reveal its cost, and that the report shows both together.
 
 ![Figure 22.5 — Every main measure has a counterpart](../../assets/diagrams/rendered/ch22-pairs.png){#fig-22-5 width="100%"}
 
@@ -572,6 +578,8 @@ with bonuses. The table shows pairs that have proved useful.
 | Accepted suggestions | Examination is omitted | Planted errors found |
 | Uses released | Uses are divided up | Uses per decision |
 | Number of incidents | Reports are suppressed | Near misses per use |
+
+: Main measures, possible distortions and counterparts
 
 **Why it is needed.** Nobody has to be dishonest for this to happen. A team receives a goal, looks
 for ways and finds one that works. The number improves, everyone is pleased, and there is no reason
@@ -686,6 +694,8 @@ the end of the quarter. One analyst and the enterprise AI architect had six week
 | Detailed report with all uses | Complete | Rejected: one line per use, no message |
 | One page with twelve measures and text | Read completely by all | Chosen, dashboard as an appendix |
 
+: Options considered for the quarterly AI report
+
 **Outcome.** The page has the six parts from Section 22.4. The measures are assigned to the four
 perspectives. An extract from the fourth quarter shows the form.
 
@@ -697,6 +707,10 @@ perspectives. An extract from the fourth quarter shows the form.
 | Elevated uses with current evaluation | 91% | 96% | At least 95% |
 | Planted errors found, weakest team | 71% | 88% | At least 80% |
 | Weeks from funding to operation | 7 | 5 | 4 |
+
+: An extract of the quarterly AI report
+
+Figure 22.6 shows how the 45% target led to a version that hid the button, so the main measure rose to 46% while repeated contact rose from 9% to 20%.
 
 ![Figure 22.6 — The path of the report, and the signal that was missing in it](../../assets/diagrams/rendered/ch22-retailer-report.png){#fig-22-6 width="100%"}
 
@@ -741,6 +755,8 @@ The corrected page shows how the other parts are written.
 | What went badly | The way to a person was hidden in a menu. Stores noticed it, and our report did not. |
 | Outlook | High-risk rules apply from 2 December 2027. Supplier evidence is in progress. |
 | Request | Replace the target of 45% with "solved at first attempt". Recommendation: approve. |
+
+: The corrected page of the quarterly report
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Metrics and Board Reporting"}
 - [ ] Every measure in the report belongs to a decision and has an owner.

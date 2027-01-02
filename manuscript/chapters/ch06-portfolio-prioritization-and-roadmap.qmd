@@ -33,7 +33,7 @@ decision, and move money from stopped uses to strong ones within the quarter.
 
 A score is a compact form of a conversation. Used well, it shows where people disagree and why. Used
 badly, it hides guesses behind a decimal point. This section uses few criteria, treats risk
-differently from the other two and keeps the final decision with people.
+differently from the other two and keeps the final decision with people. Figure 6.1 shows that value and feasibility decide the order, while risk is a condition that must be met rather than a score to trade.
 
 ![Figure 6.1 — Value and feasibility rank a use, and risk sets its conditions](../../assets/diagrams/rendered/ch06-scoring.png){#fig-6-1 width="100%"}
 
@@ -76,6 +76,8 @@ gives anchors for the three questions on value.
 | Does it serve the strategy? | No link | Supports a focus capability | Changes a focus capability |
 | What does a delay cost? | Nothing noticeable | A steady monthly loss | A date or season is lost |
 
+: Scoring anchors for value
+
 **Why it is needed.** Rankings by total value favour large and slow projects. A use worth 160,000
 euros a year that needs two months may deserve to precede one worth 400,000 that needs a year. In
 retail, a date often dominates everything else. An assistant that is ready in January has missed the
@@ -97,6 +99,8 @@ third comes from the people who will use the system.
 | Is quality sufficient on real cases? | Not tested | Near the criterion | Clearly above it |
 | Are data, platform and skills ready? | Two or more missing | One missing, with a plan | All available |
 | Will the process and the people change? | Nobody asked | Owner agrees in principle | Changes planned with the staff |
+
+: Scoring anchors for feasibility
 
 **Why it is needed.** Feasibility is usually estimated by technical staff, who judge the technology.
 The process change remains unmentioned, and it stops more AI uses than technology does. A use with a
@@ -162,7 +166,7 @@ Choose how to rank the uses.
 
 Twelve individually sensible uses can form a foolish portfolio. All may depend on one supplier,
 serve one department or pay back in the fifth year. This section examines the combination: its kinds
-of use, its concentrations, its size and the rhythm in which it is reviewed.
+of use, its concentrations, its size and the rhythm in which it is reviewed. Figure 6.2 shows that the portfolio is checked as a whole, for mix, concentration, parallel work and dependencies, before the quarterly decision.
 
 ![Figure 6.2 — Four checks on the combination of uses](../../assets/diagrams/rendered/ch06-balance.png){#fig-6-2 width="100%"}
 
@@ -183,6 +187,8 @@ starting point. For AI, a mix by kind is easier to apply.
 | Shared foundations | Later uses become faster | 25% | No named first customer |
 | Literacy and experiments | Learning, options | 15% | Nothing was stopped |
 | Efficiency uses in functions | Lower cost in standard work | Paid by the functions | Functions build their own platforms |
+
+: The portfolio mix by kind of use
 
 **Why it is needed.** Without agreed shares, urgent work consumes the money for foundations, because
 foundations never have an angry customer. After two years, each new use is as slow as the first. The
@@ -287,7 +293,7 @@ Chapter 4 showed how money is released in stages. This section describes the mom
 Gates have a poor reputation, because in many organizations they are ceremonies that everybody
 passes. A gate is useful only if one of its answers is no and if the answer arrives quickly.
 
-At system level, the *AI Systems Architecture Handbook* covers graded quality gates in {AIS:14.5}.
+At system level, the *AI Systems Architecture Handbook* covers graded quality gates in {AIS:14.5}. Figure 6.3 shows that each gate can stop or repair a use as well as pass it, and that the second gate asks for measured effect and full cost.
 
 ![Figure 6.3 — Two gates with their evidence and their three possible answers](../../assets/diagrams/rendered/ch06-gates.png){#fig-6-3 width="100%"}
 
@@ -342,6 +348,8 @@ Production readiness is a separate matter and belongs to the release decision of
 | Cost | Rough cost per success | Cost at full adoption, with a limit |
 | People | Named testers and supervisors | Training, support and staffing plan |
 | Risk | Provisional tier checked | Controls tested, assessment complete |
+
+: The two gates from experiment to scale
 
 **Why it is needed.** Many pilots owe their success to their conditions: volunteers, a project team
 that corrects data at night, and the attention of a director. At scale, all three disappear. The
@@ -409,7 +417,7 @@ Choose how a use moves from pilot to full scale.
 The delivery date of an AI use is often decided outside its team. It depends on a gateway, on a
 cleaned data source or on the only person who knows the returns policy. This section makes those
 dependencies visible, and uses them to order the work. A foundation and its first uses should then
-arrive together.
+arrive together. Figure 6.4 shows that several uses depend on the same few foundations and the same scarce people, which is where the plan is really limited.
 
 ![Figure 6.4 — Uses, the foundations they need and the people behind them](../../assets/diagrams/rendered/ch06-dependencies.png){#fig-6-4 width="100%"}
 
@@ -448,6 +456,8 @@ chose for the first year.
 | Policy knowledge base, delivery part | Order assistant | Agents' copilot | Store operating manuals |
 | Evaluation service with real cases | Order assistant | Product descriptions | Automatic comparison of suppliers |
 | Forecast data with substitutions | Fresh-food forecast | Store order proposals | Non-food history |
+
+: Foundation increments paired with their first uses
 
 **Why it is needed.** "First the platform, then the uses" delays all value and produces a platform
 for imagined needs. "Only the uses" produces five gateways. A pair avoids both, because the first
@@ -537,6 +547,8 @@ retired. This section describes how to notice the moment, decide on it and end a
 At system level, the *AI Systems Architecture Handbook* covers the orderly retirement of a system in
 {AIS:23.4}.
 
+Figure 6.5 shows that a stop signal leads to a question, not to an automatic end, and that an orderly end frees money and people for the next use.
+
 ![Figure 6.5 — From a stop signal to an orderly end and released capacity](../../assets/diagrams/rendered/ch06-stopping.png){#fig-6-5 width="100%"}
 
 ### 6.5.1 Stop Signals
@@ -557,6 +569,8 @@ argue for continuation. This reverses the usual burden of proof.
 | Cost | Cost per success above break-even | Above the agreed limit for a quarter |
 | Use | Pilot group stops using it | Active users falling for three months |
 | Context | Owner leaves without a successor | Supplier ends the model; law changes; better option exists |
+
+: Stop signals in progress and in production
 
 **Why it is needed.** Everybody involved in a declining use sees the decline, and everybody has a
 reason to wait. The sponsor hopes, the team is loyal, and the controller is new. A signal written a
@@ -675,6 +689,8 @@ from mid-November until January.
 | Fund the four with the highest scores | Clear focus | Rejected: ignores dependencies and cheap uses |
 | Sequence by dependency and cost of delay | Firm first wave, conditional second and third | Chosen |
 
+: Options considered for dividing the AI budget
+
 **Outcome.** The six stopped uses were closed first, each with a one-page result. Their reasons were
 instructive, since technology alone explains only half of them.
 
@@ -686,6 +702,8 @@ instructive, since technology alone explains only half of them.
 | Voice search in stores | Noise; customers preferred to ask a person |
 | Automatic replies to product reviews | Quality sufficient, but no measurable effect |
 | Theft patterns in till data | Alarms could not be followed up by staff |
+
+: Stopped uses and the main reason for each
 
 The twelve funded uses were scored by two people each, connected with their foundations and placed
 in three waves. Each dimension had three questions, and the score is their average. Five uses show
@@ -699,6 +717,8 @@ how scores became an order.
 | Contract terms | 3.7 | 3.7 | 3 | Same total, but five months of work |
 | Substitution suggestions | 4.0 | 1.7 | 3 | Live stock view missing |
 
+: Scores and places of the funded uses
+
 The highest value did not decide alone. Substitution suggestions had a high one and had to wait for
 their data. The table shows all three waves.
 
@@ -708,6 +728,8 @@ their data. The table shows all three waves.
 | 2, from March | Agents' copilot; order assistant for returns; store order proposals; policy search for stores; call summaries; invoice reader | Knowledge base complete; forecast error below target |
 | 3, second year | Substitution suggestions; contract terms | Live stock view covers 60% of orders |
 
+: The three waves of the AI roadmap
+
 The order assistant appears in two waves and counts once. The limit of three uses in the evaluation
 service was respected. In the first wave, only the order assistant, the product descriptions and the
 general assistant needed it. The forecast and the matching of delivery notes were tested against
@@ -716,7 +738,7 @@ the focus capabilities, the first year cost 1.75 million euros. The assistant re
 forecast 520,000, store order proposals 230,000, the copilot 190,000 and product descriptions
 160,000. The service supplier's call summaries were paid by customer service, and the substitution
 suggestions waited for the second year. Other uses outside the focus capabilities were paid by the
-functions that wanted them.
+functions that wanted them. Figure 6.6 shows that each wave waits for a named foundation, so the order of the waves follows the foundations rather than the wish list.
 
 ![Figure 6.6 — The retailer's three waves and the foundations between them](../../assets/diagrams/rendered/ch06-retailer-waves.png){#fig-6-6 width="100%"}
 

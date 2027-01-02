@@ -20,7 +20,7 @@ in the version that was current in December
   Economics*, 140(2), 2025.
 - Brynjolfsson, E., Rock, D. and Syverson, C. "The Productivity J-Curve: How Intangibles Complement
   General Purpose Technologies". *American Economic Journal: Macroeconomics*, 13(1), 2021.
-- Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
+- Dahlquist, J. and Knight, R. *Principles of Finance*, 2nd edition. OpenStax, 2026.
 - Davenport, T. H. and Mittal, N. *All-in on AI: How Smart Companies Win Big with Artificial
   Intelligence*. Harvard Business Review Press, 2023.
 - DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.
@@ -113,7 +113,8 @@ in the version that was current in December
   under Generative AI*. NBER Working Paper 33777, 2025.
 - International Institute of Business Analysis. *A Guide to the Business Analysis Body of Knowledge
   (BABOK Guide)*, version 3. 2015.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - Kersten, M. *Project to Product*. IT Revolution, 2018.
 - Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.
 - Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
@@ -186,9 +187,8 @@ in the version that was current in December
 - Green, B. "The Flaws of Policies Requiring Human Oversight of Government Algorithms". *Computer
   Law & Security Review*, 2022.
 - IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
-- Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of
-  Defense*. 2020.
-- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.
+- Institute of Internal Auditors. *Three Lines Model*. Statement of Position, 8 July 2026.
+- ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
 - ISO 31000:2018. *Risk Management — Guidelines*.
 - ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk
   Management*.
@@ -226,8 +226,9 @@ in the version that was current in December
 - Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
 - Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
   elements (Cyber Resilience Act).
-- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
-  of Trust* (AI Basic Act), in force since January 2026.
+- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and the Creation
+  of a Foundation for Trust* (AI Basic Act), in force since January 2026. English translation by the
+  Korea Legislation Research Institute.
 - Slattery, P. et al. *The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy
   of Risks from Artificial Intelligence*. MIT, 2024.
 - State of Colorado. *Senate Bill 26-189*, 2026, replacing *Senate Bill 24-205*.
@@ -344,8 +345,8 @@ in the version that was current in December
 - Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April 2026.
 - Strathern, M. "'Improving Ratings': Audit in the British University System". *European Review*,
   5(3), 1997.
-- The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
-  September 2024.
+- The Institute of Internal Auditors. *The IIA's Artificial Intelligence Assurance Framework*. 15
+  December 2026.
 - US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making False and
   Misleading Statements about Their Use of Artificial Intelligence*. Press release 2024-36, March
   2024.
@@ -354,7 +355,7 @@ in the version that was current in December
 
 ## Documentation for the Market Examples
 
-The tables marked "Market examples (as of December 2026)" name products and published policies as
+The tables captioned "Market examples of … (December 2026)" name products and published policies as
 examples, not as recommendations. Their documentation is updated continuously and is cited without a
 date.
 
@@ -367,8 +368,8 @@ date.
 - Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss (OpenAI),
   Llama (Meta), Mistral (Mistral AI), Qwen (Alibaba Cloud).
 - Frontier safety policies, from the developers' websites: Amazon Frontier Model Safety Framework,
-  Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta Frontier AI
-  Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness Framework, xAI Risk
-  Management Framework.
+  Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta
+  Superintelligence Scaling Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness
+  Framework, xAI Frontier Artificial Intelligence Framework.
 
 <!-- /library -->

@@ -38,7 +38,7 @@ Regulation (EU) 2024/1689, the [AI Act]{source=eu-regulation-2024-1689}, regulat
 structure and the dates that now apply.
 
 At system level, the *AI Systems Architecture Handbook* covers turning the articles for high-risk
-systems into design in {AIS:22.4}.
+systems into design in {AIS:22.4}. Figure 11.1 shows the six application dates in order, with the high-risk systems of Annex III now due in December 2027.
 
 ![Figure 11.1 — Application dates of the AI Act after the 2026 amendments](../../assets/diagrams/rendered/ch11-timeline.png){#fig-11-1 width="100%"}
 
@@ -60,6 +60,8 @@ exclusive: a high-risk system that talks to people also has transparency duties.
 | High-risk systems (Article 6) | Selection of applicants, credit scoring, safety components | Extensive duties for provider and deployer |
 | Transparency duties (Article 50) | Chatbots, synthetic media | Information and marking |
 | All others | Spam filters, forecasting | No specific duties apart from literacy |
+
+: Risk groups of the AI Act
 
 **Why it is needed.** Many discussions begin with the question of whether "the AI" is allowed. The
 law asks what it is used for. An enterprise that records purposes in its register can answer within
@@ -125,6 +127,8 @@ now follows machinery law, which a delegated act will extend.
 | 2 December 2026 | New prohibitions; marking of output for generative systems that were already on the market |
 | 2 December 2027 | High-risk systems listed in Annex III |
 | 2 August 2028 | High-risk systems in products under Annex I, Section A |
+
+: The amended timetable of the AI Act
 
 **Why it is needed.** Outdated dates are widespread in presentations and project plans. A
 postponement of 16 months is also tempting. Supplier contracts signed today will still run in
@@ -202,7 +206,7 @@ Decide how to use the additional time for high-risk duties.
 
 The duties of an enterprise depend on its role for each system. The same company can have four roles
 at once. This section explains the roles, the events that change them and the information that must
-flow between them.
+flow between them. Figure 11.2 shows the duties of each role in the value chain, and the three changes that turn a deployer into a provider with a provider's duties.
 
 ![Figure 11.2 — Roles in the value chain, and the three changes that turn a deployer into a provider](../../assets/diagrams/rendered/ch11-roles.png){#fig-11-2 width="100%"}
 
@@ -213,7 +217,7 @@ chain.
 
 **Purpose.** They distribute duties to those who are able to fulfil them.
 
-**What it includes.** The table shows the roles that matter to most enterprises. Affected persons
+**What it includes.** The table shows the roles that matter to most enterprises. Affected people
 are not a role in the chain, yet they have rights, such as an explanation of individual decisions
 made with certain high-risk systems.
 
@@ -223,6 +227,8 @@ made with certain high-risk systems.
 | Deployer | Uses a system under its authority | Intended use, supervision, logs, information |
 | Importer | Brings a system from outside the EU to the market | Checks conformity and documents |
 | Distributor | Makes a system available without being provider or importer | Checks marking and instructions |
+
+: Roles under the AI Act and their duties for high-risk systems
 
 **Why it is needed.** "We only use it" is correct for most purchased systems and still not the end
 of the analysis. A deployer has duties of its own and cannot pass them on. Only the deployer knows
@@ -235,11 +241,11 @@ fulfil, mainly under Article 26.
 
 **Purpose.** They ensure that a compliant product is also used responsibly.
 
-**What it includes.** Use according to the instructions. Supervision by persons with competence,
+**What it includes.** Use according to the instructions. Supervision by people with competence,
 training and authority. Input data that are relevant and representative, as far as the deployer
 controls them. Monitoring, and suspension of use in case of risk. Reporting of serious incidents.
 Retention of logs for at least six months, if they are under the deployer's control. Information for
-employees and for persons who are subject to decisions. For certain deployers, such as public bodies
+employees and for people who are subject to decisions. For certain deployers, such as public bodies
 or users of credit scoring, there is also an assessment of the impact on fundamental rights (Article
 27). Violations of Article 26 or of the transparency duties can cost up to 15 million euros or 3% of
 worldwide yearly turnover, whichever is higher. Incorrect information to authorities can cost up to
@@ -335,7 +341,7 @@ section concentrates on questions that AI raises. Privacy architecture as such i
 {SEC:16}.
 
 At system level, the *AI Systems Architecture Handbook* covers purpose, retention periods and the
-deletion of derived data in {AIS:16.5}.
+deletion of derived data in {AIS:16.5}. Figure 11.3 shows that personal data can enter before, during and after use, so data protection applies at five points, not only to training.
 
 ![Figure 11.3 — Personal data can enter an AI use at five points](../../assets/diagrams/rendered/ch11-data-points.png){#fig-11-3 width="100%"}
 
@@ -346,7 +352,7 @@ deletion of derived data in {AIS:16.5}.
 **Purpose.** They make the assessment complete, because attention usually rests on one of them only.
 
 **What it includes.** Training and fine-tuning. Prompts and attached documents. Knowledge sources
-for retrieval. Outputs, which may contain new statements about persons. Logs, evaluation sets and
+for retrieval. Outputs, which may contain new statements about people. Logs, evaluation sets and
 feedback. For each point: which data, for what purpose, on what legal basis, for how long and in
 which country. The answers can differ within one use. A customer's request may be processed to
 answer it. This does not mean that it may be used to train a supplier's model.
@@ -365,7 +371,7 @@ operation lawful.
 **What it includes.** Contract, legal obligation, consent and legitimate interests are the most
 important ones for enterprises. For legitimate interests, the European Data Protection Board (EDPB)
 described a three-step test for AI models in its Opinion 28/2024. The interest must be legitimate,
-the processing necessary, and the rights of the persons must not prevail. Reasonable expectations
+the processing necessary, and the rights of the people must not prevail. Reasonable expectations
 and mitigating measures count in the balance. Special categories of data need an additional
 justification. Since July 2026, Article 4a of the [AI Act]{source=eu-regulation-2024-1689} permits processing of such data to detect
 and correct bias under strict conditions.
@@ -436,8 +442,8 @@ these questions precisely is the better one, and not only for legal reasons.
 **Example.** The retailer examined the data points of the order assistant. The prompt was exemplary:
 customer number, order, no address. Then the team found the evaluation set. It contained 600 real
 conversations with names, addresses and, in eleven cases, remarks about illness that customers had
-used to explain a late return. The set was stored in a project folder with 85 authorized persons. It
-was replaced within three weeks by conversations with invented persons. The test results changed by
+used to explain a late return. The set was stored in a project folder with 85 authorized people. It
+was replaced within three weeks by conversations with invented people. The test results changed by
 less than one percentage point.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -462,7 +468,7 @@ A system can satisfy the [AI Act]{source=eu-regulation-2024-1689} and still caus
 section covers rules that are often discovered late, because they do not contain the word "AI".
 
 For engineering teams, the *AI Software Engineering Handbook* covers licences of generated output,
-protection of own knowledge and copyright in {AIE:4.4}.
+protection of own knowledge and copyright in {AIE:4.4}. Figure 11.4 shows that one wrong answer raises four legal questions at once, and that the same evidence answers all four.
 
 ![Figure 11.4 — One wrong answer, seen by four areas of law](../../assets/diagrams/rendered/ch11-one-answer.png){#fig-11-4 width="100%"}
 
@@ -489,11 +495,11 @@ from the model's memory.
 **Definition.** Product liability makes manufacturers and certain other companies responsible for
 damage caused by defective products, regardless of fault.
 
-**Purpose.** It compensates injured persons and creates an incentive for safety.
+**Purpose.** It compensates injured people and creates an incentive for safety.
 
 **What it includes.** [Directive (EU) 2024/2853]{source=eu-directive-2024-2853} applies to products placed on the market or put into
 service after 9 December 2026. It names software, including AI, as a product. Defects may arise from
-missing security updates or from learning after sale. Injured persons can obtain evidence, and
+missing security updates or from learning after sale. Injured people can obtain evidence, and
 courts may presume defects in complex cases. Covered damage includes injury, medically recognized
 psychological harm, property and the loss of private data. A company that puts its brand on a
 product or modifies it substantially can be treated as a manufacturer. National laws implement the
@@ -515,7 +521,7 @@ regardless of the technology used.
 **What it includes.** The prohibition of misleading statements, including product texts written by a
 model. The prohibition of pressure through invented scarcity or false reviews. Information if a
 price has been personalized by automated decision-making. Transparency about ranking in
-marketplaces. Accessibility of digital services for persons with disabilities. An assistant that
+marketplaces. Accessibility of digital services for people with disabilities. An assistant that
 recommends products gives commercial advice, and paid placement must be recognizable.
 
 **Why it is needed.** A model optimized for sales will discover pressure on its own, since pressure
@@ -558,6 +564,8 @@ country. The list is a starting point for a conversation with the legal departme
 | Copyright | May the material be used, and who owns the output? |
 | Online platforms | Are recommendations and moderation explained? |
 
+: Sector and cross-cutting rules and the question each raises for AI
+
 **Why it is needed.** Specialists know their area and seldom look at the neighbouring one. A recipe
 assistant is harmless for the AI specialist. For the food law specialist, a wrong answer about nuts
 can be fatal. Bringing them together for one hour per use in the upper tiers is a modest price.
@@ -589,7 +597,7 @@ Choose how to limit liability for statements to customers.
 
 Enterprises sell, hire and buy across borders. AI rules differ in form and in strictness, and they
 influence each other. This section gives an overview as of December 2026 and recommends a common
-core with local additions.
+core with local additions. Figure 11.5 shows the different focus of each region, from the roles and duties of the European Union to the existing regulators of the United Kingdom.
 
 ![Figure 11.5 — A common core for all countries, with local additions](../../assets/diagrams/rendered/ch11-common-core.png){#fig-11-5 width="100%"}
 
@@ -629,6 +637,8 @@ on it.
 | California privacy rules on automated decisions | Compliance from 1 January 2027 | Notice, opt-out or appeal, access, risk assessment |
 | Illinois HB 3773 | From 1 January 2026 | No discriminatory effect in employment, notice |
 | New York City Local Law 144 | Enforced since July 2023 | Yearly bias audit for hiring tools, notice |
+
+: United States AI rules that concern deployers
 
 **Why it is needed.** Colorado shows how unstable the field is. The law of 2024 was regarded as the
 American counterpart to the [AI Act]{source=eu-regulation-2024-1689}, was postponed and then replaced before it applied. Those who had
@@ -728,8 +738,10 @@ department could contribute 25 days.
 | Purchased compliance tool | Prepared content | Rejected for now: roles and purposes had to be known first |
 | Matrix from register facts to controls | Reusable, understandable | Chosen, kept in the register |
 
+: Options considered for tracking regulatory applicability
+
 **Outcome.** The matrix works in two steps. In the first, four facts are recorded for each use:
-country of the affected persons, role, tier and groups of affected persons. Two entries of the
+country of the affected people, role, tier and groups of affected people. Two entries of the
 register complete them: the data categories, and whether the use talks to people or generates
 content. In the second, rules connect combinations of facts with duties, dates and controls. The
 legal department maintains the rules, and the owners maintain the facts. Three rules show the form.
@@ -740,6 +752,8 @@ legal department maintains the rules, and the owners maintain the facts. Three r
 | Deployer, high-risk | Keep logs for at least six months (Article 26) | 2 December 2027 | Log interface, retention rule |
 | Personal data, high risk likely | Data protection impact assessment (Article 35 GDPR) | Now | Common assessment file |
 
+: Three rules of the applicability matrix
+
 The extract shows the result for four uses.
 
 | Use | Role | Main duties | Earliest date | Control |
@@ -749,8 +763,10 @@ The extract shows the result for four uses.
 | Product texts | Provider and deployer | Consumer law; copyright; marking of generated text unless an exception applies (Article 50) | Now; marking 2 December 2026 | List of claims, editor, check of marking |
 | Demand forecast | Own system, minimal | Literacy | Now | Training of planners |
 
+: Applicability matrix: result for four uses
+
 The rules contained 38 duties from eleven laws. They led to only 21 different controls, because many
-duties require the same thing. Fourteen controls already existed.
+duties require the same thing. Fourteen controls already existed. Figure 11.6 shows that owners keep four facts and legal keeps the rules, so duties, dates and controls follow from the register without a new analysis for each use.
 
 ![Figure 11.6 — From four facts in the register to duties, dates and controls](../../assets/diagrams/rendered/ch11-retailer-matrix.png){#fig-11-6 width="100%"}
 
@@ -836,8 +852,9 @@ does the system produce?
 - Council of Europe. *Framework Convention on Artificial Intelligence and Human Rights, Democracy
   and the Rule of Law* (CETS No. 225). 2024.
 - State of Colorado. *Senate Bill 26-189*, 2026, replacing *Senate Bill 24-205*.
-- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
-  of Trust* (AI Basic Act), in force since January 2026.
+- Republic of Korea. *Framework Act on the Development of Artificial Intelligence and the Creation
+  of a Foundation for Trust* (AI Basic Act), in force since January 2026. English translation by the
+  Korea Legislation Research Institute.
 - Directive (EU) 2019/882 on the accessibility requirements for products and services (European
   Accessibility Act).
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union

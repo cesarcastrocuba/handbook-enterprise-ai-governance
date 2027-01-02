@@ -1,4 +1,4 @@
-digraph G { rankdir=LR;
- a [label="Before use\ndata, location,\nsubcontractors"]; b [label="In operation\navailability, capacity,\nincidents"]; c [class="focal", label="At change\nfixed version, notice,\nparallel operation"]; d [label="In dispute\nliability, indemnity"]; e [label="At the end\nexport, deletion"]; o [label="Owner of the contract\nsettings, dates, measurements"];
+digraph G { rankdir=TB;
+ a [class="titled", label="Before use\ndata, location,\nsubcontractors"]; b [class="titled", label="In operation\navailability, capacity,\nincidents"]; c [class="focal titled", label="At change\nfixed version, notice,\nparallel operation"]; d [class="titled", label="In dispute\nliability, indemnity"]; e [class="titled", label="At the end\nexport, deletion"]; o [class="titled", label="Owner of the contract\nsettings, dates, measurements"];
  a -> b; b -> c; c -> d; d -> e; o -> b [style=dashed, constraint=false]; o -> c [style=dashed, constraint=false]; {rank=same; b o}
 }

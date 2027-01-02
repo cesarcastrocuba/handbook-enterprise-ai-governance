@@ -1,0 +1,162 @@
+# The catalog appendices generated from the chapters by `handbookforge catalogs` (HF-DEC-008).
+chapters: manuscript/chapters/ch*.qmd
+appendices:
+- output: manuscript/appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  heading: Appendix E — Pattern and Anti-Pattern Catalog
+  prefix: E
+  intro: 'This catalogue collects the patterns and anti-patterns that the chapters describe. A pattern is a
+
+    solution to a recurring problem that has worked in a known context, with known consequences. An
+
+    anti-pattern looks reasonable at the beginning and leads to the same trouble again and again. The
+
+    entries are short on purpose. The cited section gives the reasons, the conditions and an example.
+
+
+    **Using the catalogue.** Start from the problem and not from the name. Read the section before you
+
+    adopt a pattern, since every one of them has a price. Use the anti-patterns in reviews as questions:
+
+    "Are we doing this?" They work better as a mirror than as an accusation, because almost every
+
+    enterprise finds itself in several of them.'
+  blocks:
+  - patterns: publishing/pattern-catalog.yaml
+    columns:
+    - Pattern
+    - Problem it solves
+    - Solution in brief
+    - Section
+    caption: "{category}"
+  - callout: Common Pitfall
+    entry: name-rest
+    group: part
+    title: Anti-Patterns in {part}
+    columns:
+    - Anti-pattern
+    - What goes wrong
+    - Section
+    caption: Anti-patterns from Chapters {first}–{last}
+    parts:
+    - title: Part I — Strategy and Direction
+      chapters:
+      - 1
+      - 4
+    - title: Part II — Portfolio and Business Architecture
+      chapters:
+      - 5
+      - 8
+    - title: Part III — Governance, Risk and Regulation
+      chapters:
+      - 9
+      - 14
+    - title: Part IV — Enterprise Platforms and Foundations
+      chapters:
+      - 15
+      - 19
+    - title: Part V — Assurance and Evolution
+      chapters:
+      - 20
+      - 23
+  outro: '## {next} Using the Catalogue in Practice
+
+
+    **Choose a few.** The reference retailer started with four architecture patterns and seven standards
+
+    (Sections 15.6 and 20.1). A catalogue of fifty patterns that nobody remembers is worth less than ten
+
+    that every team knows. Select those that answer a problem you have now.
+
+
+    **Pair each prohibition with a path.** An anti-pattern that is forbidden without an alternative
+
+    returns under another name. The cited section describes the better way and the first step towards
+
+    it. If the better way takes longer than the wrong one, change the path first.
+
+
+    **Collect your own.** Exceptions, incidents and reviews show which patterns are missing (Sections
+
+    20.3.4 and 23.4). Three teams that solve the same problem in the same way have found a pattern.
+
+    Three exceptions from the same standard have found an error in it.
+
+
+    **Look at combinations.** Several failures of the reference scenario followed good patterns, one at
+
+    a time. The fast path released five harmless helpers that formed a sensitive decision. The mandates
+
+    of two agents were respected, and the agents still drove each other up. Ask of each pattern what
+
+    happens when everybody uses it.
+
+
+    **Retire entries.** Patterns age with the technology. Some of the protections described here
+
+    compensate for weaknesses of current models. Review the catalogue yearly, and remove what is no
+
+    longer needed.
+
+    '
+- output: manuscript/appendices/appendix-f-decision-catalog.qmd
+  heading: Appendix F — Decision Catalog
+  prefix: F
+  intro: 'This catalogue lists the recurring enterprise AI decisions from the Decision & Trade-off callouts of
+
+    each chapter, with the options that the chapter compares. It is a starting point for a decision
+
+    record. Find the decision and read the options and their consequences in the cited section. Then
+
+    record the choice with its context, its reasons and the event that would reopen it.
+
+
+    **Using the catalogue.** Most of these decisions return in every enterprise: what to register, how
+
+    to fund a platform, who may release a use, how strictly a gateway is prescribed. The catalogue
+
+    avoids starting each discussion from nothing. It does not replace the judgement on context. The best
+
+    option of a large group may be the worst one of a company with 300 employees. Three habits make a
+
+    record useful later. Name the person who decides. Write down the option that was rejected and why.
+
+    Set a date or a trigger for review, since many AI decisions have a shelf life of a year or two
+
+    (Section 1.3.4).
+
+
+    **Which decisions belong where.** Roughly a quarter of these decisions should be taken once for the
+
+    whole enterprise, by the board or the executive committee. The rest belong to domains, platform
+
+    owners and use teams, within the limits that the central decisions set (Sections 1.1.5 and 9.2.1).
+
+
+    The following 29 decisions are a proposal for this group. Each number is the section of the
+
+    decision.
+
+
+    | Subject | Decisions to take once |
+
+    | :--- | :--- |
+
+    | Direction and money | 1.1, 1.2, 1.5, 2.1, 2.5, 4.4 |
+
+    | Governance and management system | 9.1, 9.2, 9.3, 9.4, 9.5, 10.1, 10.2, 10.3 |
+
+    | Classification and policy | 12.1, 12.3, 12.4, 12.5, 14.1, 14.3, 14.5 |
+
+    | Common choices | 15.5, 16.1, 16.2, 16.4, 18.4, 20.1 |
+
+    | Proof | 21.4, 22.3 |
+
+
+    : Decisions that belong to the whole enterprise'
+  callout: Decision & Trade-off
+  entry: decision
+  columns:
+  - Decision
+  - Options compared
+  - Section
+  caption: Decisions from Chapter {number}

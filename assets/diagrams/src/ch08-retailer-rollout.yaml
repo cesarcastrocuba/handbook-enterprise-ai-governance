@@ -1,0 +1,10 @@
+type: steps
+orientation: landscape
+title: The introduction in stores, with the condition for each next step
+alt: Four topics covering 70% of the calls; a pilot in 12 stores, half drawn by lot, which led to 86 missing rules being written; a condition of 90% correct answers, no serious error open and agreement of the contacts, checked every two weeks; six steps of 28 stores; 180 stores and 7,200 employees.
+items:
+  - {label: Four topics, text: 70% of the calls}
+  - {label: Pilot, text: "12 stores, half drawn by lot; 86 missing rules written"}
+  - {label: Condition, text: "90% correct, no serious error open, contacts agree; checked every two weeks", highlight: true}
+  - {label: Six steps, text: of 28 stores}
+  - {label: 180 stores, text: "7,200 employees"}

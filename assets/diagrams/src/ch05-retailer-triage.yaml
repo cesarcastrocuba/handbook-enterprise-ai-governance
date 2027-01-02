@@ -1,0 +1,7 @@
+type: funnel
+title: Thirty-one proposals, their answers and what followed
+alt: Thirty-one proposals; the closing questions settled nine and four were deferred, so 18 went to a test; six tests were stopped and 12 uses were funded.
+items:
+  - {label: Proposals, value: "31", text: "rewritten on one page each"}
+  - {label: Sent to a test, value: "18", text: "5 solved without AI, 3 merged, 1 refused, 4 deferred"}
+  - {label: Funded, value: "12", text: "6 stopped, most of them against their criterion", highlight: true}

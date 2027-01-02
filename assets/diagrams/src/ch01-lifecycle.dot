@@ -1,23 +1,20 @@
 digraph G {
  rankdir=TB;
  {rank=same; idea fund build release}
- {rank=same; learn retire reeval operate}
+ {rank=same; learn reeval operate}
  idea [label="Propose\nand assess"];
  fund [class="focal", label="Fund?", shape=diamond];
  build [label="Design, build\nand evaluate"];
  release [label="Release?", shape=diamond];
  operate [label="Operate\nand monitor"];
- reeval [label="Re-evaluate?", shape=diamond];
- retire [label="Retire?", shape=diamond];
- learn [label="Close and\nrecord lessons"];
+ reeval [label="Re-evaluate", shape=diamond];
+ learn [label="Retire, close and\nrecord lessons"];
  idea -> fund -> build -> release;
  release -> operate;
- learn -> retire [dir=back, label="yes"];
- retire -> reeval [dir=back];
- retire -> operate [label="no", style=dashed, constraint=false];
  reeval -> operate [dir=back, label="time or event"];
- reeval -> operate [label="still valid", constraint=false];
- reeval -> build [label="change needed", constraint=false];
+ learn -> reeval [dir=back, label="retire"];
+ reeval -> build [label="change needed"];
+ reeval -> operate [label="still valid", constraint=false, style=dashed];
  fund -> learn [label="no", style=dashed, constraint=false];
- learn -> idea [style=dashed, constraint=false];
+ learn -> idea [style=dashed, constraint=false, label="lessons"];
 }

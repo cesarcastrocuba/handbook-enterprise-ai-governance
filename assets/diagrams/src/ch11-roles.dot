@@ -1,4 +1,4 @@
-digraph G { rankdir=LR;
+digraph G { rankdir=TB;
  m [label="Model provider"]; p [label="Provider\nconformity,\ndocumentation"]; d [class="focal", label="Deployer\nsupervision, logs,\ninformation"]; a [label="Affected persons\nrights"];
  c [label="Own name, substantial\nmodification, new purpose"];
  m -> p; p -> d [label="instructions"]; d -> a;

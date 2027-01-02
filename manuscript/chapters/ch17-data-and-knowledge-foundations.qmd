@@ -41,6 +41,8 @@ protection. AI adds new kinds of use and asks old questions in a new way. This s
 remains and what must be added. The organization of data governance as such is described in
 {EA:10.5}.
 
+Figure 17.1 shows that AI needs only four additions to the data governance most enterprises already have, starting with owners for documents.
+
 ![Figure 17.1 — Existing data governance and the additions for AI](../../assets/diagrams/rendered/ch17-governance.png){#fig-17-1 width="100%"}
 
 ### 17.1.1 Four Ways of Using Data
@@ -61,6 +63,8 @@ this distinction are either too strict or too weak.
 | Context | Return rules for an answer | Is it valid today, and may this person see it? |
 | Test | Real customer questions | Does it represent reality, and is it protected? |
 | Records | Prompts and answers | How long do we keep what people wrote? |
+
+: Four ways AI uses data
 
 **Why it is needed.** Many policies were written for training, because that was the first public
 discussion. In practice, most enterprises train little and use a great deal as context. The most
@@ -165,7 +169,7 @@ introduced in {EA:10.3}. This section explains which additional promises AI uses
 product, and what they give back.
 
 At system level, the *AI Systems Architecture Handbook* covers checks, lineage and versions of data
-in the pipelines in {AIS:5.4}.
+in the pipelines in {AIS:5.4}. Figure 17.2 shows one data product under one contract serving reports, forecasts and answers, with errors and gaps reported back to the source owners.
 
 ![Figure 17.2 — A data product serves reports, models and answers with one contract](../../assets/diagrams/rendered/ch17-products.png){#fig-17-2 width="100%"}
 
@@ -205,6 +209,8 @@ sides. Chapter 15 showed why freshness belongs in it.
 | Freshness | Time of update | Time until deletion takes effect in copies |
 | Permission | Access roles | Permitted ways of use |
 | Change | Notice period | Notice also of changes in distribution |
+
+: What a data contract promises, with additions for AI
 
 **Why it is needed.** Software fails loudly when a field disappears. A model fails silently when the
 meaning of a field changes. If "available" suddenly includes reserved goods, all values remain valid
@@ -293,7 +299,7 @@ manuals, contracts and minutes become a source for answers. This section shows h
 documents becomes reliable knowledge.
 
 At system level, the *AI Systems Architecture Handbook* covers permissions, freshness and citations
-in retrieval in {AIS:6.5}.
+in retrieval in {AIS:6.5}. Figure 17.3 shows the steps from scattered documents to one source that serves all uses and is reviewed and pruned.
 
 ![Figure 17.3 — From scattered documents to maintained knowledge](../../assets/diagrams/rendered/ch17-knowledge.png){#fig-17-3 width="100%"}
 
@@ -412,7 +418,7 @@ Choose the organization of enterprise knowledge.
 
 Technical access is not permission. Data and texts have authors, subjects and contracts, and each
 may set limits. This section gives an orientation for architects. It does not replace legal advice,
-and the legal situation is still developing in several points.
+and the legal situation is still developing in several points. Figure 17.4 shows the four questions of rights, on persons, copyright, contract and result, that together decide which acts are permitted.
 
 ![Figure 17.4 — Four questions of rights before a source is used](../../assets/diagrams/rendered/ch17-rights.png){#fig-17-4 width="100%"}
 
@@ -424,7 +430,7 @@ training data, prompts, sources, tests and records.
 **Purpose.** Recognizing it is the condition for lawful use.
 
 **What it includes.** Under the [GDPR]{source=eu-regulation-2016-679}: a legal basis, a defined purpose, minimization, informing the
-persons concerned, storage limits, and the rights of access, correction and deletion. In its Opinion
+people concerned, storage limits, and the rights of access, correction and deletion. In its Opinion
 28/2024, the European Data Protection Board dealt with models trained with personal data. Whether
 such a model is anonymous must be examined case by case. The legitimate interest can be a legal
 basis if a three-step test is passed. Unlawful processing in development can affect later use.
@@ -476,10 +482,10 @@ One that must ask internally for three weeks loses trust, even if the answer is 
 
 ### 17.4.4 Consent and Objection
 
-**Definition.** Consent and objection are declarations by persons that permit or end certain uses of
+**Definition.** Consent and objection are declarations by people that permit or end certain uses of
 their data.
 
-**Purpose.** They give persons influence and set limits that technology must be able to implement.
+**Purpose.** They give people influence and set limits that technology must be able to implement.
 
 **What it includes.** Consent that is freely given, specific, informed and revocable, and therefore
 rarely a stable basis for training. In relationships with employees, consent is usually not
@@ -519,7 +525,7 @@ variant with real data. It could be used at once, in all nine countries, and no 
 technically implemented.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"It is on the internet." A team collects texts and images from public websites for a source or a
+It is on the internet, so it is free to use. A team collects texts and images from public websites for a source or a
 test set. Public accessibility says nothing about permitted use. Terms, reservations against data
 mining and personal data apply there as well. Record for each external source where it came from,
 when, and on what basis it is used.
@@ -530,7 +536,7 @@ Decide on the use of personal data for adapting models.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| None: synthetic or anonymized data | The task does not depend on persons | Simple legal position; small loss of quality possible |
+| None: synthetic or anonymized data | The task does not depend on people | Simple legal position; small loss of quality possible |
 | Personal data within the original purpose | Purpose covers it, tests show the need | Better quality; duties to delete and inform |
 | New purpose with a separate legal basis | High benefit, careful examination passed | Long preparation; objections must be implemented |
 :::
@@ -539,7 +545,7 @@ Decide on the use of personal data for adapting models.
 
 Good data for a report can be bad data for a model. Quality depends on the use. This section
 explains how to determine and document fitness, and how to deal with gaps that affect certain groups
-of people.
+of people. Figure 17.5 shows that data quality is judged against what the use decides, and that known gaps are written down rather than hidden.
 
 ![Figure 17.5 — Quality is judged against the use and documented with the data](../../assets/diagrams/rendered/ch17-quality.png){#fig-17-5 width="100%"}
 
@@ -623,7 +629,7 @@ real data.
 
 **What it includes.** Suitable purposes: rare cases for tests, training without personal data,
 development environments. Limits: it contains only what its creator or model knows. Surprises of
-reality are missing. Close imitation of a small data set can reveal real persons. Marking as
+reality are missing. Close imitation of a small data set can reveal real people. Marking as
 synthetic in the catalogue. A test with real data before release. A limit on the share, and no
 repeated training on the results of the same model.
 
@@ -673,6 +679,8 @@ months, two data specialists and half the time of six category managers.
 | Index all documents as they are | Ready in three weeks | Rejected: contradictions and missing owners |
 | Prepare the articles behind 80% of questions | Early benefit, limited scope | Chosen: 6,200 articles in five categories |
 
+: Options considered for making product knowledge ready
+
 **Outcome.** Each category received a knowledge owner. A model compared data sheets with the product
 system and proposed corrections, which a person confirmed. Every source received four fields.
 
@@ -683,9 +691,11 @@ system and proposed corrections, which a person confirmed. Every source received
 | Purpose | For which uses is it permitted? | Unknown | Recorded, see below |
 | Removal | How fast does a deletion take effect? | Up to 3 weeks | 4 hours |
 
+: Four fields for every knowledge source, before and after
+
 Attributes for the 6,200 articles were 96% complete, compared with 61% before. The share of usable
 texts for electronics rose from 34% to 72%, which exceeded the break-even value of 55% from Chapter
-4.
+4. Figure 17.6 shows 48,000 articles and three other sources reduced to 6,200 maintained articles with five owners, which serve three uses.
 
 ![Figure 17.6 — One maintained source of product knowledge for three uses](../../assets/diagrams/rendered/ch17-retailer-product.png){#fig-17-6 width="100%"}
 

@@ -1,0 +1,188 @@
+# Patterns of Appendix E (HF-DEC-008). `section` lists where each pattern is discussed;
+# handbookforge checks that one of them names it (`match` overrides the name to look for).
+Patterns for Direction and Portfolio:
+- name: Strategy on one page
+  problem: A long document stops no proposal
+  solution: Focus, ambition, limits, money and a list called *Not now*
+  section: '2.6'
+- name: Wait with a trigger
+  problem: Ideas are postponed and forgotten
+  solution: A condition, a role that watches it and an interim measure
+  section: 2.4.4
+  match: stated trigger
+- name: Red lines published early
+  problem: Projects are stopped at the end for reasons of values
+  solution: A short list of uses that will never be accepted, with reasons
+  section: 2.5.2
+  match: published early
+- name: Evidence before scores
+  problem: Maturity is claimed in questionnaires
+  solution: One real case per claimed level
+  section: 3.2.3
+- name: Paired increments
+  problem: Platforms without users, uses without a platform
+  solution: Each foundation is built with a first and a second use
+  section: 3.4.3, 6.4.2
+  match: pairing
+- name: Money in stages
+  problem: A weak idea receives the whole budget
+  solution: Small stages with a stop criterion agreed in advance
+  section: 4.3.3
+  match: staged funding
+- name: Benefits owner
+  problem: Calculated savings never reach the budget
+  solution: One person signs what will happen with released time
+  section: 4.4.5
+- name: One entrance, five answers
+  problem: Proposals wait for months
+  solution: A page, closing questions and a reasoned answer within days
+  section: '5.3'
+  match: one entrance
+- name: Break-even before accuracy
+  problem: Teams argue about quality without a target
+  solution: Calculate the rate at which the use pays, then test it
+  section: 4.3.2
+  match: break-even point
+- name: Capacity limit
+  problem: Everything is started and nothing finished
+  solution: A maximum number of uses per stage
+  section: 6.2.3
+  match: limit on parallel work
+Patterns for Work and Governance:
+- name: Decision list for a use
+  problem: '"Human in the loop" describes nothing'
+  solution: Each decision gets a role and one of five levels of authority
+  section: '7.2'
+  match: levels of machine authority
+- name: Earned authority
+  problem: Autonomy is granted by enthusiasm
+  solution: More authority after evidence, less after defined signals
+  section: 7.2.5, 19.3.4
+  match: authority is adjusted
+- name: Hand-over with facts
+  problem: Customers repeat their story to a person
+  solution: The conversation, the data and the open question are passed on
+  section: 7.3.3
+  match: hand-over
+- name: Practised absence
+  problem: A fallback exists only on paper
+  solution: A yearly exercise in which AI is switched off
+  section: 7.5.5
+  match: continuity exercise
+- name: Introduction in steps
+  problem: A rollout cannot be corrected
+  solution: Mixed groups, conditions for the next step, waiting groups as comparison
+  section: 8.5.3
+- name: Decisions before bodies
+  problem: Boards without a task
+  solution: List recurring decisions, assign them, then see what is left for a board
+  section: 9.2.1
+  match: decision list
+- name: Author and reviewer apart
+  problem: Help turns into approval
+  solution: Two fields in the register that refuse the same name
+  section: 9.3.3
+  match: does not review that use
+- name: One control, several proofs
+  problem: The same question from four functions
+  solution: One list of controls, linked to all sources
+  section: 10.5.3
+- name: Four facts to duties
+  problem: A legal opinion for each project
+  solution: Country, role, tier and people lead to duties by rule
+  section: '11.6'
+  match: four facts
+- name: The use as the unit
+  problem: Sensitive functions hide in product entries
+  solution: Register purposes and not products
+  section: 12.1.1
+  match: registered use
+- name: Highest answer decides
+  problem: Averages hide a serious risk
+  solution: The tier follows from the most critical dimension
+  section: 12.4.3
+- name: Measured assumption
+  problem: An approval rests on a sentence that is no longer true
+  solution: Every central assumption has a measurement from day one
+  section: 13.5.5
+  match: turns assumptions
+- name: Planted errors
+  problem: Nobody knows whether supervision works
+  solution: Known errors are inserted and the share found is measured
+  section: 14.4.5
+Patterns for Foundations and Assurance:
+- name: Described connections
+  problem: Boxes are specified, arrows are not
+  solution: Freshness, response time, availability and completeness for each line
+  section: 15.3.3
+  match: beside the line
+- name: Separate reading and acting
+  problem: Untrusted content triggers actions
+  solution: A use that reads foreign content acts only within limits enforced by the service; beyond them, a person
+    confirms
+  section: 15.4.2
+  match: acts only within limits
+- name: Thinnest useful platform
+  problem: A suite of functions without users
+  solution: Add a function when two uses need it
+  section: 16.1.2
+- name: Model gateway
+  problem: Keys, contracts and invoices are scattered
+  solution: One access with identity, limits, records and fallback
+  section: '16.2'
+- name: Test cases as an asset
+  problem: Every model change starts from zero
+  solution: Owned cases that grow with each error
+  section: 16.3.2
+- name: Warm second model
+  problem: A fallback fails when it is needed
+  solution: A small share of real traffic on the alternative
+  section: 16.4.3
+  match: tested second model
+- name: Knowledge with an owner
+  problem: Correct answers from outdated sources
+  solution: Owner, validity, permitted acts and removal for each source
+  section: 17.3, 17.6
+  match: knowledge owner
+- name: Comparison by layer
+  problem: Two contracts fail together
+  solution: Draw application, model, platform and region side by side
+  section: 18.4.1
+  match: dependency layers
+- name: Inactive on delivery
+  problem: Suppliers switch on new functions
+  solution: A contract clause and a decision before activation
+  section: 18.3.2, 18.5.2
+  match: delivered inactive
+- name: Written mandate
+  problem: An agent may do whatever its access permits
+  solution: One page with limits, enforced outside the model
+  section: '19.3'
+- name: Neighbour test
+  problem: Agents disturb each other within their limits
+  solution: New agents are simulated together with those around them
+  section: 19.5.2
+  match: joint tests
+- name: Golden path
+  problem: Rules are known and not followed
+  solution: A template in which the rule is already fulfilled
+  section: '20.3'
+- name: Fast path with samples
+  problem: Minimal uses wait for weeks
+  solution: Declaration, automatic checks, immediate release, later samples
+  section: '20.6'
+  match: fast path
+- name: Evidence from work
+  problem: Records are created for the audit
+  solution: The system writes them at the moment of the action
+  section: 21.4.3, 21.6
+  match: time stamp
+- name: Counterpart measure
+  problem: A number improves while the service gets worse
+  solution: Each main measure has a partner that would suffer
+  section: 22.5.1
+  match: counterpart
+- name: Renewal calendar
+  problem: Changes collide in the busiest season
+  solution: Versions, contracts, laws and peaks in one view, with reserved capacity
+  section: '23.3'

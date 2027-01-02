@@ -34,7 +34,7 @@ achieve together, since the effect lies in the decision and not in the component
 
 Standards are decisions made once so that others do not have to make them again. AI needs them as
 much as other fields do, but with a shorter shelf life. This section shows which standards help and
-how they stay current. How principles become standards in general is described in {EA:6.1}.
+how they stay current. How principles become standards in general is described in {EA:6.1}. Figure 20.1 shows the layers by how long they last, from principles reviewed every two to three years down to product recommendations, and that exceptions and incidents feed the review.
 
 ![Figure 20.1 — Principles last for years, standards for months](../../assets/diagrams/rendered/ch20-standards.png){#fig-20-1 width="100%"}
 
@@ -57,6 +57,8 @@ value quality" is not a principle, since nobody would claim the opposite.
 | Limits are enforced outside the model | Control point before every action |
 | The simplest solution that passes the test | Rule before workflow, workflow before agent |
 | Every answer can be traced | Sources and versions in the record |
+
+: Principles for AI architecture and their consequences
 
 **Why it is needed.** In a field with new products every month, detailed rules are always
 incomplete. A team that has to decide on an unknown technology on a Tuesday evening can use a
@@ -83,6 +85,8 @@ automatic check. Five of the retailer's standards show the form.
 | Evaluation | No release without owned cases and a threshold | Release needs a result for this version |
 | Tools | Only servers from the catalogue, in a fixed version | Comparison of configuration and catalogue |
 | Records | Version, sources and action are stored for each answer | Daily sample for empty fields |
+
+: Five AI architecture standards and their automatic checks
 
 **Why it is needed.** The first catalogue is often too long. Forty standards are written because
 forty questions are conceivable. Teams read none of them. The retailer began with seven and has
@@ -115,7 +119,7 @@ standards and controls.
 **Purpose.** It avoids double work and makes evidence reusable.
 
 **What it includes.** Existing frameworks for architecture and IT governance, such as TOGAF and
-COBIT 2019, supply processes and terms and remain valid. [ISO/IEC 38507]{source=iso-iec-38507} describes the consequences of
+[COBIT]{source=isaca-2026-cobit-7-framework}, supply processes and terms and remain valid. [ISO/IEC 38507]{source=iso-iec-38507} describes the consequences of
 AI for the governing body. [ISO/IEC 5338]{source=iso-iec-5338} describes life cycle processes for AI systems, based on
 known standards for systems and software. The mapping is a table and not a new framework. It belongs
 to the control catalogue (Chapter 14).
@@ -173,7 +177,7 @@ do without them. {EA:18.2} treats compliance reviews for all solutions.
 
 At system level, the *AI Systems Architecture Handbook* covers decision records with evidence in
 {AIS:1.5.2}. For engineering teams, the *AI Software Engineering Handbook* covers architecture
-reviews prepared and checked with AI in {AIE:16.4}.
+reviews prepared and checked with AI in {AIE:16.4}. Figure 20.2 shows that the depth of review grows with tier and novelty, from automatic checks to a small group, and that each review ends in at most five findings.
 
 ![Figure 20.2 — Three depths of review, chosen by novelty and tier](../../assets/diagrams/rendered/ch20-reviews.png){#fig-20-2 width="100%"}
 
@@ -237,6 +241,8 @@ conversation.
 | What may it do by itself? | Rights of the developer's account |
 | What does a day at peak load cost? | Average values only |
 | Who switches it off, and what then? | Silence |
+
+: Review questions that matter for AI and their warning signs
 
 **Why it is needed.** Experienced reviewers ask these questions automatically, and others do not
 dare to. With the list, a young architect can hold a good conversation. The question on the
@@ -310,7 +316,7 @@ limits that apply on and beside the path. Together they replace a large part of 
 general concept is described in {EA:6.4}, and this section applies it to AI.
 
 For engineering teams, the *AI Software Engineering Handbook* covers architecture checks in the
-pipeline in {AIE:17.4}.
+pipeline in {AIE:17.4}. Figure 20.3 shows that a team on the golden path gets its checks and evidence built in, while a team with its own solution must prove the same things in a review.
 
 ![Figure 20.3 — The golden path contains the checks that others must prove](../../assets/diagrams/rendered/ch20-golden-path.png){#fig-20-3 width="100%"}
 
@@ -431,7 +437,7 @@ exceptions says more about its governance than the rules do. {EA:6.5} describes 
 general.
 
 At system level, the *AI Systems Architecture Handbook* covers where technical debt accumulates in
-an AI system in {AIS:23.2}.
+an AI system in {AIS:23.2}. Figure 20.4 shows that every exception has an owner and an end date, can be extended only once, and that more than three of the same kind change the standard.
 
 ![Figure 20.4 — An exception is a loan with a date and an owner](../../assets/diagrams/rendered/ch20-exceptions.png){#fig-20-4 width="100%"}
 
@@ -552,7 +558,7 @@ possibilities for the architecture practice. This section deals with rules, qual
 the profession.
 
 For engineering teams, the *AI Software Engineering Handbook* covers the architecture decisions that
-stay human in {AIE:16.5}.
+stay human in {AIE:16.5}. Figure 20.5 shows that AI collects, compares and drafts, while the architect checks, weighs and decides, and that questions without a good answer go back into the standards.
 
 ![Figure 20.5 — AI prepares, architects decide and remain responsible](../../assets/diagrams/rendered/ch20-practice.png){#fig-20-5 width="100%"}
 
@@ -686,6 +692,8 @@ additional staff.
 | Delegation to domain architects | Knowledge of the business | Rejected as the only measure: 27 cases, still by hand |
 | Automatic path with a declaration and samples | Hours instead of weeks | Chosen |
 
+: Options considered for reviewing low-risk AI
+
 **Outcome.** The team answers six questions, starts from a golden path, and the platform checks nine
 points. The table shows the most important ones. If everything is fulfilled, the use is released
 immediately. One in ten is examined by a person afterwards.
@@ -696,6 +704,10 @@ immediately. One in ten is examined by a person afterwards.
 | Automatic checks | Gateway, data class, no actions, test cases, budget, register | Platform, minutes |
 | Release | Valid for twelve months, up to 200 users | Automatic |
 | Sample | One in ten, within two weeks | Domain architect |
+
+: Steps of the fast path
+
+Figure 20.6 shows the fast path with the question that was added at its start, which decision the use feeds, after three uses were found to serve one decision.
 
 ![Figure 20.6 — The fast path, and the question that was missing at its beginning](../../assets/diagrams/rendered/ch20-retailer-fast-path.png){#fig-20-6 width="100%"}
 
@@ -769,7 +781,7 @@ usually a sign of enthusiasm, and enthusiasm deserves company.
   use of artificial intelligence by organizations*.
 - ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle
   processes*.
-- ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.
+- ISACA. *COBIT 7: Governance and Management Objectives*. COBIT 7 Digital Platform, November 2026.
 - The Open Group. *The TOGAF Standard, 10th Edition*. 2022.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
 - Bozdag, E. and Bennati, S. *AI Governance Engineering*. Manning, early access.

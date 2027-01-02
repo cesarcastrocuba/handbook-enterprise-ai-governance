@@ -1,0 +1,9 @@
+type: bars
+title: Three profiles and modules replace a list of 74 requirements
+alt: Seventy-four requirements from 4 sources became 31 controls, 12 of them automatic; the minimal profile has 4 controls for 24 uses, elevated 17 controls for 21 uses and high-risk all 31 controls for 2 uses, with modules for customers, tools and images and a test of effect for 5 controls.
+unit: controls
+note: "From 74 requirements in 4 sources; 12 controls automatic; test of effect for 5 controls"
+bars:
+  - {label: Minimal, text: 24 uses, value: 4}
+  - {label: Elevated, text: "21 uses; modules for customers, tools, images", value: 17}
+  - {label: High-risk, text: "2 uses; all controls", value: 31, highlight: true}

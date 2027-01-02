@@ -31,7 +31,7 @@ it. Design human oversight as a job with time, information and authority, and te
 ## 14.1 From Principles to Controls {#sec-principles-to-controls}
 
 A principle guides judgement, and a control changes behaviour. Both are needed, and there are steps
-between them. This section describes the translation and the sources that make it easier.
+between them. This section describes the translation and the sources that make it easier. Figure 14.1 shows the principle of fairness turned into a requirement, a control, quarterly evidence and the owner who signs.
 
 ![Figure 14.1 — One principle translated step by step into evidence](../../assets/diagrams/rendered/ch14-translation.png){#fig-14-1 width="100%"}
 
@@ -71,6 +71,8 @@ form of this demand.
 | Fairness | No group is served noticeably worse | Comparison of error rates by group | Quarterly result, signed by the use owner |
 | Transparency | People know that they are talking to AI | Notice at the start of the conversation | Screenshot test in every release, by the product team |
 | Human control | Serious decisions are taken by a person | No release without individual opening of the file | Log of opened files, read by the recruiting lead |
+
+: From principle to requirement, control and evidence
 
 **Why it is needed.** Without the translation, a principle reaches the team as an appeal: "please
 pay attention to fairness". The team agrees and carries on. With the translation, it receives a task
@@ -112,6 +114,8 @@ a different kind of help: patterns for governance, process and product that team
 | ETSI EN 304 223 | Baseline security for AI models and systems |
 | NIST AI 600-1 | Actions for generative AI risks |
 | Model AI Governance Framework for Generative AI (Singapore) | Nine dimensions from accountability to incident reporting |
+
+: Control catalogues for AI and their emphasis
 
 **Why it is needed.** Catalogues prevent gaps, and they also seduce. Together, the five sources
 contain several hundred controls, many of them with the same meaning. An enterprise that adopts all
@@ -161,7 +165,7 @@ Choose how to build the control set.
 
 Fairness is a question of values with a technical part. Statistics can show differences, and people
 must decide which ones are acceptable. This section describes how to organize both. It complements
-the legal view in Chapter 11.
+the legal view in Chapter 11. Figure 14.2 shows that fairness is measured against a threshold on a fixed date, and that a breach leads to correcting the cause and reviewing past decisions.
 
 ![Figure 14.2 — Fairness as a cycle from definition to correction](../../assets/diagrams/rendered/ch14-fairness.png){#fig-14-2 width="100%"}
 
@@ -184,6 +188,8 @@ the system, in the way people use its results.
 | Proxy characteristics (proxies) | Postcode as a sign of income or origin |
 | Objective | Optimizing for a short call punishes complicated concerns |
 | Use | Recruiters read only the first page |
+
+: Sources of bias
 
 **Why it is needed.** "The model is biased" suggests that a better model is the solution. In three
 of the five rows, the model has done exactly what it was asked to do. The objective and the use are
@@ -210,6 +216,8 @@ therefore equal, and the results are not.
 | Unsuitable people selected | 5 of 50 | 7 of 70 |
 | Selection rate | 45% | 31% |
 | Suitable among those selected | 89% | 77% |
+
+: Two groups under different definitions of fairness
 
 The ratio of the selection rates is 0.69, although the same rule was applied to everybody. The
 choice depends on the harm. It belongs to the owner, with advice from legal, representatives and
@@ -303,7 +311,7 @@ notices to people, marking of content, explanation of decisions and documentatio
 It takes into account the European rules that have applied since August 2026.
 
 At system level, the *AI Systems Architecture Handbook* covers saying that it is an AI and showing
-the part AI played in {AIS:13.5}.
+the part AI played in {AIS:13.5}. Figure 14.3 shows that users, the public, affected people and specialists each need a different form of transparency.
 
 ![Figure 14.3 — Four recipients need four kinds of transparency](../../assets/diagrams/rendered/ch14-transparency.png){#fig-14-3 width="100%"}
 
@@ -343,6 +351,8 @@ and define who decides in borderline cases.
 | Machine-readable marking | Provider of the generating system | Generated or manipulated audio, image, video and text |
 | Visible disclosure | Deployer | Deepfakes; texts informing the public on matters of public interest, unless reviewed under editorial responsibility |
 
+: Duties for marking generated content
+
 **Why it is needed.** Enterprises rarely think of themselves as publishers of deepfakes. According
 to the guidelines, a realistic product image that makes a product look more appealing than it is can
 fall under the term. The marketing department and its agencies need this information more urgently
@@ -358,7 +368,7 @@ a result and what they can do.
 **What it includes.** The main reasons in the individual case, not a description of the algorithm.
 The data that were used. What would have led to a different result. The role of the human being. The
 way to object, with a time for the answer. A test with real people: can they repeat the reason in
-their own words? Under Article 86 of the [AI Act]{source=eu-regulation-2024-1689}, persons affected by decisions based on certain
+their own words? Under Article 86 of the [AI Act]{source=eu-regulation-2024-1689}, people affected by decisions based on certain
 high-risk systems have a right to an explanation. Data protection law contains related rights.
 
 **Why it is needed.** "Your application was assessed using a variety of factors" is grammatical and
@@ -429,7 +439,7 @@ section describes the conditions under which people can really supervise a syste
 that they do.
 
 At system level, the *AI Systems Architecture Handbook* covers the choice of approval points,
-approval requests and habituation in {AIS:13.3}.
+approval requests and habituation in {AIS:13.3}. Figure 14.4 shows that oversight works only when all five conditions hold, and that planted errors test whether the person really acts.
 
 ![Figure 14.4 — Oversight needs five conditions, and tests show whether they hold](../../assets/diagrams/rendered/ch14-oversight.png){#fig-14-4 width="100%"}
 
@@ -468,6 +478,8 @@ people can supervise them effectively (Article 14).
 | Approval of each case | Serious effects, up to a few dozen cases per person and day | Fatigue, routine confirmation |
 | Supervision with intervention | High volume, errors recognizable in patterns | Late reaction, needs good indicators |
 | Limits set in advance | Very fast or small decisions | Unforeseen cases, needs strong technical controls |
+
+: Three forms of human oversight
 
 **Why it is needed.** The first form is chosen reflexively, as it sounds the safest. With 900 cases
 per day and person, it is the least safe one, since 30 seconds are not enough to think about a case.
@@ -554,7 +566,7 @@ what to enter and what to believe. This section describes rules that they can re
 that makes the rules easy to follow.
 
 For engineering teams, the *AI Software Engineering Handbook* covers a clear engineering AI stance
-that allows as clearly as it forbids in {AIE:4.2}.
+that allows as clearly as it forbids in {AIE:4.2}. Figure 14.5 shows that a slow approved route leads people to private tools, which is why the fast path answers within five working days.
 
 ![Figure 14.5 — From unapproved use to an approved offer](../../assets/diagrams/rendered/ch14-shadow.png){#fig-14-5 width="100%"}
 
@@ -577,6 +589,8 @@ employees' own work. One address for questions, with an answer within a day.
 | Say so when it matters | Translation of a contract, picture in a campaign |
 | Do not let AI decide about people | No ranking of colleagues or applicants |
 | Report mistakes and surprises | One click, no blame |
+
+: Rules for employees' own use of AI
 
 **Why it is needed.** The original version of such rules often consists of nine pages with
 definitions. Employees sign it and use AI as before. Six rules can be remembered, and a manager can
@@ -686,6 +700,8 @@ controls.
 | Individual selection per use | Exact | Rejected: every selection needs a specialist |
 | Three profiles, plus modules | Clear, expandable | Chosen |
 
+: Options considered for structuring the control set
+
 **Outcome.** The 74 requirements were reduced to 31 controls by merging duplicates. Each has a
 purpose, a performer, evidence and a place in the lifecycle. Profiles build on one another: four
 controls for minimal, 17 for elevated and all 31 for high-risk uses. Modules are added when a
@@ -702,6 +718,8 @@ the infrastructure and general security. The four controls for minimal uses read
 | Its users have confirmed the internal rules of use | Domain AI lead | Confirmation in the training record |
 | The owner examines samples once a year | Owner | Result in the register |
 
+: The four controls for minimal uses
+
 The next table shows by topic what each profile adds.
 
 | Subject | Minimal | Elevated adds | High-risk adds |
@@ -711,6 +729,10 @@ The next table shows by topic what each profile adds.
 | Transparency | Internal rule | Notice, source, way to a person | Explanation of the individual case |
 | Oversight | Owner looks at samples | Defined role and indicators | Five conditions, planted errors |
 | Operation | Approved model | Test set in every release, logs, alarm | Automatic switch-off, independent test |
+
+: What each control profile adds, by subject
+
+Figure 14.6 shows the number of controls per profile, from 4 for minimal uses to 31 for high-risk uses.
 
 ![Figure 14.6 — Three profiles and modules replace a list of 74 requirements](../../assets/diagrams/rendered/ch14-retailer-controls.png){#fig-14-6 width="100%"}
 

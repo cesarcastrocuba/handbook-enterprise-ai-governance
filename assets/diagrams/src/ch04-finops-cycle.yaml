@@ -1,0 +1,8 @@
+type: cycle
+title: The FinOps cycle for AI, with quality as a condition
+alt: Four activities in a loop, see cost by use and per outcome, limit with budgets, caps and alerts, optimize with less work, shorter context or a suitable model, and plan forecasts and commitments; every optimization passes the same evaluation as a release.
+items:
+  - {label: See, text: cost by use and per outcome}
+  - {label: Limit, text: "budgets, caps, alerts"}
+  - {label: Optimize, text: "less work, shorter context, suitable model; quality: same evaluation as a release", highlight: true}
+  - {label: Plan, text: forecasts and commitments}

@@ -1,0 +1,13 @@
+type: decision-tree
+title: Four questions that lead away from a model
+alt: Four questions in turn; a rule that can be written down leads to a rule, form or process change, a result that must be exact leads to an exact system with a model only around it, missing facts lead to declining, and an untested task leads to an experiment first; only a use that passes all four is a candidate for AI.
+nodes:
+  - {id: q1, label: "Can the rule be written down?", kind: question}
+  - {id: a1, label: "Rule, form or process change", parent: q1, answer: "yes", tone: neutral}
+  - {id: q2, label: "Must every result be exact?", kind: question, parent: q1, answer: "no"}
+  - {id: a2, label: "Exact system", text: "model only around it", parent: q2, answer: "yes", tone: neutral}
+  - {id: q3, label: "Can facts support the prediction?", kind: question, parent: q2, answer: "no"}
+  - {id: a3, label: Decline, parent: q3, answer: "no", tone: critical}
+  - {id: q4, label: "Tested on this task?", kind: question, parent: q3, answer: "yes"}
+  - {id: a4, label: Experiment first, parent: q4, answer: "no", tone: caution}
+  - {id: ok, label: Candidate for AI, parent: q4, answer: "yes", tone: good}

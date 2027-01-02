@@ -1,0 +1,11 @@
+type: timeline
+title: The retailer's three waves and the foundations between them
+alt: Wave 1 right after the peak, once gateway and evaluation service are available; wave 2 from March, once the knowledge base is complete and the forecast error is below target; wave 3 in the second year, once the live stock view covers 60% of orders.
+items:
+  - label: "Wave 1, right after the peak"
+    text: "5 uses, such as the order assistant for deliveries; needs gateway and evaluation"
+    highlight: true
+  - label: "Wave 2, from March"
+    text: "6 uses, such as the agents' copilot; needs the knowledge base complete"
+  - label: "Wave 3, second year"
+    text: "2 uses; needs a stock view covering 60% of orders"

@@ -3,5 +3,5 @@ digraph G { rankdir=LR;
  subgraph cluster_1 { label="Region 1"; a [label="Main model"]; }
  subgraph cluster_2 { label="Region 2"; b [label="Second model\nprovider B"]; }
  subgraph cluster_3 { label="European provider"; e [label="Third model\nprovider C"]; }
- c -> g; o -> g; s -> g; g -> a; g -> b [label="3% constant,\nswitch in 9 min"]; g -> e;
+ c -> g; o -> g; s -> g; g -> a; g -> b [label="tested alternative,\nswitch in 9 min"]; g -> e;
 }

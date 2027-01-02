@@ -33,7 +33,7 @@ able to work when the AI is wrong or absent.
 
 The business architecture describes what an enterprise does and how value reaches the customer. AI
 uses need a place in that description. Otherwise they form a second, invisible organization of
-tools. This section places them and then follows the flow around them.
+tools. This section places them and then follows the flow around them. Figure 7.1 shows the upper flow, where the faster step only moves the queue, against the lower flow, where the redesigned process gives the result in one pass.
 
 ![Figure 7.1 — A faster step moves the queue unless the flow is redesigned](../../assets/diagrams/rendered/ch07-flow.png){#fig-7-1 width="100%"}
 
@@ -71,6 +71,8 @@ only the change of a step.
 | Step | Draft reply for an agent | Short training | Minutes per case |
 | Flow | Return approved, label sent and refund started in one contact | Limits, roles, policies, interfaces | Days per case |
 | Stream | Orders that inform, correct and compensate without a request | Suppliers, targets, organization, customer promise | Fewer cases |
+
+: Step, flow or value stream: the scope of change
 
 **Why it is needed.** The last column has different units for a reason. A step saves effort in a
 case. A redesigned flow removes waiting, which is usually far longer than the work. A redesigned
@@ -159,7 +161,7 @@ This section offers a way to assign decision rights consciously, and to make the
 than a formality.
 
 At system level, the *AI Systems Architecture Handbook* covers autonomy levels per action and limits
-outside the model in {AIS:10.4}.
+outside the model in {AIS:10.4}. Figure 7.2 shows that authority is raised one level at a time with evidence, but lowered at once when something changes.
 
 ![Figure 7.2 — Five levels of machine authority, chosen by consequence and reversibility](../../assets/diagrams/rendered/ch07-decision-levels.png){#fig-7-2 width="100%"}
 
@@ -197,6 +199,8 @@ four can be automated to a different degree. For portfolio purposes, five levels
 | 3 Acts after approval | Prepares the complete action | Approves each case | Prepares a refund of 80 euros |
 | 4 Acts within limits | Decides and acts below a limit | Handles the rest, checks samples | Refunds up to 20 euros |
 | 5 Acts alone | Decides and acts in all cases | Watches results and changes rules | Sorts incoming messages by language |
+
+: Five levels of machine authority
 
 **Why it is needed.** One use often contains several levels at once. The order assistant informs
 about deliveries, changes an address within limits and only prepares larger refunds. A single label
@@ -287,7 +291,7 @@ An agent that can plan and use tools behaves less like a program and more like a
 unusual gaps. It works quickly, never complains and does not know what it does not know. Processes
 were not designed for such a participant. This section describes what to change in the work. The
 technical architecture of agents belongs to Chapter 19 and to the *AI Systems Architecture
-Handbook*.
+Handbook*. Figure 7.3 shows that the limits are enforced outside the model, so a request above the limit goes to the specialist whatever the agent decides.
 
 ![Figure 7.3 — Work shared between an agent, a specialist and a supervisor](../../assets/diagrams/rendered/ch07-agent-work.png){#fig-7-3 width="100%"}
 
@@ -409,7 +413,7 @@ Choose how agents enter a process.
 
 An enterprise decides to use AI, and its customers and partners live with the result. They did not
 take part in the business case. This section describes what they may expect, what the enterprise
-owes them and how the relationship changes when they use AI as well.
+owes them and how the relationship changes when they use AI as well. Figure 7.4 shows the four duties owed to customers and the three owed to partners, all answered by the enterprise rather than by its supplier.
 
 ![Figure 7.4 — What the enterprise owes to customers and partners when AI takes part](../../assets/diagrams/rendered/ch07-customer-partner.png){#fig-7-4 width="100%"}
 
@@ -516,6 +520,8 @@ questions are treated in {EA:12.6}.
 | Use of partner data | Product texts used to train or instruct a model | Agreement on rights and limits |
 | Work passed on | Supplier must provide data in a new format | Support, or a share of the benefit |
 
+: Effects of AI on partners and suppliers and a fair response
+
 **Why it is needed.** Partners notice the consequences of an optimization before its owner does.
 Forecasts that change orders every day may save the retailer 2% and cost a small supplier a second
 delivery van. If the system was introduced without a word, the supplier will pass the cost on or
@@ -550,7 +556,7 @@ autumn. This section applies the usual thinking about continuity ({EA:15.6}) to 
 unusual properties. It can fail completely, but it can also continue to work and be wrong.
 
 At system level, the *AI Systems Architecture Handbook* covers provider failure, the second model
-and work without a model in {AIS:19.2}.
+and work without a model in {AIS:19.2}. Figure 7.5 shows that the most dangerous failure is the one that seems to work, and that its fallback is to pause the function rather than wait.
 
 ![Figure 7.5 — Four ways to fail and the fallback for each](../../assets/diagrams/rendered/ch07-continuity.png){#fig-7-5 width="100%"}
 
@@ -588,6 +594,8 @@ The third is the most dangerous, because everything seems to function.
 | Slow or limited | Usage limit reached on a peak day | Waiting time | Reduce to essential functions |
 | Wrong | New model version misreads delivery codes | Samples, complaints, changed distribution | Pause affected function, use rules |
 | Withdrawn | Supplier ends a product; a regulator forbids the use | Notice, sometimes short | Planned replacement or manual process |
+
+: Four ways an AI system fails in the business
 
 **Why it is needed.** Continuity plans usually describe the building without electricity. They
 rarely describe a system that gives confident and wrong information for two days. For this case, the
@@ -686,6 +694,8 @@ Works council representatives took part from the first day.
 | Copilot only | Agents work faster | Accepted by everyone; customers wait as long as before |
 | Redesigned flow | Prevent, answer, act within limits, hand over | Chosen: 60% of cases need no second step |
 
+: Options considered for the redesign of order service
+
 **Outcome.** The group described one outcome: the customer knows where the order is, or the problem
 is solved, in a single contact. It then sorted the reasons for contact and assigned each to the
 simplest solution.
@@ -698,11 +708,13 @@ simplest solution.
 | Damaged or missing item | 10% | Assistant collects facts and photos and prepares the solution; a person approves it | 3 Acts after approval |
 | Other and sensitive topics | 6% | Straight to a person | None |
 
+: Reasons for contact, new treatment and authority of the assistant
+
 Three approval steps for refunds became one limit and one weekly sample. Six queues became two, one
 for complex orders and one for sensitive cases. The six-minute target was abolished. It was replaced
 by the share of customers who did not need a second contact. Four experienced agents became
 supervisors of the assistant, with half of their time reserved for this work. The agents' copilot
-received the same knowledge base, so that customers heard the same answer in every channel.
+received the same knowledge base, so that customers heard the same answer in every channel. Figure 7.6 shows where the assistant's authority ends, at refunds of 20 euros, and that the hand-over to an agent carries the facts with it.
 
 ![Figure 7.6 — The redesigned order service with its limits and hand-over](../../assets/diagrams/rendered/ch07-retailer-service.png){#fig-7-6 width="100%"}
 
@@ -786,7 +798,8 @@ second it took four.
 - Court of Justice of the European Union. *Case C-634/21, SCHUFA Holding (Scoring)*. Judgment of 7
   December 2023.
 - Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - Object Management Group. *Business Process Model and Notation (BPMN)*.
 - Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O'Reilly Media,
   2020.

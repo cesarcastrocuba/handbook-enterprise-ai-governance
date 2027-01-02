@@ -33,7 +33,7 @@ finished.
 
 AI strategy has no independent goals. Its goals come from the business strategy, and its
 contribution is a set of choices about means. This section shows what a usable AI strategy contains,
-how to derive it and how to notice a broken chain.
+how to derive it and how to notice a broken chain. Figure 2.1 shows that a use is funded only after the limit and the best remedy are named, and that its measured result flows back to confirm or correct the strategy.
 
 ![Figure 2.1 — From a business goal to a funded use, and back through measures](../../assets/diagrams/rendered/ch02-strategy-chain.png){#fig-2-1 width="100%"}
 
@@ -53,6 +53,8 @@ guiding policy and coherent actions. The table translates the three parts into A
 | Diagnosis | What in our situation makes AI matter? | AI is transforming every industry | Order questions absorb service staff and most answers already exist in our systems |
 | Guiding policy | Which approach follows from that? | We will be AI-first | Improve three capabilities deeply; accept supplier features elsewhere |
 | Coherent actions | What will we do, in what order? | Launch an AI programme | Consolidate policies, build one assistant, then extend it to agents |
+
+: The three parts of a strategy in AI terms
 
 **Why it is needed.** The *Enterprise Architecture Handbook* explains what good strategy contains in
 {EA:7.1}, and the same test applies here. An AI strategy without a diagnosis cannot explain its own
@@ -158,7 +160,7 @@ Choose what form the AI strategy should take.
 
 Two enterprises with the same goals can choose very different levels of AI ambition, and both can be
 right. Ambition is a choice about how much of the business should change and how soon. It must agree
-with a second choice that is often left unspoken: how much risk leaders will accept on the way.
+with a second choice that is often left unspoken: how much risk leaders will accept on the way. Figure 2.2 shows that moving from one horizon to the next needs evidence, and that risk appetite sets the pace of the whole path.
 
 ![Figure 2.2 — Three horizons, with the evidence needed to move between them](../../assets/diagrams/rendered/ch02-horizons.png){#fig-2-2 width="100%"}
 
@@ -180,6 +182,8 @@ single one.
 | Assist | A person does the same task with help | Time and quality per task | Small benefits that never add up |
 | Redesign | The process, its roles and its decisions | Cost, speed or quality of the whole process | Dependence on data and on change management |
 | Reinvent | The offer to customers or the business model | Revenue, retention, new markets | Large investment before evidence exists |
+
+: Three horizons of AI ambition
 
 **Why it is needed.** Many disagreements about AI are disagreements between horizons. One executive
 describes drafting e-mails, another describes a business without call centres, and both say "our AI
@@ -221,6 +225,8 @@ table shows the form.
 | Loss of confidential data | Data protection is a priority | No personal data to a model without an approved contract |
 | Financial loss | We manage costs carefully | An agent may commit at most 20 euros per case and 5,000 euros a day |
 | Missed opportunity | We must not fall behind | Up to 15% of the AI budget may go to experiments that can fail |
+
+: Risk appetite statements that help nobody and statements that settle cases
 
 **Why it is needed.** Without an appetite, every reviewer applies a private one. The cautious
 reviewer refuses what the bold one accepts, and teams learn to choose their reviewer. The last row
@@ -290,7 +296,7 @@ Choose how to set the level of ambition.
 General-purpose models are available to everyone, including competitors. Using one well is
 worthwhile, but it is rarely an advantage for long. This section looks at what remains scarce when
 the model is not: proprietary data, redesigned decisions, distribution, trust and the ability to
-learn faster than others.
+learn faster than others. Figure 2.3 shows that the advantage lies in what competitors cannot buy, because the model itself is available to everyone.
 
 ![Figure 2.3 — Sources of advantage around a model that everyone can buy](../../assets/diagrams/rendered/ch02-advantage.png){#fig-2-3 width="100%"}
 
@@ -347,6 +353,8 @@ difficulty.
 | Point: improve one decision | Better forecast shown to the same planner | Almost nothing |
 | Application: a new decision | Daily order proposals for small stores, which had none | Little: a new tool and simple exception rules |
 | System: changed decisions together | Supplier contracts, store layout and delivery rhythm follow the forecast | Contracts, logistics, store work, incentives |
+
+: Point, application and system solutions
 
 **Why it is needed.** An organization can celebrate twenty point solutions and see no movement in
 its results, because the surrounding system absorbs each gain. Strategy should name the one or two
@@ -421,7 +429,7 @@ designed. This section sets the sourcing posture at strategic level. Chapter 18 
 models and suppliers in detail.
 
 At system level, the *AI Systems Architecture Handbook* covers the choice between hosted,
-self-hosted and edge models in {AIS:4.4}.
+self-hosted and edge models in {AIS:4.4}. Figure 2.4 shows that the lower layers are usually bought and the upper ones usually owned, with applications decided use by use.
 
 ![Figure 2.4 — One sourcing decision per layer](../../assets/diagrams/rendered/ch02-sourcing.png){#fig-2-4 width="100%"}
 
@@ -443,6 +451,8 @@ point for an enterprise whose business is not AI.
 | Applications | Buy for parity, build for focus capabilities | The bought product cannot reach the needed data or actions |
 | Data and knowledge | Own | None: suppliers may process it, but ownership stays |
 | Process and evaluation | Own | None: nobody else can say what a good result is |
+
+: Default sourcing by layer and reasons to deviate
 
 **Why it is needed.** The last two rows are the ones that enterprises most often give away by
 accident. A supplier configures the process around its product and also supplies the quality report.
@@ -551,7 +561,7 @@ they rule something out. This section turns principles into guardrails that are 
 full sense: they shape which uses the enterprise will pursue.
 
 For engineering teams, the *AI Software Engineering Handbook* covers principles that guide AI use in
-engineering in {AIE:4.1}.
+engineering in {AIE:4.1}. Figure 2.5 shows how a value becomes something that can be checked, and that the checks feed back into the principle.
 
 ![Figure 2.5 — From a value to a principle, a guardrail and a check](../../assets/diagrams/rendered/ch02-guardrails.png){#fig-2-5 width="100%"}
 
@@ -606,6 +616,8 @@ control catalogue.
 | People decide about people | No automated decision on employment | A recruiter opens each file; the tool hides the score until then | Quarterly sample of files |
 | Customers know | AI contact is announced and a person is reachable | Notice at the start; hand-over in every channel | Test calls each month |
 | Data stays within its purpose | Only approved data classes per model | Gateway policy by data class | Automated test and log review |
+
+: From principle to guardrail, control and check
 
 **Why it is needed.** Principles without controls are declarations, and controls without principles
 look arbitrary and are removed at the next simplification. The traceable path protects both. It also
@@ -689,6 +701,8 @@ draft.
 | Automate the back office | Finance, HR and purchasing first | Solid savings; those capabilities were parity and mostly in purchased suites |
 | Three capabilities in depth | Order service, forecasting, product content | Direct link to the goals; required saying no to most functions |
 
+: Options considered for the direction of the AI strategy
+
 **Outcome.** The committee chose the third direction and kept a small part of the first one, as
 basic literacy and one approved writing tool. The page below is the strategy as approved.
 
@@ -704,6 +718,8 @@ basic literacy and one approved writing tool. The page below is the strategy as 
 | Money | 60% focus capabilities, 25% foundations, 15% literacy and experiments |
 | Measures | Order contacts solved without staff; forecast error in fresh food; hours per product launch |
 
+: The retailer's AI strategy on one page
+
 The limits filled the back of the page. The five statements on risk were those of Section 2.2.3. The
 four red lines were short.
 
@@ -713,6 +729,10 @@ four red lines were short.
 | Build face databases, or sort people by sensitive traits from biometric data | Article 5 of the AI Act |
 | Set prices by person | Own choice |
 | Analyse emotions in calls or stores | Own choice, and the law for employees at work |
+
+: The four red lines and their sources
+
+Figure 2.6 shows that the one-page strategy is defined as much by what it ruled out as by the three uses it funded.
 
 ![Figure 2.6 — The retailer's strategic choices and what each one ruled out](../../assets/diagrams/rendered/ch02-retailer-strategy.png){#fig-2-6 width="100%"}
 

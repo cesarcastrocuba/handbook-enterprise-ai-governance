@@ -1,4 +1,4 @@
-digraph G { rankdir=LR;
+digraph G { rankdir=TB;
  a [label="Experience\nchat, search,\nfunction"]; b [label="Orchestration\nlogic, prompts,\nagents"]; c [class="focal", label="Model access\ngateway, catalogue"]; d [label="Knowledge and tools\nretrieval, interfaces"]; e [label="Data and systems\ndata products, events"];
  {rank=same; c d}
  a -> b; b -> c [label="calls"]; b -> d [label="retrieves, acts"]; d -> e;

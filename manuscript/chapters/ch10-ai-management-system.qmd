@@ -33,7 +33,7 @@ its scope and nothing else, and it does not replace legal duties.
 
 [ISO/IEC 42001:2023]{source=iso-iec-42001} was the first international standard for an AI management system that can be
 certified. Its structure is familiar to everyone who knows [ISO/IEC 27001]{source=iso-iec-27001} or ISO 9001. This section
-explains what it requires, what is special about AI and what a certificate says.
+explains what it requires, what is special about AI and what a certificate says. Figure 10.1 shows the six stages of the standard as a loop, with the planning of risks and impacts on people as the stage that is specific to AI.
 
 ![Figure 10.1 — The management system as a cycle, with AI risk and impact at its centre](../../assets/diagrams/rendered/ch10-cycle.png){#fig-10-1 width="100%"}
 
@@ -57,6 +57,8 @@ organization decides how, in proportion to its size and its risks.
 | 8 | Operation | Do we do what we planned, for every use? |
 | 9 | Performance evaluation | Does it work, according to measures and audits? |
 | 10 | Improvement | What do we correct, and does the correction last? |
+
+: Clauses of ISO/IEC 42001 and the question each asks about AI
 
 **Why it is needed.** Many enterprises are strong in clauses 5 and 6 and weak in 9 and 10. They have
 a policy and a risk list from the year of the project. A management system asks every year whether
@@ -134,6 +136,8 @@ three kinds. Some remain the same for AI, some must be adapted and some are new.
 | ISO/IEC 5338:2023 | Life cycle processes | 20 |
 | ISO/IEC 42006:2025 | Requirements for certification bodies | 21 |
 
+: Related standards and the chapters that use them
+
 **Why it is needed.** The number of AI standards grows faster than anyone can read them. A
 management system needs one main standard and a few methods. Teams should receive the resulting
 working instructions. They should not receive a reading list.
@@ -166,7 +170,7 @@ Decide how far to go with ISO/IEC 42001.
 ## 10.2 Scope, Policy and Objectives {#sec-scope-policy-objectives}
 
 Three short documents determine whether the management system will be useful: the scope, the policy
-and the objectives. This section shows how to write them so that they guide decisions.
+and the objectives. This section shows how to write them so that they guide decisions. Figure 10.2 shows that the scope is drawn from the register of uses, and that every exclusion from it needs a reason.
 
 ![Figure 10.2 — From context to scope, policy and measurable objectives](../../assets/diagrams/rendered/ch10-scope.png){#fig-10-2 width="100%"}
 
@@ -189,7 +193,7 @@ explicitly left out.
 
 ### 10.2.2 Interested Parties
 
-**Definition.** Interested parties are persons and organizations that affect the enterprise's AI,
+**Definition.** Interested parties are people and organizations that affect the enterprise's AI,
 are affected by it or believe that they are.
 
 **Purpose.** It ensures that requirements come from outside as well as inside.
@@ -241,6 +245,8 @@ individual uses, which the benefits owner pursues (Chapter 4).
 | We learn from incidents | Measures completed on time | 90% |
 | People can judge results | Pass rate in literacy exercise | 75% |
 
+: Measurable objectives of the AI management system
+
 **Why it is needed.** "Improve responsible AI" cannot fail and therefore cannot succeed. A target of
 three unregistered uses can fail. When it does, the enterprise learns something about its intake.
 That is precisely the information that a management system should produce.
@@ -291,7 +297,7 @@ list. This section explains how to choose from it, how to connect it with the li
 verify that controls work.
 
 At system level, the *AI Systems Architecture Handbook* covers the records kept and their protection
-against change in {AIS:22.3}.
+against change in {AIS:22.3}. Figure 10.3 shows that controls are selected from risks first and only then compared with Annex A, and that records prove each control at the decision points.
 
 ![Figure 10.3 — Controls follow from risks, are compared with Annex A and are proven by records](../../assets/diagrams/rendered/ch10-controls.png){#fig-10-3 width="100%"}
 
@@ -319,6 +325,8 @@ add controls of their own and take others from different sources.
 | A.9 | Use of AI systems | Intended use, rules for use |
 | A.10 | Suppliers and customers | Allocation of duties, supplier evaluation |
 
+: The nine control groups of ISO/IEC 42001 Annex A
+
 **Why it is needed.** Every organization has blind spots. Technology companies often forget group
 A.8, and companies that buy AI forget A.7, because "the supplier has the data". The comparison takes
 a day and regularly finds one or two topics that were never considered.
@@ -340,6 +348,8 @@ demanded from suppliers. This is an adaptation and seldom an exclusion. Three li
 | Origin of data (A.7) | Included, adapted | Models are bought; own sources and test data remain | Source list, supplier statement |
 | Communication of incidents (A.8) | Included | Customers act on wrong answers | Template, incident record |
 | Suppliers (A.10) | Included | Most uses are purchased | Supplier record with role |
+
+: Three lines of a statement of applicability
 
 **Why it is needed.** Without the statement, two mistakes are possible. Everything is implemented,
 including things that make no sense. Or something is missing, and the intention behind it is
@@ -364,6 +374,8 @@ four controls and a high-risk use with all of them.
 | Release | Evaluation, notices, supervision, logs | Team, platform, reviewer |
 | Re-evaluate | Drift, complaints, supplier changes | Owner, evaluation lead |
 | Retire | Data deletion, records, information to users | Owner, platform |
+
+: Controls at the points of the lifecycle
 
 **Why it is needed.** A control that is not connected to an event takes place before the audit. A
 control in the release pipeline takes place at every release. Employees do not experience it as
@@ -432,7 +444,7 @@ Choose the source of the control list.
 European law adds a second system to the discussion. Providers of high-risk AI systems need a
 quality management system according to Article 17 of the [AI Act]{source=eu-regulation-2024-1689}. This section explains who is
 affected, how it differs from [ISO/IEC 42001]{source=iso-iec-42001} and what the first harmonised standard contributes. It
-gives orientation and does not replace legal advice.
+gives orientation and does not replace legal advice. Figure 10.4 shows that the two systems share a base but answer different questions, and that the certificate and the presumption of conformity cover different things.
 
 ![Figure 10.4 — Two systems with different questions and a common base](../../assets/diagrams/rendered/ch10-two-systems.png){#fig-10-4 width="100%"}
 
@@ -512,6 +524,8 @@ audit and improvement. They differ in what they protect and for whom.
 | Risk for whom | Organization, people, society | Health, safety and fundamental rights |
 | Legal effect in the EU | None directly | Presumption of conformity with Article 17 |
 
+: ISO/IEC 42001 and EN 18286 compared
+
 **Why it is needed.** In tenders, both appear as "the AI certificate". A supplier of a high-risk
 product with ISO/IEC 42001 alone has shown good organization and has not demonstrated compliance. A
 deployer without its own products, in turn, does not need EN 18286. It needs suppliers who have done
@@ -563,7 +577,7 @@ Choose the approach if the enterprise is a provider of high-risk systems.
 
 Most enterprises that consider [ISO/IEC 42001]{source=iso-iec-42001} already operate one or more management systems. The
 common structure of ISO standards permits one system for several disciplines. This section shows what
-can be shared, what must remain separate and how to avoid an integration that only joins documents.
+can be shared, what must remain separate and how to avoid an integration that only joins documents. Figure 10.5 shows that security (ISO/IEC 27001), privacy (ISO/IEC 27701), AI (ISO/IEC 42001) and quality (ISO 9001) share one core, and that only the specific parts differ between the disciplines.
 
 ![Figure 10.5 — One common core with specific parts for each discipline](../../assets/diagrams/rendered/ch10-integrated.png){#fig-10-5 width="100%"}
 
@@ -588,6 +602,8 @@ basis, because both standards use risk treatment and a statement of applicabilit
 | Supplier evaluation | Process | Model changes, data use, role |
 | Impact assessment | Partly, with privacy | Groups, society, non-personal effects |
 
+: What the AI management system shares with existing systems
+
 **Why it is needed.** An enterprise with four separate systems holds four management reviews with
 the same participants. In the fourth, the audience has stopped listening. A joint review of two
 hours receives more attention, and it reveals connections between the disciplines that separate
@@ -602,7 +618,7 @@ evidence.
 
 **What it includes.** The assessment of impacts on individuals, groups and society. Evaluation of
 behaviour. Data for training and testing. Supervision by people. Transparency towards affected
-persons. Own expertise in audits. For risk assessment, the scale must be able to represent harm to
+people. Own expertise in audits. For risk assessment, the scale must be able to represent harm to
 others. In many information security registers, a person's loss appears only as damage to the
 enterprise's reputation.
 
@@ -700,6 +716,8 @@ time.
 | Self-declaration without audit | 120 days | Rejected: partner accepted it for one year only |
 | Extension of the existing system, combined audit | 230 days | Chosen |
 
+: Options considered for adding AI to the management system
+
 **Outcome.** The team extended the existing system in three stages. First came the common core: the
 context, the management review, the audit programme and the list of measures received AI questions.
 Then came the specific parts: impact assessment, evaluation, data for AI and information for
@@ -713,9 +731,11 @@ affected people. Finally, both statements of applicability were connected to one
 | Management reviews a year | 3 | 2, for all disciplines |
 | Internal audits a year | 6 by standard | 5 by business process |
 
+: The management system before and after AI was added
+
 The scope for AI contained the customer services of online trade and marketplace, with 14 uses, nine
 of them in the elevated tier. The two high-risk uses in human resources were not included in the
-first cycle. The team documented this and planned the extension for the second year.
+first cycle. The team documented this and planned the extension for the second year. Figure 10.6 shows how one certified security system grew in three steps into one control list of 141, of which 64 serve both standards.
 
 ![Figure 10.6 — The retailer extends one certified system to a second standard](../../assets/diagrams/rendered/ch10-retailer-system.png){#fig-10-6 width="100%"}
 

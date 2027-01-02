@@ -1,0 +1,10 @@
+type: steps
+orientation: landscape
+title: The assistant's stages and what each one had to prove
+alt: Experiment for 60,000 euros, which answered 20% of real questions with unprepared policies; pilot for 190,000 euros, 42% of conversations; full release for 200,000 euros with all order topics; result after six months of 34% of contacts and 57% of conversations, with a benefits owner and a staffing plan.
+items:
+  - {label: "Experiment: 60,000 EUR", text: "20% of real questions, unprepared policies"}
+  - {label: "Pilot: 190,000 EUR", text: 42% of conversations, highlight: true}
+  - {label: "Full release: 200,000 EUR", text: all order topics}
+  - {label: Result after six months, text: "34% of contacts, 57% of conversations"}
+  - {label: Benefits owner, text: staffing plan}

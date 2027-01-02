@@ -37,7 +37,7 @@ how.
 
 The word governance is often heard as control: committees, policies and approvals. That is a small
 part of the subject. This section defines enterprise AI governance as the way an organization
-directs AI. It shows what the discipline covers, what it leaves to others and what it produces.
+directs AI. It shows what the discipline covers, what it leaves to others and what it produces. Figure 1.1 shows that every use sits inside the same three duties, and that the neighbouring functions meet it through agreed interfaces rather than a second set of rules.
 
 ![Figure 1.1 — Direction, enablement and assurance around every use of AI](../../assets/diagrams/rendered/ch01-governance-scope.png){#fig-1-1 width="100%"}
 
@@ -83,6 +83,8 @@ happens when a function is missing.
 | Enable | Rules that teams cannot follow at reasonable cost | Provide one approved way to reach models and data |
 | Assure | Policies that everyone signs and nobody checks | Test a sample of systems against the policy |
 
+: What the organization sees when a governance function is missing
+
 **Why it is needed.** Direction without enablement produces rules that teams work around. Enablement
 without direction produces an expensive platform looking for uses. Both without assurance produce
 confidence that nobody has tested. A useful health check is to ask which of the three receives the
@@ -109,6 +111,8 @@ starting point; Chapter 9 turns it into an operating model.
 | Privacy and legal | Lawful processing and regulatory interpretation | Classification and obligations per use |
 | Ethics panel | Positions on contested uses | Advice on cases that the policy does not settle |
 
+: Neighbouring disciplines and what AI governance asks of them
+
 **Why it is needed.** AI cuts across every one of these functions, so each can plausibly claim it.
 Without agreed interfaces, a team that proposes an AI use fills in five forms with the same facts.
 Alternatively, it finds that the question everybody considered important was reviewed by nobody.
@@ -131,6 +135,8 @@ for the recurring ones.
 | Policy and control catalogue | Delivery teams | What must I do for a system of this tier? |
 | Reference architecture and platform catalogue | Solution architects | What is already available and approved? |
 | Assurance report | Board, regulators, customers | How do we know it works? |
+
+: Outputs of AI governance and their readers
 
 **Why it is needed.** Governance that produces meetings and advice cannot be reused, measured or
 audited. An output without a reader is also waste. A practice that writes forty pages of principles
@@ -184,7 +190,7 @@ Choose where to start building enterprise AI governance.
 Most disputes about AI rules are disputes about words. A policy that governs "models" misses the
 workflow around them, and a policy that governs "generative AI" misses the scoring model that ranks
 job candidates. This section fixes the terms used in the book and aligns them with the definitions
-that standards and regulation use.
+that standards and regulation use. Figure 1.2 shows why governance attaches to the use: the same model can sit in many systems, and only the use names an owner and the people affected.
 
 ![Figure 1.2 — A model becomes a system, and a system serves an intended use](../../assets/diagrams/rendered/ch01-vocabulary.png){#fig-1-2 width="100%"}
 
@@ -252,6 +258,8 @@ a forecasting model and then draft a message.
 | Predictive | Demand forecast, fraud score | Silent decline as the world changes; bias between groups | Error by segment over time |
 | Generative | Customer answers, product descriptions | Fluent content that is wrong or unsupported | Graded samples against sources |
 | Agentic | Handling a return from request to refund | A wrong action, or correct steps toward a wrong goal | Completed tasks, actions attempted and blocked |
+
+: Predictive, generative and agentic systems: uses, failures and evidence
 
 **Why it is needed.** Public attention moves to the newest family, and governance tends to follow
 it. Yet in many enterprises the older predictive systems make the decisions that affect people most,
@@ -328,7 +336,7 @@ Choose the unit that the enterprise registers and governs.
 AI is not one more application category. Economists describe a small group of technologies, such as
 electricity and computing, as general-purpose: they spread everywhere, keep improving and pay off
 only when other things change around them. Seeing AI this way explains several facts that otherwise
-look like management failures, and it changes what governance should plan for.
+look like management failures, and it changes what governance should plan for. Figure 1.3 shows that access to models is the cheap, shared part, and that lasting value depends on the four complements the enterprise has to build itself.
 
 ![Figure 1.3 — From cheap access to value: the complements that decide the result](../../assets/diagrams/rendered/ch01-complements.png){#fig-1-3 width="100%"}
 
@@ -390,6 +398,8 @@ partners, is easy to forget. Chapter 12 adds it to discovery.
 | Built or commissioned | Project or product funding | Portfolio, code and cloud accounts | Intake, platform and design review |
 | Embedded in products | A supplier release or a new contract | Contracts, release notes, supplier questionnaires | Procurement terms and feature settings |
 | Adopted by employees | A browser and an e-mail address | Network and expense records, surveys | Approved alternatives, training and data rules |
+
+: Routes by which AI enters the enterprise
 
 **Why it is needed.** Most governance processes are attached to project funding and see only the
 first route. In the retailer's inventory of 47 uses, 19 were embedded in purchased products and 9
@@ -460,9 +470,9 @@ Choose how broadly to introduce AI in the first two years.
 Questions about AI arise at three levels, and each level has its own decisions, artefacts and
 people. The architecture trilogy uses the same three levels for architecture in general. This
 section applies them to AI and shows why the hand-offs between levels deserve as much attention as
-the levels themselves.
+the levels themselves. Figure 1.4 shows that decisions flow down as tiers, controls, thresholds and limits, while test results and evidence flow back up.
 
-![Figure 1.4 — Decisions at enterprise, system and software level, with the evidence that returns](../../assets/diagrams/rendered/ch01-three-levels.png){#fig-1-4 width="100%"}
+![Figure 1.4 — Decisions at enterprise, system and software level, with the evidence that returns](../../assets/diagrams/rendered/ch01-three-levels.png){#fig-1-4 width="60%"}
 
 ### 1.4.1 The Enterprise Level
 
@@ -532,6 +542,8 @@ simple test.
 | Operation to inventory | Changes of use, model or autonomy | Business owner | When did the register entry last change, and why? |
 | Incident to policy | What failed and which rule was missing | Enterprise AI architect | Which policy changed after the last incident? |
 
+: Seams between the levels and how to test them
+
 **Why it is needed.** Failures of governance often have the same form: every level did its part, and
 each believed that another one held the control. Walking one system through all four seams takes an
 afternoon. It reveals more than a survey of all systems does.
@@ -586,7 +598,7 @@ decision points.
 
 At system level, the *AI Systems Architecture Handbook* covers the stages from exploration to change
 in {AIS:1.4}. For engineering teams, the *AI Software Engineering Handbook* covers the lifecycle of
-AI software from intent to observation in {AIE:1.4}.
+AI software from intent to observation in {AIE:1.4}. Figure 1.5 shows that funding, release, re-evaluation and retirement are separate decisions, and that a refused or retired use still returns lessons.
 
 ![Figure 1.5 — The enterprise AI lifecycle with its four decision points](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-5 width="100%"}
 
@@ -682,6 +694,8 @@ The four decision points of the lifecycle need different people and different ev
 | Re-evaluate | Is the evidence still true? | Business owner | Monitoring, incidents, changes |
 | Retire | Would we fund it again? | Portfolio owner | Value achieved, cost, alternatives |
 
+: Decision points of the AI lifecycle
+
 **Example.** A price-tag reader used in 60 of the retailer's stores had passed its release review
 with good accuracy. Eleven months later a new label design reached the stores, and errors tripled
 within a week. No trigger existed for a change of input, so the stores found the problem themselves.
@@ -724,6 +738,8 @@ policy, no AI budget line and nobody whose job was AI governance.
 | High-risk systems only | Uses listed in Annex III of the AI Act | Nothing is learned about value, cost or duplication |
 | Every use, with depth by tier | All routes, light registration, deep control where needed | Needs discovery work and many owners |
 
+: Options considered for the scope of AI governance
+
 The first two were quick to start, but each would have missed at least one of the three events that
 had raised the question. The third satisfied the lawyers and offered nothing to the business. The
 committee accepted the fourth, on condition that registering a minimal-risk use took less than 15
@@ -735,7 +751,7 @@ catalogue, contracts, cloud accounts, network records and a short survey without
 47 AI uses, 19 of them embedded in purchased products and 9 of them employee tools used without
 approval. The other 19 were built or commissioned by the retailer. No use was prohibited, 2 were
 high-risk with the retailer as deployer, 21 were elevated and 24 minimal. The two requests for an
-order assistant became one use with one owner in customer operations.
+order assistant became one use with one owner in customer operations. Figure 1.6 shows how searching by route, not asking IT, took the list from 12 systems to 47 uses, most of them in the two lower tiers.
 
 ![Figure 1.6 — How the retailer's scope turned a list of 12 into a governed inventory of 47](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 
@@ -748,6 +764,8 @@ The table records how the scope answered the questions that had started the work
 | Central decisions about AI | Not defined | 9, held by the governance board |
 | Time to register a minimal-risk use | No process | Under 15 minutes |
 | Order assistants requested | 2, separately | 1, shared |
+
+: The starting questions before and after the scoping work
 
 **Costs and measures.** The work took six weeks. It used the chief architect for two days a week,
 one analyst full time and about 60 days of business owners' time in total. No tool was bought; the

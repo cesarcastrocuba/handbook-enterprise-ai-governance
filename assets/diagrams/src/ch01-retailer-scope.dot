@@ -1,13 +1,13 @@
 digraph G {
  rankdir=LR;
- it [label="IT list\n12 systems"];
+ it [class="titled", label="IT list\n12 systems"];
  subgraph cluster_d {
   label="Discovery by route";
-  built [label="Built or commissioned\n19"];
-  embedded [label="Embedded in products\n19"];
-  staff [label="Employee tools\n9"];
+  built [class="titled", label="Built or commissioned\n19"];
+  embedded [class="titled", label="Embedded in products\n19"];
+  staff [class="titled", label="Employee tools\n9"];
  }
- inv [class="focal", label="Inventory\n47 AI uses\nowner for each"];
+ inv [class="focal titled", label="Inventory\n47 AI uses\nowner for each"];
  high [label="High-risk 2"];
  elev [label="Elevated 21"];
  min [label="Minimal 24"];
