@@ -1,5 +1,5 @@
 {
-  "commit": "05f1a22c6a7bad6771c2ca9b115825ef2cbc404f",
+  "commit": "3ffd638968296512f5606442f08ad69ef3313661",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -991,6 +991,9 @@
       "year": 2022
     },
     "iso-31000": {
+      "aliases": [
+        "ISO 31000"
+      ],
       "citation": "ISO 31000:2018. *Risk Management — Guidelines*.",
       "edition": "2018",
       "kind": "standard",
